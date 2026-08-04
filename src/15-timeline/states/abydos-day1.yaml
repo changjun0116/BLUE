@@ -53,5 +53,5 @@ knowledge_overrides:
   facts: {}
 
 modules:
-  active: [statusbar]
-  available: [statusbar, seasonal]
+  active: [statusbar, memory]
+  available: [statusbar, seasonal, memory]

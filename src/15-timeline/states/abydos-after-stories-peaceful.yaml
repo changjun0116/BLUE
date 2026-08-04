@@ -96,5 +96,5 @@ knowledge_overrides:
       add_include: [arona, hoshino, shiroko, serika, nonomi, ayane]
 
 modules:
-  active: [statusbar]
-  available: [statusbar, seasonal]
+  active: [statusbar, memory]
+  available: [statusbar, seasonal, memory]

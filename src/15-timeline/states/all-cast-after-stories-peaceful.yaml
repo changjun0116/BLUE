@@ -433,5 +433,5 @@ knowledge_overrides:
 
 modules:
   # 전 캐릭터 완전판은 본문 컨텍스트를 우선한다. 이미지 모듈은 필요할 때 별도 활성화한다.
-  active: [statusbar]
-  available: [statusbar, seasonal, momotalk]
+  active: [statusbar, memory]
+  available: [statusbar, seasonal, momotalk, memory]
