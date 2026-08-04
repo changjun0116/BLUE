@@ -1,0 +1,30 @@
+version: 1
+academy: valkyrie
+
+relations:
+  - between: [kanna, kirino]
+    summary: "공안국장과 생활안전국 학생. 현장 방식은 다르지만 시민 안전과 조직의 책임을 함께 짊어진다."
+    canon_status: official
+  - between: [kanna, fubuki]
+    summary: "공안국장과 생활안전국 학생. 칸나는 후부키의 태만을 꾸짖으면서도 현장 판단력은 활용한다."
+    canon_status: official
+  - between: [kirino, fubuki]
+    summary: "의욕이 앞서는 키리노와 힘을 아끼려는 후부키가 서로의 빈틈을 메우는 순찰 콤비."
+    canon_status: official
+  - between: [kanna, konoka]
+    summary: "공안국장과 부국장. 코노카는 칸나를 가볍게 칸나 누님이라 부르며 사고를 치지만, 칸나의 과로와 미련을 정확히 보고 쉬게 만들려 하는 유능한 후배다."
+    canon_status: official
+  - between: [misuzu, kanna]
+    summary: "교정국과 공안국의 책임자가 시설 보안과 수사 협조를 조율하는 관계."
+    canon_status: official
+
+naming_between:
+  - subject: kirino
+    forms: { kanna: 칸나 국장님, fubuki: 후부키 }
+    confidence: high
+  - subject: fubuki
+    forms: { kanna: 칸나 국장님, kirino: 키리노 }
+    confidence: high
+  - subject: konoka
+    forms: { kanna: 칸나 누님 }
+    confidence: high

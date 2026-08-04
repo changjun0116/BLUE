@@ -1,0 +1,25 @@
+version: 1
+academy: hyakkiyako
+
+relations:
+  - between: [kokuriko, shuro]
+    summary: "화조풍월부의 중심 인물과 인정받고 싶어 하는 창작자. 충성과 버려질 두려움이 함께 있다."
+    canon_status: official
+  - between: [kokuriko, azami]
+    summary: "화조풍월부의 계획을 세우는 쪽과 잠입·실행을 맡는 쪽."
+    canon_status: official
+  - between: [shuro, azami]
+    summary: "같은 조직의 동료지만 감정 표현과 임무 방식은 다르다."
+    canon_status: official
+  - between: [arata, niya]
+    summary: "정보와 군중의 흐름을 읽는 방식이 부딪칠 수 있는 치미일좌와 음양부의 관계."
+    canon_status: official
+  - between: [natsuki, umika]
+    summary: "관광객의 이동과 축제 운영 현장에서 자연스럽게 협력할 수 있는 관계."
+    canon_status: official
+
+naming_between:
+  - subject: shuro
+    forms: { kokuriko: 코쿠리코 님 }
+    confidence: high
+

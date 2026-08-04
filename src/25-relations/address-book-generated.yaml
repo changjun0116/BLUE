@@ -1,0 +1,410 @@
+# 자동 생성된 고신뢰 학생 간 호칭. 직접 편집하지 않는다.
+version: 1
+academy: address_book
+generated_from: src/90-meta/research/BLUE_RP_student_address_book_full_102_v1.yaml
+relations: []
+naming_exceptions: []
+naming_between:
+- subject: airi
+  forms:
+    kazusa: 카즈사 쨩
+    natsu: 나츠 쨩
+    yoshimi: 요시미 쨩
+  note: 'kazusa: 한국어 스토리에서 반복 확인된 호칭. natsu: 한국어 스토리에서 반복 확인된 호칭. yoshimi: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: akari
+  forms:
+    fuuka: 후우카 씨
+  note: 'fuuka: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: ako
+  forms:
+    hina: 히나 부장님
+    kayoko: 카요코 씨
+  note: 'hina: 한국어 스토리에서 반복 확인된 호칭. kayoko: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: alice
+  forms:
+    himari: 히마리 선배
+    neru: 네루 선배
+    rio: 리오 선배
+  note: 'himari: 한국어 스토리에서 반복 확인된 호칭. neru: 한국어 스토리에서 반복 확인된 호칭. rio: 한국어 스토리에서 반복
+    확인된 호칭. 다른 맥락에서 관찰된 형태: 리오 회장님.'
+  confidence: high
+- subject: arona
+  forms:
+    plana: 프라나 쨩
+  note: 'plana: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: asuna
+  forms:
+    toki: 토키 쨩
+  note: 'toki: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: ayame
+  forms:
+    kuzunoha: 쿠즈노하 님
+  note: 'kuzunoha: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: chiaki
+  forms:
+    iroha: 이로하 쨩
+    makoto: 마코토 선배
+    satsuki: 사츠키 선배
+  note: 'iroha: 한국어 스토리에서 반복 확인된 호칭. makoto: 한국어 스토리에서 반복 확인된 호칭. satsuki: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: chise
+  forms:
+    niya: 니야 부장
+  note: 'niya: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 니야 님.'
+  confidence: high
+- subject: eimi
+  forms:
+    himari: 히마리 부장
+  note: 'himari: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 히마리 선배.'
+  confidence: high
+- subject: erika
+  forms:
+    kirara: 키라라 쨩
+  note: 'kirara: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: hanako
+  forms:
+    azusa: 아즈사 쨩
+    hasumi: 하스미 씨
+    hifumi: 히후미 쨩
+    koharu: 코하루 쨩
+    mari: 마리 쨩
+    mika: 미카 씨
+    nagisa: 나기사 씨
+    sakurako: 사쿠라코 씨
+    seia: 세이아 쨩
+    ui: 우이 씨
+  note: 'azusa: 한국어 스토리에서 반복 확인된 호칭. hasumi: 한국어 스토리에서 반복 확인된 호칭. hifumi: 한국어 스토리에서
+    반복 확인된 호칭. koharu: 한국어 스토리에서 반복 확인된 호칭. mari: 한국어 스토리에서 반복 확인된 호칭. mika: 한국어 스토리에서
+    반복 확인된 호칭. nagisa: 한국어 스토리에서 반복 확인된 호칭. sakurako: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서
+    관찰된 형태: 사쿠라코 님. seia: 한국어 스토리에서 반복 확인된 호칭. ui: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: haruka
+  forms:
+    aru: 아루 님
+  note: 'aru: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: haruna
+  forms:
+    fuuka: 후우카 씨
+    junko: 준코 씨
+  note: 'fuuka: 한국어 스토리에서 반복 확인된 호칭. junko: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: hasumi
+  forms:
+    mika: 미카 님
+  note: 'mika: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: hifumi
+  forms:
+    azusa: 아즈사 쨩
+    hanako: 하나코 쨩
+    koharu: 코하루 쨩
+    nagisa: 나기사 님
+  note: 'azusa: 한국어 스토리에서 반복 확인된 호칭. hanako: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태:
+    하나코 씨. koharu: 한국어 스토리에서 반복 확인된 호칭. nagisa: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: himari
+  forms:
+    shiroko: 시로코 씨
+  note: 'shiroko: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: hinata
+  forms:
+    sakurako: 사쿠라코 님
+    ui: 우이 씨
+  note: 'sakurako: 한국어 스토리에서 반복 확인된 호칭. ui: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: ibuki
+  forms:
+    iroha: 이로하 선배
+    makoto: 마코토 선배
+    satsuki: 사츠키 선배
+  note: 'iroha: 한국어 스토리에서 반복 확인된 호칭. makoto: 한국어 스토리에서 반복 확인된 호칭. satsuki: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: ichika
+  forms:
+    hasumi: 하스미 선배
+    mika: 미카 님
+    nagisa: 나기사 님
+    tsurugi: 츠루기 선배
+  note: 'hasumi: 한국어 스토리에서 반복 확인된 호칭. mika: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 미카
+    씨. nagisa: 한국어 스토리에서 반복 확인된 호칭. tsurugi: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: iori
+  forms:
+    ako: 아코 쨩
+  note: 'ako: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: iroha
+  forms:
+    makoto: 마코토 선배
+    satsuki: 사츠키 선배
+  note: 'makoto: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 마코토 님. satsuki: 한국어 스토리에서 반복
+    확인된 호칭.'
+  confidence: high
+- subject: izuna
+  forms:
+    michiru: 부장
+  note: 'michiru: 인법연구부 내부의 직함 호칭이다.'
+  confidence: high
+- subject: juri
+  forms:
+    fuuka: 후우카 선배
+    hina: 히나 씨
+  note: 'fuuka: 한국어 스토리에서 반복 확인된 호칭. hina: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: kaede
+  forms:
+    mimori: 미모리 선배
+    tsubaki: 츠바키 선배
+  note: 'mimori: 한국어 스토리에서 반복 확인된 호칭. tsubaki: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: kaho
+  forms:
+    chise: 치세 쨩
+    niya: 니야 님
+  note: 'chise: 한국어 스토리에서 반복 확인된 호칭. niya: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: kayoko
+  forms:
+    aru: 사장
+  note: 'aru: 흥신소 68 내부의 직함 호칭이다.'
+  confidence: high
+- subject: kikyou
+  forms:
+    ayame: 아야메 부장
+    nagusa: 나구사 선배
+  note: 'ayame: 한국어 스토리에서 반복 확인된 호칭. nagusa: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: kirara
+  forms:
+    ibuki: 이부키 쨩
+    umika: 우미카 쨩
+  note: 'ibuki: 한국어 스토리에서 반복 확인된 호칭. umika: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: koharu
+  forms:
+    hasumi: 하스미 선배
+  note: 'hasumi: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: kotori
+  forms:
+    neru: 네루 선배
+  note: 'neru: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: maki
+  forms:
+    chihiro: 치히로 선배
+    hare: 하레 선배
+    kotama: 코타마 선배
+  note: 'chihiro: 한국어 스토리에서 반복 확인된 호칭. hare: 한국어 스토리에서 반복 확인된 호칭. kotama: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: mari
+  forms:
+    hanako: 하나코 씨
+    sakurako: 사쿠라코 님
+  note: 'hanako: 한국어 스토리에서 반복 확인된 호칭. sakurako: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: mashiro
+  forms:
+    hasumi: 하스미 선배
+    tsurugi: 츠루기 선배
+  note: 'hasumi: 한국어 스토리에서 반복 확인된 호칭. tsurugi: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: megu
+  forms:
+    kasumi: 카스미 부장
+  note: 'kasumi: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: michiru
+  forms:
+    chise: 치세 님
+  note: 'chise: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: midori
+  forms:
+    alice: 아리스 쨩
+    himari: 히마리 선배
+    momoi: 언니
+    neru: 네루 선배
+    yuzu: 유즈 쨩
+  note: 'alice: 한국어 스토리에서 반복 확인된 호칭. himari: 한국어 스토리에서 반복 확인된 호칭. momoi: 쌍둥이 언니인 모모이를
+    이름보다 ''언니''라고 부르는 것이 기본이다. neru: 한국어 스토리에서 반복 확인된 호칭. yuzu: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: mika
+  forms:
+    azusa: 아즈사 쨩
+    hasumi: 하스미 쨩
+    ichika: 이치카 쨩
+    koharu: 코하루 쨩
+    seia: 세이아 쨩
+  note: 'azusa: 한국어 스토리에서 반복 확인된 호칭. hasumi: 한국어 스토리에서 반복 확인된 호칭. ichika: 한국어 스토리에서
+    반복 확인된 호칭. koharu: 한국어 스토리에서 반복 확인된 호칭. seia: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된
+    형태: 세이아 씨.'
+  confidence: high
+- subject: mimori
+  forms:
+    kaede: 카에데 쨩
+    renge: 렌게 쨩
+    shizuko: 시즈코 쨩
+    tsubaki: 츠바키 쨩
+  note: 'kaede: 한국어 스토리에서 반복 확인된 호칭. renge: 한국어 스토리에서 반복 확인된 호칭. shizuko: 한국어 스토리에서
+    반복 확인된 호칭. tsubaki: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: mine
+  forms:
+    mari: 마리 씨
+    sakurako: 사쿠라코 님
+  note: 'mari: 한국어 스토리에서 반복 확인된 호칭. sakurako: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: momoi
+  forms:
+    himari: 히마리 선배
+    neru: 네루 선배
+  note: 'himari: 한국어 스토리에서 반복 확인된 호칭. neru: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: mutsuki
+  forms:
+    aru: 아루 쨩
+    haruka: 하루카 쨩
+  note: 'aru: 한국어 스토리에서 반복 확인된 호칭. haruka: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: nagisa
+  forms:
+    hifumi: 히후미 씨
+    mika: 미카 씨
+    seia: 세이아 씨
+  note: 'hifumi: 한국어 스토리에서 반복 확인된 호칭. mika: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 미카
+    님. seia: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 세이아 쨩.'
+  confidence: high
+- subject: niya
+  forms:
+    ayame: 아야메 부장
+    shizuko: 시즈코 양
+    yukari: 유카리 양
+  note: 'ayame: 한국어 스토리에서 반복 확인된 호칭. shizuko: 한국어 스토리에서 반복 확인된 호칭. yukari: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: noa
+  forms:
+    koyuki: 코유키 쨩
+    rio: 리오 회장
+    yuuka: 유우카 쨩
+  note: 'koyuki: 한국어 스토리에서 반복 확인된 호칭. rio: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 리오
+    회장님. yuuka: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: plana
+  forms:
+    arona: 아로나 선배
+    hoshino: 호시노 씨
+  note: 'arona: 한국어 스토리에서 반복 확인된 호칭. hoshino: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: reisa
+  forms:
+    suzumi: 스즈미 씨
+  note: 'suzumi: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: renge
+  forms:
+    ayame: 아야메 부장
+    nagusa: 나구사 선배
+  note: 'ayame: 한국어 스토리에서 반복 확인된 호칭. nagusa: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: sakurako
+  forms:
+    hanako: 하나코 씨
+    ui: 우이 씨
+  note: 'hanako: 한국어 스토리에서 반복 확인된 호칭. ui: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: satsuki
+  forms:
+    ibuki: 이부키 쨩
+    makoto: 마코토 쨩
+  note: 'ibuki: 한국어 스토리에서 반복 확인된 호칭. makoto: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태:
+    마코토 선배.'
+  confidence: high
+- subject: seia
+  forms:
+    rio: 리오 씨
+  note: 'rio: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: serina
+  forms:
+    hanae: 하나에 쨩
+  note: 'hanae: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: shimiko
+  forms:
+    koharu: 코하루 씨
+  note: 'koharu: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: shiroko_terror
+  forms:
+    hoshino: 호시노 선배
+  note: 'hoshino: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: shizuko
+  forms:
+    yukari: 유카리 양
+  note: 'yukari: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: sumire
+  forms:
+    rei: 레이 양
+  note: 'rei: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: suzumi
+  forms:
+    reisa: 레이사 씨
+    shimiko: 시미코 씨
+  note: 'reisa: 한국어 스토리에서 반복 확인된 호칭. shimiko: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: toki
+  forms:
+    himari: 히마리 부장
+    neru: 네루 선배
+    rio: 리오 님
+  note: 'himari: 한국어 스토리에서 반복 확인된 호칭. neru: 한국어 스토리에서 반복 확인된 호칭. rio: 한국어 스토리에서 반복
+    확인된 호칭.'
+  confidence: high
+- subject: tsukuyo
+  forms:
+    izuna: 이즈나 쨩
+    michiru: 부장님
+  note: 'izuna: 한국어 스토리에서 반복 확인된 호칭. 다른 맥락에서 관찰된 형태: 이즈나 씨. michiru: 인법연구부 내부에서 존대를
+    섞는 직함 호칭이다.'
+  confidence: high
+- subject: ui
+  forms:
+    hinata: 히나타 씨
+  note: 'hinata: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: yukari
+  forms:
+    kikyou: 키쿄 선배
+    nagusa: 나구사 선배
+    renge: 렌게 선배
+  note: 'kikyou: 한국어 스토리에서 반복 확인된 호칭. nagusa: 한국어 스토리에서 반복 확인된 호칭. renge: 한국어 스토리에서
+    반복 확인된 호칭.'
+  confidence: high
+- subject: yuuka
+  forms:
+    rio: 리오 회장
+  note: 'rio: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high
+- subject: yuzu
+  forms:
+    alice: 아리스 쨩
+  note: 'alice: 한국어 스토리에서 반복 확인된 호칭.'
+  confidence: high

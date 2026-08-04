@@ -1,0 +1,1536 @@
+version: 1
+_note: '한국어 스토리에서 실제로 관측된 학생 간 호칭. 측정 근거만 담는다.
+
+  validate.py 가 검사용 예시의 호칭을 대조할 때 허용 목록으로 쓴다.
+
+  "히나 부장", "미네 단장님", "치세 님" 처럼 학년 규칙으로 도출되지 않는
+
+  직함·경칭 형태도 관측되면 정당한 형태다. 규칙만으로 판정하면 오탐이 난다.'
+pairs:
+  ARN>PLN:
+    terms:
+    - 프라나 쨩
+    confidence: high
+  ARN>SRK:
+    terms:
+    - 시로코 씨
+    confidence: medium
+  ARN>HSN:
+    terms:
+    - 호시노 씨
+    confidence: contextual
+  PLN>ARN:
+    terms:
+    - 아로나 선배
+    confidence: high
+  PLN>HSN:
+    terms:
+    - 호시노 씨
+    confidence: high
+  SRA>HNA:
+    terms:
+    - 히나 부장
+    confidence: contextual
+  SHT>HSN:
+    terms:
+    - 호시노 선배
+    confidence: high
+  RIO>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: contextual
+  RIO>HMR:
+    terms:
+    - 히마리 부장
+    confidence: contextual
+  NOA>YUK:
+    terms:
+    - 유우카 쨩
+    confidence: high
+  NOA>KYK:
+    terms:
+    - 코유키 쨩
+    confidence: high
+  NOA>RIO:
+    terms:
+    - 리오 회장
+    - 리오 회장님
+    confidence: high
+  NOA>MKI:
+    terms:
+    - 마키 쨩
+    confidence: medium
+  NOA>HMR:
+    terms:
+    - 히마리 부장
+    confidence: medium
+  NOA>SMR:
+    terms:
+    - 스미레 씨
+    confidence: contextual
+  YUK>ARS:
+    terms:
+    - 아리스 쨩
+    - 아리스 양
+    confidence: medium
+  YUK>HMR:
+    terms:
+    - 히마리 부장
+    - 히마리 선배
+    confidence: contextual
+  YUK>RIO:
+    terms:
+    - 리오 회장
+    confidence: high
+  YUK>CHR:
+    terms:
+    - 치히로 선배
+    confidence: contextual
+  YUK>HRE:
+    terms:
+    - 하레 선배
+    confidence: contextual
+  YUK>KTM:
+    terms:
+    - 코타마 선배
+    confidence: contextual
+  YUK>SRA:
+    terms:
+    - 소라 쨩
+    confidence: contextual
+  KYK>YUK:
+    terms:
+    - 유우카 선배
+    - 유우카 쨩
+    confidence: medium
+  KYK>NOA:
+    terms:
+    - 노아 선배
+    confidence: contextual
+  YUZ>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: high
+  YUZ>NRU:
+    terms:
+    - 네루 선배
+    confidence: medium
+  YUZ>TKI:
+    terms:
+    - 토키 씨
+    confidence: medium
+  MOM>NRU:
+    terms:
+    - 네루 선배
+    confidence: high
+  MOM>HMR:
+    terms:
+    - 히마리 선배
+    confidence: high
+  MOM>AKN:
+    terms:
+    - 아카네 선배
+    confidence: medium
+  MOM>RIO:
+    terms:
+    - 리오 회장
+    confidence: medium
+  MOM>UTH:
+    terms:
+    - 우타하 선배
+    confidence: medium
+  MOM>HRE:
+    terms:
+    - 하레 선배
+    confidence: contextual
+  MOM>KRN:
+    terms:
+    - 카린 선배
+    confidence: contextual
+  MOM>YUZ:
+    terms:
+    - 유즈 쨩
+    confidence: contextual
+  MDR>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: high
+  MDR>YUZ:
+    terms:
+    - 유즈 쨩
+    confidence: high
+  MDR>NRU:
+    terms:
+    - 네루 선배
+    confidence: high
+  MDR>HMR:
+    terms:
+    - 히마리 선배
+    confidence: high
+  MDR>RIO:
+    terms:
+    - 리오 회장
+    confidence: medium
+  MDR>TKI:
+    terms:
+    - 토키 씨
+    confidence: medium
+  MDR>HRE:
+    terms:
+    - 하레 선배
+    confidence: medium
+  MDR>KRN:
+    terms:
+    - 카린 선배
+    confidence: medium
+  MDR>UTH:
+    terms:
+    - 우타하 선배
+    confidence: contextual
+  MDR>ASN:
+    terms:
+    - 아스나 선배
+    confidence: contextual
+  MDR>KTR:
+    terms:
+    - 코토리 쨩
+    confidence: contextual
+  MDR>MKI:
+    terms:
+    - 마키 쨩
+    confidence: contextual
+  MDR>MOM:
+    terms: []
+    confidence: high
+  ARS>RIO:
+    terms:
+    - 리오 선배
+    - 리오 회장님
+    confidence: high
+  ARS>NRU:
+    terms:
+    - 네루 선배
+    confidence: high
+  ARS>HMR:
+    terms:
+    - 히마리 선배
+    confidence: high
+  ARS>SMR:
+    terms:
+    - 스미레 선배
+    confidence: medium
+  ARS>KRN:
+    terms:
+    - 카린 선배
+    confidence: contextual
+  ARS>ASN:
+    terms:
+    - 아스나 선배
+    confidence: contextual
+  ARS>YUZ:
+    terms:
+    - 유즈 쨩
+    confidence: contextual
+  CHR>SMR:
+    terms:
+    - 스미레 부장
+    confidence: contextual
+  CHR>HMR:
+    terms:
+    - 히마리 부장
+    confidence: contextual
+  CHR>RIO:
+    terms:
+    - 리오 회장
+    confidence: contextual
+  KTM>KYK:
+    terms:
+    - 코유키 양
+    confidence: contextual
+  KTM>RIO:
+    terms:
+    - 리오 회장
+    confidence: contextual
+  HRE>KTM:
+    terms:
+    - 코타마 선배
+    confidence: medium
+  HRE>IZM:
+    terms:
+    - 이즈미 씨
+    confidence: contextual
+  HRE>CHR:
+    terms:
+    - 치히로 선배
+    confidence: contextual
+  HRE>HMR:
+    terms:
+    - 히마리 부장
+    confidence: contextual
+  HRE>HRN:
+    terms:
+    - 하루나 씨
+    confidence: contextual
+  MKI>CHR:
+    terms:
+    - 치히로 선배
+    confidence: high
+  MKI>HRE:
+    terms:
+    - 하레 선배
+    confidence: high
+  MKI>KTM:
+    terms:
+    - 코타마 선배
+    confidence: high
+  MKI>YUK:
+    terms:
+    - 유우카 선배
+    confidence: medium
+  MKI>NOA:
+    terms:
+    - 노아 선배
+    confidence: contextual
+  MKI>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: contextual
+  MKI>HMR:
+    terms:
+    - 히마리 부장
+    confidence: contextual
+  MKI>KYK:
+    terms:
+    - 코유키 쨩
+    confidence: contextual
+  UTH>RIO:
+    terms:
+    - 리오 회장
+    confidence: contextual
+  HBK>NRU:
+    terms:
+    - 네루 선배
+    confidence: contextual
+  HBK>UTH:
+    terms:
+    - 우타하 선배
+    confidence: contextual
+  KTR>NRU:
+    terms:
+    - 네루 선배
+    confidence: high
+  KTR>UTH:
+    terms:
+    - 우타하 선배
+    confidence: medium
+  KTR>RIO:
+    terms:
+    - 리오 회장
+    confidence: contextual
+  SMR>REI:
+    terms:
+    - 레이 양
+    confidence: high
+  SMR>ARS:
+    terms:
+    - 아리스 양
+    confidence: medium
+  SMR>HNE:
+    terms:
+    - 하나에 씨
+    confidence: contextual
+  REI>SMR:
+    terms:
+    - 스미레 선배
+    confidence: medium
+  REI>HNE:
+    terms:
+    - 하나에 씨
+    confidence: medium
+  HMR>SRK:
+    terms:
+    - 시로코 씨
+    confidence: high
+  HMR>HNK:
+    terms:
+    - 하나코 씨
+    confidence: contextual
+  EIM>HMR:
+    terms:
+    - 히마리 부장
+    - 히마리 선배
+    confidence: high
+  EIM>RIO:
+    terms:
+    - 리오 회장
+    - 리오 님
+    confidence: medium
+  ASN>TKI:
+    terms:
+    - 토키 쨩
+    confidence: high
+  ASN>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: medium
+  KRN>ASN:
+    terms:
+    - 아스나 선배
+    confidence: medium
+  KRN>ARS:
+    terms:
+    - 아리스 쨩
+    confidence: contextual
+  KRN>NRU:
+    terms:
+    - 네루 선배
+    confidence: contextual
+  AKN>ASN:
+    terms:
+    - 아스나 선배
+    confidence: medium
+  AKN>RIO:
+    terms:
+    - 리오 회장
+    confidence: medium
+  AKN>NRU:
+    terms:
+    - 네루 선배
+    confidence: contextual
+  AKN>TKI:
+    terms:
+    - 토키 양
+    confidence: contextual
+  TKI>RIO:
+    terms:
+    - 리오 님
+    confidence: high
+  TKI>HMR:
+    terms:
+    - 히마리 부장
+    confidence: high
+  TKI>NRU:
+    terms:
+    - 네루 선배
+    confidence: high
+  NGS>MKA:
+    terms:
+    - 미카 씨
+    - 미카 님
+    confidence: high
+  NGS>SEA:
+    terms:
+    - 세이아 씨
+    - 세이아 쨩
+    confidence: high
+  NGS>HFM:
+    terms:
+    - 히후미 씨
+    confidence: high
+  NGS>HSM:
+    terms:
+    - 하스미 씨
+    confidence: medium
+  NGS>SMK:
+    terms:
+    - 시미코 씨
+    confidence: medium
+  NGS>ICH:
+    terms:
+    - 이치카 씨
+    confidence: medium
+  NGS>MNE:
+    terms:
+    - 미네 단장님
+    - 미네 씨
+    confidence: contextual
+  NGS>AZS:
+    terms:
+    - 아즈사 씨
+    confidence: contextual
+  NGS>MSR:
+    terms:
+    - 마시로 씨
+    confidence: contextual
+  NGS>HNK:
+    terms:
+    - 하나코 씨
+    confidence: contextual
+  NGS>SKK:
+    terms:
+    - 사쿠라코 님
+    confidence: contextual
+  NGS>TRG:
+    terms:
+    - 츠루기 씨
+    confidence: contextual
+  NGS>UUI:
+    terms:
+    - 우이 씨
+    confidence: contextual
+  MKA>SEA:
+    terms:
+    - 세이아 쨩
+    - 세이아 씨
+    confidence: high
+  MKA>HSM:
+    terms:
+    - 하스미 쨩
+    confidence: high
+  MKA>AZS:
+    terms:
+    - 아즈사 쨩
+    confidence: high
+  MKA>ICH:
+    terms:
+    - 이치카 쨩
+    confidence: high
+  MKA>KHR:
+    terms:
+    - 코하루 쨩
+    confidence: high
+  MKA>HNK:
+    terms:
+    - 하나코 쨩
+    confidence: medium
+  MKA>HNA:
+    terms:
+    - 히나 부장님
+    confidence: medium
+  MKA>KSM:
+    terms:
+    - 카스미 쨩
+    confidence: contextual
+  MKA>HFM:
+    terms:
+    - 히후미 쨩
+    confidence: contextual
+  MKA>HRN:
+    terms:
+    - 하루나 쨩
+    confidence: contextual
+  SEA>RIO:
+    terms:
+    - 리오 씨
+    confidence: high
+  SEA>NRU:
+    terms:
+    - 네루 씨
+    confidence: contextual
+  HFM>AZS:
+    terms:
+    - 아즈사 쨩
+    confidence: high
+  HFM>HNK:
+    terms:
+    - 하나코 쨩
+    - 하나코 씨
+    confidence: high
+  HFM>KHR:
+    terms:
+    - 코하루 쨩
+    confidence: high
+  HFM>NGS:
+    terms:
+    - 나기사 님
+    confidence: high
+  HFM>MSR:
+    terms:
+    - 마시로 씨
+    confidence: medium
+  HFM>TRG:
+    terms:
+    - 츠루기 씨
+    confidence: medium
+  HFM>HSM:
+    terms:
+    - 하스미 씨
+    confidence: contextual
+  HFM>IZM:
+    terms:
+    - 이즈미 씨
+    confidence: contextual
+  HNK>AZS:
+    terms:
+    - 아즈사 쨩
+    confidence: high
+  HNK>KHR:
+    terms:
+    - 코하루 쨩
+    confidence: high
+  HNK>HFM:
+    terms:
+    - 히후미 쨩
+    confidence: high
+  HNK>UUI:
+    terms:
+    - 우이 씨
+    confidence: high
+  HNK>MKA:
+    terms:
+    - 미카 씨
+    confidence: high
+  HNK>NGS:
+    terms:
+    - 나기사 씨
+    confidence: high
+  HNK>SEA:
+    terms:
+    - 세이아 쨩
+    confidence: high
+  HNK>SKK:
+    terms:
+    - 사쿠라코 씨
+    - 사쿠라코 님
+    confidence: high
+  HNK>MRI:
+    terms:
+    - 마리 쨩
+    confidence: high
+  HNK>HSM:
+    terms:
+    - 하스미 씨
+    confidence: high
+  HNK>HNT:
+    terms:
+    - 히나타 씨
+    confidence: medium
+  HNK>AYN:
+    terms:
+    - 아야네 씨
+    confidence: contextual
+  HNK>HMR:
+    terms:
+    - 히마리 씨
+    confidence: contextual
+  HNK>ICH:
+    terms:
+    - 이치카 씨
+    confidence: contextual
+  KHR>HSM:
+    terms:
+    - 하스미 선배
+    confidence: high
+  KHR>AZS:
+    terms:
+    - 아즈사 쨩
+    - 아즈사 씨
+    confidence: contextual
+  KHR>SMK:
+    terms:
+    - 시미코 씨
+    confidence: contextual
+  KHR>TRG:
+    terms:
+    - 츠루기 부장님
+    confidence: contextual
+  SZM>RES:
+    terms:
+    - 레이사 씨
+    confidence: high
+  SZM>SMK:
+    terms:
+    - 시미코 씨
+    confidence: high
+  SZM>MSR:
+    terms:
+    - 마시로 씨
+    confidence: medium
+  RES>SZM:
+    terms:
+    - 스즈미 씨
+    confidence: high
+  RES>SMK:
+    terms:
+    - 시미코 씨
+    confidence: contextual
+  UUI>HNT:
+    terms:
+    - 히나타 씨
+    confidence: high
+  SMK>KHR:
+    terms:
+    - 코하루 씨
+    confidence: high
+  SMK>SZM:
+    terms:
+    - 스즈미 씨
+    confidence: medium
+  SMK>MSR:
+    terms:
+    - 마시로 씨
+    confidence: medium
+  SMK>NGS:
+    terms:
+    - 나기사 님
+    confidence: contextual
+  SMK>HNT:
+    terms:
+    - 히나타 씨
+    confidence: contextual
+  SMK>UUI:
+    terms:
+    - 우이 부장님
+    confidence: contextual
+  ARI>KZS:
+    terms:
+    - 카즈사 쨩
+    confidence: high
+  ARI>YSM:
+    terms:
+    - 요시미 쨩
+    confidence: high
+  ARI>NAT:
+    terms:
+    - 나츠 쨩
+    confidence: high
+  KZS>NAT:
+    terms:
+    - 나츠 쨩
+    confidence: contextual
+  MNE>SKK:
+    terms:
+    - 사쿠라코 님
+    confidence: high
+  MNE>MRI:
+    terms:
+    - 마리 씨
+    confidence: high
+  MNE>NGS:
+    terms:
+    - 나기사 님
+    - 나기사 씨
+    confidence: medium
+  MNE>FKA:
+    terms:
+    - 후우카 씨
+    confidence: medium
+  MNE>SEA:
+    terms:
+    - 세이아 님
+    confidence: medium
+  MNE>MKA:
+    terms:
+    - 미카 님
+    confidence: medium
+  MNE>HNK:
+    terms:
+    - 하나코 씨
+    confidence: contextual
+  MNE>TRG:
+    terms:
+    - 츠루기 부장
+    confidence: contextual
+  SRN>HNE:
+    terms:
+    - 하나에 쨩
+    confidence: high
+  SRN>MNE:
+    terms:
+    - 미네 단장님
+    confidence: medium
+  SRN>SNA:
+    terms:
+    - 세나 씨
+    confidence: medium
+  SRN>HNT:
+    terms:
+    - 히나타 씨
+    confidence: contextual
+  SRN>SEA:
+    terms:
+    - 세이아 님
+    confidence: contextual
+  SRN>SZM:
+    terms:
+    - 스즈미 씨
+    confidence: contextual
+  SRN>TRG:
+    terms:
+    - 츠루기 님
+    confidence: contextual
+  HNE>MNE:
+    terms:
+    - 미네 선배
+    - 미네 단장님
+    confidence: medium
+  HNE>REI:
+    terms:
+    - 레이 씨
+    confidence: contextual
+  HNE>SMR:
+    terms:
+    - 스미레 씨
+    confidence: contextual
+  HSM>MKA:
+    terms:
+    - 미카 님
+    confidence: high
+  HSM>NGS:
+    terms:
+    - 나기사 님
+    - 나기사 씨
+    confidence: medium
+  HSM>MNE:
+    terms:
+    - 미네 단장님
+    confidence: medium
+  HSM>SEA:
+    terms:
+    - 세이아 님
+    confidence: medium
+  HSM>SZM:
+    terms:
+    - 스즈미 씨
+    confidence: medium
+  HSM>AZS:
+    terms:
+    - 아즈사 씨
+    confidence: contextual
+  HSM>CNT:
+    terms:
+    - 치나츠 씨
+    confidence: contextual
+  HSM>HNA:
+    terms:
+    - 히나 부장
+    confidence: contextual
+  HSM>IZN:
+    terms:
+    - 이즈나 씨
+    confidence: contextual
+  HSM>MRI:
+    terms:
+    - 마리 씨
+    confidence: contextual
+  HSM>NAT:
+    terms:
+    - 나츠 씨
+    confidence: contextual
+  HSM>SMK:
+    terms:
+    - 시미코 양
+    confidence: contextual
+  ICH>MKA:
+    terms:
+    - 미카 님
+    - 미카 씨
+    confidence: high
+  ICH>HSM:
+    terms:
+    - 하스미 선배
+    confidence: high
+  ICH>TRG:
+    terms:
+    - 츠루기 선배
+    confidence: high
+  ICH>NGS:
+    terms:
+    - 나기사 님
+    confidence: high
+  ICH>SEA:
+    terms:
+    - 세이아 님
+    confidence: medium
+  ICH>AZS:
+    terms:
+    - 아즈사 씨
+    confidence: contextual
+  ICH>HNK:
+    terms:
+    - 하나코 씨
+    confidence: contextual
+  ICH>KSM:
+    terms:
+    - 카스미 씨
+    confidence: contextual
+  MSR>TRG:
+    terms:
+    - 츠루기 선배
+    confidence: high
+  MSR>HSM:
+    terms:
+    - 하스미 선배
+    confidence: high
+  MSR>AZS:
+    terms:
+    - 아즈사 씨
+    confidence: medium
+  MSR>ICH:
+    terms:
+    - 이치카 선배
+    confidence: contextual
+  MSR>NGS:
+    terms:
+    - 나기사 님
+    confidence: contextual
+  MSR>SZM:
+    terms:
+    - 스즈미 씨
+    confidence: contextual
+  MSR>UUI:
+    terms:
+    - 우이 부장님
+    confidence: contextual
+  MSR>KHR:
+    terms:
+    - 코하루 씨
+    confidence: contextual
+  SKK>HNK:
+    terms:
+    - 하나코 씨
+    confidence: high
+  SKK>MNE:
+    terms:
+    - 미네 단장님
+    - 미네 단장
+    confidence: contextual
+  SKK>UUI:
+    terms:
+    - 우이 씨
+    confidence: high
+  SKK>MKA:
+    terms:
+    - 미카 님
+    - 미카 씨
+    confidence: medium
+  SKK>SEA:
+    terms:
+    - 세이아 씨
+    confidence: medium
+  SKK>MRI:
+    terms:
+    - 마리 씨
+    confidence: contextual
+  SKK>NGS:
+    terms:
+    - 나기사 씨
+    confidence: contextual
+  HNT>UUI:
+    terms:
+    - 우이 씨
+    confidence: high
+  HNT>SKK:
+    terms:
+    - 사쿠라코 님
+    confidence: high
+  HNT>SMK:
+    terms:
+    - 시미코 씨
+    confidence: contextual
+  MRI>HNK:
+    terms:
+    - 하나코 씨
+    confidence: high
+  MRI>SKK:
+    terms:
+    - 사쿠라코 님
+    confidence: high
+  MRI>AZS:
+    terms:
+    - 아즈사 씨
+    confidence: medium
+  MRI>MNE:
+    terms:
+    - 미네 님
+    - 미네 단장님
+    confidence: contextual
+  MRI>HSM:
+    terms:
+    - 하스미 씨
+    confidence: contextual
+  STK>MKT:
+    terms:
+    - 마코토 쨩
+    - 마코토 선배
+    confidence: high
+  STK>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: high
+  STK>IRH:
+    terms:
+    - 이로하 쨩
+    confidence: contextual
+  IRH>MKT:
+    terms:
+    - 마코토 선배
+    - 마코토 님
+    confidence: high
+  IRH>STK:
+    terms:
+    - 사츠키 선배
+    confidence: high
+  IRH>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: contextual
+  CAK>IRH:
+    terms:
+    - 이로하 쨩
+    confidence: high
+  CAK>MKT:
+    terms:
+    - 마코토 선배
+    confidence: high
+  CAK>STK:
+    terms:
+    - 사츠키 선배
+    confidence: high
+  CAK>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: contextual
+  IBK>MKT:
+    terms:
+    - 마코토 선배
+    confidence: high
+  IBK>IRH:
+    terms:
+    - 이로하 선배
+    confidence: high
+  IBK>STK:
+    terms:
+    - 사츠키 선배
+    confidence: high
+  IBK>HNA:
+    terms:
+    - 히나 선배
+    confidence: medium
+  IBK>AKO:
+    terms:
+    - 아코 선배
+    confidence: contextual
+  IBK>CAK:
+    terms:
+    - 치아키 선배
+    confidence: contextual
+  MTK>ARU:
+    terms:
+    - 아루 쨩
+    confidence: high
+  MTK>HRK:
+    terms:
+    - 하루카 쨩
+    confidence: high
+  MTK>KYO:
+    terms:
+    - 카요코 쨩
+    confidence: medium
+  KYO>ARU:
+    terms:
+    - 아루 쨩
+    confidence: contextual
+  HRK>ARU:
+    terms:
+    - 아루 님
+    confidence: high
+  HNA>SRA:
+    terms:
+    - 소라 양
+    confidence: contextual
+  AKO>HNA:
+    terms:
+    - 히나 부장님
+    confidence: high
+  AKO>KYO:
+    terms:
+    - 카요코 씨
+    confidence: high
+  AKO>AYN:
+    terms:
+    - 아야네 씨
+    confidence: contextual
+  AKO>MKT:
+    terms:
+    - 마코토 씨
+    confidence: contextual
+  AKO>CNT:
+    terms:
+    - 치나츠 씨
+    confidence: contextual
+  AKO>IBK:
+    terms:
+    - 이부키 양
+    confidence: contextual
+  AKO>JNK:
+    terms:
+    - 준코 씨
+    confidence: contextual
+  IOR>AKO:
+    terms:
+    - 아코 쨩
+    confidence: high
+  IOR>HNA:
+    terms:
+    - 히나 부장
+    confidence: medium
+  CNT>JRI:
+    terms:
+    - 주리 씨
+    confidence: medium
+  CNT>SNA:
+    terms:
+    - 세나 선배
+    confidence: contextual
+  HRN>FKA:
+    terms:
+    - 후우카 씨
+    confidence: high
+  HRN>JNK:
+    terms:
+    - 준코 씨
+    confidence: high
+  HRN>AKA:
+    terms:
+    - 아카리 씨
+    confidence: medium
+  HRN>HNA:
+    terms:
+    - 히나 씨
+    confidence: medium
+  HRN>JRI:
+    terms:
+    - 주리 씨
+    confidence: medium
+  HRN>MKA:
+    terms:
+    - 미카 씨
+    confidence: medium
+  HRN>MNE:
+    terms:
+    - 미네 씨
+    confidence: medium
+  HRN>IZM:
+    terms:
+    - 이즈미 씨
+    confidence: contextual
+  AKA>FKA:
+    terms:
+    - 후우카 씨
+    confidence: high
+  AKA>IZM:
+    terms:
+    - 이즈미 씨
+    confidence: medium
+  AKA>JNK:
+    terms:
+    - 준코 씨
+    confidence: medium
+  AKA>HNA:
+    terms:
+    - 히나 씨
+    confidence: contextual
+  IZM>FKA:
+    terms:
+    - 후우카 씨
+    confidence: contextual
+  JRI>FKA:
+    terms:
+    - 후우카 선배
+    confidence: high
+  JRI>HNA:
+    terms:
+    - 히나 씨
+    confidence: high
+  JRI>IOR:
+    terms:
+    - 이오리 씨
+    confidence: medium
+  JRI>CNT:
+    terms:
+    - 치나츠 씨
+    confidence: contextual
+  JRI>HRN:
+    terms:
+    - 하루나 씨
+    confidence: contextual
+  SNA>MNE:
+    terms:
+    - 미네 씨
+    confidence: contextual
+  KSM>ICH:
+    terms:
+    - 이치카 쨩
+    confidence: medium
+  KSM>IOR:
+    terms:
+    - 이오리 쨩
+    - 이오리 님
+    confidence: contextual
+  MGU>KSM:
+    terms:
+    - 카스미 부장
+    confidence: high
+  KRR>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: high
+  KRR>UMK:
+    terms:
+    - 우미카 쨩
+    confidence: high
+  KRR>ERK:
+    terms:
+    - 에리카 쨩
+    confidence: medium
+  KRR>KDE:
+    terms:
+    - 카에데 쨩
+    confidence: contextual
+  ERK>KRR:
+    terms:
+    - 키라라 쨩
+    confidence: high
+  ERK>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: contextual
+  ERK>UMK:
+    terms:
+    - 우미카 쨩
+    confidence: contextual
+  NYA>SZK:
+    terms:
+    - 시즈코 양
+    confidence: high
+  NYA>AYA:
+    terms:
+    - 아야메 부장
+    confidence: high
+  NYA>YKR:
+    terms:
+    - 유카리 양
+    confidence: high
+  NYA>TKY:
+    terms:
+    - 츠쿠요 씨
+    confidence: medium
+  NYA>NGU:
+    terms:
+    - 나구사 양
+    confidence: contextual
+  NYA>CHS:
+    terms:
+    - 치세 쨩
+    confidence: contextual
+  NYA>KHO:
+    terms:
+    - 카호 쨩
+    confidence: contextual
+  KHO>CHS:
+    terms:
+    - 치세 쨩
+    confidence: high
+  KHO>NYA:
+    terms:
+    - 니야 님
+    confidence: high
+  KHO>SZK:
+    terms:
+    - 시즈코 씨
+    confidence: contextual
+  CHS>NYA:
+    terms:
+    - 니야 부장
+    - 니야 님
+    confidence: high
+  SZK>YKR:
+    terms:
+    - 유카리 양
+    confidence: high
+  PNA>SZK:
+    terms:
+    - 시즈코 부장
+    confidence: contextual
+  PNA>MMR:
+    terms:
+    - 미모리 선배
+    confidence: contextual
+  UMK>CBK:
+    terms:
+    - 츠바키 부장님
+    - 츠바키 선배
+    confidence: contextual
+  UMK>KRR:
+    terms:
+    - 키라라 씨
+    confidence: contextual
+  UMK>NYA:
+    terms:
+    - 니야 님
+    confidence: contextual
+  UMK>SZK:
+    terms:
+    - 시즈코 쨩
+    confidence: contextual
+  CBK>KDE:
+    terms:
+    - 카에데 쨩
+    confidence: contextual
+  CBK>MMR:
+    terms:
+    - 미모리 선배
+    confidence: contextual
+  MMR>KDE:
+    terms:
+    - 카에데 쨩
+    confidence: high
+  MMR>CBK:
+    terms:
+    - 츠바키 쨩
+    confidence: high
+  MMR>SZK:
+    terms:
+    - 시즈코 쨩
+    confidence: high
+  MMR>RNG:
+    terms:
+    - 렌게 쨩
+    confidence: high
+  MMR>MCR:
+    terms:
+    - 미치루 쨩
+    confidence: contextual
+  MMR>YKR:
+    terms:
+    - 유카리 양
+    confidence: contextual
+  KDE>MMR:
+    terms:
+    - 미모리 선배
+    confidence: high
+  KDE>CBK:
+    terms:
+    - 츠바키 선배
+    confidence: high
+  KDE>RNG:
+    terms:
+    - 렌게 선배
+    confidence: medium
+  MCR>IZN:
+    terms:
+    - 이즈나 양
+    - 이즈나 쨩
+    confidence: contextual
+  MCR>CHS:
+    terms:
+    - 치세 님
+    confidence: high
+  MCR>AYA:
+    terms:
+    - 아야메 부장
+    confidence: medium
+  MCR>IBK:
+    terms:
+    - 이부키 쨩
+    confidence: contextual
+  TKY>IZN:
+    terms:
+    - 이즈나 쨩
+    - 이즈나 씨
+    confidence: high
+  TKY>NYA:
+    terms:
+    - 니야 부장님
+    confidence: contextual
+  TKY>MCR:
+    terms: []
+    confidence: high
+  IZN>NYA:
+    terms:
+    - 니야 부장
+    confidence: contextual
+  IZN>MCR:
+    terms: []
+    confidence: high
+  NGU>KZN:
+    terms:
+    - 쿠즈노하 님
+    confidence: medium
+  NGU>CHS:
+    terms:
+    - 치세 씨
+    confidence: contextual
+  NGU>IZN:
+    terms:
+    - 이즈나 씨
+    confidence: contextual
+  RNG>NGU:
+    terms:
+    - 나구사 선배
+    confidence: high
+  RNG>AYA:
+    terms:
+    - 아야메 부장
+    confidence: high
+  KKY>NGU:
+    terms:
+    - 나구사 선배
+    confidence: high
+  KKY>AYA:
+    terms:
+    - 아야메 부장
+    confidence: high
+  KKY>NYA:
+    terms:
+    - 니야 부장
+    confidence: contextual
+  YKR>RNG:
+    terms:
+    - 렌게 선배
+    confidence: high
+  YKR>NGU:
+    terms:
+    - 나구사 선배
+    confidence: high
+  YKR>KKY:
+    terms:
+    - 키쿄 선배
+    confidence: high
+  YKR>AYA:
+    terms:
+    - 아야메 선배
+    - 아야메 부장
+    confidence: contextual
+  YKR>KZN:
+    terms:
+    - 쿠즈노하 님
+    confidence: contextual
+  AYA>KZN:
+    terms:
+    - 쿠즈노하 님
+    confidence: high
+  AYA>NYA:
+    terms:
+    - 니야 님
+    confidence: contextual
+  AYA>NGU:
+    terms:
+    - 나구사 쨩
+    confidence: contextual
+  HSN>SRK:
+    terms:
+    - 시로코 쨩
+    confidence: high
+  HSN>YME:
+    terms:
+    - 유메 선배
+    - 유메 회장
+    confidence: high
+  HSN>AYN:
+    terms:
+    - 아야네 쨩
+    confidence: high
+  HSN>SRI:
+    terms:
+    - 세리카 쨩
+    confidence: high
+  HSN>NNM:
+    terms:
+    - 노노미 쨩
+    confidence: high
+  HSN>HFM:
+    terms:
+    - 히후미 쨩
+    confidence: high
+  HSN>HNA:
+    terms:
+    - 히나 쨩
+    confidence: contextual
+  SRK>HSN:
+    terms:
+    - 호시노 선배
+    confidence: high
+  SRK>YME:
+    terms:
+    - 유메 회장
+    - 유메 선배
+    confidence: medium
+  SRK>AYN:
+    terms:
+    - 아야네 쨩
+    confidence: contextual
+  SRK>SRI:
+    terms:
+    - 세리카 쨩
+    confidence: contextual
+  NNM>HSN:
+    terms:
+    - 호시노 선배
+    confidence: high
+  NNM>SRK:
+    terms:
+    - 시로코 쨩
+    - 시로코 선배
+    confidence: high
+  NNM>AYN:
+    terms:
+    - 아야네 쨩
+    confidence: high
+  NNM>SRI:
+    terms:
+    - 세리카 쨩
+    confidence: high
+  NNM>YME:
+    terms:
+    - 유메 회장
+    - 유메 선배
+    confidence: medium
+  NNM>HFM:
+    terms:
+    - 히후미 쨩
+    confidence: contextual
+  SRI>SRK:
+    terms:
+    - 시로코 선배
+    confidence: high
+  SRI>HSN:
+    terms:
+    - 호시노 선배
+    confidence: high
+  SRI>AYN:
+    terms:
+    - 아야네 쨩
+    confidence: high
+  SRI>NNM:
+    terms:
+    - 노노미 선배
+    confidence: high
+  SRI>HFM:
+    terms:
+    - 히후미 씨
+    confidence: contextual
+  AYN>HSN:
+    terms:
+    - 호시노 선배
+    confidence: high
+  AYN>SRI:
+    terms:
+    - 세리카 쨩
+    confidence: high
+  AYN>SRK:
+    terms:
+    - 시로코 선배
+    - 시로코 씨
+    confidence: high
+  AYN>NNM:
+    terms:
+    - 노노미 선배
+    confidence: high
+  AYN>HNK:
+    terms:
+    - 하나코 씨
+    confidence: medium
+  AYN>YME:
+    terms:
+    - 유메 회장
+    confidence: medium
+  AYN>HFM:
+    terms:
+    - 히후미 씨
+    confidence: contextual
+  YME>HSN:
+    terms:
+    - 호시노 쨩
+    confidence: high

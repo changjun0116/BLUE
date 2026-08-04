@@ -1,0 +1,39 @@
+version: 1
+academy: srt
+
+relations:
+  - between: [miyako, saki]
+    summary: "RABBIT 소대의 지휘와 전술을 나누는 동료. 의견이 부딪쳐도 현장에서는 서로를 신뢰한다."
+    canon_status: official
+  - between: [miyako, miyu]
+    summary: "미야코가 미유의 존재감과 관찰 능력을 놓치지 않고 팀 안으로 끌어들인다."
+    canon_status: official
+  - between: [miyako, moe]
+    summary: "통제와 폭발 충동이 자주 충돌하지만 RABBIT 소대로 함께 움직이는 동료."
+    canon_status: official
+  - between: [yukino, niko]
+    summary: "FOX 소대의 지휘관과 동료. 명령과 정의 사이에서 한 선택의 책임을 함께 짊어진다."
+    canon_status: official
+  - between: [yukino, otogi]
+    summary: "FOX 소대의 지휘관과 동료. 임무 완수와 그 결과를 분리하지 않는다."
+    canon_status: official
+  - between: [yukino, kurumi]
+    summary: "FOX 소대의 지휘관과 동료. 무너진 명령 체계 이후에도 서로의 선택을 기억한다."
+    canon_status: official
+  - between: [miyako, yukino]
+    summary: "동경하던 선배와 그 선택을 넘어 자기 정의를 세운 후배. 후기에도 존경과 경계가 함께 남는다."
+    canon_status: official
+
+naming_between:
+  - subject: miyako
+    forms: { saki: 사키, miyu: 미유, moe: 모에 }
+    confidence: high
+  - subject: saki
+    forms: { miyako: 미야코, miyu: 미유, moe: 모에 }
+    confidence: high
+  - subject: miyu
+    forms: { miyako: 미야코, saki: 사키, moe: 모에 }
+    confidence: high
+  - subject: moe
+    forms: { miyako: 미야코, saki: 사키, miyu: 미유 }
+    confidence: high

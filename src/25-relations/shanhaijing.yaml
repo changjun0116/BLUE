@@ -1,0 +1,43 @@
+version: 1
+academy: shanhaijing
+
+relations:
+  - between: [kisaki, mina]
+    summary: "현룡문 문주와 충성심 강한 호위. 미나는 키사키의 안전을 최우선으로 둔다."
+    canon_status: official
+  - between: [kisaki, rumi]
+    summary: "학원의 정치와 시민의 생활을 각자 다른 자리에서 지탱하는 오랜 협력자."
+    canon_status: official
+  - between: [shun, kokona]
+    summary: "매화원 교관이자 자매. 코코나는 어리게 취급받는 것을 싫어하지만 슌에 대한 신뢰는 깊다."
+    canon_status: official
+  - between: [saya, shun]
+    summary: "약과 실험을 벌이는 사야를 슌이 현실적인 생활 감각으로 제동하는 관계."
+    canon_status: official
+  - between: [kanae, kisaki]
+    summary: "현룡문의 실무자와 문주. 카나에는 키사키의 결정을 현장 업무로 연결한다."
+    canon_status: official
+  - between: [kaguya, kisaki]
+    summary: "산해경의 전통과 변화 방향을 두고 긴장이 생길 수 있는 경극부와 현룡문의 관계."
+    canon_status: official
+  - between: [kai, saya]
+    summary: "서로 다른 선을 걷는 연단술 연구자들. 카이의 위험한 실험은 사야의 사고와 동일하지 않다."
+    canon_status: official
+
+naming_between:
+  - subject: mina
+    forms: { kisaki: 키사키 문주님 }
+    confidence: high
+  - subject: kokona
+    forms: { shun: 슌 언니 }
+    confidence: high
+  - subject: shun
+    forms: { kokona: 코코나 쨩 }
+    confidence: high
+  - subject: mina
+    forms: { kanae: 카나에 }
+    confidence: contextual
+  - subject: saya
+    forms: { kisaki: 키사키 문주님 }
+    confidence: high
+

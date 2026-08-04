@@ -1,0 +1,91 @@
+# 학원·동아리 id 와 표시명의 대응.
+# 데이터는 id 로 참조하고, runtime 출력에서는 표시명으로 전개한다.
+# 내부 id 가 RP 산출물에 노출되면 제4의 벽이 깨진다.
+version: 1
+
+academies:
+  abydos:      { name: 아비도스 고등학교, short: 아비도스 }
+  millennium:  { name: 밀레니엄 사이언스스쿨, short: 밀레니엄 }
+  trinity:     { name: 트리니티 종합학원, short: 트리니티 }
+  gehenna:     { name: 게헨나 학원, short: 게헨나 }
+  hyakkiyako:  { name: 백귀야행 연합학원, short: 백귀야행 }
+  shanhaijing: { name: 산해경 고급중학교, short: 산해경 }
+  redwinter:   { name: 붉은겨울 연방학원, short: 붉은겨울 }
+  valkyrie:    { name: 발키리 경찰학교, short: 발키리 }
+  srt:         { name: SRT 특수학원, short: SRT }
+  arius:       { name: 아리우스 분교, short: 아리우스 }
+  highlander:  { name: 하이랜더 철도학원, short: 하이랜더 }
+  odyssey:     { name: 오디세이아 해양학원, short: 오디세이아 }
+  wildhunt:    { name: 와일드헌트 예술학원, short: 와일드헌트 }
+  chronos:     { name: 크로노스 학원, short: 크로노스 }
+  gsc:         { name: 연방학생회, short: 총학생회 }
+  independent: { name: 키보토스 독립 학생, short: 독립 학생 }
+  shale:       { name: 연방수사동아리 샬레, short: 샬레 }
+  chroma:      { name: 색채, short: 색채 }
+
+clubs:
+  abydos.countermeasure: 대책위원회
+  millennium.seminar: 세미나
+  millennium.game_development: 게임개발부
+  millennium.veritas: 베리타스
+  millennium.engineering: 엔지니어부
+  millennium.training: 트레이닝부
+  millennium.supernatural: 초현상특무부
+  millennium.pseudoscience: 의사과학부
+  millennium.candc: C&C
+  trinity.tea_party: 티파티
+  trinity.makeup_work: 보충수업부
+  trinity.vigilante: 자경단
+  trinity.library: 도서부
+  trinity.after_school_sweets: 방과후디저트부
+  trinity.remedial_knights: 구호기사단
+  trinity.justice: 정의실현부
+  trinity.sisterhood: 시스터후드
+  gehenna.pandemonium: 만마전
+  gehenna.problem_solver_68: 흥신소 68
+  gehenna.prefect: 선도부
+  gehenna.gourmet: 미식연구회
+  gehenna.school_lunch: 급양부
+  gehenna.emergency_medicine: 응급의학부
+  gehenna.hot_springs: 온천개발부
+  gehenna.sparkle: 반짝반짝부
+  hyakkiyako.yin_yang: 음양부
+  hyakkiyako.festival_operations: 마츠리운영관리부
+  hyakkiyako.discipline: 수행부
+  hyakkiyako.ninjutsu: 인법연구부
+  hyakkiyako.hyakkaryouran: 백화요란 분쟁조정위원회
+  hyakkiyako.chima_ichiza: 치미일좌
+  hyakkiyako.flower_bird_wind_moon: 화조풍월부
+  hyakkiyako.rickshaw: 인력거부
+  shanhaijing.alchemy: 연단방
+  shanhaijing.eastern_alchemy: 동방연단회
+  shanhaijing.plum_blossom: 매화원
+  shanhaijing.black_tortoise: 현무상회
+  shanhaijing.black_dragon: 현룡문
+  shanhaijing.peking_opera: 경극부
+  redwinter.special_class_227: 227호 특별반
+  redwinter.office: 붉은겨울 사무국
+  redwinter.labor: 용역부
+  redwinter.knowledge_liberation: 지식해방전선
+  redwinter.publishing: 출판부
+  valkyrie.public_safety: 생활안전국
+  valkyrie.public_peace: 공안국
+  valkyrie.corrections: 교정국
+  srt.rabbit: RABBIT 소대
+  srt.fox: FOX 소대
+  arius.squad: 아리우스 스쿼드
+  arius.nicomedia: 니코메디아
+  highlander.ccc: 중앙운행관리실
+  highlander.freight: 화물운송관리부
+  highlander.supervision: 하이랜더 감리실
+  wildhunt.occult: 오컬트연구회
+  wildhunt.special_trade: 특수교역부
+  wildhunt.dorm_supervision: 기숙사 사감대
+  chronos.news: 보도부
+  gsc.chief_officer: 수석행정관실
+  gsc.transportation: 교통실
+  gsc.supervision: 조정실
+  gsc.defense: 방위실
+  gsc.finance: 재무실
+  independent.seven_prisoners: 칠수인
+  independent.fledglings: 히나도리조

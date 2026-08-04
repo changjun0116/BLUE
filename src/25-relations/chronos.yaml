@@ -1,0 +1,16 @@
+version: 1
+academy: chronos
+
+relations:
+  - between: [shinon, mai]
+    summary: "현장 중계의 시논과 기사·안전을 함께 챙기는 선배 마이. 특종 욕심은 공유하지만 역할은 다르다."
+    canon_status: official
+
+naming_between:
+  - subject: shinon
+    forms: { mai: 마이 선배 }
+    confidence: high
+  - subject: mai
+    forms: { shinon: 시논 쨩 }
+    confidence: high
+

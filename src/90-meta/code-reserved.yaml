@@ -1,0 +1,61 @@
+# 캐릭터에 속하지 않는 이미지 코드의 단일 출처.
+# 캐릭터 코드와 같은 네임스페이스를 공유하므로 빌드가 함께 중복 검사한다.
+version: 1
+
+# 상황 코드: 캐릭터 media_code 뒤에 붙는다. 예) NOA2
+situation_codes:
+  1: 기본/대화
+  2: 미소
+  3: 당황/부끄러움
+  4: 놀람
+  5: 짜증
+  6: 어두운 얼굴
+  7: 진지함
+  8: 잠자는 중
+  9: 슬픔
+
+# 모듈·시스템 전용 이미지
+system_codes:
+  STW: { label: "상태창 배너", module: statusbar }
+  MMT: { label: "모모톡 헤더", module: momotalk }
+  COM: { label: "커뮤니티 게시글 헤더", module: community }
+  Z1:  { label: "오프닝 전용 아로나 이미지", module: opening }
+
+# 이름 없는 엑스트라
+extra_codes:
+  MLA: "밀레니엄 학생 1"
+  MLB: "밀레니엄 학생 2"
+  TRN: "트리니티 학생"
+  TPT: "티파티 임원"
+  JTF: "정의실현부 부원"
+  WHH: "와일드헌트 학생"
+  WHS: "와일드헌트 사감대"
+
+# 변형 종류. 캐릭터 frontmatter의 variants 키는 여기 정의된 것만 쓸 수 있다.
+variant_types:
+  swimsuit:    "수영복"
+  new_year:    "새해 복장"
+  bunny:       "바니걸 복장"
+  school_uniform: "교복"
+  idol:        "아이돌 복장"
+  band:        "밴드 활동"
+  gymsuit:     "체육복"
+  pajama:      "파자마"
+  camping:     "캠핑 복장"
+  casual:      "사복"
+  first_year:  "1학년 시절"
+  second_year: "2학년 시절"
+  young:       "어린 모습"
+  terror:      "테러 형태"
+  armed:       "중무장"
+  pre_alliance: "아군화 이전 상태"
+  dress:        "드레스 복장"
+  maid:         "메이드 복장"
+  hot_spring:   "온천 복장"
+  qipao:        "치파오 복장"
+  christmas:    "크리스마스 복장"
+  magical:      "마법소녀 복장"
+  guide:        "가이드 복장"
+  alt:         "기타 다른 모습"
+
+image_url_pattern: "https://itimg.kr/52/BA/{code}.webp"

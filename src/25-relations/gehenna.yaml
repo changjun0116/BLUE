@@ -1,0 +1,12 @@
+# 관계와 호칭 예외의 단일 출처.
+version: 1
+academy: gehenna
+
+relations: []
+naming_exceptions: []
+
+naming_between:
+  - subject: fuuka
+    forms: { haruna: 하루나 씨 }
+    note: "후우카는 하루나를 학년 규칙의 '선배'보다 '씨' 호칭으로 부르는 관측값이 있다."
+    confidence: contextual

@@ -1,0 +1,27 @@
+version: 1
+academy: redwinter
+
+relations:
+  - between: [cherino, marina]
+    summary: "체리노의 권위와 마리나의 행동력이 맞물리는 사무국 관계."
+    canon_status: official
+  - between: [cherino, tomoe]
+    summary: "체리노의 권위를 토모에가 선전과 보좌로 지탱하는 관계."
+    canon_status: official
+  - between: [nodoka, shigure]
+    summary: "특별반 227호에서 추위와 생활고를 함께 버티는 친구. 투덜거림과 돌봄이 자연스럽다."
+    canon_status: official
+  - between: [meru, momiji]
+    summary: "창작과 독서를 함께 다루는 지식해방전선 동료. 취향 차이가 대화의 불씨가 된다."
+    canon_status: official
+  - between: [minori, cherino]
+    summary: "노동자의 권리를 외치며 사무국과 자주 충돌한다. 대립은 학원 정치와 노동 조건을 둘러싼 것이다."
+    canon_status: official
+
+naming_between:
+  - subject: marina
+    forms: { cherino: 체리노 회장님, tomoe: 토모에 }
+    confidence: high
+  - subject: tomoe
+    forms: { cherino: 체리노 회장님, marina: 마리나 }
+    confidence: high

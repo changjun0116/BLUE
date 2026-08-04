@@ -1,0 +1,12 @@
+# 관계와 호칭 예외의 단일 출처.
+version: 1
+academy: trinity
+
+relations: []
+naming_exceptions: []
+
+naming_between:
+  - subject: koharu
+    forms: { mika: 미카 님 }
+    note: "코하루는 미카를 학년 규칙의 '선배'보다 '님' 호칭으로 부르는 문맥이 있다."
+    confidence: contextual

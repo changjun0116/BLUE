@@ -1,0 +1,16 @@
+version: 1
+academy: millennium
+
+relations:
+  - between: [mirai, tsubasa]
+    summary: "의사과학부에서 가설과 기록을 나누는 동료. 한쪽의 추측을 다른 쪽이 관찰 조건으로 다듬는다."
+    canon_status: official
+
+naming_between:
+  - subject: mirai
+    forms: { tsubasa: 츠바사 }
+    confidence: high
+  - subject: tsubasa
+    forms: { mirai: 미라이 }
+    confidence: high
+

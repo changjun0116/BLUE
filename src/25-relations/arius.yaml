@@ -1,0 +1,24 @@
+version: 1
+academy: arius
+
+relations:
+  - between: [saori, atsuko]
+    summary: "스쿼드의 전투 책임자와 모두가 지키려 한 공주. 명령 관계보다 오래 버틴 신뢰가 깊다."
+    canon_status: official
+  - between: [saori, misaki]
+    summary: "거칠게 부딪쳐도 서로의 상처와 전투 습관을 알고 있는 동료."
+    canon_status: official
+  - between: [saori, hiyori]
+    summary: "사오리가 방향을 잡고 히요리가 불안을 쏟아 내지만, 위기에는 서로를 버리지 않는다."
+    canon_status: official
+  - between: [atsuko, misaki]
+    summary: "아츠코의 조용한 관심이 미사키의 냉소를 억지로 고치지 않고 곁을 지킨다."
+    canon_status: official
+  - between: [maia, saori]
+    summary: "니코메디아의 생활 문화와 스쿼드의 생존 경험이 만나는 관계. 서로를 같은 역할로 취급하지 않는다."
+    canon_status: official
+
+naming_between:
+  - subject: hiyori
+    forms: { saori: 사오리 씨, atsuko: 아츠코 씨, misaki: 미사키 씨 }
+    confidence: high

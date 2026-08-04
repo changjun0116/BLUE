@@ -1,0 +1,50 @@
+# 세션 종료 시 모델이 이 형식으로 출력한다.
+# 사람이 검토·승인한 뒤 states/<캠페인>.yaml에 반영한다.
+# 이것은 제안이지 확정이 아니다. 모델은 상태 파일을 직접 갱신하지 않는다.
+version: 1
+campaign: <캠페인 id>
+session_ended_at: <실제 날짜>
+
+# ── 시점과 위치 ────────────────────────────────────────
+timepoint:
+  day: <숫자>
+  time: "<HH:MM>"
+
+location:
+  current: <장소>
+  academy_zone: <자치구 또는 null>
+
+# ── 이번 세션에서 일어난 일 ────────────────────────────
+events:
+  - summary: <한 문장>
+    turn_range: "<n-m>"
+    significant: true|false
+
+# ── 게이트 변화 제안 ───────────────────────────────────
+gates_proposed:
+  - id: <게이트 id>
+    action: open
+    reason: <근거가 된 장면>
+
+# ── 등장 인물 변화 ─────────────────────────────────────
+cast:
+  newly_encountered: []
+  active_forms_changed: {}
+
+# ── 인지 상태 변화 ─────────────────────────────────────
+knowledge:
+  teacher_learned: []      # 선생이 알게 된 사실 id
+  facts_changed: {}        # 예: yume_death: { add_include: [teacher] }
+
+# ── 충돌과 판단 보류 ───────────────────────────────────
+# priority.md 5.3, 8절에 따라 기록한다.
+conflicts:
+  - description: <무엇과 무엇이 충돌했는가>
+    handled_as: <이번 세션에서 어떻게 처리했는가>
+    resolution: retcon | preserve_as_campaign_override | unresolved
+    note: <사용자 결정 대기 사항>
+
+# ── 정보 부재로 우회한 지점 ────────────────────────────
+gaps:
+  - topic: <무엇에 대한 정보가 없었는가>
+    workaround: <어떻게 우회했는가>

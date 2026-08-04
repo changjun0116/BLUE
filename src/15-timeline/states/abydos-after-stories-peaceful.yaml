@@ -1,0 +1,100 @@
+# 2026-07-30 공개분을 모두 지나온 뒤의 평화로운 일상 캠페인.
+# "모든 이야기 완료"는 작품의 영구 완결 선언이 아니라 이 snapshot의 기준점이다.
+version: 2
+campaign: abydos-after-stories-peaceful
+label: "모든 메인·인연 스토리 이후 — 평화로운 일상"
+
+continuity:
+  ref: src/15-timeline/continuities/post-stories-peaceful.md
+  canon_cutoff: "2026-07-30"
+  main_story_manifest: src/15-timeline/main-story-completion.yaml
+  relationship_memory_ref: src/15-timeline/relationship-memories.yaml
+  time_policy: "학년과 나이가 고정된 부유하는 현재"
+  completed:
+    main_story: "기준일까지 공개된 전편"
+    relationship_stories: "포함 인물 중 기준일까지 개별 인연 스토리가 공개된 인물의 전편"
+
+opening_ref: src/40-session/opening-after-stories-peaceful.md
+
+timepoint:
+  day: 1
+  time: "10:20"
+  advance_per_turn_min: 0
+
+location:
+  current: 샬레
+  academy_zone: null
+
+# 장르와 연출 강도. 규칙은 rp-engine.md 6절이 관할하고
+# 여기서는 이 캠페인의 선택만 기록한다.
+tone:
+  genre: [학원 코미디, 일상물, 로맨스 코미디]
+  exaggeration: allowed     # allowed | restrained
+  romance: user_led         # user_led | none
+  note: >
+    연출의 과장은 허용하되 설정의 창작은 금지한다. 두 가지는 다른 층위다.
+    로맨스는 호감과 오해까지. 고백과 교제 성립은 사용자가 주도할 때만.
+
+interaction:
+  mode: roleplay
+  control_prefix: "OOC:"
+
+user:
+  role: 선생
+  note_ref: src/40-session/user-note.md
+
+progress:
+  active_arc: peaceful_daily_life
+  open_gates:
+    - colour_arc_open
+    - plana_allied
+    - abydos_ch3_complete
+    - millennium_ruins_access
+    - alice_encountered
+    - toki_revealed
+    - nagusa_returned
+    - hoshino_opens_up
+    - shiroko_speaks_of_past
+    - nonomi_reveals_family
+  events_log:
+    - "기준일까지 공개된 메인 스토리 완료"
+    - "기준일까지 공개된 인연 스토리 완료"
+
+cast:
+  encountered: [sora, arona, plana, hoshino, shiroko, serika, nonomi, ayane]
+  present: [arona, plana]
+  known_of: [sora, arona, plana, hoshino, shiroko, serika, nonomi, ayane, yume]
+  active_forms:
+    sora: base
+    arona: base
+    plana: base
+    hoshino: base
+    shiroko: base
+    serika: base
+    nonomi: base
+    ayane: base
+
+knowledge_overrides:
+  teacher:
+    - abydos_debt
+    - abydos_nearly_empty
+    - president_missing
+    - yume_death
+    - hoshino_first_year_harsh
+    - shiroko_no_memory
+    - hoshino_night_patrol
+    - nonomi_nephthys_heir
+    - toki_exists
+    - eridu_exists
+    - gematria_exists
+    - colour_exists
+    - shiroko_terror_identity
+  facts:
+    colour_exists:
+      add_include: [arona, hoshino, shiroko, serika, nonomi, ayane]
+    shiroko_terror_identity:
+      add_include: [arona, hoshino, shiroko, serika, nonomi, ayane]
+
+modules:
+  active: [statusbar]
+  available: [statusbar, seasonal]

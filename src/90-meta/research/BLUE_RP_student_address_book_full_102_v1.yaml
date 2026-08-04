@@ -1,0 +1,5309 @@
+schema_version: 1
+scope: "blue_archive_legacy_roster_102"
+language_target: "ko-KR"
+source_summary:
+  viewer: "https://ba-l10n.cnfast.top/"
+  scenario_files_scanned: 1847
+  scenario_fetch_failures: 0
+  named_speaker_target_pairs_found: 862
+  method: "한국어 스토리의 화자별 발화에서 대상 이름 뒤의 씨·님·쨩·선배·부장 등 명시적 접미 호칭을 집계했다. 직접 이름 호명과 단순 언급은 자동 확정에서 제외했다."
+global_default_rules:
+  - "학생 호칭에는 성이 아니라 이름을 쓴다."
+  - "같은 학원에서 1학년은 2·3학년에게, 2학년은 3학년에게 '이름 선배'라고 부른다."
+  - "같은 학원에서 선배 규칙이 적용되지 않으면 이름을 그대로 부른다."
+  - "다른 학원 학생은 기본적으로 '이름 씨'라고 부른다."
+  - "verified_title_only_forms와 observed_named_forms가 기본 규칙보다 우선한다."
+  - "contextual 항목은 여러 실제 형태가 확인된 것이므로 장면과 관계 단계에 따라 선택한다."
+  - "목록에 없는 102×102 쌍을 임의로 창작하지 말고 기본 규칙을 적용한다."
+limitations:
+  - "등장하지 않은 조합은 사용례가 없다는 뜻이지 서로 모른다는 뜻은 아니다."
+  - "이벤트·회상·관계 변화에 따라 같은 화자도 다른 호칭을 쓸 수 있다."
+  - "집계 수는 특정 대사의 인용 허용량이 아니라 호칭 경향을 판정하기 위한 내부 근거다."
+  - "A.R.O.N.A와 시로코•테러는 별도 인격·시점 게이트가 열린 장면에서만 적용한다."
+characters:
+  - code: "ARN"
+    name: "아로나"
+    school: "샬레"
+    club: null
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "PLN"
+        target_name: "프라나"
+        observed_forms:
+          - term: "프라나 쨩"
+            suffix: "쨩"
+            count: 32
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13080"
+          - "https://ba-l10n.cnfast.top/scenario/13070"
+          - "https://ba-l10n.cnfast.top/scenario/13240"
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13350"
+          - "https://ba-l10n.cnfast.top/scenario/13410"
+          - "https://ba-l10n.cnfast.top/scenario/104010"
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13330"
+          - "https://ba-l10n.cnfast.top/scenario/13270"
+    verified_title_only_forms:
+      []
+  - code: "PLN"
+    name: "프라나"
+    school: "샬레"
+    club: null
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARN"
+        target_name: "아로나"
+        observed_forms:
+          - term: "아로나 선배"
+            suffix: "선배"
+            count: 30
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13080"
+          - "https://ba-l10n.cnfast.top/scenario/13070"
+          - "https://ba-l10n.cnfast.top/scenario/13330"
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 씨"
+            suffix: "씨"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13310"
+          - "https://ba-l10n.cnfast.top/scenario/13330"
+          - "https://ba-l10n.cnfast.top/scenario/13270"
+    verified_title_only_forms:
+      []
+  - code: "SRA"
+    name: "소라"
+    school: "샬레"
+    club: null
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 부장"
+            suffix: "부장"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70004020"
+    verified_title_only_forms:
+      []
+  - code: "PAN"
+    name: "A.R.O.N.A"
+    school: "색채"
+    club: null
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "SHT"
+    name: "시로코•테러"
+    school: "색채"
+    club: null
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 선배"
+            suffix: "선배"
+            count: 16
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13355"
+          - "https://ba-l10n.cnfast.top/scenario/13340"
+          - "https://ba-l10n.cnfast.top/scenario/13350"
+    verified_title_only_forms:
+      []
+  - code: "RIO"
+    name: "리오"
+    school: "밀레니엄"
+    club: "세미나"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22100"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          []
+    verified_title_only_forms:
+      []
+  - code: "NOA"
+    name: "노아"
+    school: "밀레니엄"
+    club: "세미나"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "YUK"
+        target_name: "유우카"
+        observed_forms:
+          - term: "유우카 쨩"
+            suffix: "쨩"
+            count: 64
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3102"
+          - "https://ba-l10n.cnfast.top/scenario/3101"
+          - "https://ba-l10n.cnfast.top/scenario/22230"
+      - target_code: "KYK"
+        target_name: "코유키"
+        observed_forms:
+          - term: "코유키 쨩"
+            suffix: "쨩"
+            count: 38
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+          - "https://ba-l10n.cnfast.top/scenario/102170"
+          - "https://ba-l10n.cnfast.top/scenario/10040030"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 10
+          - term: "리오 회장님"
+            suffix: "회장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3102"
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+      - target_code: "MKI"
+        target_name: "마키"
+        observed_forms:
+          - term: "마키 쨩"
+            suffix: "쨩"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102030"
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+          - "https://ba-l10n.cnfast.top/scenario/10040070"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3103"
+          - "https://ba-l10n.cnfast.top/scenario/3102"
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+      - target_code: "SMR"
+        target_name: "스미레"
+        observed_forms:
+          - term: "스미레 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10015040"
+          - "https://ba-l10n.cnfast.top/scenario/10015030"
+    verified_title_only_forms:
+      []
+  - code: "YUK"
+    name: "유우카"
+    school: "밀레니엄"
+    club: "세미나"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 13
+          - term: "아리스 양"
+            suffix: "양"
+            count: 6
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21090"
+          - "https://ba-l10n.cnfast.top/scenario/21080"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 5
+          - term: "히마리 선배"
+            suffix: "선배"
+            count: 4
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3103"
+          - "https://ba-l10n.cnfast.top/scenario/3102"
+          - "https://ba-l10n.cnfast.top/scenario/102020"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+          - "https://ba-l10n.cnfast.top/scenario/22250"
+          - "https://ba-l10n.cnfast.top/scenario/102010"
+      - target_code: "CHR"
+        target_name: "치히로"
+        observed_forms:
+          - term: "치히로 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10019050"
+          - "https://ba-l10n.cnfast.top/scenario/10040120"
+      - target_code: "HRE"
+        target_name: "하레"
+        observed_forms:
+          - term: "하레 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040100"
+          - "https://ba-l10n.cnfast.top/scenario/10040020"
+      - target_code: "KTM"
+        target_name: "코타마"
+        observed_forms:
+          - term: "코타마 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040020"
+      - target_code: "SRA"
+        target_name: "소라"
+        observed_forms:
+          - term: "소라 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70004020"
+    verified_title_only_forms:
+      []
+  - code: "KYK"
+    name: "코유키"
+    school: "밀레니엄"
+    club: "세미나"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "YUK"
+        target_name: "유우카"
+        observed_forms:
+          - term: "유우카 선배"
+            suffix: "선배"
+            count: 6
+          - term: "유우카 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040010"
+          - "https://ba-l10n.cnfast.top/scenario/10040040"
+          - "https://ba-l10n.cnfast.top/scenario/10040050"
+      - target_code: "NOA"
+        target_name: "노아"
+        observed_forms:
+          - term: "노아 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040010"
+          - "https://ba-l10n.cnfast.top/scenario/10040090"
+    verified_title_only_forms:
+      []
+  - code: "YUZ"
+    name: "유즈"
+    school: "밀레니엄"
+    club: "게임개발부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 49
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21060"
+          - "https://ba-l10n.cnfast.top/scenario/21100"
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+          - "https://ba-l10n.cnfast.top/scenario/21200"
+          - "https://ba-l10n.cnfast.top/scenario/22100"
+      - target_code: "TKI"
+        target_name: "토키"
+        observed_forms:
+          - term: "토키 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10023050"
+          - "https://ba-l10n.cnfast.top/scenario/10023055"
+          - "https://ba-l10n.cnfast.top/scenario/10023080"
+    verified_title_only_forms:
+      []
+  - code: "MOM"
+    name: "모모이"
+    school: "밀레니엄"
+    club: "게임개발부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 17
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1403"
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+          - "https://ba-l10n.cnfast.top/scenario/21120"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 선배"
+            suffix: "선배"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21030"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+          - "https://ba-l10n.cnfast.top/scenario/22230"
+      - target_code: "AKN"
+        target_name: "아카네"
+        observed_forms:
+          - term: "아카네 선배"
+            suffix: "선배"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+          - "https://ba-l10n.cnfast.top/scenario/21130"
+          - "https://ba-l10n.cnfast.top/scenario/10023020"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22170"
+          - "https://ba-l10n.cnfast.top/scenario/104090"
+          - "https://ba-l10n.cnfast.top/scenario/90001140"
+      - target_code: "UTH"
+        target_name: "우타하"
+        observed_forms:
+          - term: "우타하 선배"
+            suffix: "선배"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21140"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+          - "https://ba-l10n.cnfast.top/scenario/21130"
+      - target_code: "HRE"
+        target_name: "하레"
+        observed_forms:
+          - term: "하레 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21120"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+          - "https://ba-l10n.cnfast.top/scenario/22060"
+      - target_code: "KRN"
+        target_name: "카린"
+        observed_forms:
+          - term: "카린 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+      - target_code: "YUZ"
+        target_name: "유즈"
+        observed_forms:
+          - term: "유즈 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          []
+    verified_title_only_forms:
+      []
+  - code: "MDR"
+    name: "미도리"
+    school: "밀레니엄"
+    club: "게임개발부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 84
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21060"
+          - "https://ba-l10n.cnfast.top/scenario/21100"
+          - "https://ba-l10n.cnfast.top/scenario/21090"
+      - target_code: "YUZ"
+        target_name: "유즈"
+        observed_forms:
+          - term: "유즈 쨩"
+            suffix: "쨩"
+            count: 22
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2502"
+          - "https://ba-l10n.cnfast.top/scenario/21090"
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22110"
+          - "https://ba-l10n.cnfast.top/scenario/22200"
+          - "https://ba-l10n.cnfast.top/scenario/22190"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 선배"
+            suffix: "선배"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21030"
+          - "https://ba-l10n.cnfast.top/scenario/21120"
+          - "https://ba-l10n.cnfast.top/scenario/10052010"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10052020"
+          - "https://ba-l10n.cnfast.top/scenario/10052153"
+          - "https://ba-l10n.cnfast.top/scenario/90001140"
+      - target_code: "TKI"
+        target_name: "토키"
+        observed_forms:
+          - term: "토키 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+          - "https://ba-l10n.cnfast.top/scenario/10023055"
+          - "https://ba-l10n.cnfast.top/scenario/90001170"
+      - target_code: "HRE"
+        target_name: "하레"
+        observed_forms:
+          - term: "하레 선배"
+            suffix: "선배"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+          - "https://ba-l10n.cnfast.top/scenario/21130"
+          - "https://ba-l10n.cnfast.top/scenario/22060"
+      - target_code: "KRN"
+        target_name: "카린"
+        observed_forms:
+          - term: "카린 선배"
+            suffix: "선배"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21140"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+          - "https://ba-l10n.cnfast.top/scenario/21190"
+      - target_code: "UTH"
+        target_name: "우타하"
+        observed_forms:
+          - term: "우타하 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21070"
+          - "https://ba-l10n.cnfast.top/scenario/21140"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+      - target_code: "ASN"
+        target_name: "아스나"
+        observed_forms:
+          - term: "아스나 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21140"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+      - target_code: "KTR"
+        target_name: "코토리"
+        observed_forms:
+          - term: "코토리 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21130"
+          - "https://ba-l10n.cnfast.top/scenario/21200"
+      - target_code: "MKI"
+        target_name: "마키"
+        observed_forms:
+          - term: "마키 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21120"
+          - "https://ba-l10n.cnfast.top/scenario/21170"
+    verified_title_only_forms:
+      - target_code: "MOM"
+        target_name: "모모이"
+        term: "언니"
+        note: "쌍둥이 언니인 모모이를 이름보다 '언니'라고 부르는 것이 기본이다."
+        speaker_title_token_occurrences: 100
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10023010"
+          - "https://ba-l10n.cnfast.top/scenario/10023020"
+          - "https://ba-l10n.cnfast.top/scenario/10023030"
+  - code: "ARS"
+    name: "아리스"
+    school: "밀레니엄"
+    club: "게임개발부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 선배"
+            suffix: "선배"
+            count: 45
+          - term: "리오 회장님"
+            suffix: "회장님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/103120"
+          - "https://ba-l10n.cnfast.top/scenario/103090"
+          - "https://ba-l10n.cnfast.top/scenario/10052150"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 22
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21195"
+          - "https://ba-l10n.cnfast.top/scenario/22090"
+          - "https://ba-l10n.cnfast.top/scenario/22100"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 선배"
+            suffix: "선배"
+            count: 18
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/103120"
+          - "https://ba-l10n.cnfast.top/scenario/104020"
+          - "https://ba-l10n.cnfast.top/scenario/104090"
+      - target_code: "SMR"
+        target_name: "스미레"
+        observed_forms:
+          - term: "스미레 선배"
+            suffix: "선배"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+      - target_code: "KRN"
+        target_name: "카린"
+        observed_forms:
+          - term: "카린 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21160"
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+          - "https://ba-l10n.cnfast.top/scenario/10023020"
+      - target_code: "ASN"
+        target_name: "아스나"
+        observed_forms:
+          - term: "아스나 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+      - target_code: "YUZ"
+        target_name: "유즈"
+        observed_forms:
+          - term: "유즈 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21050"
+          - "https://ba-l10n.cnfast.top/scenario/21200"
+    verified_title_only_forms:
+      []
+  - code: "CHR"
+    name: "치히로"
+    school: "밀레니엄"
+    club: "베리타스"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SMR"
+        target_name: "스미레"
+        observed_forms:
+          - term: "스미레 부장"
+            suffix: "부장"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10015050"
+          - "https://ba-l10n.cnfast.top/scenario/10030040"
+          - "https://ba-l10n.cnfast.top/scenario/10030050"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22170"
+          - "https://ba-l10n.cnfast.top/scenario/10009010"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+    verified_title_only_forms:
+      []
+  - code: "KTM"
+    name: "코타마"
+    school: "밀레니엄"
+    club: "베리타스"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KYK"
+        target_name: "코유키"
+        observed_forms:
+          - term: "코유키 양"
+            suffix: "양"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040030"
+          - "https://ba-l10n.cnfast.top/scenario/10040040"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+    verified_title_only_forms:
+      []
+  - code: "HRE"
+    name: "하레"
+    school: "밀레니엄"
+    club: "베리타스"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KTM"
+        target_name: "코타마"
+        observed_forms:
+          - term: "코타마 선배"
+            suffix: "선배"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22160"
+          - "https://ba-l10n.cnfast.top/scenario/10030030"
+          - "https://ba-l10n.cnfast.top/scenario/10030060"
+      - target_code: "IZM"
+        target_name: "이즈미"
+        observed_forms:
+          - term: "이즈미 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1103"
+      - target_code: "CHR"
+        target_name: "치히로"
+        observed_forms:
+          - term: "치히로 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10030010"
+          - "https://ba-l10n.cnfast.top/scenario/10040110"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22060"
+          - "https://ba-l10n.cnfast.top/scenario/102160"
+      - target_code: "HRN"
+        target_name: "하루나"
+        observed_forms:
+          - term: "하루나 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1103"
+    verified_title_only_forms:
+      []
+  - code: "MKI"
+    name: "마키"
+    school: "밀레니엄"
+    club: "베리타스"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "CHR"
+        target_name: "치히로"
+        observed_forms:
+          - term: "치히로 선배"
+            suffix: "선배"
+            count: 13
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+          - "https://ba-l10n.cnfast.top/scenario/10016085"
+          - "https://ba-l10n.cnfast.top/scenario/10016140"
+      - target_code: "HRE"
+        target_name: "하레"
+        observed_forms:
+          - term: "하레 선배"
+            suffix: "선배"
+            count: 13
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1501"
+          - "https://ba-l10n.cnfast.top/scenario/1502"
+          - "https://ba-l10n.cnfast.top/scenario/1503"
+      - target_code: "KTM"
+        target_name: "코타마"
+        observed_forms:
+          - term: "코타마 선배"
+            suffix: "선배"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1501"
+          - "https://ba-l10n.cnfast.top/scenario/22060"
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+      - target_code: "YUK"
+        target_name: "유우카"
+        observed_forms:
+          - term: "유우카 선배"
+            suffix: "선배"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1502"
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+          - "https://ba-l10n.cnfast.top/scenario/10040020"
+      - target_code: "NOA"
+        target_name: "노아"
+        observed_forms:
+          - term: "노아 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10015020"
+          - "https://ba-l10n.cnfast.top/scenario/10040090"
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21170"
+          - "https://ba-l10n.cnfast.top/scenario/22070"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22060"
+          - "https://ba-l10n.cnfast.top/scenario/22170"
+      - target_code: "KYK"
+        target_name: "코유키"
+        observed_forms:
+          - term: "코유키 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10040110"
+          - "https://ba-l10n.cnfast.top/scenario/10040090"
+    verified_title_only_forms:
+      []
+  - code: "UTH"
+    name: "우타하"
+    school: "밀레니엄"
+    club: "엔지니어부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+    verified_title_only_forms:
+      []
+  - code: "HBK"
+    name: "히비키"
+    school: "밀레니엄"
+    club: "엔지니어부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1403"
+      - target_code: "UTH"
+        target_name: "우타하"
+        observed_forms:
+          - term: "우타하 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+          - "https://ba-l10n.cnfast.top/scenario/10015040"
+    verified_title_only_forms:
+      []
+  - code: "KTR"
+    name: "코토리"
+    school: "밀레니엄"
+    club: "엔지니어부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1403"
+          - "https://ba-l10n.cnfast.top/scenario/1402"
+      - target_code: "UTH"
+        target_name: "우타하"
+        observed_forms:
+          - term: "우타하 선배"
+            suffix: "선배"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1401"
+          - "https://ba-l10n.cnfast.top/scenario/1402"
+          - "https://ba-l10n.cnfast.top/scenario/22050"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22170"
+          - "https://ba-l10n.cnfast.top/scenario/102120"
+    verified_title_only_forms:
+      []
+  - code: "SMR"
+    name: "스미레"
+    school: "밀레니엄"
+    club: "트레이닝부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "REI"
+        target_name: "레이"
+        observed_forms:
+          - term: "레이 양"
+            suffix: "양"
+            count: 39
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3302"
+          - "https://ba-l10n.cnfast.top/scenario/3303"
+          - "https://ba-l10n.cnfast.top/scenario/10030040"
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 양"
+            suffix: "양"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+          - "https://ba-l10n.cnfast.top/scenario/22170"
+      - target_code: "HNE"
+        target_name: "하나에"
+        observed_forms:
+          - term: "하나에 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10043060"
+          - "https://ba-l10n.cnfast.top/scenario/10043050"
+    verified_title_only_forms:
+      []
+  - code: "REI"
+    name: "레이"
+    school: "밀레니엄"
+    club: "트레이닝부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SMR"
+        target_name: "스미레"
+        observed_forms:
+          - term: "스미레 선배"
+            suffix: "선배"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3303"
+          - "https://ba-l10n.cnfast.top/scenario/10030040"
+          - "https://ba-l10n.cnfast.top/scenario/10030070"
+      - target_code: "HNE"
+        target_name: "하나에"
+        observed_forms:
+          - term: "하나에 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10043040"
+    verified_title_only_forms:
+      []
+  - code: "HMR"
+    name: "히마리"
+    school: "밀레니엄"
+    club: "초현상특무부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 씨"
+            suffix: "씨"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10020030"
+          - "https://ba-l10n.cnfast.top/scenario/10020025"
+          - "https://ba-l10n.cnfast.top/scenario/10020035"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/103100"
+          - "https://ba-l10n.cnfast.top/scenario/103070"
+    verified_title_only_forms:
+      []
+  - code: "EIM"
+    name: "에이미"
+    school: "밀레니엄"
+    club: "초현상특무부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 11
+          - term: "히마리 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22160"
+          - "https://ba-l10n.cnfast.top/scenario/10052060"
+          - "https://ba-l10n.cnfast.top/scenario/90000005"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 7
+          - term: "리오 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/101030"
+          - "https://ba-l10n.cnfast.top/scenario/10052090"
+          - "https://ba-l10n.cnfast.top/scenario/90000050"
+    verified_title_only_forms:
+      []
+  - code: "NRU"
+    name: "네루"
+    school: "밀레니엄"
+    club: "C&C"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "ASN"
+    name: "아스나"
+    school: "밀레니엄"
+    club: "C&C"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "TKI"
+        target_name: "토키"
+        observed_forms:
+          - term: "토키 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22140"
+          - "https://ba-l10n.cnfast.top/scenario/22180"
+          - "https://ba-l10n.cnfast.top/scenario/22250"
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/21195"
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+    verified_title_only_forms:
+      []
+  - code: "KRN"
+    name: "카린"
+    school: "밀레니엄"
+    club: "C&C"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ASN"
+        target_name: "아스나"
+        observed_forms:
+          - term: "아스나 선배"
+            suffix: "선배"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+          - "https://ba-l10n.cnfast.top/scenario/22250"
+          - "https://ba-l10n.cnfast.top/scenario/102030"
+      - target_code: "ARS"
+        target_name: "아리스"
+        observed_forms:
+          - term: "아리스 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22110"
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102030"
+          - "https://ba-l10n.cnfast.top/scenario/10005020"
+    verified_title_only_forms:
+      []
+  - code: "AKN"
+    name: "아카네"
+    school: "밀레니엄"
+    club: "C&C"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ASN"
+        target_name: "아스나"
+        observed_forms:
+          - term: "아스나 선배"
+            suffix: "선배"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1202"
+          - "https://ba-l10n.cnfast.top/scenario/21135"
+          - "https://ba-l10n.cnfast.top/scenario/21150"
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 회장"
+            suffix: "회장"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22140"
+          - "https://ba-l10n.cnfast.top/scenario/22110"
+          - "https://ba-l10n.cnfast.top/scenario/22120"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1203"
+          - "https://ba-l10n.cnfast.top/scenario/21195"
+          - "https://ba-l10n.cnfast.top/scenario/22210"
+      - target_code: "TKI"
+        target_name: "토키"
+        observed_forms:
+          - term: "토키 양"
+            suffix: "양"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22200"
+          - "https://ba-l10n.cnfast.top/scenario/10041020"
+    verified_title_only_forms:
+      []
+  - code: "TKI"
+    name: "토키"
+    school: "밀레니엄"
+    club: "C&C"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 님"
+            suffix: "님"
+            count: 47
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22140"
+          - "https://ba-l10n.cnfast.top/scenario/22180"
+          - "https://ba-l10n.cnfast.top/scenario/104050"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 부장"
+            suffix: "부장"
+            count: 15
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102195"
+          - "https://ba-l10n.cnfast.top/scenario/104050"
+          - "https://ba-l10n.cnfast.top/scenario/104030"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 선배"
+            suffix: "선배"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22140"
+          - "https://ba-l10n.cnfast.top/scenario/22150"
+          - "https://ba-l10n.cnfast.top/scenario/22200"
+    verified_title_only_forms:
+      []
+  - code: "NGS"
+    name: "나기사"
+    school: "트리니티"
+    club: "티파티"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 씨"
+            suffix: "씨"
+            count: 89
+          - term: "미카 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31030"
+          - "https://ba-l10n.cnfast.top/scenario/32080"
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 씨"
+            suffix: "씨"
+            count: 41
+          - term: "세이아 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33030"
+          - "https://ba-l10n.cnfast.top/scenario/34030"
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 씨"
+            suffix: "씨"
+            count: 27
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12170"
+          - "https://ba-l10n.cnfast.top/scenario/31040"
+          - "https://ba-l10n.cnfast.top/scenario/31120"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32090"
+          - "https://ba-l10n.cnfast.top/scenario/102130"
+          - "https://ba-l10n.cnfast.top/scenario/10016010"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050020"
+      - target_code: "ICH"
+        target_name: "이치카"
+        observed_forms:
+          - term: "이치카 씨"
+            suffix: "씨"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10028070"
+          - "https://ba-l10n.cnfast.top/scenario/10046100"
+          - "https://ba-l10n.cnfast.top/scenario/10046140"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 2
+          - term: "미네 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/62040"
+          - "https://ba-l10n.cnfast.top/scenario/10039050"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32090"
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+      - target_code: "MSR"
+        target_name: "마시로"
+        observed_forms:
+          - term: "마시로 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050050"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32090"
+          - "https://ba-l10n.cnfast.top/scenario/32150"
+      - target_code: "SKK"
+        target_name: "사쿠라코"
+        observed_forms:
+          - term: "사쿠라코 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10039050"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1801"
+          - "https://ba-l10n.cnfast.top/scenario/10046140"
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050020"
+    verified_title_only_forms:
+      []
+  - code: "MKA"
+    name: "미카"
+    school: "트리니티"
+    club: "티파티"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 쨩"
+            suffix: "쨩"
+            count: 100
+          - term: "세이아 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31030"
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+          - "https://ba-l10n.cnfast.top/scenario/32175"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 쨩"
+            suffix: "쨩"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+          - "https://ba-l10n.cnfast.top/scenario/10046010"
+          - "https://ba-l10n.cnfast.top/scenario/10046020"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+          - "https://ba-l10n.cnfast.top/scenario/32175"
+          - "https://ba-l10n.cnfast.top/scenario/32185"
+      - target_code: "ICH"
+        target_name: "이치카"
+        observed_forms:
+          - term: "이치카 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046010"
+          - "https://ba-l10n.cnfast.top/scenario/10046030"
+          - "https://ba-l10n.cnfast.top/scenario/10046060"
+      - target_code: "KHR"
+        target_name: "코하루"
+        observed_forms:
+          - term: "코하루 쨩"
+            suffix: "쨩"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+          - "https://ba-l10n.cnfast.top/scenario/34230"
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 쨩"
+            suffix: "쨩"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+          - "https://ba-l10n.cnfast.top/scenario/32180"
+          - "https://ba-l10n.cnfast.top/scenario/33030"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 부장님"
+            suffix: "부장님"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10055130"
+      - target_code: "KSM"
+        target_name: "카스미"
+        observed_forms:
+          - term: "카스미 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046070"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32010"
+      - target_code: "HRN"
+        target_name: "하루나"
+        observed_forms:
+          - term: "하루나 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046040"
+    verified_title_only_forms:
+      []
+  - code: "SEA"
+    name: "세이아"
+    school: "트리니티"
+    club: "티파티"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RIO"
+        target_name: "리오"
+        observed_forms:
+          - term: "리오 씨"
+            suffix: "씨"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10041070"
+      - target_code: "NRU"
+        target_name: "네루"
+        observed_forms:
+          - term: "네루 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10041040"
+          - "https://ba-l10n.cnfast.top/scenario/10041070"
+    verified_title_only_forms:
+      []
+  - code: "HFM"
+    name: "히후미"
+    school: "트리니티"
+    club: "보충수업부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 쨩"
+            suffix: "쨩"
+            count: 110
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31070"
+          - "https://ba-l10n.cnfast.top/scenario/31060"
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 쨩"
+            suffix: "쨩"
+            count: 37
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31070"
+          - "https://ba-l10n.cnfast.top/scenario/31080"
+          - "https://ba-l10n.cnfast.top/scenario/31040"
+      - target_code: "KHR"
+        target_name: "코하루"
+        observed_forms:
+          - term: "코하루 쨩"
+            suffix: "쨩"
+            count: 19
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31020"
+          - "https://ba-l10n.cnfast.top/scenario/31070"
+          - "https://ba-l10n.cnfast.top/scenario/31080"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 15
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12170"
+          - "https://ba-l10n.cnfast.top/scenario/31040"
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+      - target_code: "MSR"
+        target_name: "마시로"
+        observed_forms:
+          - term: "마시로 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10002045"
+          - "https://ba-l10n.cnfast.top/scenario/10002030"
+          - "https://ba-l10n.cnfast.top/scenario/10002005"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10002045"
+          - "https://ba-l10n.cnfast.top/scenario/10002190"
+          - "https://ba-l10n.cnfast.top/scenario/10002005"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10002005"
+          - "https://ba-l10n.cnfast.top/scenario/10002180"
+      - target_code: "IZM"
+        target_name: "이즈미"
+        observed_forms:
+          - term: "이즈미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10002180"
+    verified_title_only_forms:
+      []
+  - code: "AZS"
+    name: "아즈사"
+    school: "트리니티"
+    club: "보충수업부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "HNK"
+    name: "하나코"
+    school: "트리니티"
+    club: "보충수업부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 쨩"
+            suffix: "쨩"
+            count: 68
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31020"
+          - "https://ba-l10n.cnfast.top/scenario/31060"
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+      - target_code: "KHR"
+        target_name: "코하루"
+        observed_forms:
+          - term: "코하루 쨩"
+            suffix: "쨩"
+            count: 58
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31020"
+          - "https://ba-l10n.cnfast.top/scenario/31060"
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 쨩"
+            suffix: "쨩"
+            count: 46
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31060"
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+          - "https://ba-l10n.cnfast.top/scenario/31110"
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 씨"
+            suffix: "씨"
+            count: 29
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+          - "https://ba-l10n.cnfast.top/scenario/10026065"
+          - "https://ba-l10n.cnfast.top/scenario/10026045"
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 씨"
+            suffix: "씨"
+            count: 27
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32030"
+          - "https://ba-l10n.cnfast.top/scenario/32180"
+          - "https://ba-l10n.cnfast.top/scenario/32175"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 씨"
+            suffix: "씨"
+            count: 24
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32030"
+          - "https://ba-l10n.cnfast.top/scenario/32100"
+          - "https://ba-l10n.cnfast.top/scenario/32120"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 쨩"
+            suffix: "쨩"
+            count: 20
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31160"
+          - "https://ba-l10n.cnfast.top/scenario/32175"
+          - "https://ba-l10n.cnfast.top/scenario/32185"
+      - target_code: "SKK"
+        target_name: "사쿠라코"
+        observed_forms:
+          - term: "사쿠라코 씨"
+            suffix: "씨"
+            count: 15
+          - term: "사쿠라코 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+          - "https://ba-l10n.cnfast.top/scenario/33110"
+      - target_code: "MRI"
+        target_name: "마리"
+        observed_forms:
+          - term: "마리 쨩"
+            suffix: "쨩"
+            count: 13
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32020"
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 씨"
+            suffix: "씨"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31140"
+          - "https://ba-l10n.cnfast.top/scenario/32050"
+          - "https://ba-l10n.cnfast.top/scenario/32070"
+      - target_code: "HNT"
+        target_name: "히나타"
+        observed_forms:
+          - term: "히나타 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33040"
+          - "https://ba-l10n.cnfast.top/scenario/10026045"
+          - "https://ba-l10n.cnfast.top/scenario/10026010"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102020"
+      - target_code: "HMR"
+        target_name: "히마리"
+        observed_forms:
+          - term: "히마리 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/103060"
+          - "https://ba-l10n.cnfast.top/scenario/103070"
+          - "https://ba-l10n.cnfast.top/scenario/10021017"
+      - target_code: "ICH"
+        target_name: "이치카"
+        observed_forms:
+          - term: "이치카 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046180"
+    verified_title_only_forms:
+      []
+  - code: "KHR"
+    name: "코하루"
+    school: "트리니티"
+    club: "보충수업부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 선배"
+            suffix: "선배"
+            count: 15
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31040"
+          - "https://ba-l10n.cnfast.top/scenario/31150"
+          - "https://ba-l10n.cnfast.top/scenario/32060"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 쨩"
+            suffix: "쨩"
+            count: 3
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31100"
+          - "https://ba-l10n.cnfast.top/scenario/31130"
+          - "https://ba-l10n.cnfast.top/scenario/32020"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050080"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 부장님"
+            suffix: "부장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31150"
+    verified_title_only_forms:
+      []
+  - code: "SZM"
+    name: "스즈미"
+    school: "트리니티"
+    club: "자경단"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RES"
+        target_name: "레이사"
+        observed_forms:
+          - term: "레이사 씨"
+            suffix: "씨"
+            count: 44
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/61020"
+          - "https://ba-l10n.cnfast.top/scenario/61120"
+          - "https://ba-l10n.cnfast.top/scenario/102130"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 씨"
+            suffix: "씨"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049070"
+          - "https://ba-l10n.cnfast.top/scenario/10049040"
+          - "https://ba-l10n.cnfast.top/scenario/10049080"
+      - target_code: "MSR"
+        target_name: "마시로"
+        observed_forms:
+          - term: "마시로 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049030"
+          - "https://ba-l10n.cnfast.top/scenario/10049090"
+          - "https://ba-l10n.cnfast.top/scenario/10049060"
+    verified_title_only_forms:
+      []
+  - code: "RES"
+    name: "레이사"
+    school: "트리니티"
+    club: "자경단"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SZM"
+        target_name: "스즈미"
+        observed_forms:
+          - term: "스즈미 씨"
+            suffix: "씨"
+            count: 52
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33110"
+          - "https://ba-l10n.cnfast.top/scenario/61020"
+          - "https://ba-l10n.cnfast.top/scenario/61120"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049020"
+          - "https://ba-l10n.cnfast.top/scenario/10049100"
+    verified_title_only_forms:
+      []
+  - code: "UUI"
+    name: "우이"
+    school: "트리니티"
+    club: "도서부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNT"
+        target_name: "히나타"
+        observed_forms:
+          - term: "히나타 씨"
+            suffix: "씨"
+            count: 29
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010110"
+          - "https://ba-l10n.cnfast.top/scenario/10010105"
+          - "https://ba-l10n.cnfast.top/scenario/10026045"
+    verified_title_only_forms:
+      []
+  - code: "SMK"
+    name: "시미코"
+    school: "트리니티"
+    club: "도서부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KHR"
+        target_name: "코하루"
+        observed_forms:
+          - term: "코하루 씨"
+            suffix: "씨"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050080"
+          - "https://ba-l10n.cnfast.top/scenario/10050050"
+      - target_code: "SZM"
+        target_name: "스즈미"
+        observed_forms:
+          - term: "스즈미 씨"
+            suffix: "씨"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049030"
+          - "https://ba-l10n.cnfast.top/scenario/10049010"
+          - "https://ba-l10n.cnfast.top/scenario/10049020"
+      - target_code: "MSR"
+        target_name: "마시로"
+        observed_forms:
+          - term: "마시로 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049100"
+          - "https://ba-l10n.cnfast.top/scenario/10050030"
+          - "https://ba-l10n.cnfast.top/scenario/10050040"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050020"
+      - target_code: "HNT"
+        target_name: "히나타"
+        observed_forms:
+          - term: "히나타 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010010"
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 부장님"
+            suffix: "부장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010010"
+          - "https://ba-l10n.cnfast.top/scenario/10050030"
+    verified_title_only_forms:
+      []
+  - code: "ARI"
+    name: "아이리"
+    school: "트리니티"
+    club: "방과후디저트부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KZS"
+        target_name: "카즈사"
+        observed_forms:
+          - term: "카즈사 쨩"
+            suffix: "쨩"
+            count: 29
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2001"
+          - "https://ba-l10n.cnfast.top/scenario/2002"
+          - "https://ba-l10n.cnfast.top/scenario/101040"
+      - target_code: "YSM"
+        target_name: "요시미"
+        observed_forms:
+          - term: "요시미 쨩"
+            suffix: "쨩"
+            count: 23
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2001"
+          - "https://ba-l10n.cnfast.top/scenario/2002"
+          - "https://ba-l10n.cnfast.top/scenario/101040"
+      - target_code: "NAT"
+        target_name: "나츠"
+        observed_forms:
+          - term: "나츠 쨩"
+            suffix: "쨩"
+            count: 16
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2001"
+          - "https://ba-l10n.cnfast.top/scenario/2002"
+          - "https://ba-l10n.cnfast.top/scenario/101040"
+    verified_title_only_forms:
+      []
+  - code: "KZS"
+    name: "카즈사"
+    school: "트리니티"
+    club: "방과후디저트부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NAT"
+        target_name: "나츠"
+        observed_forms:
+          - term: "나츠 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2002"
+          - "https://ba-l10n.cnfast.top/scenario/11034050"
+    verified_title_only_forms:
+      []
+  - code: "YSM"
+    name: "요시미"
+    school: "트리니티"
+    club: "방과후디저트부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "NAT"
+    name: "나츠"
+    school: "트리니티"
+    club: "방과후디저트부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "MNE"
+    name: "미네"
+    school: "트리니티"
+    club: "구호기사단"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SKK"
+        target_name: "사쿠라코"
+        observed_forms:
+          - term: "사쿠라코 님"
+            suffix: "님"
+            count: 25
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+          - "https://ba-l10n.cnfast.top/scenario/62010"
+          - "https://ba-l10n.cnfast.top/scenario/101090"
+      - target_code: "MRI"
+        target_name: "마리"
+        observed_forms:
+          - term: "마리 씨"
+            suffix: "씨"
+            count: 22
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10039010"
+          - "https://ba-l10n.cnfast.top/scenario/10039040"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 7
+          - term: "나기사 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+          - "https://ba-l10n.cnfast.top/scenario/62040"
+      - target_code: "FKA"
+        target_name: "후우카"
+        observed_forms:
+          - term: "후우카 씨"
+            suffix: "씨"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+          - "https://ba-l10n.cnfast.top/scenario/70006020"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 님"
+            suffix: "님"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+          - "https://ba-l10n.cnfast.top/scenario/34255"
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 님"
+            suffix: "님"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+          - "https://ba-l10n.cnfast.top/scenario/34255"
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102010"
+          - "https://ba-l10n.cnfast.top/scenario/102150"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10017060"
+    verified_title_only_forms:
+      []
+  - code: "SRN"
+    name: "세리나"
+    school: "트리니티"
+    club: "구호기사단"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNE"
+        target_name: "하나에"
+        observed_forms:
+          - term: "하나에 쨩"
+            suffix: "쨩"
+            count: 22
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1702"
+          - "https://ba-l10n.cnfast.top/scenario/1701"
+          - "https://ba-l10n.cnfast.top/scenario/1703"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33110"
+          - "https://ba-l10n.cnfast.top/scenario/10017030"
+          - "https://ba-l10n.cnfast.top/scenario/70006020"
+      - target_code: "SNA"
+        target_name: "세나"
+        observed_forms:
+          - term: "세나 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/62040"
+          - "https://ba-l10n.cnfast.top/scenario/10016040"
+          - "https://ba-l10n.cnfast.top/scenario/10016150"
+      - target_code: "HNT"
+        target_name: "히나타"
+        observed_forms:
+          - term: "히나타 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010085"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+      - target_code: "SZM"
+        target_name: "스즈미"
+        observed_forms:
+          - term: "스즈미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33110"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1801"
+          - "https://ba-l10n.cnfast.top/scenario/10017040"
+    verified_title_only_forms:
+      []
+  - code: "HNE"
+    name: "하나에"
+    school: "트리니티"
+    club: "구호기사단"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 선배"
+            suffix: "선배"
+            count: 4
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1701"
+          - "https://ba-l10n.cnfast.top/scenario/62010"
+          - "https://ba-l10n.cnfast.top/scenario/10039060"
+      - target_code: "REI"
+        target_name: "레이"
+        observed_forms:
+          - term: "레이 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10043040"
+      - target_code: "SMR"
+        target_name: "스미레"
+        observed_forms:
+          - term: "스미레 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10043050"
+    verified_title_only_forms:
+      []
+  - code: "TRG"
+    name: "츠루기"
+    school: "트리니티"
+    club: "정의실현부(이름만정의실현부,정의에매몰X.캐릭터묘사시주의)"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "HSM"
+    name: "하스미"
+    school: "트리니티"
+    club: "정의실현부(이름만정의실현부,정의에매몰X.캐릭터묘사시주의)"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 님"
+            suffix: "님"
+            count: 13
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102145"
+          - "https://ba-l10n.cnfast.top/scenario/10046010"
+          - "https://ba-l10n.cnfast.top/scenario/10046025"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 4
+          - term: "나기사 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1802"
+          - "https://ba-l10n.cnfast.top/scenario/33070"
+          - "https://ba-l10n.cnfast.top/scenario/102130"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10017065"
+          - "https://ba-l10n.cnfast.top/scenario/10017085"
+          - "https://ba-l10n.cnfast.top/scenario/10017070"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 님"
+            suffix: "님"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+          - "https://ba-l10n.cnfast.top/scenario/10046050"
+          - "https://ba-l10n.cnfast.top/scenario/10046080"
+      - target_code: "SZM"
+        target_name: "스즈미"
+        observed_forms:
+          - term: "스즈미 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016090"
+          - "https://ba-l10n.cnfast.top/scenario/10049020"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10002005"
+      - target_code: "CNT"
+        target_name: "치나츠"
+        observed_forms:
+          - term: "치나츠 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33200"
+          - "https://ba-l10n.cnfast.top/scenario/10009055"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016090"
+          - "https://ba-l10n.cnfast.top/scenario/10016160"
+      - target_code: "IZN"
+        target_name: "이즈나"
+        observed_forms:
+          - term: "이즈나 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016085"
+      - target_code: "MRI"
+        target_name: "마리"
+        observed_forms:
+          - term: "마리 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016060"
+          - "https://ba-l10n.cnfast.top/scenario/10016070"
+      - target_code: "NAT"
+        target_name: "나츠"
+        observed_forms:
+          - term: "나츠 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016050"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 양"
+            suffix: "양"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049020"
+    verified_title_only_forms:
+      []
+  - code: "ICH"
+    name: "이치카"
+    school: "트리니티"
+    club: "정의실현부(이름만정의실현부,정의에매몰X.캐릭터묘사시주의)"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 님"
+            suffix: "님"
+            count: 23
+          - term: "미카 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+          - "https://ba-l10n.cnfast.top/scenario/10046025"
+          - "https://ba-l10n.cnfast.top/scenario/10046060"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 선배"
+            suffix: "선배"
+            count: 15
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32060"
+          - "https://ba-l10n.cnfast.top/scenario/32050"
+          - "https://ba-l10n.cnfast.top/scenario/33040"
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 선배"
+            suffix: "선배"
+            count: 12
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32060"
+          - "https://ba-l10n.cnfast.top/scenario/34260"
+          - "https://ba-l10n.cnfast.top/scenario/102030"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046010"
+          - "https://ba-l10n.cnfast.top/scenario/10046025"
+          - "https://ba-l10n.cnfast.top/scenario/10046020"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 님"
+            suffix: "님"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046010"
+          - "https://ba-l10n.cnfast.top/scenario/10046160"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046170"
+          - "https://ba-l10n.cnfast.top/scenario/10046220"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046180"
+      - target_code: "KSM"
+        target_name: "카스미"
+        observed_forms:
+          - term: "카스미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10028030"
+    verified_title_only_forms:
+      []
+  - code: "MSR"
+    name: "마시로"
+    school: "트리니티"
+    club: "정의실현부(이름만정의실현부,정의에매몰X.캐릭터묘사시주의)"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "TRG"
+        target_name: "츠루기"
+        observed_forms:
+          - term: "츠루기 선배"
+            suffix: "선배"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1802"
+          - "https://ba-l10n.cnfast.top/scenario/33040"
+          - "https://ba-l10n.cnfast.top/scenario/10002120"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 선배"
+            suffix: "선배"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2201"
+          - "https://ba-l10n.cnfast.top/scenario/10002120"
+          - "https://ba-l10n.cnfast.top/scenario/10016090"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/31040"
+          - "https://ba-l10n.cnfast.top/scenario/10002120"
+          - "https://ba-l10n.cnfast.top/scenario/10002150"
+      - target_code: "ICH"
+        target_name: "이치카"
+        observed_forms:
+          - term: "이치카 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/61020"
+          - "https://ba-l10n.cnfast.top/scenario/10046240"
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 님"
+            suffix: "님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102130"
+          - "https://ba-l10n.cnfast.top/scenario/10050060"
+          - "https://ba-l10n.cnfast.top/scenario/10050050"
+      - target_code: "SZM"
+        target_name: "스즈미"
+        observed_forms:
+          - term: "스즈미 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10049055"
+          - "https://ba-l10n.cnfast.top/scenario/10049030"
+          - "https://ba-l10n.cnfast.top/scenario/10049050"
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 부장님"
+            suffix: "부장님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10050080"
+      - target_code: "KHR"
+        target_name: "코하루"
+        observed_forms:
+          - term: "코하루 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33040"
+          - "https://ba-l10n.cnfast.top/scenario/102145"
+    verified_title_only_forms:
+      []
+  - code: "SKK"
+    name: "사쿠라코"
+    school: "트리니티"
+    club: "시스터후드"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 14
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 8
+          - term: "미네 단장"
+            suffix: "단장"
+            count: 6
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+          - "https://ba-l10n.cnfast.top/scenario/10039010"
+          - "https://ba-l10n.cnfast.top/scenario/10039040"
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 씨"
+            suffix: "씨"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10026005"
+          - "https://ba-l10n.cnfast.top/scenario/10026010"
+          - "https://ba-l10n.cnfast.top/scenario/10026100"
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 님"
+            suffix: "님"
+            count: 5
+          - term: "미카 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/34020"
+      - target_code: "SEA"
+        target_name: "세이아"
+        observed_forms:
+          - term: "세이아 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+      - target_code: "MRI"
+        target_name: "마리"
+        observed_forms:
+          - term: "마리 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          []
+      - target_code: "NGS"
+        target_name: "나기사"
+        observed_forms:
+          - term: "나기사 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+    verified_title_only_forms:
+      []
+  - code: "HNT"
+    name: "히나타"
+    school: "트리니티"
+    club: "시스터후드"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "UUI"
+        target_name: "우이"
+        observed_forms:
+          - term: "우이 씨"
+            suffix: "씨"
+            count: 37
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010070"
+          - "https://ba-l10n.cnfast.top/scenario/10010110"
+          - "https://ba-l10n.cnfast.top/scenario/10010020"
+      - target_code: "SKK"
+        target_name: "사쿠라코"
+        observed_forms:
+          - term: "사쿠라코 님"
+            suffix: "님"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33060"
+          - "https://ba-l10n.cnfast.top/scenario/61020"
+          - "https://ba-l10n.cnfast.top/scenario/10010005"
+      - target_code: "SMK"
+        target_name: "시미코"
+        observed_forms:
+          - term: "시미코 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10010020"
+    verified_title_only_forms:
+      []
+  - code: "MRI"
+    name: "마리"
+    school: "트리니티"
+    club: "시스터후드"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 15
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32020"
+          - "https://ba-l10n.cnfast.top/scenario/33020"
+          - "https://ba-l10n.cnfast.top/scenario/33120"
+      - target_code: "SKK"
+        target_name: "사쿠라코"
+        observed_forms:
+          - term: "사쿠라코 님"
+            suffix: "님"
+            count: 14
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/33010"
+          - "https://ba-l10n.cnfast.top/scenario/33110"
+          - "https://ba-l10n.cnfast.top/scenario/33160"
+      - target_code: "AZS"
+        target_name: "아즈사"
+        observed_forms:
+          - term: "아즈사 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32020"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 님"
+            suffix: "님"
+            count: 2
+          - term: "미네 단장님"
+            suffix: "단장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10039010"
+          - "https://ba-l10n.cnfast.top/scenario/10039080"
+      - target_code: "HSM"
+        target_name: "하스미"
+        observed_forms:
+          - term: "하스미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016060"
+          - "https://ba-l10n.cnfast.top/scenario/10016160"
+    verified_title_only_forms:
+      []
+  - code: "MKT"
+    name: "마코토"
+    school: "게헨나"
+    club: "만마전"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "STK"
+    name: "사츠키"
+    school: "게헨나"
+    club: "만마전"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKT"
+        target_name: "마코토"
+        observed_forms:
+          - term: "마코토 쨩"
+            suffix: "쨩"
+            count: 40
+          - term: "마코토 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102110"
+          - "https://ba-l10n.cnfast.top/scenario/10031010"
+          - "https://ba-l10n.cnfast.top/scenario/10031005"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10055010"
+          - "https://ba-l10n.cnfast.top/scenario/10055020"
+          - "https://ba-l10n.cnfast.top/scenario/10055040"
+      - target_code: "IRH"
+        target_name: "이로하"
+        observed_forms:
+          - term: "이로하 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031010"
+          - "https://ba-l10n.cnfast.top/scenario/10055010"
+    verified_title_only_forms:
+      []
+  - code: "IRH"
+    name: "이로하"
+    school: "게헨나"
+    club: "만마전"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKT"
+        target_name: "마코토"
+        observed_forms:
+          - term: "마코토 선배"
+            suffix: "선배"
+            count: 59
+          - term: "마코토 님"
+            suffix: "님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1902"
+          - "https://ba-l10n.cnfast.top/scenario/32050"
+          - "https://ba-l10n.cnfast.top/scenario/33040"
+      - target_code: "STK"
+        target_name: "사츠키"
+        observed_forms:
+          - term: "사츠키 선배"
+            suffix: "선배"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32050"
+          - "https://ba-l10n.cnfast.top/scenario/10011035"
+          - "https://ba-l10n.cnfast.top/scenario/10031060"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          []
+    verified_title_only_forms:
+      []
+  - code: "CAK"
+    name: "치아키"
+    school: "게헨나"
+    club: "만마전"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "IRH"
+        target_name: "이로하"
+        observed_forms:
+          - term: "이로하 쨩"
+            suffix: "쨩"
+            count: 30
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031005"
+          - "https://ba-l10n.cnfast.top/scenario/10031060"
+          - "https://ba-l10n.cnfast.top/scenario/10031040"
+      - target_code: "MKT"
+        target_name: "마코토"
+        observed_forms:
+          - term: "마코토 선배"
+            suffix: "선배"
+            count: 18
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031005"
+          - "https://ba-l10n.cnfast.top/scenario/10031060"
+          - "https://ba-l10n.cnfast.top/scenario/10031070"
+      - target_code: "STK"
+        target_name: "사츠키"
+        observed_forms:
+          - term: "사츠키 선배"
+            suffix: "선배"
+            count: 18
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031070"
+          - "https://ba-l10n.cnfast.top/scenario/10055030"
+          - "https://ba-l10n.cnfast.top/scenario/10055010"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031005"
+          - "https://ba-l10n.cnfast.top/scenario/10033065"
+          - "https://ba-l10n.cnfast.top/scenario/10055190"
+    verified_title_only_forms:
+      []
+  - code: "IBK"
+    name: "이부키"
+    school: "게헨나"
+    club: "만마전"
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MKT"
+        target_name: "마코토"
+        observed_forms:
+          - term: "마코토 선배"
+            suffix: "선배"
+            count: 24
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1902"
+          - "https://ba-l10n.cnfast.top/scenario/102185"
+          - "https://ba-l10n.cnfast.top/scenario/102180"
+      - target_code: "IRH"
+        target_name: "이로하"
+        observed_forms:
+          - term: "이로하 선배"
+            suffix: "선배"
+            count: 17
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1902"
+          - "https://ba-l10n.cnfast.top/scenario/102185"
+          - "https://ba-l10n.cnfast.top/scenario/10033060"
+      - target_code: "STK"
+        target_name: "사츠키"
+        observed_forms:
+          - term: "사츠키 선배"
+            suffix: "선배"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031005"
+          - "https://ba-l10n.cnfast.top/scenario/10055010"
+          - "https://ba-l10n.cnfast.top/scenario/10055040"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 선배"
+            suffix: "선배"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/83302300301"
+          - "https://ba-l10n.cnfast.top/scenario/83302300300"
+          - "https://ba-l10n.cnfast.top/scenario/83304400201"
+      - target_code: "AKO"
+        target_name: "아코"
+        observed_forms:
+          - term: "아코 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031070"
+      - target_code: "CAK"
+        target_name: "치아키"
+        observed_forms:
+          - term: "치아키 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033020"
+          - "https://ba-l10n.cnfast.top/scenario/83306085400"
+    verified_title_only_forms:
+      []
+  - code: "ARU"
+    name: "아루"
+    school: "게헨나"
+    club: "흥신소68"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "MTK"
+    name: "무츠키"
+    school: "게헨나"
+    club: "흥신소68"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARU"
+        target_name: "아루"
+        observed_forms:
+          - term: "아루 쨩"
+            suffix: "쨩"
+            count: 86
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1901"
+          - "https://ba-l10n.cnfast.top/scenario/2201"
+          - "https://ba-l10n.cnfast.top/scenario/11090"
+      - target_code: "HRK"
+        target_name: "하루카"
+        observed_forms:
+          - term: "하루카 쨩"
+            suffix: "쨩"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11090"
+          - "https://ba-l10n.cnfast.top/scenario/12010"
+          - "https://ba-l10n.cnfast.top/scenario/34270"
+      - target_code: "KYO"
+        target_name: "카요코"
+        observed_forms:
+          - term: "카요코 쨩"
+            suffix: "쨩"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11170"
+          - "https://ba-l10n.cnfast.top/scenario/12170"
+          - "https://ba-l10n.cnfast.top/scenario/103090"
+    verified_title_only_forms:
+      []
+  - code: "KYO"
+    name: "카요코"
+    school: "게헨나"
+    club: "흥신소68"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARU"
+        target_name: "아루"
+        observed_forms:
+          - term: "아루 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12185"
+          - "https://ba-l10n.cnfast.top/scenario/10008010"
+          - "https://ba-l10n.cnfast.top/scenario/10032050"
+    verified_title_only_forms:
+      - target_code: "ARU"
+        target_name: "아루"
+        term: "사장"
+        note: "흥신소 68 내부의 직함 호칭이다."
+        speaker_title_token_occurrences: 49
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10008005"
+          - "https://ba-l10n.cnfast.top/scenario/10008010"
+          - "https://ba-l10n.cnfast.top/scenario/10008025"
+  - code: "HRK"
+    name: "하루카"
+    school: "게헨나"
+    club: "흥신소68"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ARU"
+        target_name: "아루"
+        observed_forms:
+          - term: "아루 님"
+            suffix: "님"
+            count: 45
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2201"
+          - "https://ba-l10n.cnfast.top/scenario/11180"
+          - "https://ba-l10n.cnfast.top/scenario/11120"
+    verified_title_only_forms:
+      []
+  - code: "HNA"
+    name: "소라사키 히나"
+    school: "게헨나"
+    club: "선도부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SRA"
+        target_name: "소라"
+        observed_forms:
+          - term: "소라 양"
+            suffix: "양"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70004020"
+    verified_title_only_forms:
+      []
+  - code: "AKO"
+    name: "아코"
+    school: "게헨나"
+    club: "선도부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 부장님"
+            suffix: "부장님"
+            count: 11
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12015"
+          - "https://ba-l10n.cnfast.top/scenario/102110"
+          - "https://ba-l10n.cnfast.top/scenario/10003030"
+      - target_code: "KYO"
+        target_name: "카요코"
+        observed_forms:
+          - term: "카요코 씨"
+            suffix: "씨"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12010"
+          - "https://ba-l10n.cnfast.top/scenario/103080"
+          - "https://ba-l10n.cnfast.top/scenario/10021017"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/12010"
+          - "https://ba-l10n.cnfast.top/scenario/33210"
+          - "https://ba-l10n.cnfast.top/scenario/103130"
+      - target_code: "MKT"
+        target_name: "마코토"
+        observed_forms:
+          - term: "마코토 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1902"
+          - "https://ba-l10n.cnfast.top/scenario/33060"
+      - target_code: "CNT"
+        target_name: "치나츠"
+        observed_forms:
+          - term: "치나츠 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1901"
+          - "https://ba-l10n.cnfast.top/scenario/12010"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 양"
+            suffix: "양"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031070"
+          - "https://ba-l10n.cnfast.top/scenario/83304600200"
+      - target_code: "JNK"
+        target_name: "준코"
+        observed_forms:
+          - term: "준코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10016130"
+          - "https://ba-l10n.cnfast.top/scenario/10016090"
+    verified_title_only_forms:
+      []
+  - code: "IOR"
+    name: "이오리"
+    school: "게헨나"
+    club: "선도부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "AKO"
+        target_name: "아코"
+        observed_forms:
+          - term: "아코 쨩"
+            suffix: "쨩"
+            count: 36
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1902"
+          - "https://ba-l10n.cnfast.top/scenario/11205"
+          - "https://ba-l10n.cnfast.top/scenario/33180"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 부장"
+            suffix: "부장"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10028045"
+          - "https://ba-l10n.cnfast.top/scenario/70005010"
+    verified_title_only_forms:
+      []
+  - code: "CNT"
+    name: "치나츠"
+    school: "게헨나"
+    club: "선도부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "JRI"
+        target_name: "주리"
+        observed_forms:
+          - term: "주리 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10042020"
+          - "https://ba-l10n.cnfast.top/scenario/10042070"
+      - target_code: "SNA"
+        target_name: "세나"
+        observed_forms:
+          - term: "세나 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10042055"
+          - "https://ba-l10n.cnfast.top/scenario/83306070100"
+    verified_title_only_forms:
+      []
+  - code: "HRN"
+    name: "하루나"
+    school: "게헨나"
+    club: "미식연구회"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "FKA"
+        target_name: "후우카"
+        observed_forms:
+          - term: "후우카 씨"
+            suffix: "씨"
+            count: 33
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32050"
+          - "https://ba-l10n.cnfast.top/scenario/103100"
+          - "https://ba-l10n.cnfast.top/scenario/104020"
+      - target_code: "JNK"
+        target_name: "준코"
+        observed_forms:
+          - term: "준코 씨"
+            suffix: "씨"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1104"
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+          - "https://ba-l10n.cnfast.top/scenario/32070"
+      - target_code: "AKA"
+        target_name: "아카리"
+        observed_forms:
+          - term: "아카리 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+          - "https://ba-l10n.cnfast.top/scenario/32110"
+          - "https://ba-l10n.cnfast.top/scenario/104040"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32070"
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+          - "https://ba-l10n.cnfast.top/scenario/83302400200"
+      - target_code: "JRI"
+        target_name: "주리"
+        observed_forms:
+          - term: "주리 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+          - "https://ba-l10n.cnfast.top/scenario/70006020"
+          - "https://ba-l10n.cnfast.top/scenario/83302400201"
+      - target_code: "MKA"
+        target_name: "미카"
+        observed_forms:
+          - term: "미카 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046040"
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+          - "https://ba-l10n.cnfast.top/scenario/70006020"
+      - target_code: "IZM"
+        target_name: "이즈미"
+        observed_forms:
+          - term: "이즈미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+          - "https://ba-l10n.cnfast.top/scenario/10046040"
+    verified_title_only_forms:
+      []
+  - code: "AKA"
+    name: "아카리"
+    school: "게헨나"
+    club: "미식연구회"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "FKA"
+        target_name: "후우카"
+        observed_forms:
+          - term: "후우카 씨"
+            suffix: "씨"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/32110"
+          - "https://ba-l10n.cnfast.top/scenario/103100"
+          - "https://ba-l10n.cnfast.top/scenario/10018080"
+      - target_code: "IZM"
+        target_name: "이즈미"
+        observed_forms:
+          - term: "이즈미 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1103"
+          - "https://ba-l10n.cnfast.top/scenario/1102"
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+      - target_code: "JNK"
+        target_name: "준코"
+        observed_forms:
+          - term: "준코 씨"
+            suffix: "씨"
+            count: 7
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+          - "https://ba-l10n.cnfast.top/scenario/32065"
+          - "https://ba-l10n.cnfast.top/scenario/10016110"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1101"
+          - "https://ba-l10n.cnfast.top/scenario/32070"
+    verified_title_only_forms:
+      []
+  - code: "IZM"
+    name: "이즈미"
+    school: "게헨나"
+    club: "미식연구회"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "FKA"
+        target_name: "후우카"
+        observed_forms:
+          - term: "후우카 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+    verified_title_only_forms:
+      []
+  - code: "JNK"
+    name: "준코"
+    school: "게헨나"
+    club: "미식연구회"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "FKA"
+    name: "후우카"
+    school: "게헨나"
+    club: "급양부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "JRI"
+    name: "주리"
+    school: "게헨나"
+    club: "급양부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "FKA"
+        target_name: "후우카"
+        observed_forms:
+          - term: "후우카 선배"
+            suffix: "선배"
+            count: 16
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1601"
+          - "https://ba-l10n.cnfast.top/scenario/102040"
+          - "https://ba-l10n.cnfast.top/scenario/10018040"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 씨"
+            suffix: "씨"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/83302200500"
+          - "https://ba-l10n.cnfast.top/scenario/83302200501"
+          - "https://ba-l10n.cnfast.top/scenario/83306065100"
+      - target_code: "IOR"
+        target_name: "이오리"
+        observed_forms:
+          - term: "이오리 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/1602"
+          - "https://ba-l10n.cnfast.top/scenario/10042020"
+      - target_code: "CNT"
+        target_name: "치나츠"
+        observed_forms:
+          - term: "치나츠 씨"
+            suffix: "씨"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10042020"
+      - target_code: "HRN"
+        target_name: "하루나"
+        observed_forms:
+          - term: "하루나 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/70006010"
+          - "https://ba-l10n.cnfast.top/scenario/70006020"
+    verified_title_only_forms:
+      []
+  - code: "SNA"
+    name: "세나"
+    school: "게헨나"
+    club: "응급의학부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MNE"
+        target_name: "미네"
+        observed_forms:
+          - term: "미네 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/62040"
+    verified_title_only_forms:
+      []
+  - code: "KSM"
+    name: "카스미"
+    school: "게헨나"
+    club: "온천개발부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "ICH"
+        target_name: "이치카"
+        observed_forms:
+          - term: "이치카 쨩"
+            suffix: "쨩"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10046005"
+          - "https://ba-l10n.cnfast.top/scenario/10046025"
+          - "https://ba-l10n.cnfast.top/scenario/10046060"
+      - target_code: "IOR"
+        target_name: "이오리"
+        observed_forms:
+          - term: "이오리 쨩"
+            suffix: "쨩"
+            count: 3
+          - term: "이오리 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10028040"
+          - "https://ba-l10n.cnfast.top/scenario/10028050"
+          - "https://ba-l10n.cnfast.top/scenario/10028045"
+    verified_title_only_forms:
+      []
+  - code: "MGU"
+    name: "메구"
+    school: "게헨나"
+    club: "온천개발부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KSM"
+        target_name: "카스미"
+        observed_forms:
+          - term: "카스미 부장"
+            suffix: "부장"
+            count: 18
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3502"
+          - "https://ba-l10n.cnfast.top/scenario/102170"
+          - "https://ba-l10n.cnfast.top/scenario/10003070"
+    verified_title_only_forms:
+      []
+  - code: "KRR"
+    name: "키라라"
+    school: "게헨나"
+    club: "반짝반짝부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033020"
+          - "https://ba-l10n.cnfast.top/scenario/70002020"
+          - "https://ba-l10n.cnfast.top/scenario/83306100700"
+      - target_code: "UMK"
+        target_name: "우미카"
+        observed_forms:
+          - term: "우미카 쨩"
+            suffix: "쨩"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033030"
+          - "https://ba-l10n.cnfast.top/scenario/10033090"
+          - "https://ba-l10n.cnfast.top/scenario/10033110"
+      - target_code: "ERK"
+        target_name: "에리카"
+        observed_forms:
+          - term: "에리카 쨩"
+            suffix: "쨩"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031050"
+          - "https://ba-l10n.cnfast.top/scenario/10033030"
+          - "https://ba-l10n.cnfast.top/scenario/10033020"
+      - target_code: "KDE"
+        target_name: "카에데"
+        observed_forms:
+          - term: "카에데 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033030"
+          - "https://ba-l10n.cnfast.top/scenario/10033110"
+    verified_title_only_forms:
+      []
+  - code: "ERK"
+    name: "에리카"
+    school: "게헨나"
+    club: "반짝반짝부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KRR"
+        target_name: "키라라"
+        observed_forms:
+          - term: "키라라 쨩"
+            suffix: "쨩"
+            count: 12
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10031050"
+          - "https://ba-l10n.cnfast.top/scenario/10033045"
+          - "https://ba-l10n.cnfast.top/scenario/70002010"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/22040"
+          - "https://ba-l10n.cnfast.top/scenario/10033020"
+          - "https://ba-l10n.cnfast.top/scenario/70002020"
+      - target_code: "UMK"
+        target_name: "우미카"
+        observed_forms:
+          - term: "우미카 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033030"
+          - "https://ba-l10n.cnfast.top/scenario/10033040"
+    verified_title_only_forms:
+      []
+  - code: "NYA"
+    name: "니야"
+    school: "백귀야행"
+    club: "음양부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SZK"
+        target_name: "시즈코"
+        observed_forms:
+          - term: "시즈코 양"
+            suffix: "양"
+            count: 14
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51040"
+          - "https://ba-l10n.cnfast.top/scenario/51260"
+          - "https://ba-l10n.cnfast.top/scenario/10013020"
+      - target_code: "AYA"
+        target_name: "아야메"
+        observed_forms:
+          - term: "아야메 부장"
+            suffix: "부장"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52220"
+          - "https://ba-l10n.cnfast.top/scenario/52170"
+          - "https://ba-l10n.cnfast.top/scenario/52240"
+      - target_code: "YKR"
+        target_name: "유카리"
+        observed_forms:
+          - term: "유카리 양"
+            suffix: "양"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+          - "https://ba-l10n.cnfast.top/scenario/51220"
+          - "https://ba-l10n.cnfast.top/scenario/51260"
+      - target_code: "TKY"
+        target_name: "츠쿠요"
+        observed_forms:
+          - term: "츠쿠요 씨"
+            suffix: "씨"
+            count: 6
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10051030"
+          - "https://ba-l10n.cnfast.top/scenario/10051070"
+      - target_code: "NGU"
+        target_name: "나구사"
+        observed_forms:
+          - term: "나구사 양"
+            suffix: "양"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+          - "https://ba-l10n.cnfast.top/scenario/51220"
+      - target_code: "CHS"
+        target_name: "치세"
+        observed_forms:
+          - term: "치세 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3202"
+      - target_code: "KHO"
+        target_name: "카호"
+        observed_forms:
+          - term: "카호 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3201"
+    verified_title_only_forms:
+      []
+  - code: "KHO"
+    name: "카호"
+    school: "백귀야행"
+    club: "음양부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "CHS"
+        target_name: "치세"
+        observed_forms:
+          - term: "치세 쨩"
+            suffix: "쨩"
+            count: 54
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3201"
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 님"
+            suffix: "님"
+            count: 39
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3201"
+          - "https://ba-l10n.cnfast.top/scenario/3202"
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+      - target_code: "SZK"
+        target_name: "시즈코"
+        observed_forms:
+          - term: "시즈코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52220"
+    verified_title_only_forms:
+      []
+  - code: "CHS"
+    name: "치세"
+    school: "백귀야행"
+    club: "음양부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 부장"
+            suffix: "부장"
+            count: 13
+          - term: "니야 님"
+            suffix: "님"
+            count: 4
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/3201"
+          - "https://ba-l10n.cnfast.top/scenario/3202"
+          - "https://ba-l10n.cnfast.top/scenario/51220"
+    verified_title_only_forms:
+      []
+  - code: "SZK"
+    name: "시즈코"
+    school: "백귀야행"
+    club: "마츠리운영관리부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "YKR"
+        target_name: "유카리"
+        observed_forms:
+          - term: "유카리 양"
+            suffix: "양"
+            count: 20
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51130"
+          - "https://ba-l10n.cnfast.top/scenario/51120"
+          - "https://ba-l10n.cnfast.top/scenario/51150"
+    verified_title_only_forms:
+      []
+  - code: "PNA"
+    name: "피나"
+    school: "백귀야행"
+    club: "마츠리운영관리부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SZK"
+        target_name: "시즈코"
+        observed_forms:
+          - term: "시즈코 부장"
+            suffix: "부장"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033010"
+          - "https://ba-l10n.cnfast.top/scenario/10033100"
+      - target_code: "MMR"
+        target_name: "미모리"
+        observed_forms:
+          - term: "미모리 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033010"
+    verified_title_only_forms:
+      []
+  - code: "UMK"
+    name: "우미카"
+    school: "백귀야행"
+    club: "마츠리운영관리부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "CBK"
+        target_name: "츠바키"
+        observed_forms:
+          - term: "츠바키 부장님"
+            suffix: "부장님"
+            count: 3
+          - term: "츠바키 선배"
+            suffix: "선배"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033020"
+          - "https://ba-l10n.cnfast.top/scenario/10033010"
+          - "https://ba-l10n.cnfast.top/scenario/10033100"
+      - target_code: "KRR"
+        target_name: "키라라"
+        observed_forms:
+          - term: "키라라 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033070"
+          - "https://ba-l10n.cnfast.top/scenario/10033110"
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10033010"
+      - target_code: "SZK"
+        target_name: "시즈코"
+        observed_forms:
+          - term: "시즈코 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10013080"
+    verified_title_only_forms:
+      []
+  - code: "CBK"
+    name: "츠바키"
+    school: "백귀야행"
+    club: "수행부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KDE"
+        target_name: "카에데"
+        observed_forms:
+          - term: "카에데 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51200"
+          - "https://ba-l10n.cnfast.top/scenario/10000045"
+      - target_code: "MMR"
+        target_name: "미모리"
+        observed_forms:
+          - term: "미모리 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2402"
+          - "https://ba-l10n.cnfast.top/scenario/51170"
+    verified_title_only_forms:
+      []
+  - code: "MMR"
+    name: "미모리"
+    school: "백귀야행"
+    club: "수행부"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KDE"
+        target_name: "카에데"
+        observed_forms:
+          - term: "카에데 쨩"
+            suffix: "쨩"
+            count: 18
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2402"
+          - "https://ba-l10n.cnfast.top/scenario/2403"
+          - "https://ba-l10n.cnfast.top/scenario/2301"
+      - target_code: "CBK"
+        target_name: "츠바키"
+        observed_forms:
+          - term: "츠바키 쨩"
+            suffix: "쨩"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2403"
+          - "https://ba-l10n.cnfast.top/scenario/2404"
+          - "https://ba-l10n.cnfast.top/scenario/51080"
+      - target_code: "SZK"
+        target_name: "시즈코"
+        observed_forms:
+          - term: "시즈코 쨩"
+            suffix: "쨩"
+            count: 10
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2301"
+          - "https://ba-l10n.cnfast.top/scenario/51080"
+          - "https://ba-l10n.cnfast.top/scenario/10000050"
+      - target_code: "RNG"
+        target_name: "렌게"
+        observed_forms:
+          - term: "렌게 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51095"
+          - "https://ba-l10n.cnfast.top/scenario/51090"
+          - "https://ba-l10n.cnfast.top/scenario/51170"
+      - target_code: "MCR"
+        target_name: "미치루"
+        observed_forms:
+          - term: "미치루 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10011065"
+      - target_code: "YKR"
+        target_name: "유카리"
+        observed_forms:
+          - term: "유카리 양"
+            suffix: "양"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51080"
+    verified_title_only_forms:
+      []
+  - code: "KDE"
+    name: "카에데"
+    school: "백귀야행"
+    club: "수행부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "MMR"
+        target_name: "미모리"
+        observed_forms:
+          - term: "미모리 선배"
+            suffix: "선배"
+            count: 23
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2402"
+          - "https://ba-l10n.cnfast.top/scenario/2403"
+      - target_code: "CBK"
+        target_name: "츠바키"
+        observed_forms:
+          - term: "츠바키 선배"
+            suffix: "선배"
+            count: 19
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2402"
+          - "https://ba-l10n.cnfast.top/scenario/2403"
+          - "https://ba-l10n.cnfast.top/scenario/2404"
+      - target_code: "RNG"
+        target_name: "렌게"
+        observed_forms:
+          - term: "렌게 선배"
+            suffix: "선배"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51090"
+          - "https://ba-l10n.cnfast.top/scenario/51170"
+    verified_title_only_forms:
+      []
+  - code: "MCR"
+    name: "미치루"
+    school: "백귀야행"
+    club: "인법연구부"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "IZN"
+        target_name: "이즈나"
+        observed_forms:
+          - term: "이즈나 양"
+            suffix: "양"
+            count: 10
+          - term: "이즈나 쨩"
+            suffix: "쨩"
+            count: 10
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2902"
+      - target_code: "CHS"
+        target_name: "치세"
+        observed_forms:
+          - term: "치세 님"
+            suffix: "님"
+            count: 8
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10011010"
+          - "https://ba-l10n.cnfast.top/scenario/10011030"
+      - target_code: "AYA"
+        target_name: "아야메"
+        observed_forms:
+          - term: "아야메 부장"
+            suffix: "부장"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52220"
+          - "https://ba-l10n.cnfast.top/scenario/52280"
+      - target_code: "IBK"
+        target_name: "이부키"
+        observed_forms:
+          - term: "이부키 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10011080"
+          - "https://ba-l10n.cnfast.top/scenario/10011030"
+    verified_title_only_forms:
+      []
+  - code: "TKY"
+    name: "츠쿠요"
+    school: "백귀야행"
+    club: "인법연구부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "IZN"
+        target_name: "이즈나"
+        observed_forms:
+          - term: "이즈나 쨩"
+            suffix: "쨩"
+            count: 19
+          - term: "이즈나 씨"
+            suffix: "씨"
+            count: 5
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2902"
+          - "https://ba-l10n.cnfast.top/scenario/51220"
+          - "https://ba-l10n.cnfast.top/scenario/51170"
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 부장님"
+            suffix: "부장님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52220"
+    verified_title_only_forms:
+      - target_code: "MCR"
+        target_name: "미치루"
+        term: "부장님"
+        note: "인법연구부 내부에서 존대를 섞는 직함 호칭이다."
+        speaker_title_token_occurrences: 62
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10011005"
+          - "https://ba-l10n.cnfast.top/scenario/10011025"
+          - "https://ba-l10n.cnfast.top/scenario/10011030"
+  - code: "IZN"
+    name: "이즈나"
+    school: "백귀야행"
+    club: "인법연구부"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 부장"
+            suffix: "부장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52220"
+          - "https://ba-l10n.cnfast.top/scenario/10013020"
+    verified_title_only_forms:
+      - target_code: "MCR"
+        target_name: "미치루"
+        term: "부장"
+        note: "인법연구부 내부의 직함 호칭이다."
+        speaker_title_token_occurrences: 92
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10011005"
+          - "https://ba-l10n.cnfast.top/scenario/10011010"
+          - "https://ba-l10n.cnfast.top/scenario/10011030"
+  - code: "NGU"
+    name: "나구사"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KZN"
+        target_name: "쿠즈노하"
+        observed_forms:
+          - term: "쿠즈노하 님"
+            suffix: "님"
+            count: 5
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52050"
+          - "https://ba-l10n.cnfast.top/scenario/52210"
+          - "https://ba-l10n.cnfast.top/scenario/52250"
+      - target_code: "CHS"
+        target_name: "치세"
+        observed_forms:
+          - term: "치세 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10045050"
+          - "https://ba-l10n.cnfast.top/scenario/10045080"
+      - target_code: "IZN"
+        target_name: "이즈나"
+        observed_forms:
+          - term: "이즈나 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10045050"
+          - "https://ba-l10n.cnfast.top/scenario/10045080"
+    verified_title_only_forms:
+      []
+  - code: "RNG"
+    name: "렌게"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NGU"
+        target_name: "나구사"
+        observed_forms:
+          - term: "나구사 선배"
+            suffix: "선배"
+            count: 26
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51060"
+          - "https://ba-l10n.cnfast.top/scenario/51090"
+          - "https://ba-l10n.cnfast.top/scenario/51180"
+      - target_code: "AYA"
+        target_name: "아야메"
+        observed_forms:
+          - term: "아야메 부장"
+            suffix: "부장"
+            count: 12
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51090"
+          - "https://ba-l10n.cnfast.top/scenario/52050"
+          - "https://ba-l10n.cnfast.top/scenario/52090"
+    verified_title_only_forms:
+      []
+  - code: "KKY"
+    name: "키쿄"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "NGU"
+        target_name: "나구사"
+        observed_forms:
+          - term: "나구사 선배"
+            suffix: "선배"
+            count: 42
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51130"
+          - "https://ba-l10n.cnfast.top/scenario/51120"
+          - "https://ba-l10n.cnfast.top/scenario/51180"
+      - target_code: "AYA"
+        target_name: "아야메"
+        observed_forms:
+          - term: "아야메 부장"
+            suffix: "부장"
+            count: 33
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51180"
+          - "https://ba-l10n.cnfast.top/scenario/51210"
+          - "https://ba-l10n.cnfast.top/scenario/52050"
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 부장"
+            suffix: "부장"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52060"
+          - "https://ba-l10n.cnfast.top/scenario/52070"
+          - "https://ba-l10n.cnfast.top/scenario/52240"
+    verified_title_only_forms:
+      []
+  - code: "YKR"
+    name: "유카리"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "RNG"
+        target_name: "렌게"
+        observed_forms:
+          - term: "렌게 선배"
+            suffix: "선배"
+            count: 59
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51095"
+          - "https://ba-l10n.cnfast.top/scenario/51080"
+          - "https://ba-l10n.cnfast.top/scenario/51070"
+      - target_code: "NGU"
+        target_name: "나구사"
+        observed_forms:
+          - term: "나구사 선배"
+            suffix: "선배"
+            count: 48
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51070"
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+          - "https://ba-l10n.cnfast.top/scenario/51060"
+      - target_code: "KKY"
+        target_name: "키쿄"
+        observed_forms:
+          - term: "키쿄 선배"
+            suffix: "선배"
+            count: 44
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+          - "https://ba-l10n.cnfast.top/scenario/51100"
+          - "https://ba-l10n.cnfast.top/scenario/51090"
+      - target_code: "AYA"
+        target_name: "아야메"
+        observed_forms:
+          - term: "아야메 선배"
+            suffix: "선배"
+            count: 9
+          - term: "아야메 부장"
+            suffix: "부장"
+            count: 8
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/51050"
+          - "https://ba-l10n.cnfast.top/scenario/52050"
+          - "https://ba-l10n.cnfast.top/scenario/52060"
+      - target_code: "KZN"
+        target_name: "쿠즈노하"
+        observed_forms:
+          - term: "쿠즈노하 님"
+            suffix: "님"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52040"
+          - "https://ba-l10n.cnfast.top/scenario/52200"
+    verified_title_only_forms:
+      []
+  - code: "KZN"
+    name: "쿠즈노하"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      []
+    verified_title_only_forms:
+      []
+  - code: "AYA"
+    name: "아야메"
+    school: "백귀야행"
+    club: "백화요란 분쟁조정위원회"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "KZN"
+        target_name: "쿠즈노하"
+        observed_forms:
+          - term: "쿠즈노하 님"
+            suffix: "님"
+            count: 13
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52050"
+          - "https://ba-l10n.cnfast.top/scenario/52090"
+          - "https://ba-l10n.cnfast.top/scenario/52115"
+      - target_code: "NYA"
+        target_name: "니야"
+        observed_forms:
+          - term: "니야 님"
+            suffix: "님"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52170"
+      - target_code: "NGU"
+        target_name: "나구사"
+        observed_forms:
+          - term: "나구사 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/52010"
+    verified_title_only_forms:
+      []
+  - code: "HSN"
+    name: "호시노"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: 3
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 쨩"
+            suffix: "쨩"
+            count: 109
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11030"
+          - "https://ba-l10n.cnfast.top/scenario/11080"
+          - "https://ba-l10n.cnfast.top/scenario/11150"
+      - target_code: "YME"
+        target_name: "유메"
+        observed_forms:
+          - term: "유메 선배"
+            suffix: "선배"
+            count: 71
+          - term: "유메 회장"
+            suffix: "회장"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13010"
+          - "https://ba-l10n.cnfast.top/scenario/13060"
+          - "https://ba-l10n.cnfast.top/scenario/13100"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 쨩"
+            suffix: "쨩"
+            count: 54
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11130"
+      - target_code: "SRI"
+        target_name: "세리카"
+        observed_forms:
+          - term: "세리카 쨩"
+            suffix: "쨩"
+            count: 50
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11040"
+      - target_code: "NNM"
+        target_name: "노노미"
+        observed_forms:
+          - term: "노노미 쨩"
+            suffix: "쨩"
+            count: 46
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11150"
+          - "https://ba-l10n.cnfast.top/scenario/11170"
+          - "https://ba-l10n.cnfast.top/scenario/12120"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 쨩"
+            suffix: "쨩"
+            count: 9
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11115"
+          - "https://ba-l10n.cnfast.top/scenario/11130"
+          - "https://ba-l10n.cnfast.top/scenario/11110"
+      - target_code: "HNA"
+        target_name: "소라사키 히나"
+        observed_forms:
+          - term: "히나 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13400"
+          - "https://ba-l10n.cnfast.top/scenario/13410"
+    verified_title_only_forms:
+      []
+  - code: "SRK"
+    name: "시로코"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 선배"
+            suffix: "선배"
+            count: 73
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11040"
+          - "https://ba-l10n.cnfast.top/scenario/11060"
+          - "https://ba-l10n.cnfast.top/scenario/11110"
+      - target_code: "YME"
+        target_name: "유메"
+        observed_forms:
+          - term: "유메 회장"
+            suffix: "회장"
+            count: 5
+          - term: "유메 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13070"
+          - "https://ba-l10n.cnfast.top/scenario/13120"
+          - "https://ba-l10n.cnfast.top/scenario/13200"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 쨩"
+            suffix: "쨩"
+            count: 3
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/10012070"
+      - target_code: "SRI"
+        target_name: "세리카"
+        observed_forms:
+          - term: "세리카 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13050"
+    verified_title_only_forms:
+      []
+  - code: "NNM"
+    name: "노노미"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: 2
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 선배"
+            suffix: "선배"
+            count: 78
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11150"
+          - "https://ba-l10n.cnfast.top/scenario/11170"
+          - "https://ba-l10n.cnfast.top/scenario/12040"
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 쨩"
+            suffix: "쨩"
+            count: 68
+          - term: "시로코 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11020"
+          - "https://ba-l10n.cnfast.top/scenario/11170"
+          - "https://ba-l10n.cnfast.top/scenario/11200"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 쨩"
+            suffix: "쨩"
+            count: 36
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11020"
+      - target_code: "SRI"
+        target_name: "세리카"
+        observed_forms:
+          - term: "세리카 쨩"
+            suffix: "쨩"
+            count: 27
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11040"
+          - "https://ba-l10n.cnfast.top/scenario/11070"
+          - "https://ba-l10n.cnfast.top/scenario/11060"
+      - target_code: "YME"
+        target_name: "유메"
+        observed_forms:
+          - term: "유메 회장"
+            suffix: "회장"
+            count: 4
+          - term: "유메 선배"
+            suffix: "선배"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13130"
+          - "https://ba-l10n.cnfast.top/scenario/13120"
+          - "https://ba-l10n.cnfast.top/scenario/13210"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 쨩"
+            suffix: "쨩"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11130"
+    verified_title_only_forms:
+      []
+  - code: "SRI"
+    name: "세리카"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 선배"
+            suffix: "선배"
+            count: 63
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11100"
+          - "https://ba-l10n.cnfast.top/scenario/11150"
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 선배"
+            suffix: "선배"
+            count: 54
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11050"
+          - "https://ba-l10n.cnfast.top/scenario/11110"
+          - "https://ba-l10n.cnfast.top/scenario/12050"
+      - target_code: "AYN"
+        target_name: "아야네"
+        observed_forms:
+          - term: "아야네 쨩"
+            suffix: "쨩"
+            count: 43
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11100"
+      - target_code: "NNM"
+        target_name: "노노미"
+        observed_forms:
+          - term: "노노미 선배"
+            suffix: "선배"
+            count: 16
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11050"
+          - "https://ba-l10n.cnfast.top/scenario/11130"
+          - "https://ba-l10n.cnfast.top/scenario/11080"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11120"
+          - "https://ba-l10n.cnfast.top/scenario/33190"
+    verified_title_only_forms:
+      []
+  - code: "AYN"
+    name: "아야네"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: 1
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 선배"
+            suffix: "선배"
+            count: 82
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/11020"
+          - "https://ba-l10n.cnfast.top/scenario/11030"
+      - target_code: "SRI"
+        target_name: "세리카"
+        observed_forms:
+          - term: "세리카 쨩"
+            suffix: "쨩"
+            count: 56
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/2102"
+          - "https://ba-l10n.cnfast.top/scenario/2101"
+          - "https://ba-l10n.cnfast.top/scenario/11040"
+      - target_code: "SRK"
+        target_name: "시로코"
+        observed_forms:
+          - term: "시로코 선배"
+            suffix: "선배"
+            count: 44
+          - term: "시로코 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11020"
+          - "https://ba-l10n.cnfast.top/scenario/11030"
+          - "https://ba-l10n.cnfast.top/scenario/11080"
+      - target_code: "NNM"
+        target_name: "노노미"
+        observed_forms:
+          - term: "노노미 선배"
+            suffix: "선배"
+            count: 25
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11030"
+          - "https://ba-l10n.cnfast.top/scenario/11130"
+          - "https://ba-l10n.cnfast.top/scenario/13020"
+      - target_code: "HNK"
+        target_name: "하나코"
+        observed_forms:
+          - term: "하나코 씨"
+            suffix: "씨"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/102020"
+          - "https://ba-l10n.cnfast.top/scenario/10016005"
+      - target_code: "YME"
+        target_name: "유메"
+        observed_forms:
+          - term: "유메 회장"
+            suffix: "회장"
+            count: 4
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "medium"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13060"
+          - "https://ba-l10n.cnfast.top/scenario/13160"
+          - "https://ba-l10n.cnfast.top/scenario/13190"
+      - target_code: "HFM"
+        target_name: "히후미"
+        observed_forms:
+          - term: "히후미 씨"
+            suffix: "씨"
+            count: 2
+        interpretation: "장면·관계 단계에 따라 형태가 달라진다. 하나로 강제하지 않는다."
+        confidence: "contextual"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/11160"
+          - "https://ba-l10n.cnfast.top/scenario/12200"
+    verified_title_only_forms:
+      []
+  - code: "YME"
+    name: "유메"
+    school: "아비도스"
+    club: "대책위원회"
+    grade: null
+    fallback: "명시된 예외가 없으면 global_default_rules를 적용한다."
+    observed_named_forms:
+      - target_code: "HSN"
+        target_name: "호시노"
+        observed_forms:
+          - term: "호시노 쨩"
+            suffix: "쨩"
+            count: 100
+        interpretation: "첫 형태를 기본 후보로 쓸 수 있다."
+        confidence: "high"
+        source_urls:
+          - "https://ba-l10n.cnfast.top/scenario/13010"
+          - "https://ba-l10n.cnfast.top/scenario/13100"
+    verified_title_only_forms:
+      []

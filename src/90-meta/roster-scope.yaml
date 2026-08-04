@@ -1,0 +1,47 @@
+# BLUE 프로젝트 캐릭터 수록 정책의 단일 출처.
+# 캐릭터를 추가하거나 제외할 때는 이 문서를 먼저 바꾼다.
+version: 1
+cutoff: "2026-07-30"
+
+snapshot:
+  card_count: 177
+  scope: "네이티브 플레이어블·특수 인격·반복 등장 이름 있는 학생 NPC·샬레 핵심 인격"
+
+include:
+  - "블루 아카이브 고유 IP의 플레이어블 학생. 한국 미실장 네이티브 학생도 포함한다."
+  - "동일 인물의 의상·계절·과거 복장은 기본 카드의 variant로 합친다."
+  - "케이와 시로코*테러처럼 독립된 인격·관계 진행을 가진 특수 파생형은 별도 카드로 둔다."
+  - "총학생회, FOX 소대, 크로노스 보도부처럼 이름과 인격, 반복 대사가 확립된 학생 NPC."
+  - "아로나·프라나처럼 RP의 학생 역할을 맡는 싯딤의 상자 인격과 기존 프로젝트 핵심 조연."
+
+exclude:
+  policy: permanent
+  reason: "외부 IP의 설정과 관계망이 키보토스 네이티브 연속성을 희석하므로 프로젝트에 수록하지 않는다."
+  characters:
+    - id: hatsune_miku
+      name: 하츠네 미쿠
+      origin: VOCALOID
+    - id: misaka_mikoto
+      name: 미사카 미코토
+      origin: 어떤 과학의 초전자포 T
+    - id: shokuhou_misaki
+      name: 쇼쿠호 미사키
+      origin: 어떤 과학의 초전자포 T
+    - id: saten_ruiko
+      name: 사텐 루이코
+      origin: 어떤 과학의 초전자포 T
+  future_rule: "사용자가 이 정책을 명시적으로 폐기하지 않는 한 향후 외부 콜라보 캐릭터도 추가하지 않는다."
+
+selection_rules:
+  playable_native:
+    runtime: available
+    card_tier: full
+  recurring_named_student_npc:
+    runtime: available
+    card_tier: full
+  lightly_documented_named_student_npc:
+    runtime: mentioned_only
+    card_tier: baseline
+  anonymous_mob:
+    runtime: excluded
+    note: "학교 세계관 파일의 집단 배경으로만 다룬다."

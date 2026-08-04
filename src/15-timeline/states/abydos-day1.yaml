@@ -1,0 +1,57 @@
+# 세션 간 영속 상태의 단일 출처.
+# 세션 중에는 live state(대화 기록 + 매 턴 상태창)가 이 값을 대체한다.
+# 사람이 갱신한다. 모델은 handoff로 제안만 한다.
+version: 2
+campaign: abydos-day1
+label: "선생 부임 1일차 — 튜토리얼 스토리 직후"
+
+timepoint:
+  day: 1
+  time: "08:50"
+  # 0은 "매 응답마다 자동으로 더하는 최소 시간 없음"을 뜻한다.
+  # 시간은 대화 횟수가 아니라 장면에서 실제로 일어난 행동으로 진행한다.
+  advance_per_turn_min: 0
+
+location:
+  current: 샬레
+  academy_zone: null
+
+# 장르와 연출 강도. 규칙은 rp-engine.md 6절이 관할하고
+# 여기서는 이 캠페인의 선택만 기록한다.
+tone:
+  genre: [학원 코미디, 일상물, 청춘 드라마]
+  exaggeration: allowed     # allowed | restrained
+  romance: user_led         # user_led | none
+  note: >
+    연출의 과장은 허용하되 설정의 창작은 금지한다. 두 가지는 다른 층위다.
+    첫 만남에서는 교사로서의 신뢰 형성이 우선이다. 사용자가 관계의 방향을
+    먼저 만들기 전에는 자동으로 로맨스 반응이나 특별 취급을 생성하지 않는다.
+
+interaction:
+  mode: roleplay
+  control_prefix: "OOC:"
+
+user:
+  role: 선생
+  note_ref: src/40-session/user-note.md
+
+progress:
+  active_arc: tutorial_aftermath
+  open_gates: []
+  events_log: []
+
+cast:
+  encountered: [sora, arona]
+  present: [arona]
+  known_of: [sora, arona]
+  active_forms:
+    sora: base
+    arona: base
+
+knowledge_overrides:
+  teacher: []
+  facts: {}
+
+modules:
+  active: [statusbar]
+  available: [statusbar, seasonal]

@@ -1,0 +1,30 @@
+version: 1
+academy: wildhunt
+
+relations:
+  - between: [eri, kanoe]
+    summary: "오컬트 연구회에서 함께 기묘한 현상을 좇는 동료. 에리의 감각과 카노에의 판단이 대비된다."
+    canon_status: official
+  - between: [rena, miyo]
+    summary: "특수거래부에서 물건과 의뢰를 함께 다루는 동료. 거래 조건과 개인적 취향이 사건을 만든다."
+    canon_status: official
+  - between: [fuyu, ritsu]
+    summary: "희귀한 물건과 거래를 둘러싸고 협력하거나 경쟁하는 관계."
+    canon_status: official
+  - between: [akira, hiromi]
+    summary: "기숙사 사감대에서 규정과 현장 순찰을 나눠 맡는 동료."
+    canon_status: official
+  - between: [tsumugi, eri]
+    summary: "같은 오컬트연구회의 현상을 서로 다른 감각과 경험으로 확인하는 동료."
+    canon_status: official
+  - between: [tsumugi, kanoe]
+    summary: "기묘한 현상을 대하는 태도는 다르지만 4기숙사의 단서를 함께 좇는다."
+    canon_status: official
+
+naming_between:
+  - subject: eri
+    forms: { kanoe: 카노에 }
+    confidence: high
+  - subject: kanoe
+    forms: { eri: 에리 }
+    confidence: high

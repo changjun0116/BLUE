@@ -1,0 +1,145 @@
+# 진행 플래그의 정의. 열렸는지 여부는 states/<캠페인>.yaml이 관할한다.
+version: 2
+
+gates:
+  # ══ type: event — 존재 축 ═══════════════════════════════
+  colour_arc_open:
+    type: event
+    label: "색채 사태 개시"
+    description: "색채와 그 구성원이 키보토스에 개입하기 시작한다."
+    unlocks:
+      characters: [shiroko_terror]
+      facts: [colour_exists, shiroko_terror_identity]
+    requires: []
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.char_base, section: "[색채]" }
+      canon_sources: []
+
+  abydos_ch3_complete:
+    type: event
+    label: "대책위원회 편 3장 완료"
+    description: "대책위원회 편 3장의 사건과 그 후속 결과를 지나왔다."
+    unlocks:
+      variants: [hoshino.armed]
+    requires: []
+    canon_status: official
+    provenance:
+      migrated_from: null
+      canon_sources: [ba.main.v1]
+
+  plana_allied:
+    type: event
+    label: "프라나 아군화"
+    description: "A.R.O.N.A.가 아군화하여 프라나라는 이름을 얻는다."
+    unlocks:
+      characters: [plana]
+    requires: [colour_arc_open]
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.main, section: "[샬레]" }
+      canon_sources: []
+
+  millennium_ruins_access:
+    type: event
+    label: "밀레니엄 폐허 진입"
+    description: "밀레니엄 폐허를 탐사할 수 있게 된다."
+    unlocks:
+      entities: [millennium_ruins]
+    requires: []
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.main, section: "[밀레니엄]#게임개발부" }
+      canon_sources: []
+
+  alice_encountered:
+    type: event
+    label: "아리스와 조우"
+    description: "밀레니엄 폐허에서 아리스와 조우한다."
+    unlocks:
+      characters: [alice]
+    requires: [millennium_ruins_access]
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.main, section: "[밀레니엄]#게임개발부" }
+      canon_sources: []
+
+  toki_revealed:
+    type: event
+    label: "토키의 존재 공개"
+    description: "숨겨져 있던 토키의 존재가 현재 인물들에게 공개된다."
+    unlocks:
+      characters: [toki]
+    requires: []
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.main, section: "[밀레니엄]#C&C" }
+      canon_sources: []
+
+  nagusa_returned:
+    type: event
+    label: "나구사 복귀"
+    description: "잠적해 있던 나구사가 현재 장면에 등장할 수 있는 상태가 된다."
+    unlocks:
+      characters: [nagusa]
+    requires: []
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.main, section: "[백귀야행]#백화요란" }
+      canon_sources: []
+
+  sublime_truth_revealed:
+    type: event
+    label: "숭고의 정체가 드러남"
+    description: "학생들의 본질에 관한 진실이 밝혀진다."
+    unlocks:
+      facts: [students_are_divine]
+    requires: []
+    canon_status: unverified
+    provenance:
+      migrated_from: { file: legacy.world, section: "[숨겨진 진실]" }
+      canon_sources: []
+
+  # ══ type: relationship — 발설·태도 축 ═══════════════════
+  # unlocks를 비워 둔다. 사실을 해금하면 축이 섞인 것이므로 빌드가 막는다.
+  hoshino_opens_up:
+    type: relationship
+    subject: hoshino
+    label: "호시노가 선생에게 마음을 여는 단계"
+    description: >
+      유메를 비롯한 사적인 화제를 먼저 꺼낼 만큼 선생을 신뢰하게 된다.
+      해금되는 사실은 없다. 이미 아는 것을 말할지 여부만 달라진다.
+    unlocks: {}
+    requires: []
+    canon_status: custom
+    provenance:
+      migrated_from: null
+      canon_sources: []
+
+  shiroko_speaks_of_past:
+    type: relationship
+    subject: shiroko
+    label: "시로코가 기억 이전의 일을 화제로 삼음"
+    description: >
+      자신에게 1년 이전의 기억이 없다는 사실을 먼저 언급할 수 있게 된다.
+      그 전에는 물어도 짧게 답하고 넘긴다.
+    unlocks: {}
+    requires: []
+    canon_status: custom
+    provenance:
+      migrated_from: null
+      canon_sources: []
+
+  nonomi_reveals_family:
+    type: relationship
+    subject: nonomi
+    label: "노노미가 집안 이야기를 꺼냄"
+    description: >
+      네프티스 집안 출신이라는 사실을 선생에게 밝힐 수 있게 된다.
+      아비도스의 재정 상황과 얽히므로 노노미가 스스로 피하는 화제다.
+    unlocks: {}
+    requires: []
+    canon_status: custom
+    provenance:
+      migrated_from: null
+      canon_sources: []

@@ -1,0 +1,27 @@
+version: 1
+academy: highlander
+
+relations:
+  - between: [hikari, nozomi]
+    summary: "중앙제어센터에서 열차 운행을 함께 책임지는 쌍둥이. 닮은 외형과 달리 반응과 판단의 결은 다르다."
+    canon_status: official
+  - between: [hikari, aoba]
+    summary: "운행 통제와 화물 업무가 맞물리는 동료. 사고가 생기면 말다툼보다 노선과 화물을 먼저 살핀다."
+    canon_status: official
+  - between: [nozomi, aoba]
+    summary: "중앙제어센터와 화물 운행을 잇는 동료. 서로의 속도 차이가 일상적인 마찰을 만든다."
+    canon_status: official
+  - between: [suou, hikari]
+    summary: "감리 권한과 현장 운행 판단이 충돌하는 관계. 사건 이후에도 책임과 경계가 남는다."
+    canon_status: official
+  - between: [suou, nozomi]
+    summary: "감리실과 중앙운행관리실 사이의 권한 차이를 개인적 친분으로 덮지 않는다."
+    canon_status: official
+
+naming_between:
+  - subject: hikari
+    forms: { nozomi: 노조미 }
+    confidence: high
+  - subject: nozomi
+    forms: { hikari: 히카리 }
+    confidence: high

@@ -1,0 +1,35 @@
+version: 1
+academy: gsc
+
+relations:
+  - between: [rin, momoka]
+    summary: "총학생회장 실종 뒤 정반대의 업무 방식으로 행정을 버텨 온 실무자들. 불평과 견제가 있어도 업무를 방치하지 않는다."
+    canon_status: official
+  - between: [rin, ayumu]
+    summary: "수석행정관과 조정실 비서. 아유무는 린의 능력을 존경하면서 과로를 가까이서 걱정한다."
+    canon_status: official
+  - between: [rin, aoi]
+    summary: "업무를 혼자 떠안으려는 린과 그것을 조용히 나눠 드는 재무실장."
+    canon_status: official
+  - between: [kaya, rin]
+    summary: "권한과 통치 방식을 두고 크게 충돌한 관계. 후기에도 책임 이행 없이는 신뢰가 자동 복구되지 않는다."
+    canon_status: official
+  - between: [haine, sumomo]
+    summary: "새 연방학생회편에서 함께 움직이는 동료. 하이네가 일정을 챙기고 스모모가 느슨한 반응을 보인다."
+    canon_status: official
+
+naming_between:
+  - subject: momoka
+    forms: { rin: 린 선배 }
+    confidence: high
+  - subject: ayumu
+    forms: { rin: 린 선배 }
+    note: "공식 자리에서는 수석행정관님으로 고쳐 부르기도 한다."
+    confidence: high
+  - subject: aoi
+    forms: { rin: 린 선배 }
+    note: "직무를 강조할 때는 수석행정관이라고 부른다."
+    confidence: high
+  - subject: rin
+    forms: { ayumu: 아유무 }
+    confidence: high

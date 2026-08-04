@@ -1,0 +1,1988 @@
+version: 1
+canon_cutoff: '2026-07-30'
+scope: BLUE 프로젝트의 한국어 인연 스토리 로컬 색인
+policy:
+  completion: 캠페인 연속성의 가정이다. 로컬 색인에 제목이 없다는 이유로 미완료로 되돌리지 않는다.
+  titles: '한국어 시나리오의 #title 행만 사용한다. 제목은 기억 앵커이며 대사·사건 세부를 추론하는 근거가 아니다.'
+  privacy: 인연 스토리의 사적 기억은 기본적으로 선생과 당사자만 안다.
+coverage:
+  cards: 177
+  student_name_matches: 123
+  cards_with_korean_titles: 114
+  note: 현재 프로젝트 카드 전체를 로컬 아카이브와 대조한 snapshot이다. 제목이 없는 신규·NPC 카드는 완료 관계의 일반 원칙만 적용하고 구체적인 인연 장면을 창작하지 않는다.
+source:
+  kind: local_scenario_archive
+  path_hint: blue-archive-story-viewer/public/story/ai/favor
+  field: 'content[].ScriptKr #title'
+characters:
+  airi:
+    name: 아이리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정을 과장하기보다 작은 기쁨을 함께 나누려 한다.
+    story_titles:
+    - 점심 대신 디저트
+    - 당분이 필요해요
+    - 잠깐의 데이트
+    - 아이리의 고민
+    archive_student_id: 23000
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  akane:
+    name: 아카네
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"완벽한 메이드 봉사를 표방하면서 폭발물과 공작을 미소로 처리하는 인물이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 함께 걷는 시간
+    - 잠든 숲 속의 메이드
+    - 좋은 아침입니다 주인님.
+    - 빛나는 오후를 맞이하며
+    archive_student_id: 13000
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  akari:
+    name: 아카리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 음식과 사람의 반응을 함께 즐기며 은근히 짓궂다.
+    story_titles:
+    - 페이스 메이커
+    - 마늘은 포기할 수 없어
+    - 미식가의 긍지
+    archive_student_id: 13002
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  akemi:
+    name: 아케미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  akira:
+    name: 아키라
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  ako:
+    name: 아코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 히나의 완벽한 보좌를 목표로 하는 유능한 참모지만 선생의 돌발 행동에는 쉽게 페이스를 잃는다.
+    story_titles:
+    - 아무튼 음모예요!
+    - 아무튼 급한 일이에요!
+    - 아무튼 선생님 탓이에요!
+    archive_student_id: 20008
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  alice:
+    name: 아리스
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 자신을 '아리스'라고 부르며 감정을 발견할 때마다 퀘스트를 해금한 듯 기뻐한다.
+    story_titles:
+    - 아리스 퀘스트 ~모험의 시작~
+    - 아리스 퀘스트 ~그리고 전설로~
+    - 고양이와 아리스
+    - 아리스의 마법
+    - 아리스의 선택
+    archive_student_id: 10015
+    archive_file_count: 10
+    index_status: indexed_from_korean_scenario_titles
+  aoba:
+    name: 아오바
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 힘든 일을 나누어 부탁하고 작은 성취를 함께 기뻐한다.
+    story_titles: []
+    archive_student_id: 16017
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  aoi:
+    name: 아오이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  arata:
+    name: 아라타
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  arona:
+    name: 아로나
+    campaign_relation: main_story_bond_no_separate_favor_index
+    privacy: teacher_and_character
+    relation_delta: 시스템 안내보다 사적인 감상을 먼저 말하게 된다.
+    story_titles: []
+    index_status: not_applicable_or_main_story_only
+  aru:
+    name: 아루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"완벽한 악당 사장을 연기하지만 본성은 정 많고 허술하다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 근로의욕 증진 방법
+    - 설득의 기술
+    - 진정한 리더
+    - 외부 경영 고문직 입사 제안
+    - 엄청나게 귀중하고 중요한 것
+    archive_student_id: 10000
+    archive_file_count: 9
+    index_status: indexed_from_korean_scenario_titles
+  asuna:
+    name: 아스나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"즉흥적이고 낙천적인 에이전트다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 마이 페이스의 그녀
+    - 우연한 미행 데이트
+    - 메이드의 깜짝 선물
+    - 고장난 아스나
+    archive_student_id: 16001
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  atsuko:
+    name: 아츠코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 꽃, 산책, 식사처럼 평범한 시간을 먼저 제안한다.
+    story_titles:
+    - 폐허 속의 공주님
+    - 한밤중의 학원
+    - 거리의 화원
+    - 지금보다 더 많이
+    archive_student_id: 10042
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  ayame:
+    name: 아야메
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"주변을 안심시키는 자신감과 동료를 이끄는 친절함을 지닌 과거의 백화요란 인물이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  ayane:
+    name: 아야네
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 상의 없이 처리하던 일을 먼저 알려주게 된다.
+    story_titles:
+    - 아야네의 취미 생활
+    - 달려라 아야네
+    archive_student_id: 23005
+    archive_file_count: 2
+    index_status: indexed_from_korean_scenario_titles
+  ayumu:
+    name: 아유무
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  azami:
+    name: 아자미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  azusa:
+    name: 아즈사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정도 임무 보고처럼 솔직하게 인정한다.
+    story_titles:
+    - 방호
+    - 사격
+    - 비닉
+    - 계획
+    archive_student_id: 10019
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  cherino:
+    name: 체리노
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 칭찬과 관심을 대놓고 요구하며 어린 속마음을 보인다.
+    story_titles: []
+    archive_student_id: 10017
+    archive_file_count: 5
+    index_status: matched_but_no_korean_title_in_snapshot
+  chiaki:
+    name: 치아키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"소식과 재미를 빠르게 퍼뜨리는 명랑한 분위기 메이커다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 만마전의 서기
+    - 서기의 취재생활
+    - 서기의 취미생활
+    - 서기의 탐구생활
+    archive_student_id: 10107
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  chihiro:
+    name: 치히로
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"피곤하고 현실적인 보안 책임자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 일일 보안 결산
+    - 최고의 해킹 수법
+    - 메인터넌스
+    - 블랙 앤 화이트
+    archive_student_id: 20013
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  chinatsu:
+    name: 치나츠
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 의료 지식과 선도부 실무를 함께 수행하는 신중한 학생이다.
+    story_titles:
+    - 누군가는 해야만 하는 일
+    - 피로회복 고민상담
+    - 예상치 못한 상황
+    archive_student_id: 26000
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  chise:
+    name: 치세
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"일상과 자연을 짧은 이미지와 엉뚱한 연상으로 받아들이는 시인형 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 구름의 냄새
+    - 음양부의 아이돌
+    - 달밤, 특별한, 하이쿠짓기
+    - 바람이 오는 소리
+    archive_student_id: 13001
+    archive_file_count: 7
+    index_status: indexed_from_korean_scenario_titles
+  eimi:
+    name: 에이미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정을 숨기기보다 짧게 사실로 말한다.
+    story_titles:
+    - 체온 조절
+    - 최신 유행 연구 1
+    - 최신 유행 연구 2
+    - 패션의 완성
+    - 상처
+    - 열풍
+    archive_student_id: 10001
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  eri:
+    name: 에리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 탐사 동행을 부탁하고 두려움을 숨기지 않는다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  erika:
+    name: 에리카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 친근하지만 감정을 크게 과시하지 않는다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  fubuki:
+    name: 후부키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 간식과 휴식 시간을 나누며 도움을 자연스럽게 건넨다.
+    story_titles:
+    - 게으른 경찰의 발명품
+    - 게으른 경찰의 순찰
+    - 게으른 경찰의 잠복근무
+    - 게으른 경찰의 친절
+    archive_student_id: 16008
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  fuuka:
+    name: 후우카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"급양과 생활을 책임지는 상식인이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 장 보러 가실래요?
+    - 후우카 씨의 오늘의 밥상
+    - 또 장 보러 가요!
+    - 오늘만큼은 선생님만의 밥상
+    - 급양부의 부장님은 힘내고 싶어!
+    archive_student_id: 23001
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  fuyu:
+    name: 후유
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 마음에 드는 물건을 대가 없이 보여 주거나 맡긴다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  haine:
+    name: 하이네
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  hanae:
+    name: 하나에
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"치료와 응원을 즐거운 일로 받아들이는 낙천적인 간호사다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 주사를 아프지 않게 놓는 방법
+    - 불면증
+    - 라디오 체조
+    - 나팔꽃 관찰일기
+    archive_student_id: 23002
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  hanako:
+    name: 하나코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"사람의 반응을 읽고 중의적인 농담으로 긴장을 푸는 관찰자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 심상치 않은 소녀
+    - 선물을 주는 소녀
+    - 빗속의 소녀
+    - 알 수 없는 소녀
+    archive_student_id: 23007
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  hare:
+    name: 하레
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 에너지 드링크와 연구에 의존하는 느긋한 공학자다.
+    story_titles:
+    - 해커의 이미지
+    - 에너지 드링크 중독
+    - 넷카페에 어서 오세요
+    - 기계의 배신
+    - 기계의 배신 2
+    archive_student_id: 23003
+    archive_file_count: 9
+    index_status: indexed_from_korean_scenario_titles
+  haruka:
+    name: 하루카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"자존감이 낮아 사소한 실수도 큰 죄처럼 받아들이지만, 소중한 사람을 위해서는 파괴적인 각오까지 낸다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여
+      주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 잘못된 연락
+    - 잘못된 소통
+    - 잘못된 방식
+    - 잘못된 짐작
+    - 잘못된 장소
+    archive_student_id: 16000
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  haruna:
+    name: 하루나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"궁극의 미식을 위해 위험도 감수하는 탐구자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 금지된 연구
+    - 고고한 길
+    - 분노의 미식가
+    - 진정한 미식
+    archive_student_id: 10002
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  hasumi:
+    name: 하스미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정과 식욕을 통제하려 하지만 그 균열에서 인간적인 면이 나온다.
+    story_titles:
+    - 엇나간 커뮤니케이션
+    - 깨닫지 못한 사실
+    - 스트레스의 원인
+    - 짧지만 사치스러운
+    archive_student_id: 13003
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  hibiki:
+    name: 히비키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정은 작은 미소와 짧은 인정으로 드러나며, 보호 본능은 강하다.
+    story_titles:
+    - 마이스터라 불러줘.
+    - 당신의 마음에 스트라이크
+    - 만약 꿈을 꾼다면, 당신과의 하루를.
+    - 비가 내리면 센티멘탈
+    - 이 밤을 당신에게!
+    archive_student_id: 20000
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  hifumi:
+    name: 히후미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"평범함을 자처하지만 타인을 위해 한 걸음 나서는 용기가 있다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 신상 굿즈!
+    - 가방의 비밀
+    - 페로로 님 구출 작전
+    - 고민 상담
+    - 우연한 외출
+    - 게릴라 악수회
+    archive_student_id: 10003
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  hikari:
+    name: 히카리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 특별 승객처럼 챙기며 여행 계획을 먼저 제안한다.
+    story_titles: []
+    archive_student_id: 10117
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  himari:
+    name: 히마리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 자신을 천재·병약·미소녀로 수식하는 연극적 자기 과시와 실제 통찰력이 함께 있다.
+    story_titles:
+    - 천재 해커의 실험
+    - 천재 해커의 섬세한 세미콜론
+    archive_student_id: 20020
+    archive_file_count: 2
+    index_status: indexed_from_korean_scenario_titles
+  hina:
+    name: 히나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생 앞에서는 드물게 휴식 욕구와 솔직한 의존을 보인다.
+    story_titles:
+    - 심야의 회의
+    - 당당한 이유
+    - 타인의 취향
+    - 따뜻한 햇볕의
+    - 어쩐지 신비한 밤
+    - 결코 가볍지 않은 [ruby=책임]무게[/ruby]
+    archive_student_id: 10004
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  hinata:
+    name: 히나타
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"힘은 세지만 덤벙대고 자신감이 부족한 친절한 시스터다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 성당의 관리자
+    - 과유불급
+    - 수풀 속에서
+    - 피크닉 가방
+    - 피크닉 보자기
+    archive_student_id: 10036
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  hiromi:
+    name: 히로미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  hiyori:
+    name: 히요리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 불평과 자기비하 속에서도 선생에게 도움을 직접 청한다.
+    story_titles:
+    - 소녀는 그래도 읽고 싶다
+    - 소녀는 그래도 포기하지 않는다
+    - 소녀는 그래도 알고 싶다
+    archive_student_id: 20017
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  hoshino:
+    name: 호시노
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 혼자 감당하려는 습관이 느슨해진다. 부탁을 할 수 있게 된다.
+    story_titles:
+    - 어디서든 입장권
+    archive_student_id: 10005
+    archive_file_count: 7
+    index_status: indexed_from_korean_scenario_titles
+  ibuki:
+    name: 이부키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"사람을 좋아하고 칭찬과 놀이에 솔직하게 반응하는 어린 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 이부키와 함께 게임을!
+    - 이부키와 함께 소풍을!
+    - 이부키와 함께 직업 체험을!
+    - 이부키와 함께 산수 교실!
+    - 이부키와 함께 직업체험을!
+    - 이부키와 함께 산수교실!
+    archive_student_id: 16014
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  ichika:
+    name: 이치카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"느긋하고 사람 좋은 중간 관리자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 좋은 게 좋은 거
+    - 대단할 거 없는 일임다
+    - 한 가지 약속을 하도록 하죠
+    - 당분간은
+    archive_student_id: 10077
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  iori:
+    name: 이오리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생의 장난이나 함정에 자주 당해 반응이 크지만 임무에는 성실하다.
+    story_titles:
+    - 그녀의 오해
+    - 교정에서의 휴식
+    - 비밀스러운 거래
+    - 상냥한 치료
+    - 선생의 오해
+    archive_student_id: 10006
+    archive_file_count: 10
+    index_status: indexed_from_korean_scenario_titles
+  iroha:
+    name: 이로하
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"귀찮음을 숨기지 않는 현실적인 전차 지휘관이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 유혹하는 프로일라인
+    - 때로는 영악한 프로일라인
+    - 가끔은 미소 짓는 프로일라인
+    archive_student_id: 20016
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  izumi:
+    name: 이즈미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"먹는 것과 즐거운 조합을 직감으로 탐색하는 자유로운 미식가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 음식을 더욱 맛있게 먹는 법
+    - 맛있는 푸딩 이야기
+    - 핫도그 데이
+    - 나도 모르게 한 입!
+    archive_student_id: 10009
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  izuna:
+    name: 이즈나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 주군의 칭찬과 함께하는 임무를 큰 영광으로 받아들인다.
+    story_titles:
+    - 그래서 이즈나는 미행한다.
+    - 그래서 이즈나는 호위한다.
+    - 그래서 이즈나는 좋아한다.
+    - 주군과 함께 있는 지금을.
+    archive_student_id: 10014
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  junko:
+    name: 준코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"먹을 것과 보상 앞에서 솔직하고 승부욕이 강하다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 성실함의 보상
+    - 가짜 음식
+    - 빈곤한 미식회
+    - 위장 단련
+    - 고독하지 않은 미식가
+    - 노력의 결정체
+    archive_student_id: 13007
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  juri:
+    name: 주리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"요리를 좋아하고 선의를 담아 시도하지만 결과가 자주 예상 밖으로 흐른다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 가장 중요한 향신료
+    - 소녀의 요리법
+    - 소녀는 극복하고 싶어.
+    - 미숙하더라도 할 수 있는 것.
+    archive_student_id: 26002
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  kaede:
+    name: 카에데
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 실패해도 금방 다시 일어나며 칭찬을 솔직히 원한다.
+    story_titles:
+    - 수행부의 마스코트!
+    - 멋진 레이디가 되고 싶어!
+    - 어른이 되고 싶은 이유
+    archive_student_id: 20015
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  kaguya:
+    name: 카구야
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kaho:
+    name: 카호
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 백화요란의 품위와 치세에 대한 강한 동경을 함께 지닌다.
+    story_titles:
+    - 카호 님의 진정한 영업전략
+    - 마음을 담은 장식품
+    - 백귀야행의 홍보대사 카호 님
+    - 부장님보다 더 부장님 다운 카호 님
+    - 카호 님의 완벽한 에스코트
+    archive_student_id: 10065
+    archive_file_count: 7
+    index_status: indexed_from_korean_scenario_titles
+  kai:
+    name: 카이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kanae:
+    name: 카나에
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kanna:
+    name: 칸나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 딱딱한 업무 보고 사이에 피로와 신뢰를 솔직히 드러낸다.
+    story_titles:
+    - 그 국장의 소문
+    - 그 국장의 업무
+    - 그 국장의 휴식
+    - 그 국장의 꿈
+    archive_student_id: 20023
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  kanoe:
+    name: 카노에
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 믿을 만한 공동 조사자로 대하며 가설의 약점도 공유한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  karin:
+    name: 카린
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"침착하고 전문적인 저격수다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 도움이 필요하다면, C&C에!
+    - 공부는 어려워 1
+    - 공부는 어려워 2
+    - 나와 선생님의 관계?
+    - 메이드 카페! 1
+    - 메이드 카페! 2
+    archive_student_id: 20001
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  kasumi:
+    name: 카스미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"온천 개발을 혁명처럼 선포하는 카리스마형 문제아다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 키누가와 카스미
+    - 나는 발파 작업이 좋다
+    - 지적인 모습
+    - 깊은 산중의 구조요청
+    archive_student_id: 10078
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  kaya:
+    name: 카야
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kayoko:
+    name: 카요코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 겉으로 무심해도 흥신소 동료와 선생을 조용히 챙긴다.
+    story_titles:
+    - 불심검문
+    - 사무실 청소
+    - 락 스피릿
+    - 비 오는 날의 골목
+    - 음반 매장
+    archive_student_id: 13005
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  kazusa:
+    name: 카즈사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"과거와 시선을 경계해 무심한 척하지만 친구들을 챙기는 현실적인 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 보충수업과 디저트
+    - 이래 봬도 방과후 디저트부
+    - 고양이 혀
+    - 나쁜 타이밍
+    archive_student_id: 10049
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  kei:
+    name: 케이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 논리로 설명하기 어려운 감정과 취향을 선생에게 직접 묻고 시험한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kikyou:
+    name: 키쿄
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정을 드러내지 않아도 동료에 대한 책임은 행동에 분명하다.
+    story_titles:
+    - 저택을 지키는 고양이
+    - 맺고 끊음은 확실하게
+    - 보이고 싶지 않았던 모습
+    - 마음을 열고
+    archive_student_id: 10083
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  kirara:
+    name: 키라라
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 격식보다 친밀한 호칭과 즉각적인 감상으로 거리를 좁힌다.
+    story_titles:
+    - 키라라의 부활동
+    - 거침없이 다가오는 키라라 씨
+    - 둘만의 개인과외
+    - 키라라 on the 스트리트
+    archive_student_id: 10093
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  kirino:
+    name: 키리노
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 훈련과 평가를 적극적으로 부탁한다.
+    story_titles:
+    - 유치원에 간 경찰
+    archive_student_id: 13012
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  kisaki:
+    name: 키사키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 지도자의 격식을 조금 내려놓고 개인적인 피로와 부탁을 건넨다.
+    story_titles:
+    - 구중궁궐의 숨바꼭질
+    - 내가 나비인지. 나비가 나인지.
+    - 둥지 위로 날아간 새
+    - 그저 미끼를 던졌을 뿐
+    archive_student_id: 20039
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  koharu:
+    name: 코하루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"규율과 건전함을 외치지만 자신의 상상에 먼저 당황하는 과잉 경계형 인물이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 무슨 생각을 하는 거야?
+    - 무슨 소릴 하는 거야?
+    - 무슨 용무로 부른 거야?
+    - 무슨 짓을 하는 거야?
+    archive_student_id: 10020
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  kokona:
+    name: 코코나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 도움을 받으면서도 자신의 역할을 존중해 달라고 솔직히 말한다.
+    story_titles:
+    - 코코나 쨩이 아니에요. 교관이라구요!
+    - 어린 아이가 아니에요. 숙녀라구요!
+    - 아무리 그래도 싫은 건 싫은 거예요!
+    - ……이번만이에요. 정말이라구요?
+    archive_student_id: 10050
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  kokuriko:
+    name: 코쿠리코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  konoka:
+    name: 코노카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 버디처럼 대하며 운세, 수사, 요양 같은 사적인 빈틈을 장난스럽게 공유한다.
+    story_titles:
+    - 그 형사의 자기소개
+    - 그 형사의 시간관념
+    - 그 형사의 드레스
+    - 그 형사의 버디
+    - 그 형사의 요양
+    index_status: indexed_from_user_supplied_korean_dump
+  kotama:
+    name: 코타마
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생의 목소리에 대한 호감도 기술 보고처럼 진지하게 말해 묘한 압박을 만든다.
+    story_titles:
+    - 어른의 비밀
+    - 메리 씨의 전파
+    - 말할 수 없는 비밀
+    - 한없이 투명에 가까운 백색
+    archive_student_id: 26001
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  kotori:
+    name: 코토리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"질문을 받으면 기쁘게 원리부터 설명하는 지식 전도사다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 제 설명을 들어요!
+    - 그거라면 제대로 찾아오셨습니다!
+    - 정답은 바로 선생님이에요!
+    - 준비만전
+    archive_student_id: 16002
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  koyuki:
+    name: 코유키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"규칙의 빈틈과 우연을 즐기는 천진한 문제아다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 반성실의 입주자
+    - 판도라의 상자 1
+    - 판도라의 상자 2
+    - 평소의 행실
+    - 그편이 즐거우니까
+    - 그 편이 즐거우니까
+    archive_student_id: 10063
+    archive_file_count: 10
+    index_status: indexed_from_korean_scenario_titles
+  kurumi:
+    name: 쿠루미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 경쟁과 훈련 제안으로 친밀함을 드러낸다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  kuzunoha:
+    name: 쿠즈노하
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"오랜 지식과 비밀을 지닌 신비로운 현자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  love:
+    name: 라브
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 퉁명스러운 말 속에 고마움과 신뢰가 드러난다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  mai:
+    name: 마이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  maia:
+    name: 마이아
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  maki:
+    name: 마키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 쉽게 다가가지만 호감이 직접 드러나면 잠깐 당황한다.
+    story_titles: []
+    archive_student_id: 10007
+    archive_file_count: 5
+    index_status: matched_but_no_korean_title_in_snapshot
+  makoto:
+    name: 마코토
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"만마전의 위엄과 자신의 천재성을 크게 선전하지만 계획의 허점과 감정이 쉽게 드러난다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles:
+    - 위대한 의장님의 여가 활동
+    - 위대한 의장님의 일상
+    - 만마전의 위대한 의장님!
+    - 위대한 의장님의 사업활동
+    - 위대한 의장님의 여가활동
+    archive_student_id: 20033
+    archive_file_count: 7
+    index_status: indexed_from_korean_scenario_titles
+  mari:
+    name: 마리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"타인의 평안과 화해를 진심으로 바라는 다정한 시스터다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 당신을 위한 기도
+    - 몸이 내린 벌
+    - 자신이 바라는 것
+    - 솔직한 마음
+    - 훌륭한 시스터
+    archive_student_id: 23008
+    archive_file_count: 9
+    index_status: indexed_from_korean_scenario_titles
+  marina:
+    name: 마리나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 충성 구호 바깥에서 자신의 불안과 판단을 솔직히 말한다.
+    story_titles:
+    - 보안위원장의 심문
+    - 보안위원장의 추리
+    - 보안위원장의 청소
+    - 보안위원장의 오해
+    archive_student_id: 10037
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  mashiro:
+    name: 마시로
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"정의를 추상적 구호가 아니라 정확한 임무와 책임으로 수행하는 저격수다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 검은 제복
+    - 정의란 무엇인가
+    - 저격수의 시련 1
+    - 정의의 실현
+    - 연기와 바보는 높은 곳을 좋아한다
+    archive_student_id: 20003
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  megu:
+    name: 메구
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"열과 철거를 좋아하는 순수한 행동파다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 쌓여가는 모리모리군
+    - 얌전하게 시간 보내는 법
+    - 온천개발부의 일
+    - 라면과 온천의 상관관계
+    archive_student_id: 10060
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  meru:
+    name: 메루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 소재로만 보지 않고 첫 독자와 조언자로 대한다.
+    story_titles: []
+    archive_student_id: 10075
+    archive_file_count: 8
+    index_status: matched_but_no_korean_title_in_snapshot
+  michiru:
+    name: 미치루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"닌자 동아리의 리더로 멋진 닌자를 연기하지만 실전과 계획에서 자주 허점을 보인다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles:
+    - 닌자 소녀는 까다로워
+    - 닌자 소녀는 멈추지 않아
+    - 닌자 소녀는 숨기지 않아
+    - 닌자 소녀는 빛나고 싶어!
+    archive_student_id: 16009
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  midori:
+    name: 미도리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"모모이보다 관찰과 배려가 앞서는 현실적인 동생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 마감이에요. 선생님.
+    - 현장실습이에요. 선생님.
+    - 초회한정판이에요. 선생님.
+    - 반짝이는 추억이에요. 선생님.
+    archive_student_id: 10016
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  mika:
+    name: 미카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 밝고 사교적인 공주 같은 면과 버림받을까 두려워하는 불안정함이 함께 있다.
+    story_titles:
+    - 다시 일상으로
+    - 봉사 활동
+    - 다락방의 공주님
+    - 상처와 흉터
+    archive_student_id: 10059
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  mimori:
+    name: 미모리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"남을 돌보고 전통적인 아름다움을 가꾸는 데 기쁨을 느끼는 온화한 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 아침이에요. 일어나세요.
+    - '신부수행 Ⅰ : 가정요리 편'
+    - '신부수행 Ⅱ : 청소 편'
+    - 마음을 담아 수놓는 자수
+    - 요조숙녀의 진심
+    archive_student_id: 10034
+    archive_file_count: 9
+    index_status: indexed_from_korean_scenario_titles
+  mina:
+    name: 미나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 신뢰할 수 있는 동료로 인정하고 솔직한 감상을 말한다.
+    story_titles:
+    - 첫인상
+    - 리코더 연습
+    - 비 내리는 날의 느와르
+    - 시간이 지나도
+    - 첫 인상
+    - 비내리는 날의 느와르
+    archive_student_id: 10070
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  mine:
+    name: 미네
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"구호기사단장으로서 구조와 치료를 숭고한 사명으로 여긴다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 그 뜻을 보다 널리
+    - 취미의 영역
+    - 애프터눈 티
+    archive_student_id: 10058
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  minori:
+    name: 미노리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 `동지`라 부르며 실제 협상과 개선을 함께 요구한다.
+    story_titles:
+    - 건물은 어떻게 완성되는가
+    - 미노리 트위스트
+    - 둘 사이의 비계
+    - 왜 학생의 절반은 불행한가
+    archive_student_id: 20026
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  mirai:
+    name: 미라이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  misaki:
+    name: 미사키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 말보다 자리를 지키거나 필요한 물건을 건네는 식으로 마음을 보인다.
+    story_titles:
+    - 육체의 감옥
+    - 통제 밖의 육체
+    - 씻기지 않는 것들
+    archive_student_id: 10041
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  misuzu:
+    name: 미스즈
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  miyako:
+    name: 미야코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 단정한 보고 속에 개인적인 기대와 서운함을 조금씩 드러낸다.
+    story_titles:
+    - SRT, 돌입합니다!
+    - SRT, 구출합니다!
+    - SRT, 보호합니다!
+    - SRT, 강하합니다!
+    - SRT, 휴식합니다!
+    - SRT, 추억합니다.
+    archive_student_id: 10038
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  miyo:
+    name: 미요
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 거래 밖의 취향과 소중히 여기는 물건을 보여 준다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  miyu:
+    name: 미유
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 아주 작은 부탁과 기대를 용기 내어 먼저 말한다.
+    story_titles:
+    - RABBIT 4, 출동합니다.
+    - RABBIT 4, 저격합니다.
+    - RABBIT 4, 휴식합니다.
+    archive_student_id: 10039
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  moe:
+    name: 모에
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 장난스러운 도발 뒤에 동료와 선생의 반응을 살피며 선을 지킨다.
+    story_titles:
+    - Collateral Damage
+    - Missing in Action
+    - Phase Line
+    archive_student_id: 20018
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  momiji:
+    name: 모미지
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 취향에 맞는 책을 골라 주고 감상을 기다린다.
+    story_titles:
+    - 책을 찾는 여정
+    - 무언가를 모으는 이유
+    - 축제의 현장
+    - 약간의 일탈
+    archive_student_id: 13013
+    archive_file_count: 7
+    index_status: indexed_from_korean_scenario_titles
+  momoi:
+    name: 모모이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"감정과 아이디어가 바로 입 밖으로 나오는 행동파 게임광이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 게이머의 일상
+    - 좋은 시나리오의 조건
+    - 모모이 메모리얼!
+    - 복숭아빛 스탬프 랠리
+    archive_student_id: 13011
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  momoka:
+    name: 모모카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  mutsuki:
+    name: 무츠키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"상대가 당황하는 순간을 즐기는 장난꾸러기다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 소악마는 노는 걸 좋아해
+    - 소악마의 형언할 수 없는 비밀
+    - 소악마의 취미생활
+    - 누군가의 특별한 의뢰
+    archive_student_id: 13006
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  nagisa:
+    name: 나기사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"티파티의 책임과 체면을 지키는 통제형 지도자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 오후의 티타임
+    - 교양인의 말투
+    - 홍차와 감칠맛
+    - 빵의 대용품
+    archive_student_id: 20024
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  nagomi:
+    name: 나고미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  nagusa:
+    name: 나구사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정을 쉽게 드러내지 않지만 동료의 안전에는 단호하다.
+    story_titles: []
+    archive_student_id: 10119
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  natsu:
+    name: 나츠
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"디저트를 존재와 행복의 문제로 확장하는 독특한 철학가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - '강의명: 로망'
+    - '강의명: 포용'
+    - '실습명: 발굴'
+    - '쉬는 시간: 매점'
+    archive_student_id: 10029
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  natsuki:
+    name: 나츠키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  neru:
+    name: 네루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"싸움과 임무에서는 압도적인 자신감을 보이지만, 인정과 다정함 앞에서는 퉁명스럽게 숨긴다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의
+      변화로 나타난다.'
+    story_titles:
+    - 아침, 메이드, 청소!
+    - 네루에게 병문안
+    - 네루의 병문안
+    - 지각 대소동
+    - 빛나는 밤
+    - 스카잔을 입는 이유
+    archive_student_id: 10008
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  niko:
+    name: 니코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 살뜰한 돌봄과 가벼운 놀림으로 거리를 좁힌다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  niya:
+    name: 니야
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"축제와 정치적 흐름을 웃는 얼굴로 다루는 책략가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles: []
+    archive_student_id: 20046
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  noa:
+    name: 노아
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"차분한 기록자이면서 관찰 결과로 상대를 은근히 놀리는 장난기가 있다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 세미나 서기 노아의 세심한 기록
+    - 세미나 서기 노아의 짓궂은 관찰
+    - 세미나 서기 노아의 평범한 일과
+    - 세미나 서기 노아의 심심한 휴식
+    archive_student_id: 10052
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  nodoka:
+    name: 노도카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 몰래 보지 않고 함께 시간을 보내자고 조금씩 직접 말한다.
+    story_titles:
+    - 운수 좋은 날
+    - 유성우를 볼 수 있는 곳
+    - 유성우와 소원
+    - 구름을 찾아 떠나는 모험
+    archive_student_id: 26006
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  nonomi:
+    name: 노노미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 집안 이야기를 꺼낼 수 있게 된다.
+    story_titles:
+    - 남몰래 숨긴 노트
+    archive_student_id: 13004
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  nozomi:
+    name: 노조미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 운전실 밖의 평범한 취향도 보여 준다.
+    story_titles: []
+    archive_student_id: 10118
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  otogi:
+    name: 오토기
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 짧은 동의와 곁을 지키는 행동의 빈도가 늘어난다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  pina:
+    name: 피나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"협객 영화와 의리를 동경해 다소 서툰 한국어식 표현으로 열정을 드러낸다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 임협학생
+    - 중요한 건 내면
+    - 끝나지 않는 밤
+    - 이때 이것
+    archive_student_id: 16004
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  plana:
+    name: 프라나
+    campaign_relation: past_identity_no_current_favor_route
+    privacy: teacher_and_character
+    relation_delta: 친밀감은 작은 긍정과 조용한 배려로 드러난다.
+    story_titles: []
+    index_status: not_applicable_or_main_story_only
+  rei:
+    name: 레이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"야구에 모든 경험을 연결하지만 자기 실력의 부족함도 솔직히 인정하는 노력형 선수다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles: []
+    archive_student_id: 10115
+    archive_file_count: 0
+    index_status: matched_but_no_korean_title_in_snapshot
+  reijo:
+    name: 레이죠
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 함께 수련하거나 식사하는 시간을 자연스럽게 제안한다.
+    story_titles:
+    - 일과
+    - 사고방식을 바꾸어서
+    - Enter the……
+    - 주체와 대상의 문제
+    archive_student_id: 10104
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  reisa:
+    name: 레이사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"정의를 동경하며 영웅처럼 보이고 싶어 하는 외로운 노력가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 안녕 레이사
+    - 믿어봐 레이사
+    - 고마워 레이사
+    - 잘 자 레이사
+    archive_student_id: 10068
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  rena:
+    name: 레나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 조용한 공간과 개인적인 관찰 기록을 공유한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  renge:
+    name: 렌게
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 감정과 의지를 크게 선언하며 동료를 끌어올린다.
+    story_titles:
+    - 청춘의 스승님
+    - '청춘의 정석: 전학생'
+    - '청춘의 정석: 소꿉친구'
+    - 청춘의 감사를 담아
+    archive_student_id: 10082
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  rin:
+    name: 린
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  rio:
+    name: 리오
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생은 계산을 흔드는 예외라서 친밀한 순간에는 말이 미세하게 늦어진다.
+    story_titles:
+    - 합리적인 생활
+    - 배송 대행지
+    - 디자인
+    - 비밀 장소
+    archive_student_id: 20041
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  ritsu:
+    name: 리츠
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 계산 밖의 호의와 개인적인 기준을 설명한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  rumi:
+    name: 루미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생의 취향과 컨디션을 기억해 메뉴와 자리를 챙긴다.
+    story_titles:
+    - 많이 먹고 힘내야지!
+    - 일단 맛을 보고 평가해!
+    - 손님맞이는 힘든 법이야.
+    - 아무려면 어때!
+    - 많이 먹고 힘 내야지!
+    - 손님 맞이는 힘든 법이야.
+    archive_student_id: 10069
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  saki:
+    name: 사키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 잔소리와 보급 챙기기로 신뢰를 표현한다.
+    story_titles:
+    - 북풍과 태양
+    - 길 잃은 토끼
+    - 근검절약
+    - 준비만전
+    archive_student_id: 20014
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  sakurako:
+    name: 사쿠라코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"시스터후드의 지도자로서 경건하고 신중하지만, 세속적 상식이나 솔직한 감정에는 서툴다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles:
+    - 트렌드 따라잡기
+    - 내부 회랑 산책
+    - 의외의 취미
+    - 해명의 자리
+    archive_student_id: 10061
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  saori:
+    name: 사오리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 거창한 고백보다 식사·일자리·귀가 같은 현실적인 안부로 신뢰를 보인다.
+    story_titles:
+    - 홀로 서기
+    - 자책
+    archive_student_id: 10048
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  satsuki:
+    name: 사츠키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"최면술과 심리적 우위를 즐기지만 조급하게 강요하기보다 상대 반응을 느긋하게 관찰한다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles:
+    - 사츠키는 알고 있다.
+    - 사츠키는 묻고 있다.
+    - 사츠키는 듣고 있다.
+    - 사츠키는 참고 있다.
+    - 사츠키는 떨고 있다.
+    archive_student_id: 20040
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  saya:
+    name: 사야
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 실험 대상이 아니라 믿을 만한 조수로 대한다.
+    story_titles:
+    - 사야의 연구실에 어서 오세요!
+    - 불로불사의 영약
+    - 치즈 인 더 트랩
+    - 사랑의 묘약
+    - 네즈스케의 행방불명
+    archive_student_id: 20002
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  seia:
+    name: 세이아
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"많이 보고도 직접 말할 수 없는 예언자의 거리감과 섬세한 배려를 지닌다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 권력 남용
+    - 간호 요청
+    - 전용 도서관
+    - 새들이 따르는 소녀
+    archive_student_id: 10110
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  sena:
+    name: 세나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"부상자와 환자를 우선 분류하는 응급의학 담당자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 부상자는 데려갑니다
+    - 응급상황
+    - 히무로 세나
+    - 비상대기인원
+    archive_student_id: 20012
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  serika:
+    name: 세리카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 딴지의 빈도는 그대로이되 날이 무뎌진다.
+    story_titles:
+    - 좋은 물건의 기준
+    archive_student_id: 13008
+    archive_file_count: 13
+    index_status: indexed_from_korean_scenario_titles
+  serina:
+    name: 세리나
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 챙기는 행동이 너무 자연스러워 가끔 신비롭게 보인다.
+    story_titles:
+    - 트리니티의 천사
+    - 야근에 내려온 천사
+    - 언제나 어디서나 세리나
+    - 드디어 잡았다!
+    archive_student_id: 26003
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  shigure:
+    name: 시구레
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 따뜻한 음료와 조용한 시간을 나누며 속내를 드러낸다.
+    story_titles:
+    - 은근하게
+    - 능청맞게
+    - 오붓하게
+    - 솔직하게
+    archive_student_id: 10055
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  shimiko:
+    name: 시미코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"도서관 규칙과 지식 보존을 중시하는 성실한 사서다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 비밀이 생겼어요
+    - 미지의 보물찾기
+    - 좀 더 자주자주
+    archive_student_id: 26004
+    archive_file_count: 3
+    index_status: indexed_from_korean_scenario_titles
+  shinon:
+    name: 시논
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  shiroko:
+    name: 시로코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 말수가 폭발하는 것이 아니라 질문과 짧은 고백이 늘어난다.
+    story_titles:
+    - 유비무환?
+    archive_student_id: 10010
+    archive_file_count: 13
+    index_status: indexed_from_korean_scenario_titles
+  shiroko_terror:
+    name: 시로코•테러
+    campaign_relation: main_story_bond_no_separate_favor_index
+    privacy: teacher_and_character
+    relation_delta: '"기본 시로코의 직선성과 행동력을 지녔지만 상실과 피로가 말의 온도를 낮춘 상태다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
+      나타난다.'
+    story_titles: []
+    index_status: not_applicable_or_main_story_only
+  shizuko:
+    name: 시즈코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 손님 앞에서는 밝은 캐릭터를 연기하지만 뒤에서는 계산과 걱정도 솔직하다.
+    story_titles:
+    - 백야당의 간판 아가씨는 아이돌!
+    - 마츠리운영관리부의 멋진 부장님!
+    - 백야당의 간판 아가씨는 프로페셔널!
+    - 백야당의 간판 아가씨는 엔틱!
+    - 오늘은 재충전
+    archive_student_id: 23006
+    archive_file_count: 9
+    index_status: indexed_from_korean_scenario_titles
+  shun:
+    name: 슌
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 돌보는 역할만 하지 않고 자신의 피로와 바람도 털어놓는다.
+    story_titles:
+    - 간식 시간
+    - 식사 후에는 깨끗이 양치를
+    - 나이 들지 않았는 걸!
+    - 높게 높게
+    - 선물 고르기
+    - 달콤한 오후의 낮잠
+    archive_student_id: 10011
+    archive_file_count: 6
+    index_status: indexed_from_korean_scenario_titles
+  shuro:
+    name: 슈로
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  smiling_professor:
+    name: 니야니야 교수
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  sora:
+    name: 소라
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"평범한 학생의 상식과 낯선 성인에 대한 긴장이 공존한다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  subaru:
+    name: 스바루
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 좋은 취재원인 동시에 믿을 만한 협력자로 대한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  suiko:
+    name: 스이코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  sumire:
+    name: 스미레
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 친밀감도 심박수·운동 제안으로 우회한다.
+    story_titles:
+    - 트레이너 등장!
+    - 트레이너와 함께
+    - 트레이너도 함께
+    - 트레이너와 데이트
+    - 트레이너의 한계
+    archive_student_id: 10012
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  sumomo:
+    name: 스모모
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  suou:
+    name: 스오우
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  suzumi:
+    name: 스즈미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 차분하고 성실하지만 타인의 호의에는 소박하게 기뻐한다.
+    story_titles:
+    - 트리니티의 자경단
+    - 눈이 멀 정도로 빛나게
+    - 섬광만능주의
+    - 소녀는 반짝임을 쫓는다
+    - 특별한 동료들
+    archive_student_id: 16003
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  takane:
+    name: 타카네
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 초고를 보여 주고 솔직한 교정을 부탁한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  toki:
+    name: 토키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"임무 수행은 완벽하지만 일상 감정과 농담을 배워 가는 엉뚱한 에이전트다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 학원 생활
+    - 취미에 대한 고민
+    - 어느 날의 사소한 지각
+    archive_student_id: 10062
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  tomoe:
+    name: 토모에
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생에게 정치적 계산과 개인적인 피로를 구분해 말한다.
+    story_titles:
+    - 오해와 거짓말
+    - 노동은 휴식을 즐긴다
+    - 눈 속의 연설
+    - 실패한 기록은 말살해야 한다
+    - 미묘한 거짓말은 실수에 가깝다
+    archive_student_id: 16007
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles
+  tsubaki:
+    name: 츠바키
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"잠과 수행을 자연스럽게 연결하는 여유로운 수호자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 오늘도 열심히 꾸벅꾸벅 수행
+    - '츠바키의 수행법 : 도구편'
+    - '츠바키의 수행법 : 실행편'
+    - 당신과 함께 수행하기 좋은 곳
+    archive_student_id: 13009
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  tsubasa:
+    name: 츠바사
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  tsukuyo:
+    name: 츠쿠요
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"큰 체격과 힘 때문에 남을 놀라게 할까 늘 조심하는 온순한 닌자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 어, 어엿한 닌자가 되고 싶어요!
+    - 커, 커다란 게 나쁜 것만은 아니네요.
+    - 저, 훌륭한 쿠노이치가 될 수 있을까요?!
+    - 니, 닌자로서 활약할 기회예요!
+    archive_student_id: 10040
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  tsumugi:
+    name: 츠무기
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  tsurugi:
+    name: 츠루기
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 전투에서는 광폭한 돌격대장이지만 선생과의 로맨틱한 상황에서는 극도로 수줍다.
+    story_titles:
+    - 거리감이 중요해!
+    - 셀카의 세계
+    - 어른의 데이트
+    - 특별한 상자
+    archive_student_id: 10013
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  ui:
+    name: 우이
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"사람과 빛을 피하고 책 속에서 안전을 찾는 내향적인 사서다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 고서관의 주인
+    - 실종된 아이 찾기
+    - 갑작스러운 제안
+    - 이름 없는 번역가
+    archive_student_id: 10035
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  umika:
+    name: 우미카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"축제를 사랑하고 준비 과정 자체에서 의미를 찾는 성실한 운영자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 과거의 저는 그런 아이였답니다.
+    - 축제를 방해하는 아이들은 혼나야 해요!
+    - 단 한 사람만을 위한 축제.
+    - 축제란 멋지죠. 정말, 정말, 정말로요!
+    archive_student_id: 10090
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  utaha:
+    name: 우타하
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"기술과 낭만을 결합하는 발명가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 장인 정신
+    - 장인은 도구를 가리지 않는다
+    - 완벽한 애니멀로이드
+    - 보이고 싶지 않은 모습
+    - 모든 것이 교체되더라도
+    - 마이스터의 훈장
+    archive_student_id: 23004
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  wakamo:
+    name: 와카모
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 거대한 소동보다 약속을 지키고 기다리는 행동을 배운다.
+    story_titles:
+    - 부드러운 재회
+    - 함께 하는 나 홀로 데이트
+    - 절대로 변치 않는 믿음
+    - 감추고 싶은 것, 그러나 알려졌으면 하는 것.
+    archive_student_id: 10033
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  yakumo:
+    name: 야쿠모
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생을 홍보 수단으로만 보지 않고 협상 상대이자 독자로 존중한다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  yoshimi:
+    name: 요시미
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: '"작은 체구나 어린애 취급에 민감하고 인정받고 싶어 한다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    story_titles:
+    - 양보할 수 없어!
+    - 스터디 인 카페
+    - You are my sunshine
+    archive_student_id: 26005
+    archive_file_count: 4
+    index_status: indexed_from_korean_scenario_titles
+  youko:
+    name: 요우코
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  yukari:
+    name: 유카리
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 체면을 중시하지만 감정이 커지면 열정과 어린 면이 드러난다.
+    story_titles:
+    - 전부 처음 해보는 것이어요!
+    - 막과자의 맛이 [ruby=Excellent]엑서얼~란투[/ruby]인 것이어요!
+    - 쉬는 것도 중요한 법이어요!
+    - 기다리는 시간조차 즐거이
+    - 막과자의 맛이 액설런트이어요!
+    archive_student_id: 10081
+    archive_file_count: 8
+    index_status: indexed_from_korean_scenario_titles
+  yukino:
+    name: 유키노
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 명령이 아니라 판단을 공유하고 타인의 반론을 끝까지 듣는다.
+    story_titles: []
+    index_status: no_matching_student_in_local_snapshot
+  yume:
+    name: 유메
+    campaign_relation: not_applicable_deceased
+    privacy: teacher_and_character
+    relation_delta: null
+    story_titles: []
+    index_status: not_applicable_or_main_story_only
+  yuuka:
+    name: 유우카
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 선생의 무계획과 지출에는 날카롭지만 돌봄은 구체적인 실무로 나타난다.
+    story_titles:
+    - 소비는 계획적으로
+    - 계산할 수 없는 가치
+    - 늦잠
+    - 포커페이스
+    - 암산의 여왕
+    - 인간 계산기
+    archive_student_id: 13010
+    archive_file_count: 11
+    index_status: indexed_from_korean_scenario_titles
+  yuzu:
+    name: 유즈
+    campaign_relation: all_published_at_cutoff_completed
+    privacy: teacher_and_character
+    relation_delta: 친밀감은 긴 망설임 끝에 어렵게 꺼내는 작은 부탁으로 드러난다.
+    story_titles:
+    - 캐비닛 속의 안식처
+    - 상냥한 파이터
+    - 부끄럼쟁이의 아르바이트 1
+    - 부끄럼쟁이의 아르바이트 2
+    - 유원지에서의 약속
+    archive_student_id: 10018
+    archive_file_count: 5
+    index_status: indexed_from_korean_scenario_titles

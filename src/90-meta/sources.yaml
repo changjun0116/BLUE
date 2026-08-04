@@ -1,0 +1,100 @@
+# 출처 레지스트리
+# canon_sources에 쓰이는 source id의 정의. 자유 문장 대신 id를 쓰게 해
+# 표기 흔들림과 오타를 빌드가 잡을 수 있게 한다.
+version: 1
+
+sources:
+  # ── 원작 출처 (canon_sources에 사용 가능) ──────────────
+  ba.main.v1:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.1 대책위원회편"
+  ba.main.v2:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.2 태엽감는 꽃의 파반느편"
+  ba.main.v3:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.3 에덴조약편"
+  ba.main.v4:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.4 카르바노그의 토끼편"
+  ba.main.v5:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.5 백화요란편"
+  ba.main.v6:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Vol.6 지나간 시간의 오라토리오편"
+  ba.main.part2.v0:
+    kind: canon
+    label: "블루 아카이브 2부 메인 스토리 Vol.0 연방학생회편"
+  ba.main.final:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 최종편"
+  ba.main.ex_decagrammaton:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Ex. 데카그라마톤편"
+  ba.relationship:
+    kind: canon
+    label: "게임 내 인연 스토리와 모모톡"
+  ba.ingame.profile:
+    kind: canon
+    label: "게임 내 학생 프로필"
+  ba.voice.ko:
+    kind: canon
+    label: "게임 내 한국어 보이스 텍스트"
+    note: >
+      내용은 게임에서 추출된 공식 텍스트이나, 열람에 사용한 L10N 뷰어는
+      팬 운영 도구다. 문구 자체는 공식으로 취급하되 도구를 출처로 인용하지 않는다.
+  ba.official.video:
+    kind: canon
+    label: "넥슨 공식 한국 채널 영상"
+  ba.event:
+    kind: canon
+    label: "게임 내 이벤트 스토리 (세부는 note에 기재)"
+
+  # ── 레거시 출처 (migrated_from에만 사용. canon_sources 금지) ──
+  legacy.main:
+    kind: legacy
+    label: "메인 프롬프트.txt"
+  legacy.system:
+    kind: legacy
+    label: "로어북_시스템프롬프트.txt"
+  legacy.world:
+    kind: legacy
+    label: "로어북_배경설정프롬프트.txt"
+  legacy.char_base:
+    kind: legacy
+    label: "로어북_캐릭터베이스프롬프트.txt"
+  legacy.char_detail:
+    kind: legacy
+    label: "로어북_캐릭터상세프롬프트.txt"
+  legacy.opening:
+    kind: legacy
+    label: "시작상황 프롬프트.txt"
+
+  # ── 프로젝트 자체 결정 ────────────────────────────────
+  project.decision:
+    kind: project
+    label: "BLUE 프로젝트에서 합의한 설정"
+
+  # ── 참고 자료 (canon_sources 금지, 경향 확인용) ─────────
+  ref.speech_guide.abydos_v1:
+    kind: reference
+    label: "말투 가이드 — 아비도스 파일럿 v1 (보이스 표본 통계 정리)"
+    note: >
+      L10N 보이스 텍스트와 공식 영상을 표본화해 정리한 문서.
+      원본은 90-meta/research/ 에 보존한다.
+  ref.speech_profiles.full_102_v1:
+    kind: reference
+    label: "102명 한국어 말투 구조화 조사 팩 v1"
+    note: >
+      게임 내 한국어 보이스 문자열의 호칭·어미·리듬을 통계화하고,
+      원작 대사를 전재하지 않는 창작 검수 예시를 정리했다.
+  ref.address_book.full_102_v1:
+    kind: reference
+    label: "102명 학생 간 호칭 조사 팩 v1"
+    note: >
+      한국어 스토리 1,847개에서 명시적 호칭을 집계했다.
+      high 항목만 강제 예외로 이전하고 contextual·medium 항목은 참고로 남긴다.
+  ref.fanwiki:
+    kind: reference
+    label: "팬 위키 (bluearchive.wiki, fandom)"

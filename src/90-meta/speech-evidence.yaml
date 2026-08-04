@@ -1,0 +1,1246 @@
+version: 1
+_note: '말투에 관한 **측정된 근거**만 담는다. 해석과 연기 규칙은 캐릭터 파일이 관할한다.
+
+  이 파일은 스키마가 바뀌어도 살아남아야 하므로 측정값 외에는 넣지 않는다.
+
+  media_code 를 키로 쓴다. 아직 캐릭터 파일이 없는 인물도 근거는 보존하기 위해서다.
+
+  validate.py 가 캐릭터의 speech.teacher_term 을 measured_dominant 와 대조한다.'
+measured_terms:
+- 선생님
+- 선생
+- 주인님
+- 트레이너
+characters:
+  ARN:
+    name: 아로나
+    school: 샬레
+    declared_term: 선생님
+    measured_counts:
+      선생님: 39
+    measured_dominant: 선생님
+    sample_lines: 104
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/9009000.json
+    voice_proxy: false
+    register_raw: 해요체·합니다체
+  PLN:
+    name: 프라나
+    school: 샬레
+    declared_term: 선생님
+    measured_counts:
+      선생님: 10
+    measured_dominant: 선생님
+    sample_lines: 39
+    confidence: medium
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/9009005.json
+    voice_proxy: false
+    register_raw: 차분한 해요체·합니다체
+  SRA:
+    name: 소라
+    school: 샬레
+    declared_term: 선생님
+    measured_counts:
+      선생님: 2
+    measured_dominant: 선생님
+    sample_lines: 11
+    confidence: medium
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/9009001.json
+    voice_proxy: false
+    register_raw: 조심스러운 해요체
+  PAN:                      # plana.pre_alliance 변형의 근거. 별개 인물이 아니다
+    name: A.R.O.N.A
+    school: 색채
+    declared_term: 선생님
+    measured_counts:
+      선생님: 10
+    measured_dominant: 선생님
+    sample_lines: 39
+    confidence: medium
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/9009005.json
+    voice_proxy: true
+    register_raw: 정중하고 냉정한 존댓말
+  SHT:
+    name: 시로코•테러
+    school: 색채
+    declared_term: 선생님
+    measured_counts:
+      선생님: 19
+    measured_dominant: 선생님
+    sample_lines: 72
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10100.json
+    voice_proxy: false
+    register_raw: 절제된 반말
+  HSN:
+    name: 호시노
+    school: 아비도스
+    declared_term: 선생
+    measured_counts:
+      선생: 10
+    measured_dominant: 선생
+    sample_lines: 61
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10005.json
+    voice_proxy: false
+    register_raw: 느긋한 반말
+  SRK:
+    name: 시로코
+    school: 아비도스
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 61
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10010.json
+    voice_proxy: false
+    register_raw: 담담한 반말
+  NNM:
+    name: 노노미
+    school: 아비도스
+    declared_term: 선생님
+    measured_counts:
+      선생님: 25
+    measured_dominant: 선생님
+    sample_lines: 64
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13004.json
+    voice_proxy: false
+    register_raw: 부드러운 해요체
+  SRI:
+    name: 세리카
+    school: 아비도스
+    declared_term: 선생님
+    measured_counts:
+      선생님: 7
+    measured_dominant: 선생님
+    sample_lines: 74
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13008.json
+    voice_proxy: false
+    register_raw: 빠르고 솔직한 반말
+  AYN:
+    name: 아야네
+    school: 아비도스
+    declared_term: 선생님
+    measured_counts:
+      선생님: 15
+    measured_dominant: 선생님
+    sample_lines: 53
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23005.json
+    voice_proxy: false
+    register_raw: 정중한 해요체·합니다체
+  YME:
+    name: 유메
+    school: 아비도스
+    declared_term: 선생님
+    measured_counts: null
+    measured_dominant: null
+    sample_lines: 0
+    confidence: low
+    voice_source: null
+    voice_proxy: false
+    register_raw: 온화한 존댓말, 동료에게는 편안한 반말
+  RIO:
+    name: 리오
+    school: 밀레니엄
+    declared_term: 선생
+    measured_counts:
+      선생님: 1
+      선생: 26
+    measured_dominant: 선생
+    sample_lines: 169
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20041.json
+    voice_proxy: false
+    register_raw: 논리적인 반말
+  NOA:
+    name: 노아
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 100
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10052.json
+    voice_proxy: false
+    register_raw: 여유로운 해요체·합니다체
+  YUK:
+    name: 유우카
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 73
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13010.json
+    voice_proxy: false
+    register_raw: 선생에게 해요체, 또래에게 직설적 반말
+  KYK:
+    name: 코유키
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 8
+    measured_dominant: 선생님
+    sample_lines: 80
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10063.json
+    voice_proxy: false
+    register_raw: 장난스러운 해요체
+  YUZ:
+    name: 유즈
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+    measured_dominant: 선생님
+    sample_lines: 65
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10018.json
+    voice_proxy: false
+    register_raw: 수줍은 해요체·합니다체
+  MOM:
+    name: 모모이
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 66
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13011.json
+    voice_proxy: false
+    register_raw: 활기찬 반말
+  MDR:
+    name: 미도리
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10016.json
+    voice_proxy: false
+    register_raw: 차분한 해요체
+  ARS:
+    name: 아리스
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 26
+    measured_dominant: 선생님
+    sample_lines: 83
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10015.json
+    voice_proxy: false
+    register_raw: 게임식 합니다체와 해요체
+  CHR:
+    name: 치히로
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 52
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20013.json
+    voice_proxy: false
+    register_raw: 건조한 반말
+  KTM:
+    name: 코타마
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 53
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26001.json
+    voice_proxy: false
+    register_raw: 정중한 합니다체 중심
+  HRE:
+    name: 하레
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 57
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23003.json
+    voice_proxy: false
+    register_raw: 느슨한 반말
+  MKI:
+    name: 마키
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 68
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10007.json
+    voice_proxy: false
+    register_raw: 쾌활한 반말
+  UTH:
+    name: 우타하
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 65
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23004.json
+    voice_proxy: false
+    register_raw: 차분하고 자신감 있는 반말
+  HBK:
+    name: 히비키
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 20
+    measured_dominant: 선생님
+    sample_lines: 49
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20000.json
+    voice_proxy: false
+    register_raw: 조용한 반말
+  KTR:
+    name: 코토리
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 73
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16002.json
+    voice_proxy: false
+    register_raw: 설명 좋아하는 해요체
+  SMR:
+    name: 스미레
+    school: 밀레니엄
+    declared_term: 트레이너
+    measured_counts:
+      트레이너: 16
+    measured_dominant: 트레이너
+    sample_lines: 72
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10012.json
+    voice_proxy: false
+    register_raw: 성실한 해요체·합니다체
+  REI:
+    name: 레이
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 30
+    measured_dominant: 선생님
+    sample_lines: 138
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10115.json
+    voice_proxy: false
+    register_raw: 밝고 성실한 해요체
+  HMR:
+    name: 히마리
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 35
+    measured_dominant: 선생님
+    sample_lines: 146
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20020.json
+    voice_proxy: false
+    register_raw: 화려하고 여유로운 해요체
+  EIM:
+    name: 에이미
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 72
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10001.json
+    voice_proxy: false
+    register_raw: 무덤덤한 반말
+  NRU:
+    name: 네루
+    school: 밀레니엄
+    declared_term: 선생
+    measured_counts:
+      선생: 17
+    measured_dominant: 선생
+    sample_lines: 63
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10008.json
+    voice_proxy: false
+    register_raw: 거칠고 자신감 있는 반말
+  ASN:
+    name: 아스나
+    school: 밀레니엄
+    declared_term: 주인님
+    measured_counts:
+      선생님: 2
+      주인님: 27
+    measured_dominant: 주인님
+    sample_lines: 67
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16001.json
+    voice_proxy: false
+    register_raw: 활기찬 반말
+  KRN:
+    name: 카린
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+      주인님: 1
+    measured_dominant: 선생님
+    sample_lines: 49
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20001.json
+    voice_proxy: false
+    register_raw: 단정한 반말
+  AKN:
+    name: 아카네
+    school: 밀레니엄
+    declared_term: 주인님
+    measured_counts:
+      선생님: 3
+      주인님: 23
+    measured_dominant: 주인님
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13000.json
+    voice_proxy: false
+    register_raw: 우아한 해요체·합니다체
+  TKI:
+    name: 토키
+    school: 밀레니엄
+    declared_term: 선생님
+    measured_counts:
+      선생님: 40
+    measured_dominant: 선생님
+    sample_lines: 161
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10062.json
+    voice_proxy: false
+    register_raw: 정확한 합니다체, 사적 장면의 어색한 해요체
+  NGS:
+    name: 나기사
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 63
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20024.json
+    voice_proxy: false
+    register_raw: 격식 있고 절제된 존댓말
+  MKA:
+    name: 미카
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 19
+    measured_dominant: 선생님
+    sample_lines: 75
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10059.json
+    voice_proxy: false
+    register_raw: 친근하고 감정적인 반말
+  SEA:
+    name: 세이아
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 20
+    measured_dominant: 선생님
+    sample_lines: 111
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10110.json
+    voice_proxy: false
+    register_raw: 차분하고 은유적인 존댓말
+  HFM:
+    name: 히후미
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 64
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10003.json
+    voice_proxy: false
+    register_raw: 밝고 성실한 해요체
+  AZS:
+    name: 아즈사
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 9
+    measured_dominant: 선생님
+    sample_lines: 75
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10019.json
+    voice_proxy: false
+    register_raw: 짧고 단정한 반말
+  HNK:
+    name: 하나코
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+    measured_dominant: 선생님
+    sample_lines: 57
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23007.json
+    voice_proxy: false
+    register_raw: 부드럽고 능청스러운 해요체
+  KHR:
+    name: 코하루
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 8
+    measured_dominant: 선생님
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10020.json
+    voice_proxy: false
+    register_raw: 감정이 빠른 반말
+  SZM:
+    name: 스즈미
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 64
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16003.json
+    voice_proxy: false
+    register_raw: 정중하고 경계심 있는 해요체
+  RES:
+    name: 레이사
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 20
+    measured_dominant: 선생님
+    sample_lines: 106
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10068.json
+    voice_proxy: false
+    register_raw: 힘차고 예의 바른 해요체
+  UUI:
+    name: 우이
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 21
+    measured_dominant: 선생님
+    sample_lines: 98
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10035.json
+    voice_proxy: false
+    register_raw: 매우 소심한 해요체
+  SMK:
+    name: 시미코
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 10
+    measured_dominant: 선생님
+    sample_lines: 49
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26004.json
+    voice_proxy: false
+    register_raw: 단정한 해요체·합니다체
+  ARI:
+    name: 아이리
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 26
+    measured_dominant: 선생님
+    sample_lines: 63
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23000.json
+    voice_proxy: false
+    register_raw: 온화하고 밝은 해요체
+  KZS:
+    name: 카즈사
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 85
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10049.json
+    voice_proxy: false
+    register_raw: 건조하고 솔직한 반말
+  YSM:
+    name: 요시미
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 10
+    measured_dominant: 선생님
+    sample_lines: 51
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26005.json
+    voice_proxy: false
+    register_raw: 앙칼지고 빠른 반말
+  NAT:
+    name: 나츠
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 17
+    measured_dominant: 선생님
+    sample_lines: 70
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10029.json
+    voice_proxy: false
+    register_raw: 느긋하고 사색적인 반말
+  MNE:
+    name: 미네
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 73
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10058.json
+    voice_proxy: false
+    register_raw: 장중하고 성실한 합니다체
+  SRN:
+    name: 세리나
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 48
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26003.json
+    voice_proxy: false
+    register_raw: 따뜻하고 정중한 해요체
+  HNE:
+    name: 하나에
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 50
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23002.json
+    voice_proxy: false
+    register_raw: 매우 밝은 해요체
+  TRG:
+    name: 츠루기
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 1
+    measured_dominant: 선생님
+    sample_lines: 65
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10013.json
+    voice_proxy: false
+    register_raw: 평상시 거친 반말, 선생 앞 당황 시 끊기는 반말
+  HSM:
+    name: 하스미
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 67
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13003.json
+    voice_proxy: false
+    register_raw: 엄격하고 정중한 해요체·합니다체
+  ICH:
+    name: 이치카
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 89
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10077.json
+    voice_proxy: false
+    register_raw: 친근한 '~슴다'체
+  MSR:
+    name: 마시로
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 9
+    measured_dominant: 선생님
+    sample_lines: 56
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20003.json
+    voice_proxy: false
+    register_raw: 정중하고 올곧은 합니다체
+  SKK:
+    name: 사쿠라코
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 70
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10061.json
+    voice_proxy: false
+    register_raw: 엄숙하고 부드러운 해요체·합니다체
+  HNT:
+    name: 히나타
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+    measured_dominant: 선생님
+    sample_lines: 94
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10036.json
+    voice_proxy: false
+    register_raw: 소심하고 정중한 해요체
+  MRI:
+    name: 마리
+    school: 트리니티
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 53
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23008.json
+    voice_proxy: false
+    register_raw: 온화하고 경건한 해요체·합니다체
+  MKT:
+    name: 마코토
+    school: 게헨나
+    declared_term: 선생
+    measured_counts:
+      선생님: 1
+      선생: 28
+    measured_dominant: 선생
+    sample_lines: 91
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20033.json
+    voice_proxy: false
+    register_raw: 과장되고 권위적인 반말
+  STK:
+    name: 사츠키
+    school: 게헨나
+    declared_term: 선생
+    measured_counts:
+      선생님: 1
+      선생: 27
+    measured_dominant: 선생
+    sample_lines: 92
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20040.json
+    voice_proxy: false
+    register_raw: 느긋하고 유혹적인 반말
+  IRH:
+    name: 이로하
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 8
+    measured_dominant: 선생님
+    sample_lines: 74
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20016.json
+    voice_proxy: false
+    register_raw: 나른하고 공손한 해요체
+  CAK:
+    name: 치아키
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 90
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10107.json
+    voice_proxy: false
+    register_raw: 매우 활기찬 해요체
+  IBK:
+    name: 이부키
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 27
+    measured_dominant: 선생님
+    sample_lines: 82
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16014.json
+    voice_proxy: false
+    register_raw: 천진한 아동식 반말
+  ARU:
+    name: 아루
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10000.json
+    voice_proxy: false
+    register_raw: 허세 섞인 반말
+  MTK:
+    name: 무츠키
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 67
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13006.json
+    voice_proxy: false
+    register_raw: 장난스럽고 친근한 반말
+  KYO:
+    name: 카요코
+    school: 게헨나
+    declared_term: 선생
+    measured_counts:
+      선생님: 1
+      선생: 13
+    measured_dominant: 선생
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13005.json
+    voice_proxy: false
+    register_raw: 낮고 건조한 반말
+  HRK:
+    name: 하루카
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 66
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16000.json
+    voice_proxy: false
+    register_raw: 극도로 소심한 존댓말
+  HNA:
+    name: 소라사키 히나
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+      선생: 1
+    measured_dominant: 선생님
+    sample_lines: 77
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10004.json
+    voice_proxy: false
+    register_raw: 조용하고 친밀한 반말
+  AKO:
+    name: 아코
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 61
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20008.json
+    voice_proxy: false
+    register_raw: 날카로운 해요체·합니다체
+  IOR:
+    name: 이오리
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 10
+    measured_dominant: 선생님
+    sample_lines: 67
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10006.json
+    voice_proxy: false
+    register_raw: 거칠고 직선적인 반말
+  CNT:
+    name: 치나츠
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 56
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26000.json
+    voice_proxy: false
+    register_raw: 정중하고 침착한 해요체·합니다체
+  HRN:
+    name: 하루나
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 7
+    measured_dominant: 선생님
+    sample_lines: 72
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10002.json
+    voice_proxy: false
+    register_raw: 우아하고 단정한 해요체
+  AKA:
+    name: 아카리
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 74
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13002.json
+    voice_proxy: false
+    register_raw: 밝고 능청스러운 해요체
+  IZM:
+    name: 이즈미
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 9
+    measured_dominant: 선생님
+    sample_lines: 79
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10009.json
+    voice_proxy: false
+    register_raw: 꾸밈없는 활기찬 반말
+  JNK:
+    name: 준코
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 16
+    measured_dominant: 선생님
+    sample_lines: 72
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13007.json
+    voice_proxy: false
+    register_raw: 감정적인 반말
+  FKA:
+    name: 후우카
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 13
+    measured_dominant: 선생님
+    sample_lines: 53
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23001.json
+    voice_proxy: false
+    register_raw: 현실적이고 다정한 해요체
+  JRI:
+    name: 주리
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 8
+    measured_dominant: 선생님
+    sample_lines: 56
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/26002.json
+    voice_proxy: false
+    register_raw: 성실하고 조심스러운 해요체
+  SNA:
+    name: 세나
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 75
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20012.json
+    voice_proxy: false
+    register_raw: 임상적이고 공식적인 합니다체
+  KSM:
+    name: 카스미
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+    measured_dominant: 선생님
+    sample_lines: 93
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10078.json
+    voice_proxy: false
+    register_raw: 선동적이고 연극적인 반말
+  MGU:
+    name: 메구
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts:
+      선생님: 12
+    measured_dominant: 선생님
+    sample_lines: 71
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10060.json
+    voice_proxy: false
+    register_raw: 크고 천진한 반말
+  KRR:
+    name: 키라라
+    school: 게헨나
+    declared_term: 쌤
+    measured_counts:
+      선생님: 5
+    measured_dominant: 선생님
+    sample_lines: 92
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10093.json
+    voice_proxy: false
+    register_raw: 가볍고 친근한 반말
+    unverifiable: '''쌤'' 는 카운트 대상 호칭이 아니어서 측정으로 확인되지 않았다'
+  ERK:
+    name: 에리카
+    school: 게헨나
+    declared_term: 선생님
+    measured_counts: null
+    measured_dominant: null
+    sample_lines: 0
+    confidence: low
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20058.json
+    voice_proxy: false
+    register_raw: 차분한 반말
+  NYA:
+    name: 니야
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 81
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20046.json
+    voice_proxy: false
+    register_raw: 능청스럽고 공손한 해요체
+  KHO:
+    name: 카호
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 84
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10065.json
+    voice_proxy: false
+    register_raw: 격식 있고 열성적인 존댓말
+  CHS:
+    name: 치세
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 11
+    measured_dominant: 선생님
+    sample_lines: 70
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13001.json
+    voice_proxy: false
+    register_raw: 느릿하고 시적인 반말
+  SZK:
+    name: 시즈코
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 22
+      주인님: 2
+    measured_dominant: 선생님
+    sample_lines: 69
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/23006.json
+    voice_proxy: false
+    register_raw: 밝고 서비스 정신 강한 해요체
+  PNA:
+    name: 피나
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 17
+    measured_dominant: 선생님
+    sample_lines: 68
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16004.json
+    voice_proxy: false
+    register_raw: 열혈 협객풍 존댓말과 구어체
+  UMK:
+    name: 우미카
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 29
+    measured_dominant: 선생님
+    sample_lines: 110
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10090.json
+    voice_proxy: false
+    register_raw: 정중하고 들뜬 해요체
+  CBK:
+    name: 츠바키
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 20
+    measured_dominant: 선생님
+    sample_lines: 77
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/13009.json
+    voice_proxy: false
+    register_raw: 느긋한 반말
+  MMR:
+    name: 미모리
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 31
+    measured_dominant: 선생님
+    sample_lines: 74
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10034.json
+    voice_proxy: false
+    register_raw: 우아하고 세심한 해요체
+  KDE:
+    name: 카에데
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 31
+    measured_dominant: 선생님
+    sample_lines: 101
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/20015.json
+    voice_proxy: false
+    register_raw: 어린아이 같은 활기찬 반말
+  MCR:
+    name: 미치루
+    school: 백귀야행
+    declared_term: 선생
+    measured_counts:
+      선생: 17
+    measured_dominant: 선생
+    sample_lines: 98
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/16009.json
+    voice_proxy: false
+    register_raw: 허세와 당황이 섞인 반말
+  TKY:
+    name: 츠쿠요
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 15
+    measured_dominant: 선생님
+    sample_lines: 88
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10040.json
+    voice_proxy: false
+    register_raw: 매우 소심한 해요체
+  IZN:
+    name: 이즈나
+    school: 백귀야행
+    declared_term: 주군
+    measured_counts:
+      선생님: 1
+    measured_dominant: 선생님
+    sample_lines: 88
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10014.json
+    voice_proxy: false
+    register_raw: 밝고 충성스러운 해요체·합니다체
+    unverifiable: '''주군'' 는 카운트 대상 호칭이 아니어서 측정으로 확인되지 않았다'
+  NGU:
+    name: 나구사
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 14
+    measured_dominant: 선생님
+    sample_lines: 96
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10119.json
+    voice_proxy: false
+    register_raw: 과묵하고 절제된 반말
+  RNG:
+    name: 렌게
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 15
+      선생: 2
+    measured_dominant: 선생님
+    sample_lines: 96
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10082.json
+    voice_proxy: false
+    register_raw: 열혈하고 솔직한 반말
+  KKY:
+    name: 키쿄
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 18
+    measured_dominant: 선생님
+    sample_lines: 91
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10083.json
+    voice_proxy: false
+    register_raw: 냉정하고 간결한 반말
+  YKR:
+    name: 유카리
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts:
+      선생님: 19
+    measured_dominant: 선생님
+    sample_lines: 82
+    confidence: high
+    voice_source: https://ba-l10n.cnfast.top/data/common/voice/10081.json
+    voice_proxy: false
+    register_raw: 고풍스럽고 품위 있는 존댓말
+  KZN:
+    name: 쿠즈노하
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts: null
+    measured_dominant: null
+    sample_lines: 0
+    confidence: low
+    voice_source: null
+    voice_proxy: false
+    register_raw: 사극풍의 차분한 존댓말
+  AYA:
+    name: 아야메
+    school: 백귀야행
+    declared_term: 선생님
+    measured_counts: null
+    measured_dominant: null
+    sample_lines: 0
+    confidence: low
+    voice_source: null
+    voice_proxy: false
+    register_raw: 친절하고 당당한 반말

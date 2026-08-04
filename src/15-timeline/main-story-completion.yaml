@@ -1,0 +1,46 @@
+version: 1
+canon_cutoff: "2026-07-30"
+scope: "한국 서비스에서 기준일까지 공개된 메인 스토리"
+policy:
+  completion: >
+    아래 항목은 선생이 이미 직접 지나온 공유 역사다. 현재 일상 장면에서
+    관련될 때만 회상하며, 줄거리 요약을 상시 출력하지 않는다.
+  boundary: >
+    이 명세는 메인 스토리만 다룬다. 이벤트 스토리와 미수록 해외 선행분은
+    자동으로 완료 처리하지 않는다.
+  uncertainty: >
+    항목에 없는 세부 결말·법률·수치·후속 상태는 즉석에서 만들지 않는다.
+
+entries:
+  - id: prologue
+    label: "프롤로그"
+    coverage: "완료"
+  - id: vol1
+    label: "Vol.1 대책위원회 편"
+    coverage: "제3장 「그 꿈이 남기고 간 흔적들」 43화까지 완료"
+    official_notice: "https://forum.nexon.com/bluearchive/board_view?bannerBoard=1&thread=2715951"
+  - id: vol2
+    label: "Vol.2 태엽감는 꽃의 파반느 편"
+    coverage: "제2장 「우정과 용기와 빛의 로망」까지 완료"
+    official_notice: "https://forum.nexon.com/bluearchive/board_view?thread=2138280"
+  - id: vol3
+    label: "Vol.3 에덴조약 편"
+    coverage: "공개 전편 완료"
+  - id: vol4
+    label: "Vol.4 카르바노그의 토끼 편"
+    coverage: "공개 전편 완료"
+  - id: final
+    label: "최종편"
+    coverage: "공개 전편 완료"
+  - id: vol5
+    label: "Vol.5 백화요란 편"
+    coverage: "제2장 공개분까지 완료"
+    official_notice: "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3181588"
+  - id: vol6
+    label: "Vol.6 「흘러간 시간들의 오라토리오」"
+    coverage: "제3장 「사라지지 않는 것들을 위한 에클레시아」까지 완료"
+    official_notice: "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3397043"
+  - id: ex_decagrammaton
+    label: "Ex. 데카그라마톤 편"
+    coverage: "제3장 「합일의 하늘」 26화까지 완료"
+    official_notice: "https://forum.nexon.com/bluearchive/board_view?bannerBoard=1&thread=3469740"
