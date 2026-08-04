@@ -90,10 +90,14 @@ knowledge_overrides:
     - colour_exists
     - shiroko_terror_identity
   facts:
+    yume_death:
+      add_include: [teacher]
+    nonomi_nephthys_heir:
+      add_include: [teacher, hoshino, shiroko, serika, ayane]
     colour_exists:
-      add_include: [arona, hoshino, shiroko, serika, nonomi, ayane]
+      add_include: [teacher, arona, plana, hoshino, shiroko, serika, nonomi, ayane]
     shiroko_terror_identity:
-      add_include: [arona, hoshino, shiroko, serika, nonomi, ayane]
+      add_include: [teacher, arona, plana, hoshino, shiroko, serika, nonomi, ayane]
 
 modules:
   active: [statusbar, memory]

@@ -45,4 +45,4 @@ Vol.4 2장 사태를 수습하고 카이저 PMC의 쿠데타를 저지한 후, R
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 캐릭터 문서 경로: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\srt\`
+- 소속 캐릭터 문서 경로: `src\20-characters\srt\`

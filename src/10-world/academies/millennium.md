@@ -53,4 +53,4 @@ Vol.2 파반느 편과 데카그라마톤 편, Code: BOX, 5주년 강철대륙 �
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 캐릭터 문서 경로: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\millennium\`
+- 소속 캐릭터 문서 경로: `src\20-characters\millennium\`

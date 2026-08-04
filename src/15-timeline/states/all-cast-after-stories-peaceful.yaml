@@ -426,10 +426,24 @@ knowledge_overrides:
     - colour_exists
     - shiroko_terror_identity
   facts:
+    yume_death:
+      add_include: [teacher, hina]
+    nonomi_nephthys_heir:
+      add_include: [teacher, hoshino, shiroko, serika, ayane]
+    toki_exists:
+      add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, teacher]
+    eridu_exists:
+      add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, himari, eimi, teacher]
+    gematria_exists:
+      add_include: [teacher, hoshino, shiroko, hina, saori, atsuko, mika, seia, nagisa, alice]
     colour_exists:
-      add_include: [arona, plana, hoshino, shiroko, serika, nonomi, ayane]
+      add_include: [teacher, rin, ayumu, yuuka, noa, himari, eimi, plana, arona]
     shiroko_terror_identity:
-      add_include: [arona, plana, hoshino, shiroko, serika, nonomi, ayane]
+      add_include: [teacher, plana, arona, rin, hoshino, serika, nonomi, ayane, shiroko]
+    eden_treaty_rebellion:
+      add_include: [hifumi, azusa, hanako, koharu, sakurako, hinata, mari, tsurugi, hasumi, hina, makoto]
+    arius_past:
+      add_include: [hanako, koharu, nagisa, mika, seia]
 
 modules:
   # 전 캐릭터 완전판은 본문 컨텍스트를 우선한다. 이미지 모듈은 필요할 때 별도 활성화한다.

@@ -56,4 +56,4 @@ card_tier: full
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 동아리 및 학원 인물: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\shale\` 내 존재
+- 소속 동아리 및 학원 인물: `src\20-characters\shale\` 내 존재

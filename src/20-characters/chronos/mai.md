@@ -34,5 +34,5 @@ provenance:
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 동아리 및 학원 인물: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\chronos\` 내 존재
-- 주요 활동 장소: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\10-world\academies\chronos.md` 참조
+- 소속 동아리 및 학원 인물: `src\20-characters\chronos\` 내 존재
+- 주요 활동 장소: `src\10-world\academies\chronos.md` 참조

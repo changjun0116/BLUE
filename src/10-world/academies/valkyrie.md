@@ -50,4 +50,4 @@ Vol.4 메인 스토리와 색채 사태 수습 이후, 카이저 코퍼레이션
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 캐릭터 문서 경로: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\valkyrie\`
+- 소속 캐릭터 문서 경로: `src\20-characters\valkyrie\`

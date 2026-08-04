@@ -1332,8 +1332,10 @@ characters:
     name: 프라나
     academy: shale
     club: null
-    aliases: []
-    variants: {}
+    aliases:
+    - A.R.O.N.A
+    variants:
+      pre_alliance: PAN
     availability: gated
   rei:
     media_code: REI

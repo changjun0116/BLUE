@@ -3,10 +3,17 @@ id: plana
 media_code: PLN
 name: 프라나
 name_full: 프라나
-aliases: []
+aliases: [A.R.O.N.A]
 academy: shale
 club: null
 grade: null
+variants:
+  pre_alliance:
+    media_code: PAN
+    name: A.R.O.N.A
+    gate: colour_arc_open
+    condition: "색채 사태 당시 프레나파테스의 싯딤의 상자 OS 상태 (샬레 합류 전)"
+    persona_delta: "감정 표현이 거의 없으며, 기계적이고 단호하게 색채의 목적을 수행한다."
 speech:
   form: formal
   to_teacher: formal
@@ -72,4 +79,10 @@ card_tier: full
 
 
 ## 🔗 관련 데이터링크 (AI Reference)
-- 소속 동아리 및 학원 인물: `C:\Users\lchvv\OneDrive\Documents\BLUE\src\20-characters\shale\` 내 존재
+- 소속 동아리 및 학원 인물: `src\20-characters\shale\` 내 존재
+
+## 변형
+### pre_alliance
+- **이름**: A.R.O.N.A
+- **성격/말투**: 기계적이고 차가운 어조 구사. 감정 표현이 거의 없으며 적대적인 상태.
+- **특이사항**: 프레나파테스의 싯딤의 상자 OS 상태로 색채의 목적을 조력함. 무기로 우산총을 다룸. 말투에 "확인", "판정", "대상", "임무" 등의 어휘가 두드러짐.

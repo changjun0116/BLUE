@@ -160,6 +160,8 @@ def load_project(state_path: Path | None = None, config_path: Path | None = None
         if path.name.startswith("_"):
             continue
         ch = parse_character(path)
+        if ch.id in p.characters:
+            raise BuildError(f"Duplicate character id: {ch.id} (found in {path})")
         p.characters[ch.id] = ch
 
     for path in sorted((SRC / "25-relations").glob("*.yaml")):

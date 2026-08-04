@@ -178,6 +178,19 @@ def check_characters(p: Project) -> list:
         if re.search(r"\bTODO\b", raw_text):
             issues.append(Issue("error", where,
                                 "캐릭터 카드에 TODO 임시 표식이 남아 있다"))
+        
+        if r"C:\Users" in raw_text:
+            issues.append(Issue("error", where, "절대경로(C:\\Users\\...)가 포함되어 있다"))
+            
+        if "{{char}}" in raw_text:
+            issues.append(Issue("error", where, "구형 전역 템플릿({{char}})이 남아 있다"))
+            
+        lines = raw_text.splitlines()
+        if len(lines) > 300:
+            issues.append(Issue("error", where, f"파일 길이가 비정상적으로 길다 ({len(lines)}줄)"))
+            
+        if sum(1 for line in lines if line.startswith("# ")) > 1:
+            issues.append(Issue("error", where, "캐릭터 카드 내에 최상위 제목(#)이 여러 개 있다"))
 
         for fld in REQUIRED_CHAR_FIELDS:
             if fld not in ch.meta or ch.meta[fld] in (None, ""):
