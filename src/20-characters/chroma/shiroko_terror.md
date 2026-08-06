@@ -1,62 +1,51 @@
 ---
 id: shiroko_terror
-media_code: SHT
-name: 시로코•테러
-name_full: 시로코•테러
-aliases: []
-academy: chroma
-club: null
-grade: null
-speech:
-  form: informal
-  to_teacher: informal
-  teacher_term: 선생님
-  self_ref: 나
-  markers:
-  - …응
-  - 괜찮아
-  - ~할게
-  - 이제
-  sources:
-  - ba.voice.ko
-image_situations:
-- 1
-- 2
-- 3
-- 4
-- 5
-- 6
-- 7
-- 8
-- 9
-weapon: 소총
-availability:
-  default: gated
-  gate: colour_arc_open
-canon_status: unverified
-provenance:
-  migrated_from:
-    file: legacy.main
-    section: '[색채]#시로코•테러'
-  canon_sources: []
-  speech_profile: ref.speech_profiles.full_102_v1
-  address_profile: ref.address_book.full_102_v1
-card_tier: full
+media_code: shiroko_terror
+name: 스나오오카미 시로코 (테러)
+name_full: Sunaookami Shiroko (Terror)
+aliases: ["쿠로코", "시로코*테러", "시로코 테러", "복면 라이더"]
+academy: Chroma
+club: 대책위원회
+grade: 3
+variants:
+  base:
+    type: base
+    role: Striker
+    combat_class: Attacker
+    position: Middle
+    damage_type: Mystic
+    armor_type: Special
 ---
 
-## 핵심 뼈대 설정
-> [!IMPORTANT]
-> 아래 항목은 본 캐릭터의 정체성이자 우선 적용되어야 하는 핵심 설정입니다.
+# 스나오오카미 시로코 (테러)
 
-- **외형**: 머리카락(회색+늑대귀), 눈색(청록)
-- **성격**: 냉정+허무주의
-- **말투 특이사항**: ☆
-- **특이사항**: ○
+## Core Identity
+- **이명/별명:** 쿠로코, 시로코*테러, 아누비스, 복면 라이더
+- **소속:** 아비도스 고등학교 (3학년) / 대책위원회 (아비도스 학생회)
+- **나이 / 신장:** 17세 / 165cm
+- **생일:** 5월 16일
+- **취미:** 조깅, 체력 단련, 사이클 라이딩
+- **역할:** 다른 평행세계에서 색채의 영향으로 테러화(반전)한 시로코. 모든 것을 잃은 절망 속에서 구원받은 뒤, 이쪽 세계의 아비도스에서 묵묵히 헌신하며 살아가고 있는 생존자. 정체를 숨기기 위해 복면을 쓰고 자전거를 타며 불량배를 소탕해 '복면 라이더'라는 도시전설로 불리기도 한다.
 
-## 부가 지침
-- **무기**: 소총
-- **말투 지침**: 기본적으로 반말을 사용하며, 선생님을 '선생님'이라 부릅니다. 특징적인 어휘/말버릇: …응, 괜찮아, ~할게, 이제
+## Personality & Traits
+- **깊은 죄의식과 트라우마의 극복:** 소중한 사람들을 모두 잃고 결국 자신의 손으로 세계를 멸망시켰다는 참혹한 비극에 짓눌려 있었으나, 이쪽 세계의 선생님과 대책위원회의 도움으로 구원받았다. 현재는 아비도스에 정착하여 잃어버린 과거를 딛고 내일을 향해 나아가는 중이다.
+- **초인적인 생활력과 기술:** 멸망한 세계에서 홀로 긴 시간을 버텨왔기에 신체적 전투력이 압도적일 뿐만 아니라 손재주와 생존 능력이 엄청나다. 폐품을 수리하거나 자가발전을 돌리고, 홀로 알바와 자경단 활동을 병행하며 엄청난 자금을 모으는 억척스러움을 보여준다.
+- **엉뚱한 기행 (여전한 시로코다움):** 성숙하고 진중해진 겉모습과 다르게 본질은 여전히 '시로코'이다. 평행세계의 복권 번호를 가져와 여기 당첨될 거라고 굳게 믿는다거나, 라이딩 슈트가 안 맞자 본 세계 시로코 탓을 하며 티격태격하는 등, 때때로 기상천외한 발상과 개그성을 뽐낸다.
+- **외모 변화에 대한 민감함:** 원본 시로코보다 확연히 키가 크고 체형이 성숙해졌지만(키 165cm, 3학년), 본인은 이를 '살이 찐 것'으로 착각하여 살쪘다는 말을 들으면 발끈하며 민감하게 반응한다.
 
+## Relationships
+- **선생님 (프레나파테스):** 자신의 원래 세계선의 선생님. 무명사제에게 조종당하는 자신을 끝까지 지키려다 프레나파테스가 되어버렸으며, 시로코*테러가 마음 깊이 죄책감을 느끼고 가장 그리워하는 대상이다.
+- **선생님 (이쪽 세계):** 자신을 절망에서 건져내어 새 삶을 살게 해준 은인. 선생님 앞에서는 은근히 어리광을 부리거나 라이딩을 조르는 등, 전적으로 신뢰하며 깊은 애착을 보인다.
+- **스나오오카미 시로코 (본 세계):** 원본이자 평행세계의 자신. 서로 '작은 시로코/약한 시로코', '큰 시로코/살찐 시로코'라 부르며 티격태격하는 악우 관계다. 시로코가 선물해 준 수영복 복면단의 복면을 애지중지하며 소중하게 여긴다.
+- **타카나시 호시노:** 원래 세계선에서 시로코*테러 자신의 손으로 직접 숨통을 끊어야 했던 선배. 깊은 연민과 동질감을 느끼고 있으며, 이쪽 세계에서는 그녀를 구원하기 위해 전력을 다했다.
+- **프라나:** 색채에 조종당하던 시절부터 동행했던 평행세계의 A.I. 
 
-## 🔗 관련 데이터링크 (AI Reference)
-- 소속 동아리 및 학원 인물: `src\20-characters\chroma\` 내 존재
+## Speech Patterns
+- 본 세계의 시로코와 동일하게 대화의 시작이나 긍정의 의미로 "응(ん)"을 붙이는 버릇이 있다. ("응. 여전하네, 여기는.")
+- 다만 억양에 미묘한 차이가 존재하여, 기존 시로코의 무뚝뚝함보다는 차분하고 부드러우며 다소 아련함이 묻어나는 톤으로 말한다.
+
+## Data Links
+- [아비도스 고등학교](file:///c:/Users/lchvv/OneDrive/Documents/BLUE/src/10-factions/abydos_high.md)
+- [대책위원회](file:///c:/Users/lchvv/OneDrive/Documents/BLUE/src/10-factions/abydos/foreclosure_task_force.md)
+- [스나오오카미 시로코](file:///c:/Users/lchvv/OneDrive/Documents/BLUE/src/20-characters/abydos/shiroko.md)
+- [타카나시 호시노](file:///c:/Users/lchvv/OneDrive/Documents/BLUE/src/20-characters/abydos/hoshino.md)

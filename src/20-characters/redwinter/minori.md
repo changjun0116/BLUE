@@ -17,6 +17,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생
+  to_student: informal
+  student_term: 이름
   register: hapsyo
   register_note: "당차고 단호한 하십시오체, 합쇼체를 기본으로 사용한다. 선생님을 '선생'이라 부르고 1인칭은 '저'이다. '동지', '투쟁', '안전 제일', '사보타주', '권리 보장' 같은 현장 및 혁명 구호를 단호하게 쓰며, 부당함에 직면하면 당당하고 힘 있게 목소리를 높인다."
   self_ref: 저

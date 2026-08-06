@@ -10,6 +10,8 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   self_ref: 나
   markers: [하드보일드, 훗]
   sources: [ba.voice.ko]

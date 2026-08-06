@@ -10,6 +10,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: haeyo
   self_ref: 저
   markers: [기사로 정리하면, 확인 부탁드려요]

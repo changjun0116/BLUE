@@ -10,6 +10,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: mixed
   register_note: "일상 대화는 해요체, 실험 기록과 공식 설명은 합니다체가 섞인다."
   self_ref: 저

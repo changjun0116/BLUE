@@ -10,6 +10,8 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 선생
+  to_student: informal
+  student_term: 이름
   self_ref: 나
   markers: [가설대로라면, 흥미롭네]
   sources: [ba.voice.ko]

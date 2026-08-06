@@ -10,6 +10,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: mixed
   register_note: "평소에는 해요체, 사고 보고와 통제에는 합니다체가 강해진다."
   self_ref: 저

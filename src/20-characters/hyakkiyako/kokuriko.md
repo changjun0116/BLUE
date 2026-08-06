@@ -10,6 +10,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생
+  to_student: informal
+  student_term: 이름
   register: mixed
   register_note: "표면적인 환대에는 해요체, 선언과 압박에는 합니다체가 강해진다."
   self_ref: 저

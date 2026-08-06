@@ -16,6 +16,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: haeyo
   register_note: "조심스럽고 정중한 해요체를 기본으로 사용한다. 선생님을 '선생님'이라 부르고 1인칭은 '저'이다. 평소에는 수줍고 차분하게 별자리나 관측 내용을 이야기하지만, 몰래 관찰하던 것이 들통나거나 당황하면 목소리가 뒤집히며 횡설수설하고 빠르게 변명을 늘어놓는다."
   self_ref: 저

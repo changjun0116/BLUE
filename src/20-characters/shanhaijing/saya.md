@@ -17,6 +17,8 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 선생
+  to_student: informal
+  student_term: 이름
   register_note: "자신만만하고 거침없는 반말을 사용한다. 스스로를 '나님(ぼく様)'이라 칭하며 문장 끝에 '~인 것이다(~なのだ)', '~라구', '음-하-하-핫!' 같은 건방지고 당당한 어투를 붙인다. 연구 설명을 할 때는 천재다운 자부심을 드러낸다."
   self_ref: 나님
   markers:

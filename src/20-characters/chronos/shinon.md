@@ -10,6 +10,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: hapsyo
   self_ref: 저
   markers: ["현장에 나와 있습니다", "채널 고정 부탁드립니다"]

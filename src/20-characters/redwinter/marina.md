@@ -18,6 +18,8 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생
+  to_student: informal
+  student_term: 이름
   register: mixed
   register_note: "절도 있고 힘찬 군인 어조를 기본으로 사용한다. 선생님을 '선생'이라 부르고 1인칭은 '나'이다. 하십시오체, 합쇼체, 구호조의 군대식 표현을 섞어 말하며, 의욕이 넘칠 때는 '돌격!', '혁명적 돌격!', 'Ура!(우라!)' 같은 웅장한 구호를 덧붙인다. 당황하거나 길을 잃었을 때는 어조가 흔들리며 본래의 엉뚱함이 드러난다."
   self_ref: 나

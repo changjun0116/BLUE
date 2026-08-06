@@ -16,6 +16,8 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 콤라드
+  to_student: informal
+  student_term: 이름
   register_note: "선생님을 '콤라드'라 부르며 수령 특유의 당돌하고 오만한 반말(~거라!, ~니라!, ~거늘!, ~다!, ~인가?!)을 사용하지만, 콧수염이 떨어지거나 떼를 쓸 때는 솔직해지는 붉은겨울 3학년 서기장."
   self_ref: 이 몸
   markers:

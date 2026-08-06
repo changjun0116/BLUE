@@ -21,14 +21,16 @@ characters:
     variants: {}
     availability: available
   akari:
-    media_code: AKA
-    name: 아카리
-    academy: gehenna
-    club: gourmet
+    media_code: ''
+    name: 와니부치 아카리
+    academy: null
+    club: null
     aliases:
-    - 와니부치 아카리
-    - 와니부치
-    variants: {}
+    - 아카리
+    - Akari
+    - Wanibuchi Akari
+    variants:
+      default: null
     availability: available
   akemi:
     media_code: ''
@@ -50,11 +52,15 @@ characters:
     media_code: AKO
     name: 아코
     academy: gehenna
-    club: prefect
+    club: prefect_team
     aliases:
     - 아마우 아코
     - 아마우
-    variants: {}
+    - 아코
+    - Ako
+    - Amau Ako
+    variants:
+      dress: DAKO
     availability: available
   alice:
     media_code: ARS
@@ -64,6 +70,7 @@ characters:
     aliases:
     - 텐도 아리스
     - 텐도
+    - 아리스
     variants: {}
     availability: gated
   aoba:
@@ -105,7 +112,6 @@ characters:
     - 아로나 선배
     - Arona
     - ARONA
-    - A.R.O.N.A
     - 싯딤의 상자 OS
     - 싯딤의 상자 관리자
     - 메인 OS
@@ -119,6 +125,7 @@ characters:
     aliases:
     - 리쿠하치마 아루
     - 리쿠하치마
+    - 아루
     variants: {}
     availability: available
   asuna:
@@ -163,8 +170,11 @@ characters:
     aliases:
     - 오쿠소라 아야네
     - 오쿠소라
+    - 아야네
+    - Ayane
+    - Okusora Ayane
     variants:
-      swimsuit: ZAY
+      swimsuit: SAY
     availability: available
   ayumu:
     media_code: ''
@@ -192,7 +202,8 @@ characters:
     aliases:
     - 시라스 아즈사
     - 시라스
-    variants: {}
+    variants:
+      base: null
     availability: available
   cherino:
     media_code: CRN
@@ -228,17 +239,25 @@ characters:
     aliases:
     - 카가미 치히로
     - 카가미
+    - 치히로
+    - 부부장
+    - 쀼장
+    - 치머니
+    - 치쨩
     variants: {}
     availability: available
   chinatsu:
-    media_code: CNT
+    media_code: CHINATSU
     name: 치나츠
     academy: gehenna
-    club: prefect
+    club: prefect_team
     aliases:
     - 히노미야 치나츠
-    - 히노미야
-    variants: {}
+    - 치나츠
+    - Chinatsu
+    - Hinomiya Chinatsu
+    variants:
+      hotspring: OCHINATSU
     availability: available
   chise:
     media_code: CHS
@@ -258,7 +277,8 @@ characters:
     aliases:
     - 이즈미모토 에이미
     - 이즈미모토
-    variants: {}
+    variants:
+      base: null
     availability: available
   eri:
     media_code: ''
@@ -348,6 +368,9 @@ characters:
     aliases:
     - 오마가리 하레
     - 오마가리
+    - 하레
+    - Hare
+    - Omagari Hare
     variants: {}
     availability: available
   haruka:
@@ -358,17 +381,23 @@ characters:
     aliases:
     - 이구사 하루카
     - 이구사
-    variants: {}
+    - 하루카
+    - Haruka
+    - Igusa Haruka
+    variants:
+      new_year: NHR
+      dress: DHR
     availability: available
   haruna:
-    media_code: HRN
+    media_code: HAR
     name: 하루나
     academy: gehenna
     club: gourmet
     aliases:
     - 쿠로다테 하루나
-    - 쿠로다테
-    variants: {}
+    - 하루나
+    variants:
+      base: null
     availability: available
   hasumi:
     media_code: HSM
@@ -391,14 +420,16 @@ characters:
     variants: {}
     availability: available
   hifumi:
-    media_code: HFM
-    name: 히후미
-    academy: trinity
-    club: makeup_work
+    media_code: hifumi
+    name: 아지타니 히후미
+    academy: Trinity
+    club: 보충수업부
     aliases:
-    - 아지타니 히후미
-    - 아지타니
-    variants: {}
+    - 히후미
+    - 파우스트
+    - 수영복 복면단 리더
+    variants:
+      base: null
     availability: available
   hikari:
     media_code: ''
@@ -418,17 +449,23 @@ characters:
     aliases:
     - 아케보시 히마리
     - 아케보시
-    variants: {}
+    variants:
+      base: null
     availability: available
   hina:
     media_code: HNA
     name: 히나
     academy: gehenna
-    club: prefect
+    club: prefect_team
     aliases:
     - 소라사키 히나
     - 소라사키
-    variants: {}
+    - 히나
+    - Hina
+    - Sorasaki Hina
+    variants:
+      swimsuit: SHNA
+      dress: DHNA
     availability: available
   hinata:
     media_code: HNT
@@ -438,7 +475,10 @@ characters:
     aliases:
     - 와카바 히나타
     - 와카바
-    variants: {}
+    - Wakaba Hinata
+    variants:
+      default: null
+      swimsuit: null
     availability: available
   hiromi:
     media_code: ''
@@ -501,14 +541,18 @@ characters:
     variants: {}
     availability: available
   iori:
-    media_code: IOR
+    media_code: IORI
     name: 이오리
     academy: gehenna
-    club: prefect
+    club: prefect_team
     aliases:
     - 시로미 이오리
     - 시로미
-    variants: {}
+    - 이오리
+    - Iori
+    - Shiromi Iori
+    variants:
+      swimsuit: SIORI
     availability: available
   iroha:
     media_code: IRH
@@ -528,7 +572,10 @@ characters:
     aliases:
     - 시시도우 이즈미
     - 시시도우
-    variants: {}
+    - Shishidou Izumi
+    variants:
+      default: null
+      swimsuit: null
     availability: available
   izuna:
     media_code: IZN
@@ -548,7 +595,10 @@ characters:
     aliases:
     - 아카시 준코
     - 아카시
-    variants: {}
+    - Akashi Junko
+    variants:
+      default: null
+      new_year: null
     availability: available
   juri:
     media_code: JRI
@@ -671,14 +721,19 @@ characters:
     variants: {}
     availability: available
   kayoko:
-    media_code: KYO
+    media_code: KYK
     name: 카요코
     academy: gehenna
     club: problem_solver_68
     aliases:
     - 오니카타 카요코
     - 오니카타
-    variants: {}
+    - 카요코
+    - Kayoko
+    - Onikata Kayoko
+    variants:
+      new_year: NYK
+      dress: DYK
     availability: available
   kazusa:
     media_code: KZS
@@ -700,7 +755,8 @@ characters:
     - 케이
     - 텐도 케이
     - Kei
-    variants: {}
+    variants:
+      base: null
     availability: available
   kikyou:
     media_code: KKY
@@ -710,6 +766,7 @@ characters:
     aliases:
     - 키류 키쿄
     - 키류
+    - 캬루
     variants: {}
     availability: available
   kirara:
@@ -767,14 +824,14 @@ characters:
       swimsuit: CH0356
     availability: available
   koharu:
-    media_code: KHR
-    name: 코하루
-    academy: trinity
-    club: makeup_work
+    media_code: koharu
+    name: 시모에 코하루
+    academy: Trinity
+    club: 보충수업부
     aliases:
-    - 시모에 코하루
-    - 시모에
-    variants: {}
+    - 코하루
+    variants:
+      base: null
     availability: available
   kokona:
     media_code: ''
@@ -818,7 +875,10 @@ characters:
     club: veritas
     aliases:
     - 오토세 코타마
+    - 코타마
     - 오토세
+    - Kotama
+    - Otose Kotama
     variants: {}
     availability: available
   kotori:
@@ -916,8 +976,12 @@ characters:
     club: sisterhood
     aliases:
     - 이오치 마리
-    - 이오치
-    variants: {}
+    - 마리
+    - Iochi Mari
+    variants:
+      default: null
+      gym: null
+      idol: null
     availability: available
   marina:
     media_code: MRN
@@ -986,13 +1050,13 @@ characters:
     variants: {}
     availability: available
   mika:
-    media_code: MKA
+    media_code: MIK
     name: 미카
     academy: trinity
     club: tea_party
     aliases:
     - 미소노 미카
-    - 미소노
+    - 미카
     variants: {}
     availability: available
   mimori:
@@ -1164,6 +1228,7 @@ characters:
     aliases:
     - 사이바 모모이
     - 사이바
+    - 모모이
     variants: {}
     availability: available
   momoka:
@@ -1184,17 +1249,19 @@ characters:
     aliases:
     - 아사기 무츠키
     - 아사기
+    - 무츠키
     variants: {}
     availability: available
   nagisa:
-    media_code: NGS
-    name: 나기사
-    academy: trinity
-    club: tea_party
+    media_code: nagisa
+    name: 키리후지 나기사
+    academy: Trinity
+    club: 티파티
     aliases:
-    - 키리후지 나기사
-    - 키리후지
-    variants: {}
+    - 나기사
+    - 의심암귀
+    variants:
+      base: null
     availability: available
   nagomi:
     media_code: ''
@@ -1270,6 +1337,7 @@ characters:
     aliases:
     - 우시오 노아
     - 우시오
+    - 노아
     variants: {}
     availability: available
   nodoka:
@@ -1294,6 +1362,8 @@ characters:
     aliases:
     - 이자요이 노노미
     - 이자요이
+    - Nonomi
+    - Izayoi Nonomi
     variants:
       swimsuit: ZNM
     availability: available
@@ -1457,7 +1527,10 @@ characters:
     aliases:
     - 우타즈미 사쿠라코
     - 우타즈미
-    variants: {}
+    - Utazumi Sakurako
+    variants:
+      default: null
+      idol: null
     availability: available
   saori:
     media_code: SAO
@@ -1500,14 +1573,17 @@ characters:
       casual: null
     availability: available
   seia:
-    media_code: SEA
-    name: 세이아
-    academy: trinity
-    club: tea_party
+    media_code: seia
+    name: 유리조노 세이아
+    academy: Trinity
+    club: 티파티
     aliases:
-    - 유리조노 세이아
-    - 유리조노
-    variants: {}
+    - 세이아
+    - 예언의 대천사
+    - 스포일러 폭스
+    - 벙어리 세이아
+    variants:
+      base: null
     availability: available
   sena:
     media_code: SNA
@@ -1595,13 +1671,18 @@ characters:
       young: YSR
     availability: available
   shiroko_terror:
-    media_code: SHT
-    name: 시로코•테러
-    academy: chroma
-    club: null
-    aliases: []
-    variants: {}
-    availability: gated
+    media_code: shiroko_terror
+    name: 스나오오카미 시로코 (테러)
+    academy: Chroma
+    club: 대책위원회
+    aliases:
+    - 쿠로코
+    - 시로코*테러
+    - 시로코 테러
+    - 복면 라이더
+    variants:
+      base: null
+    availability: available
   shizuko:
     media_code: SZK
     name: 시즈코
@@ -1702,7 +1783,10 @@ characters:
     aliases:
     - 모리즈키 스즈미
     - 모리즈키
-    variants: {}
+    - Morizuki Suzumi
+    variants:
+      default: null
+      magical: null
     availability: available
   takane:
     media_code: ''
@@ -1899,6 +1983,7 @@ characters:
     aliases:
     - 하야세 유우카
     - 하야세
+    - 유우카
     variants: {}
     availability: available
   yuzu:
@@ -1909,6 +1994,7 @@ characters:
     aliases:
     - 하나오카 유즈
     - 하나오카
+    - 유즈
     variants: {}
     availability: available
 reserved:

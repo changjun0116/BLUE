@@ -13,6 +13,8 @@ speech:
   form: informal
   to_teacher: formal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   register: haeyo
   self_ref: 나
   markers:

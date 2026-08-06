@@ -90,6 +90,8 @@ speech:
   register_note: null          # register=mixed 일 때 필수. 무엇이 둘을 가르는가
   to_teacher: informal         # 선생 상대의 형식
   teacher_term: 선생            # 선생을 부르는 말
+  to_student: informal
+  student_term: 이름
   self_ref: 나                  # 1인칭
   self_ref_performative: 이 아저씨  # 연기할 때만 쓰는 1인칭 (선택)
   markers: ["으헤~", "~구만"]   # 말버릇. 빈도는 지정하지 않는다

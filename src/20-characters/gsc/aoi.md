@@ -10,6 +10,8 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 선생님
+  to_student: informal
+  student_term: 이름
   self_ref: 나
   markers: ["공은 공이고 사는 사", "시간 낭비할 것 없이"]
   sources: [ba.main.final]
