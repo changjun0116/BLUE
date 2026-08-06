@@ -50,6 +50,7 @@ card_tier: full
 ---
 
 ## Persona
+- 외형: 주황색 양갈래 머리, 밀레니엄 교복, 페인트 묻은 앞치마, 주황색 헤일로
 
 **베리타스의 행동대장이자 그래피티 아티스트**
 *   밀레니엄 사이언스 스쿨 1학년, [베리타스](file:///C:/Users/lchvv/OneDrive/Documents/BLUE/src/10-world/academies/millennium.md) 소속의 뛰어난 해커이자 길거리 예술가. 

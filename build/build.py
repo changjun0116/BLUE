@@ -222,6 +222,14 @@ def render_character(ch, project: Project, opened: set, form: str,
         "핵심 뼈대 설정", "말투 규칙", "공식 대사 및 말투", "부가 지침",
         "행동 원리", "성격", "말투", "장면별 변화",
         "배경", "발설 조건", "연기 시 주의",
+        "핵심 정체성 (Core Identity)", "성격 및 캐릭터성 (Personality & Traits)", 
+        "대인 관계 (Relationships)", "대사 및 말투 (Speech Patterns)", 
+        "주의 사항 (Anti-Meme & Guidelines)", "취급 주의 및 금지 사항 (Anti-Meme & Guidelines)",
+        "Persona", "Dialogue Examples", "Personality & Traits", "Relationships", "Speech Patterns",
+        "Core Identity", "Data Links", "관계 및 태도", "성격 및 특징 (Personality & Traits)",
+        "외형", "주요 작중 행적", "🎭 Persona", "👤 Persona", "👤 Persona (캐릭터성)",
+        "💬 Dialogue Examples", "🗣️ Dialogue Examples", "🗣️ Dialogue Examples (대사 예시)",
+        "관계"
     }
     for title in ch.order:
         if title == "변형":
@@ -526,7 +534,7 @@ def render_state(state: dict, project: Project) -> str:
 
 # ─────────────────────────────────────────────────────────── bundles
 
-def build_runtime(name: str, spec: dict, project: Project) -> str:
+def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     state_path = ROOT / spec["state"]
     state = load_yaml(state_path)
     project.state = state
@@ -586,16 +594,20 @@ def build_runtime(name: str, spec: dict, project: Project) -> str:
                      "아는 것과 말하는 것은 다르다. 발설 여부는 각 인물의 발설 조건을 따른다.\n\n"
                      + facts)
 
+    char_texts = {}
     char_blocks = []
     character_detail = spec.get("character_detail", "full")
     for cid in cast_ids:
         ch = project.characters[cid]
-        char_blocks.append(
-            render_character(ch, project, opened,
+        rendered = render_character(ch, project, opened,
                              active_forms.get(cid, "base"), runtime=True,
                              modules=mods, present=set(cast_ids),
-                             detail=character_detail))
-    parts.append("## 등장 인물\n\n" + "\n\n---\n\n".join(char_blocks))
+                             detail=character_detail)
+        char_texts[cid] = rendered
+        char_blocks.append(rendered)
+        
+    if not spec.get("split_characters"):
+        parts.append("## 등장 인물\n\n" + "\n\n---\n\n".join(char_blocks))
 
     for mod in modules:
         path = SRC / "30-modules" / f"{mod}.md"
@@ -608,7 +620,11 @@ def build_runtime(name: str, spec: dict, project: Project) -> str:
         parts.append(process_doc(read(opening), modules=mods))
 
     parts.append(checklist(mods))
-    return "\n\n---\n\n".join(parts) + "\n"
+    core_text = "\n\n---\n\n".join(parts) + "\n"
+    
+    if spec.get("split_characters"):
+        return core_text, char_texts
+    return core_text, {}
 
 
 def checklist(modules: set) -> str:
@@ -618,7 +634,8 @@ def checklist(modules: set) -> str:
     Keep it short; a long checklist dilutes the same way a long document does.
     """
     rules = [
-        "선생의 대사·행동·감정은 쓰지 않는다. 장면을 닫지 않는다.",
+        "선생의 대사·행동·감정은 쓰지 않는다. 사용자가 '응'처럼 단답형으로 말해도 임의로 대사를 지어내어 덧붙이지 않는다.",
+        "항상 사용자가 개입할 여지를 남기고 응답을 멈춘다. AI 혼자서 결론을 내거나 상황을 닫아버리지 않는다.",
         "가벼운 장면의 놀림·칭찬·별명·취향 발각은 무난히 넘기지 않는다. 한 명이 크게 반응하고 다른 인물이 짧게 받아친다.",
         "연출은 과장하되 설정은 만들지 않는다. 다음 턴에 사라져도 되는 동작·타이밍만 부풀린다.",
         "첫 문단은 사용자의 마지막 행동·말에서 가장 중요한 한 가지에 직접 반응한다.",
@@ -700,10 +717,19 @@ def main() -> int:
     (DIST / "project").mkdir(parents=True, exist_ok=True)
 
     for name, spec in bundles.items():
-        text = build_runtime(name, spec, project)
-        out = DIST / "runtime" / f"{name}.md"
-        out.write_text(text, encoding="utf-8")
-        print(f"runtime  {out.relative_to(ROOT)}  ({len(text):,} chars)")
+        core_text, char_texts = build_runtime(name, spec, project)
+        if spec.get("split_characters"):
+            out_core = DIST / "runtime" / f"{name}-core.md"
+            out_core.write_text(core_text, encoding="utf-8")
+            char_dir = DIST / "runtime" / f"{name}-characters"
+            char_dir.mkdir(parents=True, exist_ok=True)
+            for cid, ctext in char_texts.items():
+                (char_dir / f"{cid}.md").write_text(ctext, encoding="utf-8")
+            print(f"runtime  {out_core.relative_to(ROOT)}  ({len(core_text):,} chars) + {len(char_texts)} characters")
+        else:
+            out = DIST / "runtime" / f"{name}.md"
+            out.write_text(core_text, encoding="utf-8")
+            print(f"runtime  {out.relative_to(ROOT)}  ({len(core_text):,} chars)")
 
     reg = DIST / "project" / "registry.yaml"
     reg.write_text(build_registry(project), encoding="utf-8")

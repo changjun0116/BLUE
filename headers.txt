@@ -1,0 +1,43 @@
+1. 정체성 ID와 이미지 코드의 분리
+2. Frontmatter
+3. 본문 섹션
+4. canon 태그
+5. `provenance` — 마이그레이션 출처와 원작 출처의 분리
+6. 빌드가 이 파일들로 하는 일
+7. 최소 예시
+Core Identity
+Data Links
+Dialogue Examples
+Persona
+Personality & Traits
+Relationships
+Speech Patterns
+관계
+관계 및 태도
+대사 및 말투 (Speech Patterns)
+대인 관계 (Relationships)
+말투
+말투 (Speech Patterns)
+발설 조건
+배경
+변형
+부가 지침
+성격
+성격 및 캐릭터성 (Personality & Traits)
+성격 및 특징 (Personality & Traits)
+연기 시 주의
+외형
+주요 작중 행적
+주의 사항 (Anti-Meme & Guidelines)
+취급 주의 및 금지 사항 (Anti-Meme & Guidelines)
+핵심 뼈대 설정
+핵심 정체성 (Core Identity)
+행동 원리
+행동 원리 → ## 외형 → ## 성격 → ## 말투 → ## 장면별 변화
+🎭 Persona
+👤 Persona
+👤 Persona (캐릭터성)
+💬 Dialogue Examples
+🔗 관련 데이터링크 (AI Reference)
+🗣️ Dialogue Examples
+🗣️ Dialogue Examples (대사 예시)

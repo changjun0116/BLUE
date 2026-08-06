@@ -446,6 +446,6 @@ knowledge_overrides:
       add_include: [hanako, koharu, nagisa, mika, seia]
 
 modules:
-  # 전 캐릭터 완전판은 본문 컨텍스트를 우선한다. 이미지 모듈은 필요할 때 별도 활성화한다.
-  active: [statusbar, memory]
-  available: [statusbar, seasonal, momotalk, memory]
+  # 전 캐릭터 완전판은 본문 컨텍스트를 우선한다. 이미지 모듈(imagecode)은 사용하지 않으므로 제거됨.
+  active: [statusbar, memory, schale_work, assistant, bond_rank, kronos_news]
+  available: [statusbar, seasonal, momotalk, memory, sns, community, schale_work, assistant, bond_rank, kronos_news]

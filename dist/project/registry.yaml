@@ -766,7 +766,6 @@ characters:
     aliases:
     - 키류 키쿄
     - 키류
-    - 캬루
     variants: {}
     availability: available
   kirara:
@@ -1593,6 +1592,16 @@ characters:
     aliases:
     - 히무로 세나
     - 히무로
+    variants: {}
+    availability: available
+  sensei:
+    media_code: SNS
+    name: 선생
+    academy: shale
+    club: null
+    aliases:
+    - 선생님
+    - Sensei
     variants: {}
     availability: available
   serika:

@@ -13,6 +13,7 @@ bundles:
 
   all-cast-after-stories-free:
     state: src/15-timeline/states/all-cast-after-stories-free.yaml
+    split_characters: true
     academies:
       - abydos
       - millennium
@@ -214,6 +215,7 @@ bundles:
 
   all-cast-after-stories-peaceful:
     state: src/15-timeline/states/all-cast-after-stories-peaceful.yaml
+    split_characters: true
     academies:
       - abydos
       - millennium
