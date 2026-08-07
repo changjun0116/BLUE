@@ -7,7 +7,7 @@ bundles:
   abydos-day1:
     state: src/15-timeline/states/abydos-day1.yaml
     academies: [abydos]
-    characters: [hoshino, shiroko, serika, nonomi, ayane, yume, arona, sora]
+    characters: [hoshino, shiroko, serika, nonomi, ayane, yume, arona, plana, sora, sensei]
     modules: from_state
     include_opening: true
 
@@ -35,6 +35,7 @@ bundles:
       - arona
       - plana
       - sora
+      - sensei
       - shiroko_terror
       - hoshino
       - shiroko
@@ -237,6 +238,7 @@ bundles:
       - arona
       - plana
       - sora
+      - sensei
       - shiroko_terror
       - hoshino
       - shiroko
