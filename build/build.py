@@ -619,6 +619,24 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     if opening.exists() and spec.get("include_opening", True):
         parts.append(process_doc(read(opening), modules=mods))
 
+    data_links = [
+        "## 📂 파일 시스템 및 참조 데이터 구조 (AI Reference)",
+        "",
+        "이 봇(AI)은 파일 시스템에 접근하여 프로젝트의 설정 문서를 직접 읽을 수 있다. 정보가 부족하거나 세부 설정이 필요할 경우 다음 경로를 참조하라.",
+        "",
+        "- **세계관 및 학원 설정**: `src/10-world/` (공통 규칙 및 `academies/` 하위 문서)",
+        "- **캐릭터 원본 소스**: `src/20-characters/` (학원/소속별 하위 폴더)",
+    ]
+    if spec.get("split_characters"):
+        data_links.append(f"- **현재 세션의 캐릭터 (빌드본)**: `dist/runtime/{name}-characters/`")
+    else:
+        data_links.append("- **현재 세션의 캐릭터 (빌드본)**: 이 문서 내 '등장 인물' 섹션에 포함")
+    data_links.extend([
+        "- **모듈 및 코어 규칙**: `src/30-modules/`, `src/00-core/`",
+        "- **상태 및 연속성 기록**: `state/`, `src/40-session/`",
+    ])
+    parts.append("\n".join(data_links))
+
     parts.append(checklist(mods))
     core_text = "\n\n---\n\n".join(parts) + "\n"
     
