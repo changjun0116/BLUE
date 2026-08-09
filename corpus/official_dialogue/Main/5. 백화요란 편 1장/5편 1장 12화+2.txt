@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoMovieStreet2] 
+[BG:BG_CS_PV4_5_25] 
+다음화 키류 키쿄, 그리고 계승전 2

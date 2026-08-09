@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_ComputerCenter] 
+[BG:BG_EriduCityTown_Night] 
+다음화 치트 플레이어

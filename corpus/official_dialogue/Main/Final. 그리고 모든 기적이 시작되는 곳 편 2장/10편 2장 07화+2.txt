@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_ShanStreet] 
+[BG:BG_Black] 
+다음화 자치구 방어 작전 - 붉은겨울

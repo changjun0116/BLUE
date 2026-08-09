@@ -1,0 +1,29 @@
+[BGM:끔] [BG:BG_Black] 
+제21화 뜻밖의 조우
+[BGM:12] 
+[Transition] [BG:BG_CS_S1Final_14] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Wilderness_Erode] 
+[Transition] [BG:BG_Wilderness] 
+[Transition] [BG:BG_Amusement_Erode] 
+[Transition] [BG:BG_Amusement] 
+[Transition] [BG:BG_RailWay_Erode] 
+[Transition] [BG:BG_RailWay] 
+[Transition] [BG:BG_RiversideRoad_Erode] 
+[Transition] [BG:BG_RiversideRoad] 
+[Transition] [BG:BG_HQ_Erode] 
+[Transition] [BG:BG_HQ_Erode2] 
+모모카: 하늘이……. …
+린: 정상으로 돌아왔군요. [반응]
+[Transition] [BG:BG_MainOffice_Erode] 
+[Transition] [BG:BG_MainOffice] 
+[ns] "해낸 건가……."
+[BGM:끔] [BG:BG_Black] 
+[SE:Portal] 
+[Transition] [BG:BG_MainOffice] 
+[SE:FootStep_10a] 
+[SE:FootStep_10b] 
+[ns] "……시로코?"
+시로코 테러 언노운: …….
+[BG:BG_CS_PV4_115] 
+최종편 To be Continued in Chapter 3

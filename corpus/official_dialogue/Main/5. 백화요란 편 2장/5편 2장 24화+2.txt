@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoFestivalRoad_Sunset_Erode] 
+[BG:BG_HyakkiyakoObservatory_Sunset] 
+다음화 세 번째 괴서

@@ -1,0 +1,10 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #A-03
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 아이리 밴드: (그러고 보면 항상 영업을 위해 민트초코 디저트들을 사 두는데, 금세 다 없어진단 말이야.)
+[popup:popup30] 아이리 밴드: (설마 내 영업이 효과가 있었던 걸까……!? 어쩌면 이대로 계속 밀고 나가면……!!) [반짝]
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 요시미 밴드: 본인이 사 온 걸 본인이 다 먹다니…. 정말로 민트초코를 좋아하는구나…. [땀]

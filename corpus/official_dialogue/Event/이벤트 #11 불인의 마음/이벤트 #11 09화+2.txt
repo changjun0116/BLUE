@@ -1,0 +1,139 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:PrisonDoor] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BGM:74] [SE:Gear] 
+[SE:Gear] 
+이즈나: 이, 이즈나, 헤롱헤롱이에요…… [속상함]
+츠쿠요: 우, 우와아앗. 태, 탱크는. 무, 무서워요……
+카에데: 우냐아앙……… [땀]
+[SE:Fall] 
+이로하: 서, 선생님…… 부, 부디…… 이, 이부키를……… [속상함]
+[SE:Fall] 
+[Transition] [BG:BG_Black] 
+[SE:Gear] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[ns] "크윽…… 어때, 미치루. 설 수 있겠어?"
+미치루: 으, 응. 어떻게든…… [땀]
+[s] "남은 건 우리뿐이야. 어떡할래?"
+미치루: ……난.
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+미치루: 가자, 선생 공. 약속을, 지키기 위해서……!
+[SE:SandRun] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+[SE:Run] 
+제멋대로 망량즈 A: 드, 드디어 도착했다! 음양부의 부장은?! [!]
+제멋대로 망량즈 B: 어디 있슴까?!
+[SE:Confirm] 
+니야: 냐하핫~ 모두 수고하시네요~ [반짝]
+제멋대로 망량즈 리더: 처음부터, 이곳에 없었다고?! [?!]
+니야: 자아! 공연도 드디어 막바지에 이르러. 마지막에 웃는 이는 누구인가!
+미치루: 하아하아…….
+미치루: 후우…….
+미치루: 납치된 공주님을 돌려받겠어! [!]
+[Transition] [BG:BG_Black] 
+미치루: (라고, 말하긴 했지만…….)
+[s] "드디어 궁지까지 몰았어. 미치루. 남은 건 구해내는 것뿐이야."
+미치루: (서, 선생 공……! 무, 무슨 말을 하는 거냐고……!) [땀]
+미치루: (정말로 내가……)
+미치루: (망량즈들을 상대로, 공연을 망치지 않고 공주를 구해낸다고?)
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+[BGM:끔] 
+제멋대로 망량즈 리더: 에, 에잇! 다가오지 마! 다가오면……! [!]
+[SE:Run] 
+[SE:Run] 
+[BGM:41] 
+제멋대로 망량즈 리더: 납치한 공주를… 인질을 이 울타리 밖으로 던져버릴 테다……! [!]
+니야: 오오! 전개는 예상치 못한 과격한 국면으로……!
+니야: 대본이라고는 해도 저 발언, 과연 괜찮을까요~!?
+제멋대로 망량즈 리더: 대본이라거나, 방송이라거나! 대체 음양부의 부장! 네놈은 계속 무슨 영문 모를 이야기를……! [빠직]
+[Transition] [BG:BG_Black] 
+미치루: (아니아니…… 무리잖아! 애당초! 나 같은 게 구할 수 있겠냐고…… 저 문제아들을 상대로……!) [속상함]
+미치루: (생각해 보면…… 여기까지 올 수 있었던 건, 다른 사람들 덕분이고, 나는 단지 기세로 달려왔을 뿐)
+미치루: (미처 생각해두지 않았어. 구한다. 구해야 한다고 떠든 주제에…… 정작 여기까지 와서 어떻게 구할지. 그 방법 같은 건 전혀……!)
+미치루: (뭐냐고……! 정식 동아리가 되고 싶다고! 그래서 포기할 수 없다고 말하고! 츠쿠요에게까지…… 그런 격려를 받은 주제에! 여기까지 왔는데……!) [!]
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+니야: 오오, 최후의 도전자. 무엇을 고심하는지- 신중하게 말을 고르는 모습이네요~!
+[Transition] [BG:BG_Black] 
+미치루: (그야 고민하는 게 당연하잖아! 한 발자국이라도 잘못 내디디면, 전부 끝나버리는 상황이라고?!) [!]
+미치루: (……다리가 떨려. 심장이 쿵쾅거려……! 이젠 뭐가 뭔지도 전혀!)
+미치루: (이런 상황에서 이부키는? 나도 이런데, 불만 꺼져도 울던 그 아이는, 엄청나게 무서워하고 있는 거……)
+[BG:BG_HyakkiyakoLookOut_Sunset] 
+이부키: ……닌자 언니? [?]
+[BGM:끔] 
+미치루: 아……! 이부키! [!]
+이부키: 응! 닌자 언니! 이부키! 여기 얌전히 있었어! [반짝]
+미치루: ……어라, 이부키…… 울고 있지 않았어?
+이부키: 응? 왜애? [?]
+미치루: 그야, 나, 납치된 공주님 역할이니까. 혹시 엄청 무서워하진 않을까- 하고. 그게……. [땀]
+이부키: 무섭지 않았는걸! 왜냐하면……
+[Transition] [BG:BG_Black] 
+[SE:Gear] [popup:popup69] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+이부키: <그 어떤 상황이라도 닌자가 구해줄 거라고!> 약속했으니까! [반짝]
+미치루: 아……!
+[Transition] [BGM:116] [BG:BG_HyakkiyakoCampus] 
+츠쿠요: <그 어떤 상황이라도 닌자가 공주님을 구해주러 가겠다>고요!
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+미치루: 알았어! 이부키! 지금 바로 구해줄 테니까……! [!]
+[Transition] [SE:Run] 
+제멋대로 망량즈 리더: 거기 멈춰! 섣불리 움직이면 진짜 어떻게 될지 모른다니까! [!]
+제멋대로 망량즈 리더: 거짓말 아냐! 정말로……!
+[SE:Clatter] 
+[SE:DoorSlowOpen] 
+[SE:Cartoon] 
+제멋대로 망량즈 A: 아, 놓쳐버렸다. [반응]
+[Transition] [BG:BG_Black] 
+[ns] "이부키! 위험해!"
+[SE:SandRun] 
+[BG:BG_White] 
+미치루: (놓칠까 보냐………!)
+미치루: (하나……! 두울……!)
+미치루: 미치루류 인법……!!!
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] [SE:Gear] 
+미치루: 잡았어!! 선생 공!
+[s] "잘했어! 미치루! 나도 바로잡아서 끌어올려 줄 테니까!"
+이부키: 앗! 이부키! 잡혀버렸어!
+미치루: 응! 이대로 선생 공과 함께 힘으로 끌어올리면……!
+[SE:Clatter] 
+미치루: 아.
+[BG:BG_Black] [SE:Dropgun] 
+미치루: 우갸아아악! 떨어진다! 떠, 떨어……!!
+[BG:BG_HyakkiyakoLookOut_Sunset] 
+츠쿠요: 이즈나 쨩!! [!]
+이즈나: 네! 츠쿠요 공! [반응]
+[Transition] [BG:BG_Black] 
+[BG:BG_White] [SE:Magic] 
+[Transition] [BG:BG_Black] 
+[BG:BG_White] [SE:Magic] 
+[Transition] [BG:BG_Black] 
+[BGM:끔] [SE:Fall] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoLookOut_Sunset] 
+츠쿠요: 느, 늦지 않게 잡아챘어요!
+이즈나: 주군! 이대로 이즈나가 끌어올릴 테니까요!
+[s] "모두…… 고마워."
+[Transition] 
+[BGM:31] 
+미치루: 으아아아…… 주, 죽는 줄 알았어어어……… 흐에에엑……… [속상함]
+미치루: 아! 이부키! 괜찮아?! [!]
+이부키: 응! 정말로 구해주러 왔네! 닌자 언니들!
+미치루: ……그야.
+츠쿠요: 네! 약속했으니까요! 닌자의 철칙으로! [반응]
+이즈나: 인법연구부의 승리예요! 닌닌!
+[Transition] 
+제멋대로 망량즈 A: 저기…… 이거 아무래도……. [땀]
+제멋대로 망량즈 B: 전부 끝난 거 같지 말임다. [속상함]
+제멋대로 망량즈 리더: 아, 아니……! 이대로 모든 계획을 실패할 수는……! [!]
+이로하: ……거기, 스톱. [반응]
+[SE:Close] 이로하: 이부키를 멋대로 끌어들인 죄. 그냥 넘어가지 않을 거예요.
+제멋대로 망량즈들: 히이익?!

@@ -1,0 +1,100 @@
+[BGM:19] [BG:BG_IronContinent_Outside] 
+제4화 예소드
+에이미 수영복ND: 이런 건, 차라리 쉬운데 말이지. …
+에이미 수영복ND: ……저 팔, 다시 봐도 엄청난 크기이긴 하네.
+[BG:BG_Black] 
+[SE:BoomEffect] 
+[BG:BG_White] 
+[BG:BG_IronContinent_Outside] 
+[SE:Run] 
+[BG:BG_Black] 
+[BG:BG_IronContinent_Outside] [SE:Blow] 
+[SE:Gear] 
+에이미 수영복ND: 한번 피했어. 좋아…….
+에이미 수영복ND: 으읏?! [?!]
+[BG:BG_Black] 
+[SE:Fall] 
+에이미 수영복ND: 실수했나……!
+에이미 수영복ND: 팔 공격은 피했지만, 큰 파편에 다리가 깔리고 말았네.
+[SE:Tampe] 
+에이미 수영복ND: ……!
+에이미 수영복ND: 이거, 쉽게 빠지지 않는데…….
+[BG:BG_IronContinent_Outside] 
+[SE:BoomEffect] 
+[SE:RobotWalk] 
+[BG:BG_IronContinent_Outside] [SE:RobotWalk] 
+에이미 수영복ND: ……!!! [?!]
+에이미 수영복ND: (예소드가, 팔을 다시 들어 올렸어.)
+에이미 수영복ND: (그리고 병력으로 포위시켰구나. 자기들의 병력째로 압사시키겠다는 건가.)
+에이미 수영복ND: (효율적인 선택이기는 하네. 이 병력은 다시 만들면 될 테니까.) …
+에이미 수영복ND: (하지만, 나는…….)
+에이미 수영복ND: 어느 정도, 부상을 감수하더라도……!
+[BG:BG_Black] 
+[SE:Reload] 
+[BG:BG_IronContinent_Outside] [SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Boom] 
+에이미 수영복ND: 어……?
+[SE:Run] 
+모모이 동복: 괜찮아?! [땀]
+미도리 동복: 언니! 빨리 이거 치우자! 하나, 둘, 셋에……! [!]
+미도리 동복: 하나, 둘–
+[SE:Gear] 
+모모이&미도리: –셋!!!
+[BG:BG_Black] 
+[SE:BoomEffect] 
+[BG:BG_IronContinent_Outside] [SE:Fall] 
+에이미 수영복ND: ……모모이? 미도리? [땀]
+모모이 동복: 헤헹, 어때! 선생님이 특별히 우리한테 부탁했다구! [재잘]
+미도리 동복: 괜찮으세요, 에이미 씨? 일단 겉으로는 무사해 보이는데…….
+에이미 수영복ND: 괜찮아. 고마워, 둘 다. [반짝]
+에이미 수영복ND: 그리고.
+모모이 동복: 응?
+미도리 동복: 네?
+에이미 수영복ND: 지금 당장 뒤도 돌아보지 말고 오른쪽으로 최대 속도로 달려. [반응]
+[BG:BG_IronContinent_Outside] 
+모모이 동복: 그건 어째서…… 아?!
+[BG:BG_Black] 
+[SE:YesodRoar] 
+[BG:BG_White] 
+[BG:BG_IronContinent_Outside] 
+미도리 동복: 꺄아아아아!?!?
+[SE:Run] 
+[BG:BG_Black] 
+[BG:BG_IronContinent_Outside] [SE:Blow] 
+[SE:Gear] 
+모모이 동복: 피, 피했다……. [땀]
+미도리 동복: 가, 감사합니다. 에이미 씨.
+에이미 수영복ND: 아냐. 감사는 내가 해야지. [반응]
+에이미 수영복ND: 그러면 선생님.
+에이미 수영복ND: 다음은, 부탁할게.
+[Transition] [BGM:끔] [BG:BG_Black] 
+[SE:ElectricEngine] 
+[Transition] [BG:BG_DecagrammatonAircraftCockpit] 
+[BGM:101] 
+히마리 방한복: 이게 최대 속도인가요, 케이?! [땀]
+케이 AMAS: 네. RPM 더 올리면 진짜 터질 겁니다. …
+히마리 방한복: 애프터버너라도 안 돼요?
+케이 AMAS: 몇 초 정도라면 간신히 버틸 것 같긴 한데…… 괜찮아요? [?]
+히마리 방한복: 허가합니다! [!]
+케이 AMAS: 알겠습니다. 엔진 출력 최대로.
+[BG:BG_Black] 
+[SE:Throttle] 
+[SE:TransportMove] 
+[BG:BG_DecagrammatonAircraftCockpit] [SE:Confirm] 
+[SE:Radio] 토키 모드 1: 그러면, 예소드 위에서 뵙도록 하죠. 여러분.
+아리스 동복: 아리스, 출격합니다! [!]
+[BG:BG_Black] 
+[SE:DroneAttack] 
+[SE:DropPod] 
+[BG:BG_DecagrammatonAircraftCockpit] 
+케이 AMAS: 예소드 공격조, 무사 출격 확인했습니다. [반응]
+히마리 방한복: 지휘권을 되돌려드릴게요, 선생님. 부탁드리겠습니다. [!]
+[s] "알았어! 수색조가 위험해지기 전에……!"
+[BG:BG_Black] 
+[SE:Throttle] 
+[BG:BG_White] 

@@ -1,0 +1,44 @@
+[BGM:79] [BG:BG_Black] 
+후일담 동상이몽
+Q. 처음으로 만들어 본 모래성은 어떤 느낌이었나요?
+[Transition] [BG:BG_Black] [SE:REC] 
+[SE:REC] [popup:popup30] 
+[Transition] [BG:BG_Beachside] [popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 츠루기 수영복ND: 아……. [///]
+[popup:popup30] 츠루기 수영복ND: 어엄……. 네……?  [?!]
+[popup:popup30] 츠루기 수영복ND: 그……. 선생님…….
+[popup:popup30] 츠루기 수영복ND: 혹시 괜찮으시다면, 이게 뭔지 여쭤봐도……?
+[popup:popup30] 츠루기 수영복ND: ……예? 인터뷰……요?  [?]
+[popup:popup30] 츠루기 수영복ND: 아, 아닙니다. 선생님께서 그리 말씀하신다면 거기에도 뭔가 뜻이 있으신 것이겠지요. [///]
+[popup:popup30] 츠루기 수영복ND: 음……. 그렇습니까…….
+[popup:popup30] 츠루기 수영복ND: 모래성입니까…….
+[popup:popup30] 츠루기 수영복ND: 흠……. …
+[popup:popup30] 츠루기 수영복ND: 꽤……. 꽤 즐거웠습니다……. 그 시범 보이던 학생도……. 굉장한 실력이었습니다. [///]
+[popup:popup30] 츠루기 수영복ND: 보면서 나름대로 최선을 다해 만든다고 만들었습니다만……. 제 것은 많이 미숙했던 지라…….
+[popup:popup30] 츠루기 수영복ND: 음…….
+[popup:popup30] 츠루기 수영복ND: 혹시 나중에 다시 기회가 오게 된다면, 한 번 더 같이 해보고 싶습니다. 혹시 그럴 기회가 또 있을까요. [?]
+[popup:popup30] [s] "가능하다면 또 해보고 싶어?"
+[popup:popup30] 츠루기 수영복ND: ……! 가, 가능한 것입니까? [?!]
+[popup:popup30] 츠루기 수영복ND: 하고 싶습니다. 가능하면 한 번 더 해보고 싶습니다……!! [///]
+[popup:popup30] 츠루기 수영복ND: 헤……. 헤헤……. 모래성……. 크케케케케…….
+[BGM:끔] 
+[SE:Close] [popup:popup30] 츠루기 수영복ND: 크케케케케케케……!
+[Transition] [BG:BG_Black] 
+Q. ……라는 이야기가 있었습니다만, 어떻게 생각하시나요?
+[Transition] [BG:BG_Black] 
+[popup:popup30] 
+[Transition] [BG:BG_Beachside] [popup:popup30] 
+[popup:popup30] 
+[BGM:3] 
+[popup:popup30] 히후미 수영복ND: ……에. …
+[popup:popup30] 히후미 수영복ND: ……저, 저요? [반응]
+[popup:popup30] 히후미 수영복ND: 아아. 모래성이요?
+[popup:popup30] 히후미 수영복ND: 아하하……. [땀]
+[popup:popup30] 히후미 수영복ND: ……아아……. 그렇군요……. 네…….
+[popup:popup30] 히후미 수영복ND: 같이……. 다시……. [속상함]
+[popup:popup30] 히후미 수영복ND: 그러니까…… 아, 아하하하하…….
+[popup:popup30] 
+[popup:popup30] 히후미 수영복ND: ……아하하……. 하하하하……. [땀]
+[Transition] [BG:BG_Black] 
+(인터뷰 상대의 감정이 매우 불안정해져서, 인터뷰를 멈출 수 밖에 없었다.)

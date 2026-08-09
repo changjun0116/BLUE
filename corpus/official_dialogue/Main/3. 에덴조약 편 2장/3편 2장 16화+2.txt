@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_Gym_Night2] 
+[BG:BG_Gym_Night2] 
+다음화 그런 세계 1

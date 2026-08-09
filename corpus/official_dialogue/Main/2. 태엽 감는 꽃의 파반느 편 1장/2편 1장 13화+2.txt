@@ -1,0 +1,18 @@
+[BGM:13] [BG:BG_Black] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+#밀레니엄 복도 외곽
+마키: 후후. 아까의 합금강 셔터와는 차원이 달라 보이는 벽이네. 진짜로 갇혀버렸다아~ [음표]
+코토리: 후훗. 아카네 선배. 이렇게 갇혀버린 것도 인연인데 저와 함께 즐거운 상대성 이론 강의를 시작하도록 할까요? [반짝]
+아카네: 큭! 여기는 콜사인 제로쓰리! a-11 지역에 갇혔다! 콜사인 제로원 응답 바람! 응답 바람! [!]
+[SE:Confirm] 시스템: <상대방이 오프라인입니다.>
+아카네: 으아아아! 아스나 선배! 대체 어디 있는 거예요! 통신 정도는 켜두시라고요! [속상함]
+[BGM:끔] [SE:Answer] 
+(삐비빅-)
+[SE:Beep] Connecting, New Message…….
+[BGM:49] 
+[SE:Radio] ???: 아스나 선배 위치는 모르겠지만. 안심해. 아카네.
+[Transition] [BG:BG_Black] 
+???: 게임개발부는 이미, 나의 범위 안에 있다.
+From Call Sign 02.
+[BG:BG_MilleniumCorridor_Night] 
+다음화 메이드 vs 마이스터즈

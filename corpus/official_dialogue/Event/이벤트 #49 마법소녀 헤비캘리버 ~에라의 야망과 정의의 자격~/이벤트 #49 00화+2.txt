@@ -1,0 +1,22 @@
+[BGM:끔] [BG:BG_Black] 
+프롤로그
+[BGM:302] 
+[log]마법소녀가 되어주세요![/log]
+[Transition] [BG:BG_Amusement] 
+8:06
+스즈미 매지컬 배역: 인센디어리- 풀차지! [반짝]
+[BG:BG_Black] 
+[log]어째서, 마법소녀죠?[/log]
+[BG:BG_Amusement] 8:06
+레이사 매지컬 배역: 치유의 빛으로, 사랑을 담아서! [하트]
+[BG:BG_Black] 
+[log]그야…… 굳이 말하자면…….[/log]
+[BG:BG_Amusement] 8:06
+[SE:Cartoon] 어린이 A: 테르밋 화이트! 핑크! 힘내!!
+[SE:Cartoon] 어린이 B: 악당을 해치워줘!!
+[SE:Spotlight] 테르밋 화이트 & 핑크: 마법소녀, 헤비캘리버즈 등장!
+[BG:BG_Black] 
+[log]엄청 강하고, 엄청 멋있으니까요![/log]
+[Transition] [BGM:끔] [BG:BG_Amusement] 
+[SE:Close] 라브: 너네들, 뭐 잘못 먹었냐?!
+[Transition] [BG:BG_Black] 

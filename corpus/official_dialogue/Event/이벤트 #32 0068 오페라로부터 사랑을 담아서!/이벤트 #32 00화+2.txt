@@ -1,0 +1,84 @@
+[BGM:끔] [BG:BG_Black] 
+프롤로그
+[SE:Button] 
+[SE:Rewind] 
+[BGM:198] 
+[i]Blue Archive presents[/i]
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_OperaHouse_Night] 
+[SE:Crowd] 
+[Transition] [BG:BG_Black] 
+[i]Problem Solver 68 Event[/i]
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_HotelLobby] 
+[SE:Crowd] 
+[SE:Serving] 
+[SE:Serving] 
+[Transition] [BG:BG_Black] 
+Aru Rikuhachima
+Kayoko Onikata
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_Hotelcorridor] 
+[Transition] [BG:BG_Black] 
+Mutsuki Asagi
+Haruka Igusa
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_OperaHouseStage] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_OperaHouseBackstage] 
+[Transition] [BG:BG_Black] 
+and……
+[Transition] [BG:BG_Black] 
+[BGM:끔] [SE:Hit] 
+[SE:Fall] 
+[SE:Gear] 
+[SE:Gear] 
+[SE:Tampe] 
+???: ……돼……. 됐나요……? 이걸로……?
+???: 말씀하신 대로……. 기절시켜서 묶어 두긴 했습니다만…….
+[Transition] [BG:BG_LockerRoom_Night] 
+무츠키 정장: 이야~ 하루카 쨩, 가차 없네~! [음표]
+하루카 정장: 헤, 헤헤……. 감사합니다……. 도움이 되었다니, 믿기지가 않아요…….
+하루카 정장: 그, 그런데 이렇게 보따리에 싼 분들은 이제 어떻게……. …
+[SE:Gear] 
+[SE:Gear] 
+[SE:Taiko] [popup:誦Ꝯ멞] 
+[Transition] [BG:BG_LockerRoom_Night] 
+[BGM:16] 
+하루카 정장: 이대로 여기 두면 되……나요? 역시 들키겠죠? 어딘가 다른 데에 숨겨 놓을까요?
+[SE:Cartoon] 하루카 정장: 아, 아니! 역시 소리가 새 나가면 곤란하겠죠! 근처 공사장에 가서 묻어버릴까요?
+하루카 정장: 아, 아냐. 그것도 역시 들킬 염려가……. 당장 차에다 싣고 부둣가로 가서……!!
+[SE:Radio] 
+[Transition] 
+아루 드레스: 후후후……. 진정해, 하루카. 우리의 목적은 그게 아니니까.
+아루 드레스: 이 녀석들을 처리하는 건 애초에 우리의 진짜 목표를 잡기 위한 사전준비일 뿐.
+무츠키 정장: 미리 숨어 있던 타깃의 경호원부터 조용히 처리한다~라고 했던가? [?]
+아루 드레스: 방해물들을 미리 치워 두고, 곧 있으면 도착할 우리의 타깃…….
+아루 드레스: ……진짜 '거물'을 기다려야지. …
+아루 드레스: ……그래. 우리 흥신소 68의 이름값에 어울리는, 이번 의뢰의 목표를 말이야. [반응]
+무츠키 정장: 쿠후후. 아루 쨩, 모처럼 큰 일 받아서 신났네! 목소리에서 활기도 느껴지고! [음표]
+[SE:Cartoon] 아루 드레스: 아, 아니야! 그리고 일할 때에는 사장이라고 불러야지, 무츠키 실장!
+아루 드레스: 그리고 '모처럼'이 아니야. 드디어 우리 흥신소 68의 진가를 알아본 사람들의……. '제대로 된 의뢰'라고.
+하루카 정장: 부, 분명……. 갱단 연합의 우두머리인 <돈 아란치노>……였지요? 이번 타깃…….
+하루카 정장: 엄청 나쁜 사람이라고 들었는데…….
+무츠키 정장: 확실히 늘 하던 고양이 찾기나 친구 미행이랑은 다른 분위기고 말이지~?
+[SE:Cartoon] 아루 드레스: 그, 그 이야기들은 됐어! 그런 건 이제 끝!
+아루 드레스: 이번 일을 제대로 성공시켜서, 우리 흥신소의 하드보일드함을 모두에게 보여줄 테니까……!!
+[SE:Radio] 
+카요코 드레스: ……사장.
+아루 드레스: 음? 카요코? 무슨 일이야? [?]
+아루 드레스: 잠입 중에 통신이 잦으면 들킬 수도 있다고 했잖아? 꼭 필요한 일이 아니면…….
+카요코 드레스: 아아. 그게 말이지……. 아무래도 꼭 필요한 일 같아서 말이야.
+카요코 드레스: 지금 이 오페라 하우스에……. …
+카요코 드레스: ……선생이 와 있거든.
+[Transition] 
+[Transition] 
+카요코 드레스: 이거 괜찮은 거야? 예정에 없던 일이잖아.
+카요코 드레스: 우선 자리를 피하는 게 좋지 않겠어? 상황은 뒤에 다시 보기로 하고…….
+카요코 드레스: ………….
+카요코 드레스: …………사장? [?]
+아루 드레스: …………어…….
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+아루 드레스: ……누가……왔다고?
+

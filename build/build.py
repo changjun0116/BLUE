@@ -19,7 +19,8 @@ from pathlib import Path
 import yaml
 
 from common import (DIST, HEDGED, ROOT, RUNTIME_EXCLUDED, SRC, BuildError,
-                    Project, load_project, load_yaml, open_gates, split_tag)
+                    Project, character_available, load_project, load_yaml, open_gates,
+                    resolve_character_ids, split_tag)
 
 SPEECH_FORM = {"informal": "반말", "formal": "존댓말"}
 REGISTER = {
@@ -146,23 +147,58 @@ def speech_sentences(meta: dict, naming_exc: list) -> list:
     return out
 
 
-def naming_lines(cid: str, project: Project, present: set) -> list:
+def gate_active(row: dict, opened: set) -> bool:
+    """Return whether a gated relation or naming rule is active."""
+    gate = row.get("gate")
+    until_gate = row.get("until_gate")
+    return (not gate or gate in opened) and (not until_gate or until_gate not in opened)
+
+
+def topic_particle(text: str) -> str:
+    """Return the Korean topic particle matching the final syllable."""
+    if text:
+        last = text[-1]
+        if "가" <= last <= "힣":
+            return "은" if (ord(last) - ord("가")) % 28 else "는"
+    return "는"
+
+
+def naming_lines(cid: str, project: Project, present: set, opened: set) -> list:
     """이 인물이 다른 인물을 부르는 방식. 학년 규칙으로 도출되는 것은 제외한다."""
-    out = []
-    for data in project.relations.values():
+    # 자동 생성 관측표를 먼저 합치고, 학원별 수동 SSOT가 같은 대상을
+    # 덮어쓰게 한다. 예전처럼 파일별 문장을 그대로 출력하면 같은 호칭이
+    # 두세 번 반복되고, 정제된 띄어쓰기보다 생성표의 정규화값이 함께 샌다.
+    sources = sorted(
+        project.relations.values(),
+        key=lambda data: 0 if data.get("generated_from") else 1,
+    )
+    merged: dict[str, tuple[str, str | None]] = {}
+    for data in sources:
         for row in data.get("naming_between") or []:
             if row.get("subject") != cid:
                 continue
-            pairs = [(t, term) for t, term in (row.get("forms") or {}).items()
-                     if not present or t in present]
-            if not pairs:
+            if not gate_active(row, opened):
                 continue
-            body = ", ".join(f'{project.subject_name(t)}는 "{term}"' for t, term in pairs)
-            line = f"다음 인물은 이렇게 부른다 — {body}."
-            if row.get("note"):
-                line += f" {row['note']}"
-            out.append(line)
-    return out
+            for target, term in (row.get("forms") or {}).items():
+                if present and target not in present:
+                    continue
+                merged[target] = (term, row.get("note"))
+    if not merged:
+        return []
+
+    body_parts = []
+    for target, (term, _note) in merged.items():
+        target_name = project.subject_name(target)
+        body_parts.append(f'{target_name}{topic_particle(target_name)} "{term}"')
+    body = ", ".join(body_parts)
+    line = f"다음 인물은 이렇게 부른다 — {body}."
+    notes = []
+    for _term, note in merged.values():
+        if note and note not in notes:
+            notes.append(note)
+    if notes:
+        line += " " + " ".join(notes)
+    return [line]
 
 
 def render_character(ch, project: Project, opened: set, form: str,
@@ -176,9 +212,11 @@ def render_character(ch, project: Project, opened: set, form: str,
         naming_exc += data.get("naming_exceptions") or []
 
     code = meta.get("media_code")
-    if form and form != "base":
-        var = (meta.get("variants") or {}).get(form) or {}
-        code = var.get("media_code", code)
+    active_var = ((meta.get("variants") or {}).get(form) or {}) if form and form != "base" else {}
+    active_var_gate = active_var.get("gate")
+    active_form_allowed = bool(active_var) and (not active_var_gate or active_var_gate in opened)
+    if active_form_allowed:
+        code = active_var.get("media_code", code)
 
     head = [f"### {meta.get('name')} ({meta.get('name_full', '')})".rstrip()]
     bits = []
@@ -206,21 +244,22 @@ def render_character(ch, project: Project, opened: set, form: str,
 
     tier = meta.get("card_tier", "full")
     if tier == "baseline":
-        head.append("**기본 카드다.** 말투와 검사용 예시의 범위 안에서 "
+        head.append("**기본 카드다.** 말투 계약과 공식 대사 앵커의 범위 안에서 "
                     "조연으로 다룬다. 긴 장면의 중심에 두거나 새로운 과거를 부여하지 않는다.")
 
     lines = [head[0], ""]
     lines += [f"- {b}" for b in head[1:]]
 
     sp = speech_sentences(meta, naming_exc)
-    sp += naming_lines(ch.id, project, present or set())
+    sp += naming_lines(ch.id, project, present or set(), opened)
     if sp:
         lines += ["", "**말투 규칙**"] + [f"- {s}" for s in sp]
 
     hedged: list = []
+    active_variant_body: list[str] = []
     compact_sections = {
         "핵심 뼈대 설정", "말투 규칙", "공식 대사 및 말투", "부가 지침",
-        "행동 원리", "성격", "말투", "장면별 변화",
+        "행동 원리", "성격", "말투", "공식 대사 앵커", "일상 RP 장면 앵커", "장면별 변화", "관계 운용",
         "배경", "발설 조건", "연기 시 주의",
         "핵심 정체성 (Core Identity)", "성격 및 캐릭터성 (Personality & Traits)", 
         "대인 관계 (Relationships)", "대사 및 말투 (Speech Patterns)", 
@@ -233,6 +272,27 @@ def render_character(ch, project: Project, opened: set, form: str,
     }
     for title in ch.order:
         if title == "변형":
+            # 변형의 긴 설명은 현재 선택된 form만 싣는다. 모든 변형 본문을
+            # 그대로 합치면 수영복이 아닌 장면에 수영복 행동이 섞이고,
+            # 닫힌 gate의 armed 같은 스포일러가 runtime에 새어 나온다.
+            # 소스의 `### variant_key — 표시명` 하위 절만 활성 form과 매칭한다.
+            if active_form_allowed:
+                collecting = False
+                for raw in ch.sections[title]:
+                    if raw.startswith("### "):
+                        variant_key = raw[4:].split("—", 1)[0].strip()
+                        collecting = variant_key == form
+                        continue
+                    if not collecting:
+                        continue
+                    clean, status, _src = split_tag(raw)
+                    if status is None:
+                        active_variant_body.append(raw)
+                    elif not (runtime and status in RUNTIME_EXCLUDED):
+                        if runtime and status in HEDGED:
+                            hedged.append(clean.strip())
+                        else:
+                            active_variant_body.append(clean)
             continue
         if detail == "compact" and title not in compact_sections:
             continue
@@ -271,6 +331,9 @@ def render_character(ch, project: Project, opened: set, form: str,
         var_lines.append(entry)
     if var_lines:
         lines += ["", "**변형**", ""] + var_lines
+        active_variant_text = "\n".join(active_variant_body).strip()
+        if active_variant_text:
+            lines += ["", f"***현재 변형 상세: {form}***", "", active_variant_text]
 
     if hedged:
         lines += ["", f"**{HEDGE_SECTION}**", ""] + [f"- {h}" for h in hedged]
@@ -279,10 +342,14 @@ def render_character(ch, project: Project, opened: set, form: str,
     rel_lines = []
     for data in project.relations.values():
         for rel in data.get("relations") or []:
+            if not gate_active(rel, opened):
+                continue
             pair = rel.get("between") or []
             if ch.id not in pair:
                 continue
             other = [x for x in pair if x != ch.id]
+            if present and other and other[0] not in present:
+                continue
             other_ch = project.characters.get(other[0]) if other else None
             other_name = other_ch.meta.get("name") if other_ch else (other[0] if other else "?")
             rel_lines.append(f"- {other_name}: {rel.get('summary', '')}")
@@ -541,15 +608,11 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     opened = open_gates(state)
 
     cast_ids = []
-    for cid in spec.get("characters") or []:
+    for cid in resolve_character_ids(spec, project):
         ch = project.characters.get(cid)
         if ch is None:
             raise BuildError(f"bundle {name}: 알 수 없는 캐릭터 {cid}")
-        av = (ch.meta.get("availability") or {})
-        default = av.get("default", "available")
-        if default == "forbidden":
-            continue
-        if default == "gated" and av.get("gate") not in opened:
+        if not character_available(ch, opened):
             continue
         cast_ids.append(cid)
 
@@ -622,10 +685,10 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     data_links = [
         "## 📂 파일 시스템 및 참조 데이터 구조 (AI Reference)",
         "",
-        "이 봇(AI)은 파일 시스템에 접근하여 프로젝트의 설정 문서를 직접 읽을 수 있다. 정보가 부족하거나 세부 설정이 필요할 경우 다음 경로를 참조하라.",
+        "AI는 BLUE 프로젝트 루트에 접근할 수 있다. 정보가 부족하거나 세부 설정이 필요할 경우 다음 경로를 직접 읽는다.",
         "",
         "- **세계관 및 학원 설정**: `src/10-world/` (공통 규칙 및 `academies/` 하위 문서)",
-        "- **캐릭터 원본 소스**: `src/20-characters/` (학원/소속별 하위 폴더)",
+        "- **캐릭터 원본 소스**: `src/20-characters/` (유지보수·세부 배경 참조 전용. 현재 번들에 없는 카드를 활성화하지 않는다)",
     ]
     if spec.get("split_characters"):
         data_links.append(f"- **현재 세션의 캐릭터 (빌드본)**: `dist/runtime/{name}-characters/`")
@@ -633,7 +696,9 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
         data_links.append("- **현재 세션의 캐릭터 (빌드본)**: 이 문서 내 '등장 인물' 섹션에 포함")
     data_links.extend([
         "- **모듈 및 코어 규칙**: `src/30-modules/`, `src/00-core/`",
-        "- **상태 및 연속성 기록**: `state/`, `src/40-session/`",
+        "- **상태 및 연속성 기록**: `src/15-timeline/states/`, `src/15-timeline/continuities/`, `src/40-session/`",
+        "",
+        "**존재 경계:** `src/`에 파일이 있다는 사실은 현재 장면에 존재하거나 등장 가능하다는 뜻이 아니다. 현재 runtime에 포함된 캐릭터 카드와 열린 게이트만 존재 판정에 사용하고, 빠진 phase·캐릭터 카드를 찾거나 읽어 현재 설정에 섞지 않는다.",
     ])
     parts.append("\n".join(data_links))
 
@@ -687,6 +752,25 @@ def checklist(modules: set) -> str:
     return "## 매 턴 체크리스트\n\n" + "\n".join(f"- {r}" for r in rules)
 
 
+def split_entrypoint(name: str, state: dict, character_ids: list[str]) -> str:
+    """Create the small entry document used to select a split bundle."""
+    return "\n".join([
+        "# BLUE runtime entrypoint",
+        "",
+        f"campaign: `{state.get('campaign')}` / {state.get('label', '')}",
+        "",
+        f"1. 먼저 `dist/runtime/{name}-core.md`를 전부 읽고 시스템·세계·상태 규칙으로 적용한다.",
+        f"2. 캐릭터가 등장하거나 언급될 때 `dist/runtime/{name}-characters/<id>.md`를 읽는다.",
+        "3. 다른 runtime entrypoint나 그 산출물을 현재 캠페인과 섞지 않는다.",
+        "4. 캐릭터 파일을 찾을 때 추측하지 말고 아래 디렉터리의 실제 파일명을 확인한다.",
+        "5. `src/20-characters/`에만 있고 이 캐릭터 디렉터리에 없는 카드는 현재 phase에서 비활성이다.",
+        "",
+        f"캐릭터 디렉터리: `dist/runtime/{name}-characters/`",
+        f"현재 빌드에 포함된 캐릭터 카드: {len(character_ids)}개",
+        "",
+    ])
+
+
 def build_project_bundle(project: Project) -> str:
     parts = ["# BLUE — project bundle (개발·검토용, Project Knowledge 업로드 금지)"]
     for path in sorted((SRC).rglob("*.md")):
@@ -706,6 +790,8 @@ def build_registry(project: Project) -> str:
            "extras": project.reserved.get("extra_codes", {})}
     for cid, ch in sorted(project.characters.items()):
         reg["characters"][cid] = {
+            "entity_id": ch.meta.get("entity_id") or cid,
+            "phase": ch.meta.get("phase"),
             "media_code": ch.media_code,
             "name": ch.meta.get("name"),
             "academy": ch.meta.get("academy"),
@@ -713,7 +799,7 @@ def build_registry(project: Project) -> str:
             "aliases": ch.meta.get("aliases") or [],
             "variants": {k: (v or {}).get("media_code")
                          for k, v in (ch.meta.get("variants") or {}).items()},
-            "availability": (ch.meta.get("availability") or {}).get("default", "available"),
+            "availability": ch.meta.get("availability") or {"default": "available"},
         }
     return yaml.safe_dump(reg, allow_unicode=True, sort_keys=False)
 
@@ -741,9 +827,20 @@ def main() -> int:
             out_core.write_text(core_text, encoding="utf-8")
             char_dir = DIST / "runtime" / f"{name}-characters"
             char_dir.mkdir(parents=True, exist_ok=True)
+            expected = {f"{cid}.md" for cid in char_texts}
+            for stale in char_dir.glob("*.md"):
+                if stale.name not in expected:
+                    stale.unlink()
             for cid, ctext in char_texts.items():
                 (char_dir / f"{cid}.md").write_text(ctext, encoding="utf-8")
-            print(f"runtime  {out_core.relative_to(ROOT)}  ({len(core_text):,} chars) + {len(char_texts)} characters")
+            entry = DIST / "runtime" / f"{name}.md"
+            state = load_yaml(ROOT / spec["state"])
+            entry.write_text(
+                split_entrypoint(name, state, list(char_texts)),
+                encoding="utf-8",
+            )
+            print(f"runtime  {entry.relative_to(ROOT)} -> {out_core.relative_to(ROOT)} "
+                  f"({len(core_text):,} chars) + {len(char_texts)} characters")
         else:
             out = DIST / "runtime" / f"{name}.md"
             out.write_text(core_text, encoding="utf-8")

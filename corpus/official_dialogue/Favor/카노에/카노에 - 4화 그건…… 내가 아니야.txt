@@ -1,0 +1,124 @@
+[BGM:끔] [BG:BG_View_Sky] 
+[SE:Bird] 그건…… 내가 아니야
+[Transition] [BG:BG_BuildingFront2] [SE:FootStep] 
+(일단 오늘의 업무를 위해 사무실을 나섰다.)
+[SE:Cat] 검은 고양이: 애옹~ 애오오옹~
+[SE:Bird] 까마귀: 까악~ 까아아악~
+[ns] "……검은 고양이랑 까마귀?"
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Fear] 
+[ns] "……?!"
+[BGM:134] 
+카노에: 이…… 히히…….
+[ns1] (……뭔가 평소보다 어두운 기운이 느껴진다.)
+[ns2] (카노에의 부탁대로 일단 무시하자……!)
+[=>ns1] 
+[=>ns2] 
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[Transition] [BG:BG_CityTown] 
+[SE:Cat] 검은 고양이: 애옹~! 애오오옹~!
+[SE:Vanish] 
+카노에: ……. …
+[ns] "뭣……?!"
+[Transition] [BG:BG_Black] [SE:Run] 
+[SE:Run] 
+[Transition] [BG:BG_RiverCityDownTown] 
+[SE:Bird] 까마귀: 까악~! 까아아악~!
+카노에: ……. …
+[ns] "여, 여기도?!"
+[BG:BG_Black] [SE:Run] 
+[Transition] [BG:BG_ShoppingDistrict] [SE:Run] 
+[SE:Cat] 
+카노에: …….
+[ns] "도대체 어떻게?!"
+[Transition] [BG:BG_Black] [SE:Run] 
+(……어디를 가도 카노에가 보였다.)
+(일단 예정대로 차례차례 업무를 처리해 나갔다.)
+[Transition] [BG:BG_ShoppingMall] 
+[Transition] [BG:BG_BuildingFrontGate] 
+[Transition] [BG:BG_Campus] 
+[Transition] [BG:BG_CitySqaure] 
+[Transition] [BG:BG_CityOffice] 
+[Transition] [BG:BG_Black] 
+(역시 어디를 가도 카노에가 보였다…….)
+[Transition] [BG:BG_WildhuntFrontGate] 
+[SE:Run] 
+[ns] "허억, 허억, 허억……."
+사감대 학생: 아, 오셨군요. 업무차 방문하신다는 연락 받았습니다. [반응]
+사감대 학생: 그런데…… 생각보다 일찍 오셨네요? 천천히 오셔도 됐는데.
+[s] "그, 그게 말이지……."
+[Transition] [BG:BG_Black] 
+(계속 카노에에게 쫓기던 일을 설명한다.)
+[Transition] [BG:BG_WildhuntFrontGate] 
+사감대 학생: 카노에? 존재 자체가 오컬트라는 그 이타가키 카노에? [?!]
+[s] "존재 자체가 오컬트라는 건 무슨 소리야……?"
+[SE:Cartoon] 사감대 학생: 그 아이, 항상 검은 고양이랑 까마귀가 따라다니잖아요.
+사감대 학생: 본인 말로는 전혀 모르는 애들이라던데, 그게 가능한 거냐고요. [한숨]
+[BG:BG_Black] 
+[SE:Fear] (……심지어 카노에의 말도 잘 듣는다.)
+[BG:BG_WildhuntFrontGate] 
+사감대 학생: 손도 차갑고, 피부도 창백하고……. …
+사감대 학생: 수상할 정도로 다양한 목소리를 내는데, 뭐가 진짜 목소리인지 모른다는 소문도 있어요.
+[BG:BG_Black] 
+[SE:Fear] (……카노에의 장난에 여러 번 당했던 터라 부정할 수가 없었다.)
+[BG:BG_WildhuntFrontGate] 
+사감대 학생: 어쩌면 그 녀석…… 유령일지도 몰라요.
+사감대 학생: 지금도 히히 웃으면서 우릴 몰래 쳐다보고 있을지도……! [!]
+[ns] "……!"
+[BG:BG_Black] [SE:Wind] 
+[BG:BG_WildhuntFrontGate] 
+[BG:BG_Black] [SE:Wind] 
+[BG:BG_WildhuntFrontGate] 
+[Transition] [BG:BG_WildhuntFrontGate] 
+(흠칫 놀라 주변을 살폈지만, 카노에의 모습은 보이지 않았다.)
+[BG:BG_WildhuntFrontGate] 
+사감대 학생: ……라고 말은 했지만, 우리 학원은 워낙 괴짜들이 많아서 말이죠. [재잘]
+[SE:DoorOpen] 사감대 학생: 그냥 장난치는 걸지도 모르니 너무 신경 쓰진 마세요.
+사감대 학생: 우리도 그냥 그러려니 하고 있으니까. [음표]
+[BGM:끔] 
+[s] "그, 그렇겠지? 하하……."
+[Transition] [BG:BG_Black] 
+(일단 서둘러 업무를 마치고 사무실로 복귀했다.)
+(그렇게 다음 날…….)
+[Transition] [BG:BG_MainOffice] 
+[SE:Ring] 
+(카노에의 전화다.)
+(안전해지면 연락하겠다는 말이 떠올랐다.)
+[SE:Confirm] 
+[BGM:252] 
+[SE:Radio] 카노에: 선생……. 어제는 별일 없었지……?
+카노에: 이젠 괜찮으니까, 평소처럼 해도 돼……. [음표]
+[s3] "도대체 무슨 일이었던 거야?"
+[s4] "어딜 가도 카노에가 보이던데……."
+[=>ns3] 
+[=>ns4] 
+카노에: 우선 사과부터 할게…….
+카노에: 미안. 내가 실수했어.
+카노에: 완벽한 의식이라 생각했는데, 실패할 줄이야……. [땀]
+[s] "의, 의식? 어떤 의식……?"
+[SE:Close] 카노에: 악령 소환 의식.
+카노에: 그런데 실패의 부작용으로 나랑 닮은 녀석이 나왔지 뭐야.
+카노에: 성격도 똑같아서…… 바로 선생을 만나러 간 것 같아. [한숨]
+[s] "그럼 어제 내가 본 카노에가 전부……?"
+카노에: 그래. 전부 악령이었어.
+카노에: 걱정 마. 지금은 어떻게든 원래 있던 곳으로 돌려보냈으니까…… [재잘]
+[s5] "정말 악령이었다고?"
+[s6] "카노에 본인이 아니라……?"
+[=>ns5] 
+[=>ns6] 
+카노에: 응…… 절대로 바쁜 선생을…… 먼발치에서나마 보고 싶어서 그랬던 게 아니야.
+카노에: 힘들게 얻은 외출증을…… 어떻게 의미 있게 써볼까 고민했던 것도 아니고……. [///]
+[s] "결국 본인이었다는 거잖아!"
+카노에: 마음대로 생각해. 난 분명 의식의 부작용이라 말했으니까. [음표]
+카노에: 이히히……
+[SE:Confirm] 
+[Transition] [BG:BG_Black] 
+(……어제 봤던 카노에는 도대체 뭐였을까.)
+(결국 그날의 진실은 영원히 알지 못했다…….)
+[SE:Fear] 카노에: 히히……
+카노에: 이히히히……! [하트]
+[Transition] [BG:BG_Black] 

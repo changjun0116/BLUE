@@ -1,0 +1,28 @@
+[BGM:1301] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Hieronymus] 
+[Transition] [BG:BG_CS_PV4_054] 
+미네: 제4 성소 수호자의 바로 앞까지 확보 완료. 지금 바로 공략에 들어가겠습니다.
+미네: 신념과 긍지를 가슴에! 구호가 필요한 곳에 구호를!
+[BG:BG_Black] 
+[SE:Radio] 하나코 학교 수영복: 네, <스쿼드> 여러분! 합류해 주세요!
+[Transition] [BG:BG_RuinInside] 
+[SE:SandRun] 
+[SE:SandRun] 
+[SE:Reload] 
+[SE:Reload] 
+사오리 마스크: 알겠다. 설마 방어뿐만 아니라 공략전에까지 우릴 밀어 넣다니…….
+사오리 마스크: 뭐, 상관없겠지. 그럼, 간다. [반응]
+[BG:BG_Black] 
+[SE:Rappel] 
+[SE:Rappel] 
+[Transition] [BG:BG_CS_PV4_055] 
+[SE:Hieronymus] 
+[SE:Rapid] 
+[SE:Rapid] 
+[Transition] [BG:BG_CS_PV4_056] 
+[Transition] 
+[SE:Hieronymus] 
+[SE:Reload] 사쿠라코: ……시작하겠습니다.

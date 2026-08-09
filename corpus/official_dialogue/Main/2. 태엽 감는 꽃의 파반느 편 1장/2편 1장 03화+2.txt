@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_RuinCity] 
+[BG:BG_RuinCenter] 
+다음화 우리는 그 날, 소녀를 만났다.

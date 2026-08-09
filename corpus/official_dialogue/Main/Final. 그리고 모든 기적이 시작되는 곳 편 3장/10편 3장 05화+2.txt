@@ -1,0 +1,32 @@
+[BGM:끔] [BG:BG_DesertCamp] 
+[SE:Radio] 통신아야네: 좌표는 이쪽이에요…….
+세리카: 여기, 여기야! 지하로 이어지는 입구가 있어! [반응]
+노노미: 그러네요…… 꽤 깊어 보이는데. …
+호시노: 흐음. 가보자고. [음표]
+[BG:BG_Black] [SE:SandFootStep] 
+[SE:SandFootStep] 
+[SE:DoorOpen] 
+[Transition] [BG:BG_ArkCorridor] 
+[BGM:92] 
+[SE:Radio] 통신아야네: 여기는…….
+노노미: 기계로 된 복도……. …
+호시노: 조금 더 가보자고.
+[BG:BG_Black] [SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_VehiclePowerRoom_Night] 
+통신아야네: 안쪽은 좀 더 깔끔한 느낌이네요.
+세리카: 이쪽, 이쪽 계단인 거 같아! [반응]
+[Transition] [BG:BG_ArkCorridor] 
+[SE:FootStep] 
+[BGM:끔] 
+세리카: 우와아? [?!]
+노노미: 이건…….
+[Transition] [BGM:41] [BG:BG_CS_S1Final_22] 
+[Transition] [BG:BG_CS_S1Final_22] 
+[Transition] [BG:BG_ArkCorridor] 
+통신히마리: ……과연. 그러네요.
+통신히마리: 정말 우주전함이 맞나 보네요.
+[s] "안으로 들어가 보자."
+통신히마리: 네.  [반응]
+[BG:BG_CS_S1Final_22] 
+다음화 우트나피쉬팀의 배 1

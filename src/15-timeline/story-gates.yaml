@@ -8,13 +8,25 @@ gates:
     label: "색채 사태 개시"
     description: "색채와 그 구성원이 키보토스에 개입하기 시작한다."
     unlocks:
-      characters: [shiroko_terror]
+      characters: [shiroko_terror_chroma]
       facts: [colour_exists, shiroko_terror_identity]
     requires: []
     canon_status: unverified
     provenance:
       migrated_from: { file: legacy.char_base, section: "[색채]" }
       canon_sources: []
+
+  shiroko_terror_allied:
+    type: event
+    label: "시로코*테러 아군 합류"
+    description: "색채의 향도자였던 시로코*테러가 구원받아 아비도스와 선생의 편에 합류한다."
+    unlocks:
+      characters: [shiroko_terror]
+    requires: [colour_arc_open]
+    canon_status: official
+    provenance:
+      migrated_from: null
+      canon_sources: [ba.main.final]
 
   abydos_ch3_complete:
     type: event
@@ -63,6 +75,30 @@ gates:
     provenance:
       migrated_from: { file: legacy.main, section: "[밀레니엄]#게임개발부" }
       canon_sources: []
+
+  kei_student_independent:
+    type: event
+    label: "케이의 독립된 학생 신분 확립"
+    description: "아리스와 분리된 케이가 자신의 몸을 얻고 밀레니엄 편입생으로 살아가기 시작한다."
+    unlocks:
+      characters: [kei]
+    requires: [alice_encountered]
+    canon_status: official
+    provenance:
+      migrated_from: null
+      canon_sources: [ba.main.final, ba.main.ex_decagrammaton]
+
+  decagrammaton_ch3_complete:
+    type: event
+    label: "데카그라마톤 편 3장 완료"
+    description: "강철대륙 결전과 그 후일담을 지나 아리스·유즈의 무장 경험과 현재 상태를 공유한다."
+    unlocks:
+      variants: [alice.armed, yuzu.armed]
+    requires: [alice_encountered]
+    canon_status: official
+    provenance:
+      migrated_from: null
+      canon_sources: [ba.main.ex_decagrammaton]
 
   toki_revealed:
     type: event

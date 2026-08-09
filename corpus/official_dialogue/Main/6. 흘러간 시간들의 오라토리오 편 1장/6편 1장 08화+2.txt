@@ -1,0 +1,4 @@
+[BGM:12] 
+[Transition] [BG:BG_AriusStreet] 
+[BG:BG_RuinClassInside] 
+다음화 수업 시간

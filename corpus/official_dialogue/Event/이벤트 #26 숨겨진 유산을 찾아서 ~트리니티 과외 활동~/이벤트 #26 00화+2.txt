@@ -1,0 +1,18 @@
+[BGM:끔] [BG:BG_Black] 
+프롤로그 납치
+[SE:DragChair] 
+[BGM:134] [SE:DragDrum] 
+사쿠라코: ……이전부터, 당신에게는 쭉 관심이 있었습니다.
+사쿠라코: 당신의 그 명성……. 고서에 대한 지식…….
+사쿠라코: 그래서……. 지금 상황이 정말 안타깝네요.
+사쿠라코: 당신이 그런 짓을 벌이지만 않았어도…… 우리는 좀 더 편한 자리에서 만날 수 있었을 텐데 말이죠.
+사쿠라코: ………….
+[Transition] [BG:BG_CathedralRuins_Night] 
+[BG:BG_Black] 
+[BG:BG_CathedralRuins_Night] 
+사쿠라코: …………우이 씨.
+[BGM:끔] [BG:BG_Black] [SE:Fall] 
+[Transition] 
+[Transition] 
+
+[Transition] [BG:BG_Black] 

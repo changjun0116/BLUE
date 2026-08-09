@@ -1,0 +1,19 @@
+[BGM:100] [BG:BG_Black] 
+[SE:HODLaser] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_CS_PV4_057] [SE:HODLaser] 
+[Transition] [SE:SandRun] 
+유우카: 호드, 지상으로 유인했어!
+[SE:SandRun] 
+노아: 코유키 쨩, 앞의 방벽!
+[SE:SandRun] 
+코유키: 으아아아-! 정말이지, 알겠다구요!
+[Transition] [BG:BG_ComputerCenter] [SE:Run] 
+[SE:Typing] 
+#베리타스 부실
+[SE:Radio] 유우카: 치히로 선배, 남은 침식 타워는?
+치히로: 파악된 건 모두 온천부가 파괴했어! 이제 남은 건 호드뿐이야! [!]
+카스미: 좋아! 메구! 이제 지상으로 가서 저 녀석을 철거하는 거야! [재잘]
+[Transition] [BG:BG_CS_PV4_059] 
+메구: 오케이. 맡겨줘.
+[SE:Reload] 메구: 뭐든지 부수는 건 우리 온천개발부 전문이니까.

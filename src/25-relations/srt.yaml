@@ -3,25 +3,52 @@ academy: srt
 
 relations:
   - between: [miyako, saki]
-    summary: "RABBIT 소대의 지휘와 전술을 나누는 동료. 의견이 부딪쳐도 현장에서는 서로를 신뢰한다."
+    summary: "초기에는 사키가 미야코의 지휘권을 부정하지만, 클로버 작전에서 미야코의 임기응변을 인정한 뒤 소대장과 포인트맨으로 서로의 약점을 보완한다."
     canon_status: official
   - between: [miyako, miyu]
-    summary: "미야코가 미유의 존재감과 관찰 능력을 놓치지 않고 팀 안으로 끌어들인다."
+    summary: "미야코가 미유의 불안을 탓하기보다 저격수로서 역할을 부여하고, 실수가 생기면 자신의 지휘 책임까지 함께 짊어진다."
     canon_status: official
   - between: [miyako, moe]
-    summary: "통제와 폭발 충동이 자주 충돌하지만 RABBIT 소대로 함께 움직이는 동료."
+    summary: "미야코가 모에의 폭발 충동을 통제하면서도 해킹과 오퍼레이팅 능력을 신뢰해 소대 작전의 핵심 지원으로 맡긴다."
+    canon_status: official
+  - between: [saki, miyu]
+    summary: "사키는 과거 지휘 실수로 미유를 고립시킨 일을 의식해 서투르게 감싸며, 후기에는 미유의 은폐와 저격이 실패하지 않는다고 확신하고 전황을 맡긴다."
+    canon_status: official
+  - between: [saki, moe]
+    summary: "장비 규율과 절약을 중시하는 사키와 폭발·디지털 장비를 즐기는 모에는 늘 티격태격하지만, 정찰과 오퍼레이팅에서는 서로의 전문성을 전제로 움직인다."
+    canon_status: official
+  - between: [moe, miyu]
+    summary: "모에는 미유의 겁 많은 상상과 소극성을 가볍게 놀리면서도 은폐·저격·잠입 능력을 신뢰하며, 일이 꼬였을 때 미유 한 사람의 잘못으로 돌리지 않는다."
     canon_status: official
   - between: [yukino, niko]
-    summary: "FOX 소대의 지휘관과 동료. 명령과 정의 사이에서 한 선택의 책임을 함께 짊어진다."
+    summary: "유키노가 작전 지휘를, 니코가 통신·행정·생활을 받치는 소대장과 부소대장. 니코는 유키노의 독단적인 희생을 알아차리고 대원들을 이끌어 돌아와, 명령보다 오랜 친구를 구하는 쪽을 택한다."
     canon_status: official
   - between: [yukino, otogi]
-    summary: "FOX 소대의 지휘관과 동료. 임무 완수와 그 결과를 분리하지 않는다."
+    summary: "유키노가 원거리 제압과 관측을 맡기는 FOX 소대의 저격수. 오토기는 임무 밖에서는 유키노의 작전명과 식성을 거리낌 없이 놀리지만, 교전에서는 초 단위 지휘를 신뢰한다."
     canon_status: official
   - between: [yukino, kurumi]
-    summary: "FOX 소대의 지휘관과 동료. 무너진 명령 체계 이후에도 서로의 선택을 기억한다."
+    summary: "유키노가 돌입·폭파를 맡기는 대원인 동시에 오랜 친구. 쿠루미는 유키노가 혼자 책임지고 죽으려는 의도를 정면으로 막으며, 소대장 이전에 친구라는 관계를 상기시킨다."
     canon_status: official
   - between: [miyako, yukino]
-    summary: "동경하던 선배와 그 선택을 넘어 자기 정의를 세운 후배. 후기에도 존경과 경계가 함께 남는다."
+    summary: "동경받던 선배와 그 선택을 넘어 자기 정의를 세운 후배. 유키노는 패배 뒤 SRT의 내일을 미야코에게 맡기며, 미야코는 도망치지 말고 다시 앞을 걸어 달라고 요구한다."
+    canon_status: official
+  - between: [niko, kurumi]
+    summary: "니코가 과열된 쿠루미를 부드럽게 진정시키고 식사·보급을 챙기며, 쿠루미는 잔소리에 투덜거리면서도 부소대장의 생활 판단과 정보전을 신뢰한다."
+    canon_status: official
+  - between: [niko, otogi]
+    summary: "니코가 오토기의 농담과 독특한 음식 취향을 받아 주는 생활 파트너. 오토기는 니코의 요리와 영업 능력을 높이 평가하고, 전투에서는 오퍼레이팅과 보급 판단을 전제로 움직인다."
+    canon_status: official
+  - between: [kurumi, otogi]
+    summary: "돌입과 저격으로 서로의 등을 맡기면서 가장 자주 티격태격하는 동료. 오토기가 쿠루미의 허세를 찌르면 쿠루미가 즉시 폭발하고, 오토기의 준비 실수는 쿠루미가 되받아친다. 위기에는 서로의 무사를 먼저 확인한다."
+    canon_status: official
+  - between: [saki, kurumi]
+    summary: "같은 포인트맨인 선배와 후배. 쿠루미는 교범에 충실한 사키에게 현장의 임기응변을 가르치며 도발하고, 두 차례 대결을 거치며 사키의 성장과 실전 판단을 인정한다."
+    canon_status: official
+  - between: [miyu, otogi]
+    summary: "서로 다른 방식으로 압박과 은폐를 구사하는 선후배 저격수. 오토기는 미유의 장비와 위장 능력에 관심을 보이고, 결전에서 등 뒤의 미유를 끝까지 발견하지 못한 뒤 그 은폐력을 인정한다."
+    canon_status: official
+  - between: [moe, niko]
+    summary: "RABBIT와 FOX의 오퍼레이터 선후배. 니코는 모에의 해킹 실력을 정확히 알고 물리적으로 회선을 차단해 대응하지만, 모에가 폭약으로 통로 자체를 여는 발상에는 당황한다."
     canon_status: official
 
 naming_between:
@@ -32,8 +59,20 @@ naming_between:
     forms: { miyako: 미야코, miyu: 미유, moe: 모에 }
     confidence: high
   - subject: miyu
-    forms: { miyako: 미야코, saki: 사키, moe: 모에 }
+    forms: { miyako: 미야코 쨩, saki: 사키 쨩, moe: 모에 쨩 }
     confidence: high
   - subject: moe
     forms: { miyako: 미야코, saki: 사키, miyu: 미유 }
+    confidence: high
+  - subject: yukino
+    forms: { niko: 니코, otogi: 오토기, kurumi: 쿠루미, miyako: 츠키유키 소대장 }
+    confidence: high
+  - subject: niko
+    forms: { yukino: 유키노 쨩, kurumi: 쿠루미 쨩, otogi: 오토기 쨩, miyako: 미야코 쨩, saki: 사키 쨩, miyu: 미유 쨩, moe: 모에 쨩 }
+    confidence: high
+  - subject: kurumi
+    forms: { yukino: 유키노, niko: 니코, otogi: 오토기, saki: 사키 }
+    confidence: high
+  - subject: otogi
+    forms: { yukino: 유키노, niko: 니코, kurumi: 쿠루미, miyu: 미유 }
     confidence: high

@@ -1,0 +1,1191 @@
+# 공식 인게임 대사에서 직접 관측한 학생 간 호칭. 직접 편집하지 않는다.
+version: 1
+academy: official_dialogue_address_book
+generated_from: corpus/index/official_dialogue_evidence.yaml
+relations: []
+naming_exceptions: []
+naming_between:
+- subject: airi
+  forms:
+    mika: 미카님
+    reisa: 레이사쨩
+    tsumugi: 츠무기씨
+  note: '공식 대사 코퍼스 직접 관측. mika: 미카님 2회; reisa: 레이사쨩 2회; tsumugi: 츠무기씨 3회'
+  confidence: high
+- subject: akane
+  forms:
+    alice: 아리스양
+    asuna: 아스나선배
+    chihiro: 치히로양
+    karin: 카린씨
+    kotori: 코토리양
+    koyuki: 코유키양
+    maki: 마키양
+    midori: 미도리양
+    momoi: 모모이양
+    neru: 네루선배
+    rio: 리오회장
+    toki: 토키쨩
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. alice: 아리스양 2회, 아리스쨩 1회; asuna: 아스나선배 10회; chihiro: 치히로양 1회; karin: 카린씨 1회; kotori: 코토리양
+    1회; koyuki: 코유키양 1회; maki: 마키양 1회; midori: 미도리양 1회; momoi: 모모이양 1회; neru: 네루선배 5회; rio: 리오회장 7회; toki: 토키쨩 5회,
+    토키양 2회; yuuka: 유우카씨 2회'
+  confidence: contextual
+- subject: akari
+  forms:
+    haruna: 하루나씨
+    hina: 히나씨
+    izumi: 이즈미씨
+    junko: 준코씨
+    juri: 주리씨
+  note: '공식 대사 코퍼스 직접 관측. haruna: 하루나씨 1회; hina: 히나씨 1회; izumi: 이즈미씨 4회; junko: 준코씨 9회; juri: 주리씨 1회'
+  confidence: contextual
+- subject: akemi
+  forms:
+    sumire: 스미레양
+  note: '공식 대사 코퍼스 직접 관측. sumire: 스미레양 1회'
+  confidence: contextual
+- subject: akira
+  forms:
+    miyo: 미요양
+    ritsu: 리츠쨩
+  note: '공식 대사 코퍼스 직접 관측. miyo: 미요양 1회; ritsu: 리츠쨩 1회'
+  confidence: contextual
+- subject: ako
+  forms:
+    ayane: 아야네씨
+    chinatsu: 치나츠씨
+    fuuka: 후우카씨
+    hasumi: 하스미씨
+    ibuki: 이부키양
+    iori: 이오리씨
+    junko: 준코씨
+    kirino: 키리노씨
+    makoto: 마코토씨
+    rumi: 루미씨
+    sena: 세나부장
+    shiroko: 시로코씨
+    sora: 소라씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. ayane: 아야네씨 3회; chinatsu: 치나츠씨 2회; fuuka: 후우카씨 1회; hasumi: 하스미씨 1회; ibuki: 이부키양 1회; iori:
+    이오리씨 1회; junko: 준코씨 1회, 준코양 1회; kirino: 키리노씨 1회; makoto: 마코토씨 2회; rumi: 루미씨 2회; sena: 세나부장 1회; shiroko: 시로코씨
+    1회; sora: 소라씨 1회; yuuka: 유우카씨 1회'
+  confidence: contextual
+- subject: alice
+  forms:
+    asuna: 아스나선배
+    hare: 하레선배
+    karin: 카린선배
+    sumire: 스미레선배
+  note: '공식 대사 코퍼스 직접 관측. asuna: 아스나선배 2회; hare: 하레선배 1회; karin: 카린선배 2회; sumire: 스미레선배 6회'
+  confidence: contextual
+- subject: arona
+  forms:
+    hoshino: 호시노씨
+    kei: 케이씨
+    shiroko: 시로코씨
+    suou: 스오우씨
+  note: '공식 대사 코퍼스 직접 관측. hoshino: 호시노씨 2회; kei: 케이씨 2회; shiroko: 시로코씨 5회; suou: 스오우씨 1회'
+  confidence: contextual
+- subject: aru
+  forms:
+    kayoko: 카요코과장
+    mutsuki: 무츠키실장
+  note: '공식 대사 코퍼스 직접 관측. kayoko: 카요코과장 5회; mutsuki: 무츠키실장 3회'
+  confidence: high
+- subject: asuna
+  forms:
+    alice: 아리스쨩
+    rio: 리오회장
+  note: '공식 대사 코퍼스 직접 관측. alice: 아리스쨩 8회; rio: 리오회장 1회'
+  confidence: contextual
+- subject: atsuko
+  forms:
+    hanae: 하나에씨
+    hanako: 하나코씨
+    mine: 미네씨
+    saori: 사오리씨
+    serina: 세리나씨
+    shimiko: 시미코씨
+    subaru: 스바루선배
+    ui: 우이씨
+  note: '공식 대사 코퍼스 직접 관측. hanae: 하나에씨 3회; hanako: 하나코씨 1회; mine: 미네씨 8회; saori: 사오리씨 1회, 사오리쨩 1회; serina: 세리나씨 2회;
+    shimiko: 시미코씨 2회; subaru: 스바루선배 2회, 스바루씨 1회; ui: 우이씨 6회'
+  confidence: contextual
+- subject: ayame
+  forms:
+    azami: 아자미양
+    nagusa: 나구사쨩
+    niya: 니야님
+    shuro: 슈로쨩
+  note: '공식 대사 코퍼스 직접 관측. azami: 아자미양 1회; nagusa: 나구사쨩 2회; niya: 니야님 3회; shuro: 슈로쨩 2회'
+  confidence: contextual
+- subject: ayane
+  forms:
+    hanako: 하나코씨
+    himari: 히마리씨
+    hoshino: 호시노선배
+    niya: 니야씨
+    nonomi: 노노미선배
+    shiroko: 시로코선배
+    shizuko: 시즈코씨
+    suou: 스오우씨
+    yume: 유메회장
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. hanako: 하나코씨 4회; himari: 히마리씨 1회; hoshino: 호시노선배 90회, 호시노부장님 1회; niya: 니야씨 1회; nonomi:
+    노노미선배 26회, 노노미씨 1회; shiroko: 시로코선배 47회, 시로코씨 2회; shizuko: 시즈코씨 2회; suou: 스오우씨 1회; yume: 유메회장 6회, 유메님 1회, 유메선배
+    1회; yuuka: 유우카씨 1회'
+  confidence: contextual
+- subject: ayumu
+  forms:
+    aoi: 아오이씨
+    cherino: 체리노씨
+    kaya: 카야씨
+    marina: 마리나위원장
+    momoka: 모모카쨩
+    rio: 리오씨
+    shiroko: 시로코씨
+  note: '공식 대사 코퍼스 직접 관측. aoi: 아오이씨 1회; cherino: 체리노씨 1회; kaya: 카야씨 1회; marina: 마리나위원장 1회; momoka: 모모카쨩 15회; rio:
+    리오씨 1회; shiroko: 시로코씨 3회'
+  confidence: contextual
+- subject: azami
+  forms:
+    ayame: 아야메부장
+    kokuriko: 코쿠리코님
+    nagusa: 나구사양
+    niya: 니야부장
+    shuro: 슈로양
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메부장 2회; kokuriko: 코쿠리코님 17회; nagusa: 나구사양 2회; niya: 니야부장 3회; shuro: 슈로양 5회, 슈로쨩
+    4회'
+  confidence: high
+- subject: cherino
+  forms:
+    marina: 마리나위원장
+  note: '공식 대사 코퍼스 직접 관측. marina: 마리나위원장 21회'
+  confidence: high
+- subject: chiaki
+  forms:
+    ibuki: 이부키쨩
+  note: '공식 대사 코퍼스 직접 관측. ibuki: 이부키쨩 3회'
+  confidence: high
+- subject: chihiro
+  forms:
+    himari: 히마리부장
+    rio: 리오회장
+    sumire: 스미레부장
+    utaha: 우타하부장
+  note: '공식 대사 코퍼스 직접 관측. himari: 히마리부장 2회; rio: 리오회장 3회; sumire: 스미레부장 3회; utaha: 우타하부장 1회'
+  confidence: contextual
+- subject: chinatsu
+  forms:
+    fuuka: 후우카씨
+    hasumi: 하스미씨
+    hina: 히나부장
+    juri: 주리씨
+    mina: 미나씨
+    sena: 세나선배님
+  note: '공식 대사 코퍼스 직접 관측. fuuka: 후우카씨 1회; hasumi: 하스미씨 3회; hina: 히나부장 1회, 히나부장님 1회; juri: 주리씨 4회; mina: 미나씨 2회;
+    sena: 세나선배님 2회, 세나선배 1회'
+  confidence: contextual
+- subject: eimi
+  forms:
+    rio: 리오회장
+  note: '공식 대사 코퍼스 직접 관측. rio: 리오회장 11회, 리오선배 1회'
+  confidence: high
+- subject: eri
+  forms:
+    miyo: 미요씨
+    rena: 레나쨩
+  note: '공식 대사 코퍼스 직접 관측. miyo: 미요씨 3회; rena: 레나쨩 11회'
+  confidence: high
+- subject: erika
+  forms:
+    ibuki: 이부키쨩
+    iroha: 이로하쨩
+  note: '공식 대사 코퍼스 직접 관측. ibuki: 이부키쨩 1회; iroha: 이로하쨩 1회'
+  confidence: contextual
+- subject: fuyu
+  forms:
+    miyo: 미요쨩
+    ritsu: 리츠쨩
+  note: '공식 대사 코퍼스 직접 관측. miyo: 미요쨩 1회; ritsu: 리츠쨩 3회'
+  confidence: contextual
+- subject: haine
+  forms:
+    aoi: 아오이선배
+    kaya: 카야실장
+  note: '공식 대사 코퍼스 직접 관측. aoi: 아오이선배 1회; kaya: 카야실장 2회'
+  confidence: contextual
+- subject: hanae
+  forms:
+    fuuka: 후우카씨
+    hasumi: 하스미님
+    mine: 미네선배
+    rei: 레이씨
+    serina: 세리나선배
+    sumire: 스미레씨
+    tsurugi: 츠루기님
+  note: '공식 대사 코퍼스 직접 관측. fuuka: 후우카씨 1회; hasumi: 하스미님 1회; mine: 미네선배 2회; rei: 레이씨 2회; serina: 세리나선배 3회; sumire:
+    스미레씨 2회; tsurugi: 츠루기님 2회'
+  confidence: contextual
+- subject: hanako
+  forms:
+    atsuko: 아츠코씨
+    ayane: 아야네씨
+    himari: 히마리씨
+    hinata: 히나타씨
+    hiyori: 히요리씨
+    ichika: 이치카씨
+    moe: 모에씨
+    rio: 리오씨
+    saori: 사오리씨
+    shiroko: 시로코씨
+    sora: 소라양
+    subaru: 스바루씨
+    tsurugi: 츠루기씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. atsuko: 아츠코씨 1회; ayane: 아야네씨 3회; himari: 히마리씨 4회; hinata: 히나타씨 5회; hiyori: 히요리씨 1회, 히요리쨩
+    1회; ichika: 이치카씨 6회; moe: 모에씨 3회; rio: 리오씨 1회; saori: 사오리씨 1회; shiroko: 시로코씨 1회; sora: 소라양 1회; subaru: 스바루씨
+    1회; tsurugi: 츠루기씨 1회; yuuka: 유우카씨 1회'
+  confidence: contextual
+- subject: hare
+  forms:
+    chihiro: 치히로선배
+    haruna: 하루나씨
+    himari: 히마리부장
+    izumi: 이즈미씨
+    junko: 준코씨
+    kotama: 코타마선배
+    neru: 네루선배
+    sumire: 스미레부장
+  note: '공식 대사 코퍼스 직접 관측. chihiro: 치히로선배 3회; haruna: 하루나씨 2회; himari: 히마리부장 2회; izumi: 이즈미씨 3회; junko: 준코씨 1회; kotama:
+    코타마선배 6회; neru: 네루선배 1회; sumire: 스미레부장 1회'
+  confidence: contextual
+- subject: haruka
+  forms:
+    kayoko: 카요코님
+    mutsuki: 무츠키님
+  note: '공식 대사 코퍼스 직접 관측. kayoko: 카요코님 2회; mutsuki: 무츠키님 1회'
+  confidence: contextual
+- subject: haruna
+  forms:
+    ako: 아코씨
+    hina: 히나씨
+    izumi: 이즈미씨
+    juri: 주리씨
+    mika: 미카씨
+    mine: 미네씨
+  note: '공식 대사 코퍼스 직접 관측. ako: 아코씨 1회; hina: 히나씨 3회; izumi: 이즈미씨 4회; juri: 주리씨 4회; mika: 미카씨 5회; mine: 미네씨 5회'
+  confidence: contextual
+- subject: hasumi
+  forms:
+    azusa: 아즈사씨
+    chinatsu: 치나츠씨
+    chise: 치세씨
+    hanae: 하나에씨
+    hifumi: 아지타니 히후미씨
+    hina: 히나부장
+    izuna: 이즈나씨
+    kaede: 카에데씨
+    kazusa: 카즈사씨
+    kirino: 키리노양
+    mari: 마리씨
+    natsu: 나츠씨
+    noa: 노아씨
+    sakurako: 사쿠라코씨
+    serina: 세리나씨
+    shimiko: 시미코양
+    suzumi: 스즈미씨
+    tsukuyo: 츠쿠요씨
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사씨 2회; chinatsu: 치나츠씨 2회; chise: 치세씨 1회; hanae: 하나에씨 2회; hifumi: 아지타니 히후미씨 1회;
+    hina: 히나부장 1회; izuna: 이즈나씨 2회; kaede: 카에데씨 1회; kazusa: 카즈사씨 1회; kirino: 키리노양 1회; mari: 마리씨 2회; natsu: 나츠씨 1회;
+    noa: 노아씨 1회; sakurako: 사쿠라코씨 1회; serina: 세리나씨 1회; shimiko: 시미코양 2회, 시미코씨 1회; suzumi: 스즈미씨 4회; tsukuyo: 츠쿠요씨
+    1회'
+  confidence: contextual
+- subject: hibiki
+  forms:
+    asuna: 아스나선배
+    neru: 네루선배
+    noa: 노아선배
+    rio: 리오회장
+    utaha: 우타하선배
+  note: '공식 대사 코퍼스 직접 관측. asuna: 아스나선배 1회; neru: 네루선배 2회; noa: 노아선배 1회; rio: 리오회장 1회; utaha: 우타하선배 2회'
+  confidence: contextual
+- subject: hifumi
+  forms:
+    hasumi: 하스미씨
+    hoshino: 호시노씨
+    ichika: 이치카씨
+    izumi: 이즈미씨
+    mari: 마리씨
+    mashiro: 마시로씨
+    tsurugi: 츠루기씨
+  note: '공식 대사 코퍼스 직접 관측. hasumi: 하스미씨 3회; hoshino: 호시노씨 1회; ichika: 이치카씨 2회; izumi: 이즈미씨 2회; mari: 마리씨 2회; mashiro:
+    마시로씨 4회; tsurugi: 츠루기씨 6회'
+  confidence: contextual
+- subject: himari
+  forms:
+    hanako: 하나코씨
+    rio: 리오씨
+  note: '공식 대사 코퍼스 직접 관측. hanako: 하나코씨 2회; rio: 리오씨 1회'
+  confidence: contextual
+- subject: hina
+  forms:
+    sora: 소라양
+  note: '공식 대사 코퍼스 직접 관측. sora: 소라양 3회'
+  confidence: high
+- subject: hinata
+  forms:
+    hanako: 하나코씨
+    hasumi: 하스미씨
+    makoto: 마코토씨
+    shimiko: 시미코씨
+    tsurugi: 츠루기씨
+  note: '공식 대사 코퍼스 직접 관측. hanako: 하나코씨 3회; hasumi: 하스미씨 1회; makoto: 마코토씨 1회; shimiko: 시미코씨 3회; tsurugi: 츠루기씨 1회'
+  confidence: contextual
+- subject: hiromi
+  forms:
+    miyo: 미요쨩
+  note: '공식 대사 코퍼스 직접 관측. miyo: 미요쨩 1회'
+  confidence: contextual
+- subject: hiyori
+  forms:
+    azusa: 아즈사쨩
+    hanako: 하나코씨
+    hina: 히나씨
+    mine: 미네씨
+    serina: 세리나씨
+    shimiko: 시미코씨
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사쨩 3회; hanako: 하나코씨 1회; hina: 히나씨 2회; mine: 미네씨 1회; serina: 세리나씨 1회; shimiko:
+    시미코씨 1회'
+  confidence: contextual
+- subject: hoshino
+  forms:
+    hina: 히나쨩
+  note: '공식 대사 코퍼스 직접 관측. hina: 히나쨩 3회'
+  confidence: high
+- subject: ibuki
+  forms:
+    ako: 아코선배
+    chiaki: 치아키선배
+    hina: 히나선배
+  note: '공식 대사 코퍼스 직접 관측. ako: 아코선배 2회; chiaki: 치아키선배 1회; hina: 히나선배 1회'
+  confidence: contextual
+- subject: ichika
+  forms:
+    azusa: 아즈사씨
+    hanako: 하나코씨
+    hina: 히나씨
+    kasumi: 카스미씨
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사씨 4회; hanako: 하나코씨 6회; hina: 히나씨 2회; kasumi: 카스미씨 2회'
+  confidence: high
+- subject: iori
+  forms:
+    hina: 히나부장
+  note: '공식 대사 코퍼스 직접 관측. hina: 히나부장 2회'
+  confidence: high
+- subject: iroha
+  forms:
+    hasumi: 하스미씨
+    tsurugi: 츠루기씨
+  note: '공식 대사 코퍼스 직접 관측. hasumi: 하스미씨 2회; tsurugi: 츠루기씨 1회'
+  confidence: contextual
+- subject: izuna
+  forms:
+    niya: 니야님
+  note: '공식 대사 코퍼스 직접 관측. niya: 니야님 1회'
+  confidence: contextual
+- subject: juri
+  forms:
+    chinatsu: 치나츠씨
+    haruna: 하루나씨
+    iori: 이오리씨
+    sena: 세나씨
+  note: '공식 대사 코퍼스 직접 관측. chinatsu: 치나츠씨 3회; haruna: 하루나씨 2회; iori: 이오리씨 6회; sena: 세나씨 2회'
+  confidence: high
+- subject: kaede
+  forms:
+    chise: 치세선배
+    renge: 렌게선배
+    tsukuyo: 츠쿠요쨩
+  note: '공식 대사 코퍼스 직접 관측. chise: 치세선배 2회; renge: 렌게선배 5회; tsukuyo: 츠쿠요쨩 1회'
+  confidence: contextual
+- subject: kaguya
+  forms:
+    reijo: 레이죠님
+  note: '공식 대사 코퍼스 직접 관측. reijo: 레이죠님 5회'
+  confidence: high
+- subject: kaho
+  forms:
+    ayame: 아야메양
+    ibuki: 이부키양
+    michiru: 미치루양
+    nagusa: 나구사양
+    shizuko: 시즈코씨
+    yukari: 유카리양
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메양 1회; ibuki: 이부키양 1회; michiru: 미치루양 1회; nagusa: 나구사양 1회; shizuko: 시즈코씨 2회; yukari:
+    유카리양 2회'
+  confidence: contextual
+- subject: kanoe
+  forms:
+    miyo: 미요쨩
+    rena: 레나쨩
+  note: '공식 대사 코퍼스 직접 관측. miyo: 미요쨩 1회; rena: 레나쨩 13회'
+  confidence: contextual
+- subject: karin
+  forms:
+    asuna: 아스나선배
+    neru: 네루선배
+  note: '공식 대사 코퍼스 직접 관측. asuna: 아스나선배 9회; neru: 네루선배 3회'
+  confidence: high
+- subject: kasumi
+  forms:
+    hina: 히나부장
+    ichika: 이치카쨩
+    iori: 이오리님
+  note: '공식 대사 코퍼스 직접 관측. hina: 히나부장 3회; ichika: 이치카쨩 8회; iori: 이오리님 3회, 이오리쨩 3회, 이오리씨 1회'
+  confidence: contextual
+- subject: kaya
+  forms:
+    aoi: 아오이실장
+    cherino: 체리노회장
+  note: '공식 대사 코퍼스 직접 관측. aoi: 아오이실장 1회; cherino: 체리노회장 2회, 체리노님 1회'
+  confidence: contextual
+- subject: kayoko
+  forms:
+    haruka: 하루카쨩
+  note: '공식 대사 코퍼스 직접 관측. haruka: 하루카쨩 1회'
+  confidence: contextual
+- subject: kikyou
+  forms:
+    kuzunoha: 쿠즈노하님
+    niya: 니야부장
+    yukari: 유카리양
+  note: '공식 대사 코퍼스 직접 관측. kuzunoha: 쿠즈노하님 2회; niya: 니야부장 3회; yukari: 유카리양 2회'
+  confidence: high
+- subject: kirara
+  forms:
+    eri: 에리쨩
+    erika: 에리카쨩
+    iroha: 이로하쨩
+    kaede: 카에데쨩
+    pina: 피나쨩
+    tsubaki: 츠바키쨩
+  note: '공식 대사 코퍼스 직접 관측. eri: 에리쨩 20회; erika: 에리카쨩 6회, 에리카씨 1회; iroha: 이로하쨩 6회; kaede: 카에데쨩 2회; pina: 피나쨩 1회; tsubaki:
+    츠바키쨩 1회'
+  confidence: contextual
+- subject: kirino
+  forms:
+    chinatsu: 치나츠씨
+    hasumi: 하스미씨
+    moe: 모에양
+    suzumi: 스즈미씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. chinatsu: 치나츠씨 1회; hasumi: 하스미씨 1회; moe: 모에양 1회; suzumi: 스즈미씨 1회; yuuka: 유우카씨 1회'
+  confidence: contextual
+- subject: kisaki
+  forms:
+    hina: 히나양
+    marina: 마리나위원장
+  note: '공식 대사 코퍼스 직접 관측. hina: 히나양 1회; marina: 마리나위원장 6회'
+  confidence: contextual
+- subject: koharu
+  forms:
+    ichika: 이치카선배
+    shimiko: 시미코씨
+    tsurugi: 츠루기부장님
+  note: '공식 대사 코퍼스 직접 관측. ichika: 이치카선배 2회; shimiko: 시미코씨 3회; tsurugi: 츠루기부장님 2회'
+  confidence: high
+- subject: kokona
+  forms:
+    reijo: 레이죠언니
+    rumi: 루미회장님
+  note: '공식 대사 코퍼스 직접 관측. reijo: 레이죠언니 1회; rumi: 루미회장님 9회'
+  confidence: contextual
+- subject: konoka
+  forms:
+    mirai: 미라이부장
+    saori: 사오리씨
+  note: '공식 대사 코퍼스 직접 관측. mirai: 미라이부장 1회; saori: 사오리씨 4회'
+  confidence: contextual
+- subject: kotama
+  forms:
+    koyuki: 코유키양
+    rio: 리오회장
+    sumire: 스미레부장
+    yuuka: 유우카양
+  note: '공식 대사 코퍼스 직접 관측. koyuki: 코유키양 3회; rio: 리오회장 2회; sumire: 스미레부장 1회; yuuka: 유우카양 1회'
+  confidence: contextual
+- subject: kotori
+  forms:
+    akane: 아카네선배
+    asuna: 아스나선배
+    noa: 노아씨
+    rio: 리오회장
+    utaha: 우타하선배
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 1회; asuna: 아스나선배 1회; noa: 노아씨 1회; rio: 리오회장 1회; utaha: 우타하선배 6회, 우타하씨 1회'
+  confidence: contextual
+- subject: koyuki
+  forms:
+    kotama: 코타마선배
+    maki: 마키씨
+    mina: 미나선배
+    noa: 노아선배
+    rio: 리오회장
+    yuuka: 유우카선배
+  note: '공식 대사 코퍼스 직접 관측. kotama: 코타마선배 1회; maki: 마키씨 1회; mina: 미나선배 1회; noa: 노아선배 4회; rio: 리오회장 1회; yuuka: 유우카선배
+    6회'
+  confidence: contextual
+- subject: kurumi
+  forms:
+    miyako: 미야코쨩
+    natsuki: 나츠키양
+  note: '공식 대사 코퍼스 직접 관측. miyako: 미야코쨩 1회; natsuki: 나츠키양 1회'
+  confidence: contextual
+- subject: mai
+  forms:
+    kaya: 카야실장
+  note: '공식 대사 코퍼스 직접 관측. kaya: 카야실장 7회'
+  confidence: high
+- subject: maia
+  forms:
+    hiyori: 히요리씨
+    shimiko: 시미코씨
+    subaru: 스바루선배
+    ui: 우이씨
+  note: '공식 대사 코퍼스 직접 관측. hiyori: 히요리씨 6회; shimiko: 시미코씨 1회; subaru: 스바루선배 7회; ui: 우이씨 2회'
+  confidence: contextual
+- subject: maki
+  forms:
+    akane: 아카네선배
+    alice: 아리스쨩
+    himari: 히마리부장
+    koyuki: 코유키쨩
+    noa: 노아선배
+    rei: 레이쨩
+    sumire: 스미레선배
+    yuuka: 유우카선배
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 1회; alice: 아리스쨩 2회; himari: 히마리부장 2회, 히마리선배 1회; koyuki: 코유키쨩 2회; noa: 노아선배
+    5회; rei: 레이쨩 1회; sumire: 스미레선배 1회; yuuka: 유우카선배 8회'
+  confidence: contextual
+- subject: mari
+  forms:
+    azusa: 아즈사씨
+    hasumi: 하스미씨
+    mine: 미네님
+    nonomi: 노노미씨
+    utaha: 우타하씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사씨 8회; hasumi: 하스미씨 2회; mine: 미네님 2회; nonomi: 노노미씨 1회; utaha: 우타하씨 1회; yuuka:
+    유우카씨 1회'
+  confidence: contextual
+- subject: mashiro
+  forms:
+    azusa: 아즈사씨
+    ichika: 이치카선배
+    reisa: 레이사씨
+    shimiko: 시미코씨
+    suzumi: 스즈미씨
+    takane: 타카네씨
+    ui: 우이부장님
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사씨 7회; ichika: 이치카선배 5회; reisa: 레이사씨 1회; shimiko: 시미코씨 2회; suzumi: 스즈미씨 3회; takane:
+    타카네씨 2회; ui: 우이부장님 4회'
+  confidence: contextual
+- subject: meru
+  forms:
+    cherino: 체리노회장
+    minori: 미노리씨
+    nodoka: 노도카쨩
+    shigure: 시구레양
+    takane: 타카네씨
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 4회; minori: 미노리씨 1회; nodoka: 노도카쨩 5회, 노도카양 3회; shigure: 시구레양 2회; takane:
+    타카네씨 1회'
+  confidence: contextual
+- subject: michiru
+  forms:
+    ayame: 아야메부장
+    ibuki: 이부키양
+    izuna: 이즈나양
+    niya: 니야부장
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메부장 5회; ibuki: 이부키양 1회; izuna: 이즈나양 11회, 이즈나쨩 7회; niya: 니야부장 2회'
+  confidence: contextual
+- subject: midori
+  forms:
+    akane: 아카네선배
+    asuna: 아스나선배
+    eimi: 에이미씨
+    hare: 하레선배
+    hibiki: 히비키쨩
+    karin: 카린선배
+    kei: 케이쨩
+    kotori: 코토리쨩
+    maki: 마키쨩
+    noa: 노아선배
+    rio: 리오회장
+    toki: 토키씨
+    utaha: 우타하선배
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 3회; asuna: 아스나선배 1회; eimi: 에이미씨 7회; hare: 하레선배 5회; hibiki: 히비키쨩 1회; karin:
+    카린선배 5회; kei: 케이쨩 12회; kotori: 코토리쨩 3회; maki: 마키쨩 3회; noa: 노아선배 1회; rio: 리오회장 6회; toki: 토키씨 9회; utaha: 우타하선배
+    4회'
+  confidence: contextual
+- subject: mika
+  forms:
+    hanako: 하나코쨩
+    haruna: 하루나쨩
+    kasumi: 카스미쨩
+    sakurako: 사쿠라코쨩
+    yakumo: 야쿠모쨩
+  note: '공식 대사 코퍼스 직접 관측. hanako: 하나코쨩 8회; haruna: 하루나쨩 2회; kasumi: 카스미쨩 3회; sakurako: 사쿠라코쨩 1회; yakumo: 야쿠모쨩 2회'
+  confidence: contextual
+- subject: mimori
+  forms:
+    ayane: 아야네양
+    chise: 치세쨩
+    izuna: 이즈나쨩
+    kikyou: 키쿄쨩
+    michiru: 미치루쨩
+    nagusa: 나구사씨
+    niya: 니야씨
+    pina: 피나쨩
+    tsukuyo: 츠쿠요쨩
+    umika: 우미카쨩
+    yukari: 유카리양
+  note: '공식 대사 코퍼스 직접 관측. ayane: 아야네양 1회; chise: 치세쨩 1회; izuna: 이즈나쨩 2회; kikyou: 키쿄쨩 1회; michiru: 미치루쨩 4회; nagusa:
+    나구사씨 2회; niya: 니야씨 1회; pina: 피나쨩 1회; tsukuyo: 츠쿠요쨩 1회; umika: 우미카쨩 2회; yukari: 유카리양 2회'
+  confidence: contextual
+- subject: mina
+  forms:
+    kaguya: 카구야부장
+    kokona: 코코나쨩
+    marina: 마리나위원장
+    rumi: 루미회장
+    saya: 사야부장
+  note: '공식 대사 코퍼스 직접 관측. kaguya: 카구야부장 1회; kokona: 코코나쨩 1회; marina: 마리나위원장 2회; rumi: 루미회장 1회; saya: 사야부장 1회'
+  confidence: contextual
+- subject: mine
+  forms:
+    fuuka: 후우카씨
+    hanako: 하나코씨
+    mika: 미카님
+    nagisa: 키리후지 나기사님
+    sena: 세나씨
+    subaru: 스바루씨
+    tsurugi: 츠루기부장
+  note: '공식 대사 코퍼스 직접 관측. fuuka: 후우카씨 6회; hanako: 하나코씨 2회; mika: 미카님 12회; nagisa: 키리후지 나기사님 1회; sena: 세나씨 1회; subaru:
+    스바루씨 2회; tsurugi: 츠루기부장 2회'
+  confidence: contextual
+- subject: minori
+  forms:
+    cherino: 체리노회장
+    marina: 마리나위원장
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 10회; marina: 마리나위원장 2회'
+  confidence: high
+- subject: misaki
+  forms:
+    saori: 사오리언니
+    subaru: 스바루선배
+  note: '공식 대사 코퍼스 직접 관측. saori: 사오리언니 1회; subaru: 스바루선배 2회'
+  confidence: contextual
+- subject: misuzu
+  forms:
+    yukino: 유키노양
+  note: '공식 대사 코퍼스 직접 관측. yukino: 유키노양 1회'
+  confidence: contextual
+- subject: miyako
+  forms:
+    kaya: 카야실장
+    kirino: 키리노씨
+    kurumi: 쿠루미선배
+    niko: 니코선배
+    otogi: 오토기선배
+    sora: 소라양
+    yukino: 유키노선배
+    yuzu: 유즈씨
+  note: '공식 대사 코퍼스 직접 관측. kaya: 카야실장 5회; kirino: 키리노씨 4회; kurumi: 쿠루미선배 2회; niko: 니코선배 1회; otogi: 오토기선배 4회; sora:
+    소라양 1회; yukino: 유키노선배 6회, 유키노선배님 1회; yuzu: 유즈씨 1회'
+  confidence: contextual
+- subject: miyo
+  forms:
+    eri: 에리씨
+    fuyu: 후유씨
+    hiromi: 히로미쨩
+    ritsu: 리츠쨩
+  note: '공식 대사 코퍼스 직접 관측. eri: 에리씨 4회; fuyu: 후유씨 1회; hiromi: 히로미쨩 8회; ritsu: 리츠쨩 13회'
+  confidence: contextual
+- subject: miyu
+  forms:
+    niko: 니코선배
+    yukino: 유키노선배
+  note: '공식 대사 코퍼스 직접 관측. niko: 니코선배 1회; yukino: 유키노선배 1회'
+  confidence: contextual
+- subject: moe
+  forms:
+    kurumi: 쿠루미선배
+    niko: 니코선배
+  note: '공식 대사 코퍼스 직접 관측. kurumi: 쿠루미선배 1회; niko: 니코선배 4회'
+  confidence: contextual
+- subject: momiji
+  forms:
+    cherino: 체리노회장
+    marina: 마리나위원장
+    meru: 메루선배
+    minori: 미노리부장
+    takane: 타카네선배
+    yakumo: 야쿠모선배
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 8회, 체리노회장님 2회; marina: 마리나위원장 1회; meru: 메루선배 41회; minori: 미노리부장 1회, 미노리선배
+    1회; takane: 타카네선배 2회; yakumo: 야쿠모선배 4회'
+  confidence: contextual
+- subject: momoi
+  forms:
+    akane: 아카네선배
+    asuna: 아스나선배
+    chihiro: 치히로선배
+    hare: 하레선배
+    karin: 카린선배
+    kotama: 코타마선배
+    rio: 리오회장
+    utaha: 우타하선배
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 3회; asuna: 아스나선배 3회; chihiro: 치히로선배 1회; hare: 하레선배 3회; karin: 카린선배 2회; kotama:
+    코타마선배 1회; rio: 리오회장 3회; utaha: 우타하선배 5회'
+  confidence: contextual
+- subject: momoka
+  forms:
+    ayumu: 아유무선배
+    kaya: 카야실장
+  note: '공식 대사 코퍼스 직접 관측. ayumu: 아유무선배 3회; kaya: 카야실장 2회'
+  confidence: high
+- subject: mutsuki
+  forms:
+    ayane: 아야네쨩
+    kayoko: 카요코쨩
+  note: '공식 대사 코퍼스 직접 관측. ayane: 아야네쨩 1회; kayoko: 카요코쨩 12회, 카요코짱 1회'
+  confidence: contextual
+- subject: nagisa
+  forms:
+    atsuko: 아츠코씨
+    azusa: 아즈사씨
+    cherino: 체리노회장
+    hanako: 하나코씨
+    hasumi: 하스미씨
+    hiyori: 히요리씨
+    ichika: 이치카씨
+    mashiro: 마시로씨
+    mine: 미네씨
+    misaki: 미사키씨
+    sakurako: 사쿠라코님
+    saori: 사오리씨
+    shimiko: 시미코씨
+    tsurugi: 츠루기씨
+    ui: 우이씨
+    yakumo: 야쿠모씨
+  note: '공식 대사 코퍼스 직접 관측. atsuko: 아츠코씨 2회; azusa: 아즈사씨 3회; cherino: 체리노회장 2회; hanako: 하나코씨 4회; hasumi: 하스미씨 8회;
+    hiyori: 히요리씨 1회; ichika: 이치카씨 11회; mashiro: 마시로씨 3회; mine: 미네씨 2회, 미네님 1회; misaki: 미사키씨 1회; sakurako: 사쿠라코님
+    2회; saori: 사오리씨 2회; shimiko: 시미코씨 7회; tsurugi: 츠루기씨 3회, 츠루기부장 1회; ui: 우이씨 2회; yakumo: 야쿠모씨 1회'
+  confidence: contextual
+- subject: nagusa
+  forms:
+    chise: 치세씨
+    izuna: 이즈나씨
+    kokuriko: 코쿠리코부장
+    kuzunoha: 쿠즈노하님
+    niya: 니야님
+  note: '공식 대사 코퍼스 직접 관측. chise: 치세씨 2회; izuna: 이즈나씨 2회; kokuriko: 코쿠리코부장 1회; kuzunoha: 쿠즈노하님 5회; niya: 니야님 1회'
+  confidence: contextual
+- subject: niko
+  forms:
+    atsuko: 아츠코씨
+    azusa: 아즈사씨
+    hiyori: 히요리씨
+    kurumi: 쿠루미쨩
+    mine: 미네씨
+    miyako: 미야코쨩
+    miyu: 미유쨩
+    moe: 모에쨩
+    natsuki: 나츠키쨩
+    otogi: 오토기쨩
+    saki: 사키쨩
+    subaru: 스바루선배
+    yukino: 유키노쨩
+  note: '공식 대사 코퍼스 직접 관측. atsuko: 아츠코씨 6회; azusa: 아즈사씨 2회; hiyori: 히요리씨 2회; kurumi: 쿠루미쨩 6회; mine: 미네씨 3회; miyako:
+    미야코쨩 5회; miyu: 미유쨩 1회; moe: 모에쨩 4회; natsuki: 나츠키쨩 1회; otogi: 오토기쨩 1회; saki: 사키쨩 1회; subaru: 스바루선배 1회; yukino:
+    유키노쨩 5회'
+  confidence: contextual
+- subject: niya
+  forms:
+    azami: 아자미양
+    kaho: 카호쨩
+    kikyou: 키쿄양
+    kokuriko: 코쿠리코부장
+    michiru: 미치루님
+    mimori: 미모리씨
+    nagusa: 나구사양
+    shuro: 슈로양
+    tsukuyo: 츠쿠요씨
+    umika: 우미카양
+  note: '공식 대사 코퍼스 직접 관측. azami: 아자미양 4회, 아자미씨 1회; kaho: 카호쨩 3회; kikyou: 키쿄양 1회; kokuriko: 코쿠리코부장 1회; michiru: 미치루님
+    1회, 미치루씨 1회; mimori: 미모리씨 1회, 미모리양 1회; nagusa: 나구사양 4회; shuro: 슈로양 6회; tsukuyo: 츠쿠요씨 7회; umika: 우미카양 1회'
+  confidence: contextual
+- subject: noa
+  forms:
+    akane: 아카네양
+    alice: 아리스쨩
+    eimi: 에이미양
+    hasumi: 하스미씨
+    himari: 히마리부장
+    kei: 케이쨩
+    maki: 마키쨩
+    momoi: 모모이양
+    saki: 사키양
+    sumire: 스미레씨
+    toki: 토키씨
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네양 1회; alice: 아리스쨩 4회; eimi: 에이미양 1회; hasumi: 하스미씨 5회; himari: 히마리부장 5회; kei:
+    케이쨩 1회; maki: 마키쨩 7회, 마키양 1회; momoi: 모모이양 1회; saki: 사키양 1회; sumire: 스미레씨 3회; toki: 토키씨 4회'
+  confidence: contextual
+- subject: nodoka
+  forms:
+    cherino: 체리노회장
+    marina: 마리나위원장
+    megu: 메구씨
+    meru: 메루쨩
+    minori: 미노리씨
+    shigure: 시구레쨩
+    tomoe: 토모에님
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 21회, 체리노회장님 2회; marina: 마리나위원장 2회; megu: 메구씨 1회; meru: 메루쨩 5회, 메루양 1회;
+    minori: 미노리씨 4회; shigure: 시구레쨩 22회; tomoe: 토모에님 2회'
+  confidence: contextual
+- subject: nonomi
+  forms:
+    hoshino: 호시노선배
+    mari: 마리씨
+    suou: 스오우씨
+    yume: 유메회장
+  note: '공식 대사 코퍼스 직접 관측. hoshino: 호시노선배 82회, 호시노부장님 1회; mari: 마리씨 2회; suou: 스오우씨 4회; yume: 유메회장 4회, 유메선배 3회'
+  confidence: high
+- subject: otogi
+  forms:
+    kaya: 카야실장
+    miyako: 미야코쨩
+  note: '공식 대사 코퍼스 직접 관측. kaya: 카야실장 1회; miyako: 미야코쨩 1회'
+  confidence: contextual
+- subject: pina
+  forms:
+    chise: 치세님
+    shizuko: 시즈코부장
+  note: '공식 대사 코퍼스 직접 관측. chise: 치세님 1회, 치세양 1회; shizuko: 시즈코부장 5회'
+  confidence: contextual
+- subject: plana
+  forms:
+    shiroko: 시로코씨
+  note: '공식 대사 코퍼스 직접 관측. shiroko: 시로코씨 1회'
+  confidence: contextual
+- subject: rei
+  forms:
+    hanae: 하나에씨
+    sumire: 스미레선배
+  note: '공식 대사 코퍼스 직접 관측. hanae: 하나에씨 4회; sumire: 스미레선배 6회'
+  confidence: high
+- subject: reijo
+  forms:
+    ako: 아코씨
+    kaguya: 카구야부장
+    rumi: 루미회장님
+    saya: 사야님
+  note: '공식 대사 코퍼스 직접 관측. ako: 아코씨 1회; kaguya: 카구야부장 4회; rumi: 루미회장님 3회; saya: 사야님 1회'
+  confidence: contextual
+- subject: reisa
+  forms:
+    shimiko: 시미코씨
+    subaru: 스바루씨
+  note: '공식 대사 코퍼스 직접 관측. shimiko: 시미코씨 3회; subaru: 스바루씨 1회'
+  confidence: contextual
+- subject: rena
+  forms:
+    eri: 에리선배
+    kanoe: 카노에선배
+    tsumugi: 츠무기선배
+  note: '공식 대사 코퍼스 직접 관측. eri: 에리선배 1회; kanoe: 카노에선배 2회; tsumugi: 츠무기선배 1회'
+  confidence: contextual
+- subject: renge
+  forms:
+    azami: 아자미양
+    niya: 니야부장
+    tsubaki: 츠바키부장
+  note: '공식 대사 코퍼스 직접 관측. azami: 아자미양 2회; niya: 니야부장 2회; tsubaki: 츠바키부장 1회'
+  confidence: contextual
+- subject: rin
+  forms:
+    ako: 아코씨
+    ayane: 아야네씨
+    hanako: 하나코씨
+    himari: 히마리씨
+    kayoko: 카요코씨
+    rio: 리오회장
+    shiroko: 시로코씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. ako: 아코씨 1회; ayane: 아야네씨 1회; hanako: 하나코씨 4회; himari: 히마리씨 1회; kayoko: 카요코씨 1회; rio: 리오회장
+    1회; shiroko: 시로코씨 1회; yuuka: 유우카씨 1회'
+  confidence: contextual
+- subject: ritsu
+  forms:
+    fuyu: 후유쨩
+    miyo: 미요쨩
+  note: '공식 대사 코퍼스 직접 관측. fuyu: 후유쨩 1회; miyo: 미요쨩 18회'
+  confidence: contextual
+- subject: rumi
+  forms:
+    kisaki: 키사키회장
+    kokona: 코코나쨩
+    rei: 레이쨩
+    saya: 사야쨩
+  note: '공식 대사 코퍼스 직접 관측. kisaki: 키사키회장 1회; kokona: 코코나쨩 7회; rei: 레이쨩 1회; saya: 사야쨩 1회'
+  confidence: contextual
+- subject: saki
+  forms:
+    kurumi: 쿠루미선배
+    niko: 니코선배
+    otogi: 오토기선배
+  note: '공식 대사 코퍼스 직접 관측. kurumi: 쿠루미선배 1회; niko: 니코선배 1회; otogi: 오토기선배 4회'
+  confidence: contextual
+- subject: sakurako
+  forms:
+    azusa: 아즈사씨
+    mika: 미카씨
+    mine: 미네님
+  note: '공식 대사 코퍼스 직접 관측. azusa: 아즈사씨 1회; mika: 미카씨 2회; mine: 미네님 1회'
+  confidence: contextual
+- subject: saya
+  forms:
+    kai: 카이선배
+  note: '공식 대사 코퍼스 직접 관측. kai: 카이선배 1회'
+  confidence: contextual
+- subject: seia
+  forms:
+    mika: 미카씨
+    neru: 네루씨
+  note: '공식 대사 코퍼스 직접 관측. mika: 미카씨 1회; neru: 네루씨 4회'
+  confidence: contextual
+- subject: sena
+  forms:
+    mine: 미네씨
+    serina: 세리나씨
+  note: '공식 대사 코퍼스 직접 관측. mine: 미네씨 2회; serina: 세리나씨 1회'
+  confidence: contextual
+- subject: serika
+  forms:
+    hoshino: 호시노선배
+    nonomi: 노노미선배
+    shiroko: 시로코선배
+    yume: 유메선배
+  note: '공식 대사 코퍼스 직접 관측. hoshino: 호시노선배 65회; nonomi: 노노미선배 18회; shiroko: 시로코선배 77회; yume: 유메선배 1회, 유메회장 1회'
+  confidence: contextual
+- subject: serina
+  forms:
+    hasumi: 하스미님
+    hinata: 히나타씨
+    junko: 준코씨
+    mashiro: 마시로씨
+    mine: 미네선배
+    sakurako: 사쿠라코님
+    saori: 사오리씨
+    sena: 세나씨
+    subaru: 스바루씨
+    suzumi: 스즈미씨
+    tsurugi: 츠루기님
+  note: '공식 대사 코퍼스 직접 관측. hasumi: 하스미님 1회; hinata: 히나타씨 3회; junko: 준코씨 1회; mashiro: 마시로씨 1회; mine: 미네선배 3회; sakurako:
+    사쿠라코님 1회; saori: 사오리씨 1회; sena: 세나씨 5회; subaru: 스바루씨 2회; suzumi: 스즈미씨 3회; tsurugi: 츠루기님 1회'
+  confidence: contextual
+- subject: shigure
+  forms:
+    cherino: 체리노회장
+    minori: 미노리부장
+    nodoka: 노도카쨩
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 9회; minori: 미노리부장 1회; nodoka: 노도카쨩 1회'
+  confidence: contextual
+- subject: shimiko
+  forms:
+    atsuko: 아츠코씨
+    hanako: 하나코씨
+    hinata: 히나타씨
+    hiyori: 히요리씨
+    love: 라브대장
+    mashiro: 마시로씨
+    reisa: 레이사씨
+    sakurako: 사쿠라코씨
+    suzumi: 스즈미씨
+    ui: 우이부장님
+  note: '공식 대사 코퍼스 직접 관측. atsuko: 아츠코씨 1회; hanako: 하나코씨 1회; hinata: 히나타씨 2회; hiyori: 히요리씨 1회; love: 라브대장 1회; mashiro:
+    마시로씨 5회; reisa: 레이사씨 1회; sakurako: 사쿠라코씨 1회; suzumi: 스즈미씨 5회; ui: 우이부장님 2회, 우이선배 1회'
+  confidence: contextual
+- subject: shinon
+  forms:
+    aoi: 아오이씨
+    tsukuyo: 츠쿠요씨
+  note: '공식 대사 코퍼스 직접 관측. aoi: 아오이씨 1회; tsukuyo: 츠쿠요씨 6회'
+  confidence: contextual
+- subject: shiroko
+  forms:
+    hoshino: 호시노선배
+    yume: 유메회장
+  note: '공식 대사 코퍼스 직접 관측. hoshino: 호시노선배 78회; yume: 유메회장 6회, 유메선배 1회'
+  confidence: high
+- subject: shizuko
+  forms:
+    kaho: 카호님
+  note: '공식 대사 코퍼스 직접 관측. kaho: 카호님 1회'
+  confidence: contextual
+- subject: shun
+  forms:
+    kisaki: 키사키회장님
+    marina: 마리나위원장님
+    rumi: 루미회장님
+    saya: 사야양
+  note: '공식 대사 코퍼스 직접 관측. kisaki: 키사키회장님 1회; marina: 마리나위원장님 1회; rumi: 루미회장님 2회; saya: 사야양 12회, 사야언니 2회'
+  confidence: contextual
+- subject: shuro
+  forms:
+    ayame: 아야메쨩
+    kuzunoha: 쿠즈노하님
+    nagusa: 나구사쨩
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메쨩 1회; kuzunoha: 쿠즈노하님 2회; nagusa: 나구사쨩 39회'
+  confidence: contextual
+- subject: sora
+  forms:
+    hina: 히나부장
+    miyako: 미야코씨
+    yuuka: 유우카씨
+  note: '공식 대사 코퍼스 직접 관측. hina: 히나부장 2회, 히나부장님 1회; miyako: 미야코씨 5회; yuuka: 유우카씨 3회'
+  confidence: high
+- subject: subaru
+  forms:
+    reisa: 레이사씨
+    saori: 사오리씨
+    suzumi: 스즈미씨
+  note: '공식 대사 코퍼스 직접 관측. reisa: 레이사씨 2회; saori: 사오리씨 1회; suzumi: 스즈미씨 1회'
+  confidence: contextual
+- subject: sumire
+  forms:
+    alice: 아리스양
+    hanae: 하나에씨
+    maki: 마키양
+    noa: 노아씨
+  note: '공식 대사 코퍼스 직접 관측. alice: 아리스양 10회; hanae: 하나에씨 2회; maki: 마키양 1회; noa: 노아씨 1회'
+  confidence: contextual
+- subject: suzumi
+  forms:
+    love: 라브씨
+    mashiro: 마시로씨
+    subaru: 스바루씨
+  note: '공식 대사 코퍼스 직접 관측. love: 라브씨 6회; mashiro: 마시로씨 4회; subaru: 스바루씨 1회'
+  confidence: contextual
+- subject: takane
+  forms:
+    minori: 미노리씨
+    momiji: 모미지씨
+    ui: 우이씨
+  note: '공식 대사 코퍼스 직접 관측. minori: 미노리씨 3회; momiji: 모미지씨 12회; ui: 우이씨 3회'
+  confidence: high
+- subject: toki
+  forms:
+    akane: 아카네선배
+    kei: 케이씨
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 2회; kei: 케이씨 1회'
+  confidence: contextual
+- subject: tomoe
+  forms:
+    nodoka: 노도카양
+    shigure: 시구레양
+  note: '공식 대사 코퍼스 직접 관측. nodoka: 노도카양 2회; shigure: 시구레양 1회'
+  confidence: contextual
+- subject: tsukuyo
+  forms:
+    ayame: 아야메부장
+    chise: 치세선배
+    ibuki: 이부키쨩
+    iroha: 이로하씨
+    kaho: 카호씨
+    nagusa: 나구사씨
+    niya: 니야부장님
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메부장 1회; chise: 치세선배 1회; ibuki: 이부키쨩 5회, 이부키양 1회; iroha: 이로하씨 1회; kaho: 카호씨 1회;
+    nagusa: 나구사씨 1회; niya: 니야부장님 2회'
+  confidence: contextual
+- subject: tsumugi
+  forms:
+    airi: 아이리씨
+    kanoe: 카노에선배
+    rena: 레나쨩
+  note: '공식 대사 코퍼스 직접 관측. airi: 아이리씨 1회; kanoe: 카노에선배 3회; rena: 레나쨩 10회'
+  confidence: contextual
+- subject: ui
+  forms:
+    hanako: 하나코씨
+  note: '공식 대사 코퍼스 직접 관측. hanako: 하나코씨 2회'
+  confidence: high
+- subject: umika
+  forms:
+    ayame: 아야메부장
+    chise: 치세님
+    erika: 에리카씨
+    kirara: 키라라씨
+    mimori: 미모리선배
+    niya: 니야님
+    shizuko: 시즈코부장님
+    tsubaki: 츠바키선배
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메부장 1회; chise: 치세님 2회, 치세씨 2회; erika: 에리카씨 2회; kirara: 키라라씨 2회; mimori: 미모리선배
+    2회; niya: 니야님 3회; shizuko: 시즈코부장님 1회; tsubaki: 츠바키선배 4회, 츠바키부장님 3회'
+  confidence: contextual
+- subject: utaha
+  forms:
+    rio: 리오회장
+  note: '공식 대사 코퍼스 직접 관측. rio: 리오회장 2회'
+  confidence: high
+- subject: wakamo
+  forms:
+    nagusa: 나구사씨
+  note: '공식 대사 코퍼스 직접 관측. nagusa: 나구사씨 1회'
+  confidence: contextual
+- subject: yakumo
+  forms:
+    cherino: 체리노회장
+    marina: 마리나위원장
+    meru: 메루씨
+    mika: 미카님
+    ui: 우이씨
+  note: '공식 대사 코퍼스 직접 관측. cherino: 체리노회장 8회; marina: 마리나위원장 1회; meru: 메루씨 1회; mika: 미카님 4회; ui: 우이씨 1회'
+  confidence: contextual
+- subject: yukari
+  forms:
+    ayame: 아야메선배
+    kuzunoha: 쿠즈노하님
+    shizuko: 시즈코씨
+    shuro: 슈로양
+  note: '공식 대사 코퍼스 직접 관측. ayame: 아야메선배 10회, 아야메부장 6회; kuzunoha: 쿠즈노하님 2회; shizuko: 시즈코씨 2회, 시즈코양 1회; shuro: 슈로양
+    1회'
+  confidence: contextual
+- subject: yuuka
+  forms:
+    alice: 아리스쨩
+    asuna: 아스나선배
+    chihiro: 치히로선배
+    himari: 히마리선배
+    kei: 케이쨩
+    kotama: 코타마선배
+    koyuki: 코유키쨩
+    maki: 마키양
+    neru: 네루선배
+    sora: 소라쨩
+  note: '공식 대사 코퍼스 직접 관측. alice: 아리스쨩 18회, 아리스양 7회; asuna: 아스나선배 1회; chihiro: 치히로선배 2회, 치히로부장 1회; himari: 히마리선배
+    6회, 히마리부장 5회; kei: 케이쨩 6회; kotama: 코타마선배 1회; koyuki: 코유키쨩 1회; maki: 마키양 1회; neru: 네루선배 2회; sora: 소라쨩 2회'
+  confidence: contextual
+- subject: yuzu
+  forms:
+    akane: 아카네선배
+    himari: 히마리선배
+    karin: 카린선배
+    kei: 케이쨩
+    neru: 네루선배
+    rio: 리오회장
+    toki: 토키씨
+    yuuka: 유우카선배
+  note: '공식 대사 코퍼스 직접 관측. akane: 아카네선배 1회; himari: 히마리선배 1회; karin: 카린선배 1회; kei: 케이쨩 15회; neru: 네루선배 6회; rio: 리오회장
+    3회; toki: 토키씨 4회; yuuka: 유우카선배 1회'
+  confidence: contextual

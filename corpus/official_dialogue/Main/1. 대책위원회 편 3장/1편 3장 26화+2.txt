@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_PresidentsValley_Sunset] 
+[BG:BG_AbydosTrainStation2_Night] 
+다음화 종이 한 장 차이

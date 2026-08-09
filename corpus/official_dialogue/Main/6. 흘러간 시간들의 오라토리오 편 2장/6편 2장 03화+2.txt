@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_AriusCampus] 
+[BG:BG_Black] 
+다음화 화가 있으리로다.

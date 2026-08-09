@@ -1,0 +1,52 @@
+[BGM:끔] [BG:BG_TrinityClubRoom] 
+책에서 본 로맨틱함
+(츠루기와 만나기로 했던 트리니티의 어느 공실에 도착했다.)
+(조금 일찍 도착해서 그런 것인지, 아직 츠루기의 모습은 보이지 않았다.)
+[s1] "느긋하게 기다려볼까."
+[s2] "슬슬 올 때가 된 거 같은데……."
+[=>ns1] 
+[=>ns2] 
+[SE:Boom] 
+[SE:Boom] 
+[SE:BoomEffect] 
+[ns3] "……아"
+[ns4] "왔다."
+[=>ns3] 츠루기: 키-아아아아아-!!!
+[=>ns4] 츠루기: 키-아아아아아-!!!
+[Transition] [BG:BG_White] [SE:Blow] 
+[SE:Boom] 
+[Transition] [BG:BG_TrinityClubRoom] 
+[SE:FootStep] 츠루기: 
+[SE:FootStep] 츠루기: 
+[SE:FootStep] 츠루기: 
+[BGM:3] 
+츠루기: 실례했습니다, 선생님!!
+[s5] "안녕, 츠루기."
+[s6] "무슨 일로 부른 거야?"
+[=>ns5] 츠루기: 아, 안녕하십니까……. [!]
+[=>ns6] 츠루기: 그, 그것이……!! [!]
+츠루기: 어……. 그러니까……!!!
+츠루기: 제, 제제, 제가 선생님께……. 제가 이렇게 호출하게 된 이유는……! [땀]
+[s] "이유는……?"
+츠루기: ……아. [!]
+츠루기: ……이게 아니다.
+[s] "……???"
+츠루기: ……키…….
+[s] "……키?"
+츠루기: 키에아아아아!!! [!]
+[SE:Run] 
+[SE:Hit] 
+[SE:Boom] 
+[SE:Boom] 
+[SE:Boom] 
+(………….)
+[Transition] 
+[SE:Gear] [popup:Event01_Tsurugi] 
+[popup:Event01_Tsurugi] 
+[popup:Event01_Tsurugi] 
+[popup:Event01_Tsurugi] 
+(………….)
+[ns7] 초콜릿을 줍고 먼지를 털어낸다.
+[ns8] "……초콜릿 잘 받았어, 츠루기."
+[Transition] [BG:BG_Black] [=>ns7] 
+[Transition] [BG:BG_Black] [=>ns8] 

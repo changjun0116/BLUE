@@ -1,0 +1,6 @@
+[BGM:12] [BG:BG_SchaleOperationRoom2] 
+[SE:Confirm] 
+[Transition] [BG:BG_HQ_Erode] 
+아유무: 페, 페로로지라……!! 공략 성공했습니다! [반응]
+모모카: 으으…… 이걸로 제발 끝이길……! [속상함]
+린: ……. …

@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_SchoolFrontGate] 
+[BG:BG_DemolitionCity] 
+다음화 아비도스 공방전 1

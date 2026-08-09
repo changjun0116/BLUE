@@ -1,0 +1,116 @@
+[BGM:끔] [BG:BG_Black] 
+수영복과 캠프파이어
+[SE:SandFootStep] 
+(약속 시간에 맞춰 렌게가 기다리는 해변으로 나갔다.)
+[Transition] [BG:BG_ToriiBeach_Night] 
+[SE:SeaWave] 
+[BGM:186] 
+렌게 수영복: 오, 스승님. 어서 와.
+렌게 수영복: 그럼 바로 캠프파이어를 시작하자.
+렌게 수영복: 응? 장작이 안 보인다고?
+렌게 수영복: 당연하지. 이건 수련이라고. 장작을 쌓는 것부터 캠프파이어의 시작인 거야.
+[SE:SandFootStep] 
+렌게 수영복: 자, 같이 저쪽에 있는 장작을 쌓자! [음표]
+[s] "으, 응! 땀을 흘려야 청춘이지!"
+렌게 수영복: 오, 역시 스승님! 잘 알고 있잖아?
+[SE:SandFootStep] 렌게 수영복: 그런 의미에서 조금 특별한 모양으로 장작을 쌓을 거야.
+렌게 수영복: 그쪽이 기억에도 오래 남을 테니까.
+[s] "특별한 모양이라……. 생각해 둔 거라도 있어?"
+렌게 수영복: 물론이지. 설계도도 그려왔다고. [재잘]
+렌게 수영복: 그럼 시작하자! 우리의 청춘을 위해!
+[s] "처, 청춘을 위해……!"
+[Transition] [BG:BG_View_Sky2_Night] 
+[SE:Gear] 
+[SE:SandRun] 
+[SE:Gear] 
+(의욕적인 렌게를 따라 열심히 캠프파이어 장작을 쌓았다.)
+[Transition] [BGM:끔] [BG:BG_Black] 
+(그렇게 잠시 후…….)
+[Transition] [BG:BG_ToriiBeach_Night] 
+렌게 수영복: 좋았, 어…… 용 완성이다! [!]
+[BGM:216] [popup:誦Ꝯ籮] 
+[popup:誦Ꝯ籮] 렌게 수영복: 원래 생각했던 것보다 더 크게 쌓여버렸네.
+[popup:誦Ꝯ籮] 렌게 수영복: 후후, 스승님과 같이 있으니까 나도 모르게 더 힘을 내버린 걸지도……. [음표]
+[s] "이거…… 왠지 불붙이기 아깝지 않아?"
+렌게 수영복: 아니야. 캠프파이어에 불이 없으면 무슨 의미가 있겠어.
+렌게 수영복: 불을 지켜보는 것도 묘미지.
+[s] "착화제가 좀 많은 것 같기도 하고……."
+[ns] "……뭐, 상관없겠지."
+렌게 수영복: 그럼 같이 불을 붙이는 거다? [반응]
+[SE:Gear] [popup:誦Ꝯ籮] 
+[popup:誦Ꝯ籮] 렌게 수영복: 하나, 둘, 셋……! …
+[popup:誦Ꝯ籮] 
+[popup:誦Ꝯ籮] 
+[BGM:끔] [SE:Gear] [popup:誦Ꝯ籮] 
+[Transition] [BG:BG_Black] 
+[log](……우리는 그 순간까지 알지 못했다.)[/log]
+[SE:Close] [log](분노에 찬 용이, 무엇이든)[/log]
+[log](태울 기세로 불꽃을 내뿜을 거라는 걸…….)[/log]
+[Transition] [BG:BG_ToriiBeach_Night] 
+[BGM:241] 
+[SE:Blow] [popup:誦Ꝯ絮] 
+[ns] "이, 이건 큰일일지도……."
+렌게 수영복: 새, 생각한 것보다 큰데?!
+[BG:BG_Black] 
+[BG:BG_ToriiBeach_Night] [SE:Boom] [popup:誦Ꝯ絮] 
+행인 A: 뭐, 뭐야 저거?!
+[SE:Cartoon] 행인 B: 앗 뜨거~! 위험해!
+[SE:Run] 
+렌게 수영복: 이건…… 큰일일지도.
+[s] "너, 너무 타올랐어……!"
+[SE:Cartoon] 렌게 수영복: 빨리 불을 끄자!
+[BG:BG_Black] 
+[SE:FireWood] 
+[SE:Run] 
+[SE:Water_In] 
+[SE:Water_In] 
+[SE:BoomEffect] 
+[BG:BG_ToriiBeach_Night] [SE:BinahRoar] [popup:誦Ꝯ絮] 
+[BG:BG_Black] [SE:Blow] 
+[ns] "불이 꺼지기는커녕, 타오르고 있어!?"
+[Transition] [BG:BG_ToriiBeach_Night] 
+렌게 수영복: 여, 역시 용의 불꽃…… 하지만 질 순 없지!
+[SE:Tampe] 
+렌게 수영복: 자…… 승부다!
+[BG:BG_Black] 
+렌게 수영복: 반드시 꺼트리겠어!
+[SE:Run] 
+[SE:Cartoon] 
+[SE:Tampe] 
+[BG:BG_Black] 
+[SE:Water_Pour] 
+[SE:Water_Pour] 
+[BGM:끔] [SE:Water_Pour] 
+[SE:Fire_Dying] 
+[Transition] [BG:BG_View_Sky2_Night] 
+(……이후 렌게와 어떻게든 장작의 불을 껐다.)
+[Transition] [BG:BG_ToriiBeach_Night] 
+[SE:Wind] 
+(예상보다 너무나도 강렬했던 캠프파이어였다…….)
+[BGM:192] 
+렌게 수영복: 휴우우, 이제 불길이 잡혔네. [한숨]
+렌게 수영복: ……깜짝 놀랐어. 다음부터는 조심할게.
+[s] "불도 제대로 껐고, 청춘의 교훈……이라는 걸로!"
+렌게 수영복: 응? 잠깐만. 스승님 그 얼굴…….
+렌게 수영복: ……풋.
+렌게 수영복: 푸, 후후후훗……! 검댕 때문에 얼굴이 판다가 됐잖아? [재잘]
+렌게 수영복: 이쪽으로 와. 내가 지워줄게.
+[s] "부, 부탁해."
+[SE:SandFootStep] 
+렌게 수영복: 얼굴이 새까매……
+렌게 수영복: 잠깐 눈 감고 있어봐.
+[BG:BG_Black] 
+[SE:Gear] 
+[SE:Cartoon] 
+[SE:Cartoon] 
+[BG:BG_ToriiBeach_Night] 
+렌게 수영복: ……
+렌게 수영복: (……이렇게 가까이서, 스승님의 얼굴을 본 적이 있던가?)
+렌게 수영복: (스승님이 눈앞에…….) [///]
+렌게 수영복: (……이, 이것도 청춘?)
+[s] "렌게? 갑자기 왜 멈추는 거야?"
+렌게 수영복: 아, 아무것도 아니야! 내가 참 무슨 생각을 하는 거람……. [땀]
+[SE:Cartoon] 렌게 수영복: 아무튼 어서 다시 눈 감아! 눈 주변을 닦아야 하니까!
+[Transition] [BG:BG_Black] 
+(렌게는 당황한 듯한 모습으로, 내 얼굴의 검댕을 지워주었다.)
+(이 순간이야말로 청춘……일지도 모른다)

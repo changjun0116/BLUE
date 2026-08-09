@@ -1,0 +1,54 @@
+[BGM:1101] [BG:BG_Black] 
+[Transition] [BG:BG_Wilderness_Erode] 
+[Transition] [BG:BG_White] 
+[BG:BG_CS_PV4_045] 
+[SE:BinahRoar] 
+[SE:SandRun] 
+세리카: 우와아아아아--!! 나타났어!!
+노노미: 자아, 달리는 거예요!
+호시노: 목표 지점까지 유인할게.
+[Transition] 
+[SE:BinahLaser] 
+[Transition] 
+[SE:Radio] 마키: 에너지 반응?! 조, 조심해! 레이저야-!!
+세리카: 이, 이쪽으로 쏘려나 봐!
+아야네: 피할 타이밍이 나오지 않아요! 호시노 선배!
+[BG:BG_Black] [SE:Run] 
+[SE:Run] 
+[BG:BG_Wilderness_Erode] 
+[SE:Run] 
+[SE:Run] 
+[Transition] [BG:BG_White] 
+[BGM:끔] [SE:BinahLaser] 
+[SE:HoshinoShield] 
+[Transition] [BGM:1102] [BG:BG_CS_PV4_046] 
+무츠키: 우와, 직격당했어……?!
+하루카: 아, 아루 님……?!
+[Transition] 
+[Transition] 
+아루: ……흥.
+아루: 이 정도로 그 녀석들이 당할 리가 없잖아. 계획대로 계속 진행한다.
+하루카: 네? 그, 그런가요? 그렇군요! 알겠습니다!
+무츠키: ……과~연. 그럼 계속 전진☆
+[Transition] [BG:BG_Wilderness_Erode] 
+마키: 우와아아-?! 정통으로 맞아버렸어!! 크, 큰일 났어! [!]
+[SE:Radio] 아야네: ……아뇨. 저 정도라면 괜찮을 거예요.
+아야네: 호시노 선배, 상황은요? [반응]
+[BGM:끔] 
+[Transition] [BG:BG_Black] 
+[Transition] 
+[BGM:65] [SE:FootStep] 
+[Transition] [BG:BG_CS_PV4_047] 
+호시노: 이야, 꽤 아픈걸. 그치만 그럭저럭 세이프려나.
+노노미: 응응, 우리는 괜찮아요, 아야네 쨩.
+세리카: 맞아. 이 정도야 아무것도 아니잖아?
+[Transition] [BG:BG_Wilderness_Erode] 
+마키: 저 공격을 막아냈다고……?!
+호시노: 이야~ 정말이지 큰일 날 뻔했잖아~ 요즘 허리도 안 좋은데 무리하면 이 아저씨는 곤란하다구. 파스 값이 남아나질 않는다구. [반짝]
+[SE:Cartoon] 세리카: 그러니까 나이 차이 얼마 안 난다니까!
+[SE:Radio] 마키: ……굉장하네. 너희 부장…… 아니, 아비도스 학생들은 전부 엄청 강하구나.
+세리카: 응? 그런가……? [?]
+아야네: 아하하…… 비교 대상이 없어서 잘 모르겠지만……. [땀]
+[SE:Radio] 아야네: ……네! 이것으로 공략 준비는 모두 완료되었습니다!
+아야네: 제1 성소의 수호자 공략, 바로 시작 가능합니다! [!]
+호시노: 그럼 시간 낭비할 거 없이 바로 가볼까. [반응]

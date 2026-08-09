@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[BG:BG_BuildingCorridor_Night] 
+다음화 가혹한 진실 2

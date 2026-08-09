@@ -768,9 +768,16 @@ characters:
     name: 케이
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 논리로 설명하기 어려운 감정과 취향을 선생에게 직접 묻고 시험한다.
-    story_titles: []
-    index_status: no_matching_student_in_local_snapshot
+    relation_delta: 잔소리와 반박은 유지하지만 선생의 도움을 먼저 청하고, 샬레 당번·식사·쇼핑처럼 함께 보내는 다음 시간을 스스로 제안한다.
+    story_titles:
+    - 스트레스 해소
+    - Welcome To Kivotos
+    - 도움이 필요합니다.
+    - Out Of Control
+    - 사람이 사는 곳?
+    - 흐르는 노을의 시간
+    archive_file_count: 6
+    index_status: indexed_from_official_dialogue_corpus
   kikyou:
     name: 키쿄
     campaign_relation: all_published_at_cutoff_completed
@@ -1650,13 +1657,16 @@ characters:
     archive_file_count: 13
     index_status: indexed_from_korean_scenario_titles
   shiroko_terror:
-    name: 시로코•테러
-    campaign_relation: main_story_bond_no_separate_favor_index
+    name: 시로코*테러
+    campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"기본 시로코의 직선성과 행동력을 지녔지만 상실과 피로가 말의 온도를 낮춘 상태다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
-      나타난다.'
-    story_titles: []
-    index_status: not_applicable_or_main_story_only
+    relation_delta: 상실과 불안은 남아 있지만 생활 기반과 취향을 되찾고, 선생에게 다시 찾아와 달라는 부탁과 미래의 선택을 먼저 말할 수 있게 된다.
+    story_titles:
+    - 전문가
+    - 같은 것과 다른 것
+    - 복면 라이더
+    archive_file_count: 3
+    index_status: indexed_from_official_dialogue_corpus
   shizuko:
     name: 시즈코
     campaign_relation: all_published_at_cutoff_completed

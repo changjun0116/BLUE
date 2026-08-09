@@ -1,0 +1,10 @@
+[BGM:끔] [BG:BG_Black] 
+[BG:BG_CS_PV5_20] [SE:Crowd] 
+[BG:BG_CS_PV5_07] [SE:Cherryblossom] 
+[BG:BG_CS_PV5_57] [SE:Bird] 
+[BG:BG_CS_PV5_56] 
+[Transition] [BG:BG_White] [SE:Cherryblossom] 
+[BG:BG_White] 
+
+[BG:BG_White] 
+[Transition] [BG:BG_Black] 

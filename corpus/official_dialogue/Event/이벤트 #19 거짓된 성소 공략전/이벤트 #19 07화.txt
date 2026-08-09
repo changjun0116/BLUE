@@ -1,0 +1,26 @@
+[BGM:98] [BG:BG_Black] 
+[Transition] 
+[Transition] [BG:BG_CityOffice_Ruin] 
+[SE:PerorozillaWalk] 
+[SE:PerorozillaWalk] 
+[SE:PerorozillaWalk] 
+[BG:BG_Black] [SE:PerorozillaRoar] 
+[Transition] [BG:BG_CS_PV4_061] 
+히후미: 아즈사 쨩…… 저희가 보고 있는 게…… 그, 그게 맞죠……?
+아즈사: 응. 틀림없어. 저건…….
+히후미&아즈사: 페로로지라……!!
+[Transition] [BG:BG_CityOffice_Ruin] 
+아즈사: 히후미, 페로로지라가 우리들의 가슴 속에 살아 있다는 게 이런 뜻이었어? …
+히후미: 네? 아, 아뇨. 그런 뜻은 아니었는데……. [땀]
+[Transition] [BG:BG_CS_PV4_060] 
+[SE:Siren] 
+하루나: 저희도 확인했습니다. 거대 괴수가 D.U. 시라토리구에 상륙했습니다.
+[SE:PerorozillaLaser] 
+[Transition] 
+준코: 우와아-!? 저게 뭐야?!
+이즈미: 굉장해-!! 눈에서 빔이 나가!!
+아카리: 일단 저쪽으로 접근해 볼 테니까, 다들 꽉 잡으세요!
+하루나: 대응 가능한 인원들을 최대한 모아서 저지해 보겠습니다.
+[Transition] [BG:BG_Black] [SE:VehicleStart] 
+[SE:Radio] 히후미: 저, 저희도 그쪽으로 합류할게요! 아즈사 쨩, 꽉 잡으세요!
+아즈사: 응! [반응]

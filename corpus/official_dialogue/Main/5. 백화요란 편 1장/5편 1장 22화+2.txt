@@ -1,0 +1,126 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] [SE:FireWood] 
+[SE:Gear] 
+유카리 무녀: 으음, 여긴…….
+[BGM:93] 
+슈로: 아핫, 눈을 뜨셨나요? [반응]
+유카리 무녀: 당신은, 누구…………?
+슈로: 어라, 아쉬워라. 기억하지 못하시는 건가요?
+슈로: 저는 당신의 대리인.  [음표]
+슈로: 당신이 가진 <감정>을 모두에게 전달해 주고자 하는 [ruby=괴담가]이야기꾼[/ruby]이랍니다.
+유카리 무녀: 감정……이라는 건.
+[SE:FootStep] 
+슈로: 당신의 그 「감정」 그대로 돌려주고 싶다고 생각하지 않나요? [반응]
+유카리 무녀: 설, 마…… 
+슈로: 자, 보라구요. 무녀님. 거리가 무척이나 아름답지 않나요? [음표]
+유카리 무녀: 네……?
+[Transition] [BG:BG_HyakkiyakoLanternRoad_Ruin] [SE:FireWood] 
+[SE:Crowd] 
+[Transition] [BG:BG_CS_PV4_5_29] 
+[SE:Breathing] 
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:FireWood] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Shaking] 
+[BG:BG_Black] 
+[SE:Crowd] 
+[SE:Run] 
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] [SE:FireWood] 
+유카리 무녀: 이, 게, 대체…… 어떻게……. 축제 거리가…… 어째서……
+슈로: 아하하핫. 멋지지 않나요? [재잘]
+슈로: 그야말로 풍류로 가득 찬 풍경. 마음에 들어요. 정말로.
+유카리 무녀: 왜, 이런……. 이런 끔찍한 짓을.
+슈로: 어라? 그런 말씀은 섭섭하네요. [반응]
+슈로: 마치 저 혼자 일을 저질렀다는 듯이 탓하는 말이라니.
+유카리 무녀: ……네? [?]
+슈로: 저는 단지 무녀님의 감정을 대신했을 뿐이라구요?
+슈로: 보이지 않는 건가요? 당신 앞에 서 있는 <그것>이.
+슈로: 무녀님께서 쏟아낸…… 
+[BG:BG_Black] 
+[BGM:끔] 
+슈로: 당신의 가슴 깊은 곳에서 태어난 <감정>의 증거가.
+[BG:BG_HyakkiyakoSquareStage_Ruin] 
+유카리 무녀: ………!! [?!]
+[BGM:178] [SE:BoomEffect] 
+[SE:Vanish] 
+유카리 무녀: ……아아.
+유카리 무녀: 이것이……… 저의……….
+유카리 무녀: 저에게서 태어난……… <감정>?
+[SE:Earthquake] 
+[SE:Roar] 
+[BG:BG_Black] 
+유카리 무녀: 읏……!
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] 
+슈로: 보고 있기만 해도 느껴지지요? 
+슈로: 그 안에서 소용돌이치고 있는 매캐한 연기와 타오르는 화염이.
+슈로: 저 안을 가득 메우고 있는 실로 짙고 농밀하며…… 강렬한 감정이.
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] 
+슈로: 이 모든 것이 당신 덕분이랍니다. 무녀님. [음표]
+유카리 무녀: ……전부, 내 덕분……? …
+슈로: 그래요. 이해해요. 아무도 내 마음을 알아주려고 하지 않아.
+슈로: 그 누구도 나의 목소리를 들으려 하지 않아.
+슈로: 나 이외의 타인은 전부가 나의 마음과 바람, 목소리를 짓밟으려고만 할 뿐.
+슈로: 올바르게 행동하여라. 모두가 말하는 건 단순히, 자신의 바람을 강요하고 밀어붙이기만 하는 말들뿐.
+슈로: 그래서 괴로웠던 거죠? 지쳐버린 것이지요? [?]
+유카리 무녀: 아, 으…….
+[BG:BG_Black] 
+슈로: 그러니 끝내 전부 내던지고 싶어진 거잖아요?
+슈로: 내게 그러한 말을 하는 이들을 향해. 나의 의견 따윈 듣지 않고 묵살하는 그들을 향해.
+[log][ff4444]<전부 불타버렸으면 좋겠다.>[-][/log]
+슈로: 라고 감정을 품었던 거잖아요?
+[BG:BG_HyakkiyakoSquareStage_Ruin] 
+유카리 무녀: 나는…… 나는………. …
+슈로: 아하하핫! [재잘]
+슈로: 저것은 바로 그러한 당신의 마음과 감정 속에서 태어난, 얼굴을 가지지 못한 대리자.
+슈로: 여기에 이름을 붙이자면…… 
+슈로: 그래요. <얼굴 없는 카타시로>라고 해둘까요? [음표]
+슈로: 저것이라면 당신의 바람대로, 필시 백귀야행 전역을 새빨간 불꽃으로 불태울 수 있을 거예요. 실로, 멋지고, 아름답게.
+슈로: 그것은……… 그야말로 멋진 풍류가 되어줄 테지요.
+유카리 무녀: 아──
+[Transition] [BG:BG_HyakkiyakoLanternRoad_Ruin] [SE:Crowd] 
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Crowd] 
+[Transition] [BG:BG_CS_PV4_5_30] [SE:FireWood] 
+거리가 불타고 있다.
+저 멀리서 들려오는 목소리는, 그 불길에 괴로워하는 누군가의 비명.
+바닥을 따라 흐르는 선명한 선홍색의 불꽃.
+[Transition] [BG:BG_Black] 
+이것은, 전부…… <나> 때문이다. 
+[Transition] [BG:BG_White] 
+[BG:BG_CS_PV4_5_24] 
+[BG:BG_CS_PV4_5_27] 
+[BG:BG_Black] 
+내가…… 그러한 마음을 먹은 끝에 태어나게 만든 것이다.
+내가 백화요란을 꿈꾸고. 본디 받아들였어야 할 집안의 의무에서 벗어나.
+[BGM:끔] 
+백화요란으로서…… 백화요란이 된 자신을 꿈꾸고, 그 모습을 연기하려 했기에 내려진 벌.
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] 
+유카리 무녀: (아…… 그렇구나.)
+유카리 무녀: (내가 그런 마음을 먹었으니까. 그래서………)
+[Transition] [BG:BG_Black] 
+유카리 무녀: 저건…… [ruby=내 잘못이구나]나로부터 태어난 거구나.[/ruby]
+[Transition] [BG:BG_White] [SE:Magic] 
+[SE:Clink] 
+[SE:Clink] 
+[SE:BoomEffect] 
+[BG:BG_Black] [SE:Fall] 
+[Transition] [BG:BG_HyakkiyakoSquareStage_Ruin] 
+슈로: 어라, 의식을 잃고 쓰러졌나요. 
+슈로: 재미없네요. 진짜는 지금부터 시작일 텐데. [한숨]
+[SE:FootStep] 슈로: 뭐어, 됐어요. 무녀님, 당신은 제 역할을 다해주었으니 여기서부턴 저 슈로의 턴이에요.
+슈로: 준비는 전부 끝났어요. 배역도, 무대도 마련이 되었답니다.
+슈로: 네, 이것으로 마침내…… 코쿠리코 님이 바랬던 것처럼.
+슈로: 마침내 나만의 <백물어>가──
+[Transition] [BG:BG_Black] 
+슈로: 완성되는 거예요.
+[SE:PrisonDoor] 
+[BG:BG_HyakkiyakoSquareStage_Ruin] [SE:Run] 
+[BG:BG_Black] 
+[ns] "거기까지야. 슈로!"
+[BG:BG_HyakkiyakoSquareStage_Ruin] 
+[SE:FootStep] 
+나구사ND: 유카리를, 돌려받으러 왔어……! [!]
+슈로: …………당신들.
+[Transition] [BG:BG_Black] 
+[BG:BG_CS_PV4_5_28] 
+다음화 꾸며낸 거짓말

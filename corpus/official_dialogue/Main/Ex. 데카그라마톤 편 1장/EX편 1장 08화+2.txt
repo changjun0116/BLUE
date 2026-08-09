@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_TundraVolcanicInside2] 
+[BG:BG_HelicopterInside] 
+다음화 전술적 승리

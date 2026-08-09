@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_ComputerCenter_Off] 
+[BG:BG_MilleniumCenter] 
+다음화 끝나지 않은 싸움

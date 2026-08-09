@@ -1,0 +1,6 @@
+[BGM:65] [BG:BG_Black] 
+[SE:Confirm] 
+[Transition] [BG:BG_HQ_Erode] 
+모모카: 성소의 수호자 <헤세드> 침묵. [반응]
+모모카: 이걸로 제2 성소의 파괴를 확인했어.
+[SE:Eat] 모모카: 역시 대단한걸, 선생?

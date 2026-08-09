@@ -175,5 +175,46 @@ def load_project(state_path: Path | None = None, config_path: Path | None = None
     return p
 
 
+def resolve_character_ids(spec: dict, project: Project) -> list[str]:
+    """Resolve a bundle's character selector to a deterministic id list.
+
+    Small scenario bundles keep an explicit list.  Full-roster bundles use
+    ``characters: all`` so adding a card cannot silently leave one of several
+    copied lists stale.  Academy order from the bundle remains the primary
+    grouping; cards outside that list (for example Schale or Chroma phases)
+    follow in source-path order.
+    """
+    selector = spec.get("characters") or []
+    if selector == "all":
+        academy_order = {
+            academy: index
+            for index, academy in enumerate(spec.get("academies") or [])
+        }
+        fallback = len(academy_order)
+
+        def order(cid: str):
+            ch = project.characters[cid]
+            academy = str(ch.meta.get("academy") or "")
+            return (academy_order.get(academy, fallback), ch.path.as_posix())
+
+        return sorted(project.characters, key=order)
+    if not isinstance(selector, list):
+        raise BuildError("bundle characters must be a list or the string 'all'")
+    return selector
+
+
+def character_available(ch: Character, opened: set[str]) -> bool:
+    """Return whether a character card exists in a snapshot bundle."""
+    availability = ch.meta.get("availability") or {}
+    default = availability.get("default", "available")
+    if default == "forbidden":
+        return False
+    if default == "gated" and availability.get("gate") not in opened:
+        return False
+    if availability.get("until_gate") in opened:
+        return False
+    return True
+
+
 def open_gates(state: dict) -> set:
     return set((state.get("progress") or {}).get("open_gates") or [])

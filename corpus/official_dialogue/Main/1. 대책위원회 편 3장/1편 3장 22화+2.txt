@@ -1,0 +1,92 @@
+[BGM:40] [BG:BG_Black] 
+[SE:Horn] 
+[SE:Train] 
+[BG:BG_DesertRailWay] [SE:Boom] 
+PMC 병사 A: 크, 크아아악-! 이 녀석들이……! [빠직]
+PMC 병사 B: 기차가 대파되었습니다! 어, 어떡할까요? [!]
+PMC 병사 A: 큭…… 본대에 보고해라! 여기서 발이 묶이면 답이 없다!
+PMC 병사 C: 하이랜더 녀석들을 찾았습니다! [반응]
+[SE:Cartoon] 노조미: 우와아아- 항복! 항복!
+히카리: 쏘지 마- 교통사고-는 합의부터- 해야-지-
+PMC 병사 A: ……이 녀석들은 목표가 아니다. 아비도스 녀석들은 어디로 갔지? …
+노조미: 아비도스? 뭔 소린지 모르겠는데?  [?]
+히카리: 우리는 고독한 스피드 레이서- 승객 따윈 사치-일뿐-
+PMC 병사 C: 안에도 보이지 않습니다! [반응]
+PMC 병사 C: 혹시 처음부터 기차에 없었던 걸까요?
+PMC 병사 A: 뭐라고……? 그럴 리가……?! [?!]
+노조미: 그런데 이렇게 세워둘 거야? 여긴 손님한테 차도 안 내주는 거야?
+히카리: 나는 과자-
+PMC 병사 A: 무, 무슨 소릴……. [빠직]
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+[Transition] [BG:BG_DesertRailWay2] 
+[SE:Wind] 
+[ns] "모두 괜찮아?"
+[SE:Gear] 
+시로코: 응. 다들 멀쩡해. 
+노노미: ……. 네. 어떻게든 들키지 않게 빠져나온 것 같아요.
+세리카: 뛰어내리는 타이밍이 조금만 늦었어도 다칠 뻔 했어…….
+아야네: <폐쇄지구 섹터 35-9>까지는 여기서 약 한 시간 거리입니다. 제가 안내할게요!  [반응]
+노노미: 응, 가요!
+[Transition] [BG:BG_Black] 
+[SE:SandFootStep] 
+[SE:SandFootStep] 
+[Transition] [BG:BG_AbydosTrainStation] 
+#아비도스 사막 폐쇄 지구 섹터 35-9
+[BGM:92] 
+아야네: ……도착했어요. 이곳이에요.  …
+노노미: 여기가…… 숨겨져 있던 정션 스테이션…….
+세리카: 그런데 오래전에 폐쇄된 역이지? 그런데 어쩐지 인기척이 느껴지는데…….
+시로코: 응, 저기에 문이 열려있어서 그래. 
+노노미: 들어가 봐요!
+[BG:BG_Black] 
+[SE:Run] 
+[Transition] [BG:BG_TrainControlRoomBack] 
+세리카: 여기는…….
+아야네: 정션 스테이션의 관제실이에요. 이미 누군가 다녀간 것 같네요…….
+[SE:FootStep] 
+[Transition] [BG:BG_TrainControlRoomFront] 
+아야네: 그러네요. 여기서 아비도스의 다양한 지역으로 갈 수 있게 되어 있어요.
+[SE:Typing] 
+아야네: 아비도스 시내로 가는 길도 있고, 대 오아시스 역도 있고…… 게헨나 자치구로 가는 길도 있고……. 
+아야네: 관리자 권한도 이미 활성화되어 있어요……. 누군가가 노노미 선배의 카드로 해제했나 봐요. …
+노노미: ……네, 아마도 스오우 씨겠죠. 
+아야네: ……관제 기록에는 몇 시간 전에 두 대가 학생회장들의 계곡으로 출발했다고 해요.
+시로코: 호시노 선배겠네. 바로 뒤쫓는다. [반응]
+아야네: 그럼…… 
+[SE:FootStep] 
+[Transition] 
+[SE:Gear] [popup:誦Ꝯ祭] 
+[BG:BG_Black] 
+[SE:Throttle] 
+[BG:BG_TrainHangar_Night] [SE:Work] 
+[BG:BG_TrainHangar] [SE:Spotlight] 
+[SE:TrainAlarm] 
+[Transition] [BG:BG_AbydosTrainStation] 
+아야네: ……됐어요. 이 기차예요.  [반응]
+노노미: 바로 탑승하면 되나요?
+아야네: 네. 자동으로 움직이는 시스템이라 별도의 운전은 필요 없을 거고…… 1시간 정도면 <학생회장들의 계곡>에 도착할 수 있다고 해요.
+시로코: 1시간……. 그래도 해가 지기 전에 도착할 수 있겠네.
+세리카: 학생회장들의 계곡…… 거기에 열차포가 숨겨져 있다는 거지? [?]
+시로코: 응. 호시노 선배가 먼저 거기로 가고 있을 거야. 선배가 무슨 짓을 저지르기 전에 서둘러야 해.
+세리카: 하아……, 무슨 물가에 내놓은 아이도 아니고. 여러모로 손이 많이 가는 선배란 말야.
+노노미: 스오우 씨는 무슨 목적으로 호시노 선배를 그곳으로 부른 걸까요……. 대체 무슨 생각인지…….
+시로코: ……응. 그것도 가보면 알게 되겠지.
+아야네: 그럼 바로 탑승하겠습니다. 선생님! [반응]
+[s] "그래, 학생회장들의 계곡으로 출발하자."
+[SE:SandFootStep] 
+[SE:SandFootStep] 
+[SE:BusDoor] 
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+[SE:SandFootStep] 
+[Transition] [BG:BG_PresidentsValley] 
+호시노 HWS 모드 4: ……여기가 학생회장들의 계곡?
+[SE:SandFootStep] 
+호시노 HWS 모드 4: 그리고 저게 바로……. …
+[Transition] [BGM:41] [BG:BG_CS_Abydos_37] 
+[Transition] [BG:BG_CS_Abydos_37_3] 
+[Transition] [BG:BG_CS_Abydos_37_4] 
+[Transition] [BG:BG_CS_Abydos_37] 
+[BG:BG_PresidentsValley] 
+다음화 학생회장들의 계곡

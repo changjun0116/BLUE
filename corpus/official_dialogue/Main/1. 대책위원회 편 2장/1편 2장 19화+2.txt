@@ -1,0 +1,117 @@
+[BGM:35] [BG:BG_Black] 
+???: 있지. 호시노 쨩.
+???: 나는 있지.
+???: 호시노 쨩을 처음 봤을 때, 이게 꿈인가 싶어서 몇번이고 볼을 꼬집어봤었어.
+???: 호시노 쨩 같이 귀엽고 강하고 믿음직한 후배가 곁에 있어준다는 게 너무 기뻐서……
+???: 우웅…… 난 바보니까…… 제대로 설명할 순 없지만…….
+???: 호시노 쨩과 이렇게 마주보고 있을 수 있다는 게 나한텐 기적 같은 거였으니까…….
+학생회호시노: ……어차피 매일 보는 얼굴이잖아요.
+학생회호시노: 어제도 봤고, 오늘도, 내일도 볼 거면서. 그런 당연한 걸 가지고 호들갑입니까.
+???: 하우웅…… 그치만…….
+학생회호시노: 기적은 좀 더 대단하고 희귀한 것입니다.
+???: ……으응. 아냐, 호시노 쨩. 나는 다르게 생각해.
+???: 나는 바보지만…… 그건 장담할 수 있어.
+???: 있지. 호시노 쨩. 언젠가 호시노 쨩에게도 귀여운 후배들이 생기면…….
+[Transition] [BG:BG_CS_Abydos_07] 
+무소속호시노: …….
+[SE:Boom] 
+[SE:Boom] 
+???: 선배는 바로 저기에 있어요!!
+???: 부서지지 않는다. 한 번 더…….
+[SE:Boom] 
+???: 아, 아야네 쨩?! 어떻게…….
+???: 샬레에서 대여해준 헬기로 왔어요! 호, 호시노 선배는요?
+???: 여기예요! 문이 열리지 않아서……!
+[BGM:끔] 
+[SE:Cartoon] ???: 비켜!!
+[BG:BG_Black] 
+[SE:Blow] 콰아아앙-!!!
+[Transition] 
+무소속호시노: (어떻게 된 거지…….)
+무소속호시노: (몸이 자유롭게 다시 움직이고 있어…… 이건 꿈을 꾸고 있는 걸까…….)
+무소속호시노: (후배들 목소리가 들렸으니까…… 아마 꿈인 거겠지.)
+무소속호시노: (목소리가…….)
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+무소속호시노: (이쪽이었나…….)
+무소속호시노: (꿈이라도 좋으니까…… 마지막으로…… 한번만이라도…….)
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:PrisonDoor] (철컹-!)
+[Transition] [BG:BG_White] 
+모두 대책위원회: 호시노 선배!!!!
+[Transition] [BG:BG_White] 
+[Transition] [BG:SpineBG_SC12000_01_01] 
+무소속호시노: 어어라…… 어떻게…….
+무소속호시노: 어째서…… 분명…… 나는…….
+[Transition] [BG:BG_White] 
+[ns] "호시노."
+[Transition] [BG:SpineBG_SC12000_02] 
+[BGM:10000] 
+호시노
+……아아.
+호시노
+그런가. 선생님이 어떻게든 해 준건가.
+호시노
+어른이, 해주었구나. 응.
+[Transition] [BG:SpineBG_SC12000_01_02] 
+세리카
+[7cd0ff]대책위원회[-]
+ ……어, 어서와. 선배.
+노노미
+[7cd0ff]대책위원회[-]
+앗, 세리카 쨩에게 선수를 빼앗겼어요! 부끄럽다고 안한다고 해놓고!
+세리카
+[7cd0ff]대책위원회[-]
+시, 시끄러! 순서 같은 건 상관없잖아!
+[BG:SpineBG_SC12000_01_02] 
+시로코
+[7cd0ff]대책위원회[-]
+음. 이쪽이야.
+[BG:SpineBG_SC12000_01_02] 
+아야네
+[7cd0ff]대책위원회[-]
+네!! 어서 오세요!
+[BG:SpineBG_SC12000_01_02] 
+노노미
+[7cd0ff]대책위원회[-]
+응응! 어서 와요!!
+시로코
+[7cd0ff]대책위원회[-]
+어서 와. 호시노 선배.
+[Transition] [BG:SpineBG_SC12000_02] 
+호시노
+[7cd0ff]대책위원회[-]
+……아하하.
+호시노
+[7cd0ff]대책위원회[-]
+……. 뭐지. 뭐지. 이 기대에 찬 표정들은.
+호시노
+[7cd0ff]대책위원회[-]
+……호오라, 그건가, 그 대사를 원하는 건가아~ 응? 그런 건가아~?
+세리카
+[7cd0ff]대책위원회[-]
+시, 시끄러!! 뜸 들이지 말란 말야!!
+[BG:SpineBG_SC12000_02] 
+호시노
+[7cd0ff]대책위원회[-]
+으헤~
+호시노
+[7cd0ff]대책위원회[-]
+귀여운 후배들의 부탁이라면…… 모른척할 순 없겠네.
+[Transition] [BG:BG_White] 
+다녀왔어.
+[Transition] [BG:BG_CS_PV_24] 
+[Transition] [BG:BG_CS_Abydos_04] 
+[Transition] [BG:BG_FoodCartRamen_Night] 
+[Transition] [BG:BG_SchoolFrontGate_Night] 
+[Transition] [BG:BG_CommitteeRoom_Night] 
+[Transition] [BG:BG_CS_Abydos_11] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_Wilderness_Night] 
+[Transition] [BG:BG_CS_Abydos_12] 
+[Transition] [BG:BG_CS_Abydos_13] 
+[BGM:끔] 
+[Transition] [BG:BG_Black] 

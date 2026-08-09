@@ -1,0 +1,73 @@
+[BGM:16] [BG:BG_Black] 
+제9화 소유권 이전
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_OldHouseOutside_Night] 
+[SE:Alarm] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Cartoon] 
+[SE:Cartoon] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] 
+[SE:Run] 
+[SE:Gear] 
+유즈 메이드: 으우우우우…… 무서웠어…… [속상함]
+모모이 메이드ND: 대단해, 유즈! 저 경비들을 상대로 들키지도 않다니! [반짝]
+미도리 메이드: 분위기는 어땠어, 유즈 쨩?
+유즈 메이드: 의외로…… 정문까지는 그렇게 감시가 심하지 않았어…… …
+유즈 메이드: 경비원들은…… 대부분 정문 안쪽에 있는 것 같아……
+유즈 메이드: 잠깐 문이 열렸을 때…… 엿봤는데…… 저택 안이 경비들로 꽉 차 있었거든……
+미도리 메이드: 역시…… 이 방법밖에 없는 걸까요, 선생님? [?]
+[s1] "일단…… 양동 작전을 펼치기로 했으니까 말이야."
+[s2] "자애의 괴도가 신호를 보내면,"
+[s3] "우리는 5분 후에 정면으로 치고 들어가는 거야."
+[=>ns1] 
+[=>ns2] 
+[=>ns3] 
+모모이 메이드ND: 그래서 양쪽으로 경비들을 혼란시키자는 거였으니까……
+모모이 메이드ND: 이제 와서 다른 방법도 없어. 작전대로 가자! [!]
+[Transition] [BGM:끔] [BG:BG_Black] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+(숨을 죽이고 얼마나 기다리고 있었을까……)
+[Transition] [BG:BG_OldHouseOutside_Night] 
+[SE:FireWorks] 
+(저택 뒤편에서, 별안간 불꽃이 하늘 위로 쏘아졌다.)
+디비전 경비 로봇 A: 뭐지? 메이타로 씨가 오늘 밤 불꽃놀이를 하겠다고 했던가……? [?]
+디비전 경비 로봇 B: 그런 말은 듣지 못했는데……?
+[BG:BG_Black] [SE:FireWorks] 
+[BG:BG_View_Sky2_Night] [SE:FireWorks] 
+[SE:FireWorks] 
+(불꽃은 밤하늘 한가운데에서 폭발하며…… 어떤 글씨를 남겼다.)
+[BGM:49] [BG:BG_Black] 
+[SE:Close] (<자애의 괴도>라는 글씨를……!)
+[BG:BG_OldHouseOutside_Night] 
+디비전 경비 로봇 A: !!! 나타났다! <자애의 괴도>다!
+디비전 경비 로봇 B: 모두 집합! <자애의 괴도>를 쫓는다! [!]
+[SE:Run] 
+[SE:Alarm] 
+[Transition] 
+유즈 메이드: 신호가…… 왔어요, 선생님.
+[s] "뭐라고 할까, 참 화려한 신호네……"
+토키 바니걸: 적어도 잘못 볼 일은 없는 신호인 것 같습니다. …
+토키 바니걸: 충분히 시간을 잰 후, 저희도 움직이도록 하지요.
+토키 바니걸: 부탁드려도 되겠습니까, 아리스?
+아리스 메이드: 물론입니다! 지금이야말로 용사가 나설 때로군요! [반짝]
+아리스 메이드: 동료와 함께 이벤트를 거치고, 대량의 경험치 보상을 받아…… 강해지는 겁니다!
+[Transition] 
+[SE:Gear] 
+[SE:Reload] 
+산해경 경비원 A: 음? 이봐…… 왠지 저쪽이 소란스럽지 않아?  [?]
+산해경 경비원 B: 또 뭐야? 이쪽 일만 해도 정신이 없는데…… [속상함]
+???: 빛이여!
+경비원들: !!
+[Transition] [BG:BG_White] [SE:BigLaser] 
+[BG:BG_OldHouseOutside_Night] [SE:BigLaser] 
+[SE:Fall] 
+[SE:Fall] 
+모모이 메이드ND: 자, 시작하자! [반응]
+[SE:Reload] 
+토키 바니걸: 신속하게 돌입하겠습니다. [!]

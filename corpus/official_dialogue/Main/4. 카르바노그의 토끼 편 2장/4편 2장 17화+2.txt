@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_CityDowntown] 
+[BG:BG_SubwayHall] 
+다음화 엘리트와 엘리트

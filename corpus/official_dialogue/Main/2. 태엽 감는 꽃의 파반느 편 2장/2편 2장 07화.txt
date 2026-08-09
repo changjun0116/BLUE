@@ -1,0 +1,119 @@
+[BGM:끔] [BG:BG_Black] 
+제7화 이상한 기계 2
+[SE:BigLaser] 
+[Transition] [BG:BG_White] [SE:BigLaser] 
+[SE:BigLaser] 
+[SE:BoomEffect] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+하레: 콜록콜록………
+마키: 무, 무슨 일이 벌어진 거야?!
+코타마: 갑자기 잠들어 있던 로봇들이 작동하고……
+[Transition] 
+코타마: 뒤이어 이어진 폭발…… 저건, 명백한 공격입니다! [!]
+하레: 방금 그 공격의 주체는 분명……. [반응]
+[Transition] [BG:BG_Black] 
+[BGM:122] 
+[SE:Gear] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+아리스: "……유기체의 생존 반응 확인."
+[SE:Radio] 아리스: "케이스 해결의 실패를 확인하였습니다."
+[s] "아리스……!"
+유즈: 아, 아리스 쨩?! [?!]
+[SE:Beep] 아리스: "……프로토콜의 재실행에 들어갑니다. 보유 무장의 재장전 시퀀스 개시."
+[BG:BG_Black] 
+[SE:BigLaser] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+코타마: 또다시…… 레일건, 충전을 시작했습니다! [!]
+[ns] "또…… 발사되기 전에 막아야 해!"
+[ns] "모두 부탁해! 아리스를……!"
+마키: 이야아압!! 미안! 아리스 쨩! [!]
+[BG:BG_Black] 
+[SE:SandRun] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BG:BG_Black] 
+[SE:Hit] 
+[SE:DropGun] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+아리스N: "방해 요소를 확인, 충전 실패."
+마키: 좋았어! 막았다! [!]
+아리스N: "……방해 요소를 우선 배제합니다."
+마키: ……엉? [?]
+[SE:FootStep] 
+[SE:FootStep] 
+하레: 마키! 위험해!
+[SE:Hit] 
+[BG:BG_Black] 
+마키: ……!!
+[SE:Fall] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+코타마: 마키!! [!]
+[SE:Gear] 
+[SE:Beep] 아리스: "프로토콜을 재실행합니다. 보유 무장의 재장전 시퀀스 개시."
+[BG:BG_Black] 
+[SE:BigLaser] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+유즈: 아, 아아…….
+미도리: 대, 대체…… 아리스 쨩! 아리스 쨩! [!]
+[ns] "크윽! 아리스……!"
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] (아리스를 막으려면……. 어떻게 해야……!)
+아리스: "발ㅍ───"
+[BGM:끔] [BG:BG_Black] 
+???: 어이, 꼬맹이. 거기까지다.
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BGM:76] [SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_Black] 
+아리스: "………!!"
+[SE:Hit] 
+[SE:Fall] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+네루: 거기서 잠자코 얌전히 자고 있으라고.
+[Transition] 
+[SE:Vehicle] 
+네루: ……이 자식들, 여기에도……. [!]
+네루: 하아. 됐어. 정리해버리면 그만이니까.
+네루: 어이, 간다. [반응]
+아스나: 응! 부장!
+카린: 지원하겠어. [!]
+아카네: 네, 뒤는 맡겨만 주세요.
+[Transition] [BG:BG_Black] 
+[SE:SandRun] 
+[SE:Rapid] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:49mm] 
+[BGM:끔] [SE:Boom] 
+[SE:Boom] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BGM:33] 
+아스나: 이걸로 끝! [재잘]
+카린: 작전 종료.
+아카네: 수고하셨습니다.
+네루: ……해서 상황은 정리했다만, 선생. [반응]
+[s] "네루랑 모두! 고마워!"
+네루: 대체 무슨 일이 있었던 거야? [속상함]
+네루: 다른 녀석들은 찌그러진 캔처럼 굴러다니지. 거기다 동아리 건물은 완전히 박살이 나버렸고.
+네루: 아까 꼬맹이의 그 수상한 모습은 대체…….
+[s] "잠깐! 답변은 나중에! 그보다 다들 괜찮아?!"
+하레: 으읏…… 어, 어떻게든……
+마키: 우에엑…… 내장이 튀어나오는 줄 알았어어어어어……. [속상함]
+코타마: 이런 말을 하는 거 보니, 일단 무사한 모양이에요.
+[s] "그렇다면 다행……."
+[BG:BG_Black] 
+[BGM:끔] [SE:SandRun] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+미도리: 선생님……! 선생님!
+유즈: 아, 아아, 모모이………
+[s] "미도리……? 유즈? 왜 그래……?"
+미도리: 언니가…… 언니가………!
+네루: …….
+[BG:BG_Infirmary] 
+다음화 무너진 일상

@@ -26,15 +26,27 @@ sources:
   ba.main.part2.v0:
     kind: canon
     label: "블루 아카이브 2부 메인 스토리 Vol.0 연방학생회편"
+  ba.main.prologue:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 프롤로그"
   ba.main.final:
     kind: canon
     label: "블루 아카이브 메인 스토리 최종편"
   ba.main.ex_decagrammaton:
     kind: canon
     label: "블루 아카이브 메인 스토리 Ex. 데카그라마톤편"
+  ba.main.ex_lore:
+    kind: canon
+    label: "블루 아카이브 메인 스토리 Ex. 로어 추적편"
   ba.relationship:
     kind: canon
     label: "게임 내 인연 스토리와 모모톡"
+  ba.group:
+    kind: canon
+    label: "게임 내 그룹 스토리"
+  ba.mini:
+    kind: canon
+    label: "게임 내 미니 스토리"
   ba.ingame.profile:
     kind: canon
     label: "게임 내 학생 프로필"

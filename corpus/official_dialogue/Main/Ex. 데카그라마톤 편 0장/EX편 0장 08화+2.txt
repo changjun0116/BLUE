@@ -1,0 +1,16 @@
+[BGM:27] [BG:BG_SpecialOperationRoom] 
+[SE:Work] 
+히마리: 수고하셨습니다. 모두들.
+히마리: 케테르를 따돌리고 데카그라마톤의 신호가 포착된 수몰지구로 잠입하는 건 불가능할 것 같네요……. [...]
+에이미: 그럼 이제 어떡할 거야? [속상함]
+히마리: 그러게요. 발상을 바꿔야 할지도 모르겠네요…….
+히마리: 저에게 시간을 좀 주세요. 새로운 방법을 구상해서 다시 말씀드리겠습니다.
+에이미: 응. [!]
+[s] "부탁해, 히마리."
+[Transition] [BG:BG_Black] 
+[SE:Work] 
+[BG:BG_SpecialOperationRoom] 
+에이미: ……. 부장, 시무룩해졌네.
+[Transition] [BG:BG_Black] 
+[BG:BG_SpecialOperationRoom] 
+다음화 정보수집 8 - 케테르

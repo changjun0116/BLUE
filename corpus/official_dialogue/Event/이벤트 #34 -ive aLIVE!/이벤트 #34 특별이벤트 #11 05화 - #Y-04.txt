@@ -1,0 +1,13 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #Y-04
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 요시미 밴드: 그러고 보니 만들어준 티, 다들 군말 없이 잘 입고 있네. [반응]
+[popup:popup30] 요시미 밴드: 특히 카즈사는 싫다고 난동을 부릴 줄 알았더니……. 내심 조금은 기대했는데, 아쉬운걸.
+[popup:popup30] 나츠 밴드: 아이리가 "카즈사 같아서 귀엽다"라고 말했거든.
+[popup:popup30] 카즈사 밴드: ……그거랑은 관계없다니까.
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 요시미 밴드: ……벗을까.
+[SE:Cartoon] [popup:popup30] 카즈사 밴드: 어째서!?

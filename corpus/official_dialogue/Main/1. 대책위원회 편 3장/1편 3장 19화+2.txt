@@ -1,0 +1,12 @@
+[BGM:19] [BG:BG_MilleniumCorridor] 
+호시노 HWS: 노노미! 괜찮아?! [반응]
+노노미: ……호시노 선배. 네. 저는 괜찮아요……. 
+호시노 HWS: 그래, 다행이야. 
+[SE:Gear] 
+[SE:Run] 
+시로코: 호시노 선배!? [?!]
+[SE:Helicopter] 
+아야네: 윗층이에요! 저희도 쫓아가요! [!]
+노노미: 응, 알겠어요! 저도 따라갈게요! 같이 가요!
+[BG:BG_BuildingRooftop] 
+다음화 보물찾기

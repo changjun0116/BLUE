@@ -1,0 +1,9 @@
+version: 1
+academy: shale
+
+relations:
+  - between: [sora, sensei]
+    summary: "소라는 앤젤24를 자주 찾는 선생을 익숙하고 친근한 단골손님으로 대한다."
+
+naming_exceptions: []
+naming_between: []

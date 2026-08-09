@@ -46,6 +46,7 @@ variant_types:
   first_year:  "1학년 시절"
   second_year: "2학년 시절"
   young:       "어린 모습"
+  key:         "아리스의 신체를 주도하던 Key 인격"
   terror:      "테러 형태"
   armed:       "중무장"
   pre_alliance: "아군화 이전 상태"

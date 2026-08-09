@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_CS_PV4_144_2] 
+[BG:BG_CS_PV4_137] 
+다음화 저항 3

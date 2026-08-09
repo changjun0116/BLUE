@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_GehennaCampus] 
+[BG:BG_CS_PV4_048_2] 
+다음화 제3 성소 공략 - 버려진 유원지

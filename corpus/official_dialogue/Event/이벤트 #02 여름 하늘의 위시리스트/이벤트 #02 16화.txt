@@ -1,0 +1,35 @@
+[BGM:80] [BG:BG_Black] 
+후일담 이건 사기잖아!
+Q. 사람들을 공격하셨던 이유가 있나요? 많이 당황하셨을 것 같은데.
+[Transition] [BG:BG_Black] 
+[popup:popup30] 
+[Transition] [BG:BG_Beachside] [popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 수영복 불량배 SMG: 뭐야, 이건 또? 사람 불러 놓고 뭐 하는 짓이야? [?]
+[popup:popup30] 수영복 불량배 SMG: 뭐? 인터뷰……? 미쳤어!? 죽을래, 진짜!? 가뜩이나 열 받고 서러워 죽겠는데!! [빠직]
+[popup:popup30] 수영복 불량배 SMG: 뭐가 서럽냐고? 아니, 그걸 지금 말이라고 하는 거냐!?
+[SE:Cartoon] [popup:popup30] 수영복 불량배 SMG: 몰라서 묻는 거야, 아니면 지금 우리를 괴롭히는 거야!?
+[popup:popup30] 수영복 불량배 SMG: 아니, 솔직히 말이 되냐고, 이게. 우리라고 뭐 잘했다는 건 아니지만 말이야…….
+[popup:popup30] 수영복 불량배 SMG: 그래도 정도라는 게 있지. 그게 뭐야? 함정수사? [속상함]
+[Transition] [BG:BG_Black] 
+[SE:Cartoon] 수영복 불량배 SMG: 장난치지 말라고! 그런 게 왜 여기 있는 건데!? 그리고 왜 허리도 안 되는 깊이의 물에서 허우적대고 있었냐고!!
+수영복 불량배 SMG: 처음부터 우릴 낚으려고 했다고밖에는 생각할 수 없지 않겠냐고!!
+수영복 불량배 SMG: 이쯤 되면 정말 노리고 한 거라고 느낄 수밖에는……!!
+[Transition] [BG:BG_Black] 
+[popup:popup30] 
+[Transition] [BG:BG_Beachside] [popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 수영복 불량배 SMG: ……하아……. [땀]
+[popup:popup30] 수영복 불량배 SMG: 그래, 뭐……. 알겠어. 말이 샜네. 질문의 요지는 '공격한 이유가 있었냐'였지. 그래…….
+[popup:popup30] 수영복 불량배 SMG: ……후…….
+[popup:popup30] 수영복 불량배 SMG: 그래. 맞아. 될 거 같아서 했어. 그때라면……. …
+[popup:popup30] 수영복 불량배 SMG: 그때라면 한 번은 정말로 이겨볼 수 있지 않았을까……. 그런 희망이 있었지.
+[popup:popup30] 수영복 불량배 SMG: 그야……. 그렇잖아? 우린 항상 당하기만 하니까……. [반응]
+[popup:popup30] 수영복 불량배 SMG: 매번 지는 것이 일상이자……. 뭔가……. 우리니까…….
+[popup:popup30] 수영복 불량배 SMG: 한 번쯤……. 단 한 번만이라도 좋으니까……. 우리도……. 이겨보고 싶어서……. …
+[popup:popup30] 수영복 불량배 SMG: 그래서……. 크윽……. [속상함]
+[popup:popup30] 수영복 불량배 SMG: …….
+[popup:popup30] 수영복 불량배 SMG: 으흑……. 흑흑……. 으흐흑……!!
+[SE:Cartoon] [popup:popup30] 수영복 불량배 SMG: 으허어허어엉~~~!!
+[Transition] [BG:BG_Black] 
+(인터뷰 상대의 감정이 매우 불안정해져서, 인터뷰를 멈출 수 밖에 없었다.)

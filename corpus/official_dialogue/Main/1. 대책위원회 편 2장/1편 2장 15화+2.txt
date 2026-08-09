@@ -1,0 +1,41 @@
+[BGM:13] [BG:BG_DemolitionCity] 
+PMC 병사: 이사님! 상처가……!! 가서 치료받으셔야 합니다! [반응]
+카이저 PMC 이사: 크, 크윽! 나는 후퇴한다! 병력을 재정비해라!
+PMC 병사: 네, 넵!!
+카이저 PMC 이사: 네놈들……!! 이 행위의 대가는 반드시 비싸게 치르게 될 거다!
+[Transition] 
+[SE:Radio] PMC 병사 A: --------------!!
+PMC 병사 B: 본부로 부터 후퇴 명령.
+PMC 병사 B: 반복한다. 본부로부터 후퇴명령-
+PMC 병사 C: 전열을 갖춰 HQ로 복귀하라. [반응]
+[SE:Run] 
+[SE:Radio] 통신아야네: 적…… 후퇴하고 있습니다.
+노노미: …….
+시로코: ……. [반짝]
+세리카: …….
+무츠키: 이야~ 저게 진짜 3류 악당의 진정한 대사네. [땀]
+카요코: 예측대로군. 선도부도 같은 결과가 나오면 좋겠지만…….
+[s] "일단 돌아갈까."
+통신아야네: ……네. 선생님.
+통신아야네: 지금부터 앞에 있을 싸움은…… 지금보다는 훨씬 더 크고 힘들겠죠.
+통신아야네: 돌아가서 호시노 선배를 구할 방법을 모색해야 해요. [반응]
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+[Transition] [BG:BG_BuildingFrontGate_Night] 
+#키보토스의 모처
+[ns] 들어간다.
+[SE:FootStep] 
+[Transition] [BG:BG_Black] 
+[SE:SlideOpen] 
+[SE:Work] 
+[SE:DoorBell] 
+[SE:SlideOpen] 
+[Transition] [BG:BG_UpperOffice_Night] 
+[SE:FootStep] 
+[BGM:70] 
+검은 양복2: ……기다리고 있었습니다. [USERNAME] 선생님.
+검은 양복2: 당신과 얼굴을 보며 이야기하고 싶었습니다.
+검은 양복2: …….
+[Transition] [BG:BG_Black] 
+[BG:BG_CS_RAID_01] 
+다음화 어른의 싸움

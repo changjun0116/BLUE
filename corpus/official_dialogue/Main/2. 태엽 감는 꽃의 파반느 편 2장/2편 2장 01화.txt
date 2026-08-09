@@ -1,0 +1,147 @@
+[BGM:끔] [BG:BG_Black] 
+제1화 은밀한 독대
+[SE:Vehicle] 
+[SE:Answer] 
+[SE:Work] 
+[Transition] [BG:BG_UpperOffice_Night] 
+#세미나의 집무실
+히마리: 어머나, 모처럼 저 같은 초천재병약미소녀가 찾아왔는데 불도 제대로 켜지 않고 맞이하시다니……. …
+히마리: 손님을 접대할 생각이라고는 요만큼도 없다는 점이 또 무척이나 당신답다고는 생각하지만.
+히마리: 이런 식으로 어두운 곳에서 컴퓨터 모니터만 켜놓고 살다 보면……
+[BGM:73] 
+히마리: 눈, 나빠질 거라고요? 리오. [반응]
+[BG:BG_Black] 
+[SE:FootStep] 
+[Transition] [BG:BG_UpperOffice_Night] 
+리오: 우리의 회담은 외부에는 비밀로 하고 있으니까. 기밀에 만전을 기했을 뿐이야. [반응]
+리오: 불은 끄고 기록은 남기지 않는다.
+리오: 네 방문 기록도 오늘 데이터베이스에는 남지 않도록 조치했어. 공식적으로 우린 오늘 만나지 않은 거야.
+리오: 이 전부가 기밀을 지키기 위한 합리적인 판단인 셈이지.
+히마리: 리오도 참. 고지식하기는. 여기에선 "네가 내 언니야?" 정도로 응수해주시라고요. [반응]
+히마리: 방금 건 자못 딱딱해질 것 같은 분위기를 환기하기 위한, 저 초천재병약미소녀의 가벼운 농담이었으니까요. 후후.
+리오: ……무슨 소리야? 히마리. 네가 내 언니가 아닌 건 당연하잖아? 갑자기 그런 합리적이지 못한 이야기라니. [?]
+히마리: ……네, 그랬죠. 당신은 그런 사람이었죠.
+히마리: 그보다 여기서도 <합리>라니…… 당신이 좋아하는 표현이었죠. 그거.
+리오: ……좋아한다고 할 정도까진 아니야. 단순하게 사실을 말했을 뿐이지. [...]
+리오: 그보다 이번 만남이 기밀을 요하는 일이라는 것쯤은, 너 또한 공통된 인식이라고 생각했는데.
+히마리: 글쎄요. 애당초 그렇게나 남의 눈이 신경쓰였다면, 차라리 다른 장소에서 만나자고 하면 될 일 아니었나요?
+리오: ……다른 장소? [?]
+히마리: 네, 예컨대……
+[Transition] [BG:BG_Black] 
+히마리: 누군가가 뒤에서 남들 몰래 살짝 만들고 있다는
+히마리: [ruby=악취미]<세이프하우스>[/ruby]……라든가?
+[Transition] [BG:BG_UpperOffice_Night] 
+리오: …….
+리오: ……괜한 이야기는 여기까지. 지금부터가 본론이야.
+히마리: 은근슬쩍 넘어가시겠다? 후후, 네 뭐 상관없어요. [음표]
+[BG:BG_Black] [SE:Clap] 
+리오: 그럼 먼저 서로 간의 인식을 재확인해볼까?
+[Transition] [BG:BG_IndoorPlaza_Night2] 
+리오: 지난번 <거울>을 두고 밀레니엄의 학생들이 벌였던 일련의 소동…….
+리오: 그건 우리가 함께 꾸민 일이었지.
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_IndoorPlaza_Night2] 
+히마리: 네, 제가 <거울>이라는 수단을 준비하고, 리오가 <C&C>라는 위기를 제공한다.
+히마리: 드물게도 한 가지 목적을 위해, 당신과 제가 협력한 일이었죠.
+[Transition] [BG:BG_Black] 
+히마리: 그래요. [ruby=AL-1S]아리스[/ruby]의 정체를 알아내기 위해.
+[BG:BG_UpperOffice_Night] 
+[BG:BG_Black] 
+리오: ……그때 이후로 제법 시간이 지났어. 해석의 결과, 나왔겠지?
+히마리: 물론이에요.
+[Transition] [BGM:끔] [BG:BG_UpperOffice_Night] 
+히마리: 아리스의 진짜 정체……. 그건…….
+히마리: 무명사제들이 숭배하는 <오파츠>이자……
+리오: 기록에만 남아있던 존재…….
+리오: <이름 없는 신들의 왕녀>. [반응]
+히마리: …….
+리오: …….
+리오: 그래. 동일한 해석이 나온 것 같네.
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 리오: 즉, 그렇다는 것은…… 그 존재의 본질은…….
+히마리: 네. 아리스, 그 아이는 바로…….
+[Transition] [BG:BG_Black] 
+[SE:Close] 세계를 멸망시킬 병기다.
+귀여운 후배죠~♪
+[BG:BG_UpperOffice_Night] 
+리오: ……? [?]
+히마리: ……네? [?]
+리오: 무슨 소리를 하는 거야. 히마리? [반응]
+히마리: 리오야말로 무슨 소리를 하는 거죠……? [반응]
+리오: …….
+히마리: …….
+[BGM:41] 
+리오: ……그런가. 그럼 우리의 동맹은 여기서 끝이군.
+히마리: 그러네요. 동맹이 아니라 휴전이었지만.
+리오: ……………
+히마리: ……………….
+[BG:BG_Black] 
+[SE:Flick] 
+[SE:Drone] 
+[Transition] [BG:BG_UpperOffice_Night] 
+히마리: 아, 이것들이 그……. 최근 리오가 열심히 만들고 있다던 장난감이로군요.
+[SE:Drone] 
+[SE:Reload] 리오: 이렇게 된 이상, 널 이대로 돌려보낼 순 없어.
+히마리: 뭐…… 그렇죠. 저도 당신이 그렇게 나오리라 알고 있었지만요. [반응]
+[SE:Confirm] 
+[SE:Beep] 
+[BG:BG_Black] 
+[SE:Close] 
+리오: 무슨……?! 내 오피스를 해킹했다고……?
+히마리: 어머? 빅 시스터의 방은 무적이라고 생각했나요?
+리오: AMAS! 히마리가 빠져나가지 못하게…….
+히마리: 미안하지만, 병약 미소녀에게 불가능은 없거든요.
+[SE:Beep] 
+[SE:Drone] 
+리오: (AMAS 전 개체가 한순간에 작동 중지……?) [?!]
+리오: (설마 조명 시스템이 다운된 순간, 시선을 빼앗긴 그 찰나에 이 정도의 해킹을……?)
+리오: (아니, 이럴 때가 아니야. 우선 드론의 제어권을 복구부터 해야……) [!]
+[SE:Typing] 
+[Transition] [BG:BG_UpperOffice_Night] [SE:Booting] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_UpperOffice_Night] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_UpperOffice_Night] 
+[SE:BoomEffect] 
+리오: 응? 어째서 조명 시스템이 반응……. [?]
+[BG:BG_White] [SE:Laser] 
+[BGM:끔] 
+[SE:BoomEffect] 리오: 읏……!
+[Transition] [BG:BG_UpperOffice_Night] 
+리오: 히마리는………
+리오: ……이미 빠져나갔나.
+리오: 역시나 베리타스의 부장……. …
+리오: ……그런 너였기에 아군으로 만들어 두고 싶었던 참이지만,
+리오: 동맹이 파기되다니 참으로 아쉬워.
+[Transition] [BG:BG_Black] 
+리오: 이 방식만큼은…… 합리적이지 않으니 택하고 싶지 않았는데 말이야.
+[SE:Radio] 
+[SE:Confirm] 
+[Transition] [BG:BG_MilleniumCorridor_Night] 
+[BGM:33] [SE:Work] 
+히마리: 자신과 의견이 다르다는 걸 깨닫자마자, 망설임 따윈 전혀 없이 저지르는 그 수법.
+히마리: 오랜만에 보지만, 여전히 바뀐 건 하나도 없네요. 리오.
+히마리: 뭐, 그 정도로는 저 같은 초천재병약미소녀에겐 전혀 소용없지만요♪ [음표]
+[SE:Work] 히마리: 그럼 어디 보자…… 이제 리오보다 먼저…….
+[BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_MilleniumCorridor_Night] 
+[BGM:끔] 
+히마리: 응……? [반응]
+[BG:BG_Black] [SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BGM:29] [BG:BG_MilleniumCorridor_Night_Blur] [SE:Hit] 
+히마리: 크읏……?! 대체…… 누구……?
+[BG:BG_Black] [SE:Fall] 
+[Transition] [BG:BG_MilleniumCorridor_Night_Blur] 
+[Transition] 
+히마리: 당신은, 설마………
+히마리: ……소문으로만 들었던, C&C의 다섯 번째…….
+[SE:FootStep] 
+[BGM:끔] [BG:BG_Black] [SE:Hit] 
+[BG:BG_GameDevRoom] 
+다음화 게임개발부의 평범한 일상

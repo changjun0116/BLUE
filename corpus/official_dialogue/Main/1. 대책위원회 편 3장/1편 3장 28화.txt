@@ -1,0 +1,70 @@
+[BGM:74] [BG:BG_Black] 
+제28화 격전 1
+
+[BG:BG_TrainControlRoomBack] 
+[SE:Fall] 
+호시노 HWS 모드 4: ……하아, 하아.
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_TrainControlRoomFront_Ruin] 
+히나: …….
+[BG:BG_TrainControlRoomBack] 
+[SE:Gear] 
+호시노 HWS 모드 4: (생각보다 까다로워. 이 녀석……. 내 행동을 거의 예측하고 있잖아…….)
+[BG:BG_TrainControlRoomFront_Ruin] 
+[BG:BG_TrainControlRoomBack] 
+호시노 HWS 모드 4: (게다가 나는 저 녀석의 행동이 예측이 안 돼. 무슨 생각을 하는지 하나도 모르겠어…….)
+[BG:BG_Black] 
+호시노 HWS 모드 4: (큭……. 여기서 선도부장을 상대하고 있을 시간이 없는데……!)
+[BG:BG_TrainControlRoomBack] 
+[BG:BG_TrainControlRoomFront_Ruin] 
+히나: 뭔가 꾸미고 있군.
+[BG:BG_TrainControlRoomBack] 
+[SE:Run] 
+[BG:BG_TrainControlRoomFront_Ruin] 
+[SE:Henshin] 히나: 포기해. 타카나시 호시노.
+[BG:BG_Black] [SE:Reload] 
+
+[Transition] [BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_TrainCabin_Night] 
+[SE:Subway] 
+[SE:Subway] 
+호시노 HWS 모드 4: ……하아. 따돌렸나.
+호시노 HWS 모드 4: 게헨나의 선도부장……. 어째서 저 녀석이 지금 여기에…….
+호시노 HWS 모드 4: 잠깐 싸워봤지만, 엄청 까다로운 상대였어.
+호시노 HWS 모드 4: ……결과적으로 도망친 게 되었나. 뭐, 지금은 그것보단 열차포를…….
+[Transition] [BG:BG_Black] [SE:Subway] 
+호시노 HWS 모드 4: 대 오아시스 역이라고……?
+호시노 HWS 모드 4: ……하하. 어째서 하필 거기인 거야.
+호시노 HWS 모드 4: …….
+[Transition] [BG:BG_TrainCabin_Night] [SE:Subway] 
+[SE:DoorClose] 
+[BG:BG_Black] [SE:DoorClose] 
+[SE:DoorClose] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_TrainCabin_Night] 
+호시노 HWS 모드 4: ……뭐야? 위쪽에……?
+호시노 HWS 모드 4: 서, 설마……?! [?!]
+[SE:Henshin] 
+[SE:Gear] 
+[BG:BG_Black] [SE:MGShot] 
+호시노 HWS: ……!!!
+[SE:Blow] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:BoomEffect] 
+[Transition] [BG:BG_Black] 
+[Transition] [BGM:203] [BG:BG_CS_Abydos_45] [SE:Wind] 
+[Transition] [BG:BG_CS_Abydos_45] 
+히나: 설마 도망칠 거라곤 생각하지 못했어.
+히나: 1:1 승부에선 뭐라고 그러지 않았어?
+[Transition] [BG:BG_CS_Abydos_46] 
+호시노 HWS: 크, 으…… 으윽……!
+[Transition] [BG:BG_CS_Abydos_47] 
+히나: 자, 그러면 다시 해볼까. 타카나시 호시노.
+[SE:Henshin] 
+[BG:BG_TrainCabin_Ruin2] 
+[SE:MGShot] 다음화 격전 2

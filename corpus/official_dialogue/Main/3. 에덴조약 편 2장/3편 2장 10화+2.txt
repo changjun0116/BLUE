@@ -1,0 +1,12 @@
+[BGM:20] [BG:BG_BlackMarket_Night] 
+[SE:Boom] 
+불량배: 크아아악-!!  [?!]
+[BG:BG_Black] [SE:Fall] 
+[Transition] [BG:BG_BlackMarket_Night] 
+하나코: 어머나♡ 과격해라. [하트]
+아즈사: 흠. 서두르자. [반응]
+[SE:Run] 
+[SE:Cartoon] 코하루: 기, 기다려! 같이 가야지!
+히후미: 아, 아우우……. [땀]
+[BG:BG_CS_PV2_56] 
+다음화 제2차 평가 시험 2

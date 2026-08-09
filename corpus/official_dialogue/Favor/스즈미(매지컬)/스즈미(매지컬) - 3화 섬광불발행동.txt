@@ -1,0 +1,93 @@
+[BGM:201] [BG:BG_Black] 
+섬광불발행동
+[SE:FootStep] 
+[Transition] [BG:BG_ConventionHall3] 
+스즈미 매지컬: 선생님, 여기입니다.
+[s]"오, 스즈미! 딱 맞춰서 왔구나!"
+[SE:FootStep] 
+[ns]"뷰티풀."
+스즈미 매지컬: 노, 놀리지 마십시오! [땀]
+스즈미 매지컬: 분명 '현장에 어울리는 옷차림'을 입는 게 좋다고 하셔서…….
+[s1]"내가 입고 온 것 같은 걸 말하는 거였는데……."
+[s2]"그치만 오히려 좋아."
+[=>ns1] 
+[=>ns2] 
+스즈미 매지컬: 갸아악……. [///]
+[SE:FootStep] 
+백귀야행 매니아 A: 저, 저기……. 혹시 <마법소녀 헤비캘리버>의 <테르밋 화이트> 맞나요? [?]
+스즈미 매지컬: 앗, 네!! 맞습니다만……?
+백귀야행 매니아 A: 저 완전 좋아해요!! 혹시 사진 같이 찍어도 될까요?! [반짝]
+스즈미 매지컬: 사, 사진 말입니까?
+[s]"자연스럽게, 자연스럽게!"
+스즈미 매지컬: 네에, 알겠습니다……? [땀]
+[SE:Run] 
+백귀야행 매니아 B: 그 다음엔 저도 부탁드려요!! [반응]
+트리니티 매니아 C: 저도요!!
+[Transition] [BG:BG_Black] 
+[SE:Gear] 
+[BG:BG_ConventionHall3_Blur] [SE:SnapPrepare] [popup:誦Ꝯ땭] 
+[Transition] [BG:BG_ConventionHall3_Blur2] [SE:SnapPrepare] [popup:誦Ꝯ땭] 
+[SE:SnapPrepare] [popup:誦Ꝯ땭] 
+[Transition] [BG:BG_ConventionHall3_Blur] [SE:SnapPrepare] [popup:誦Ꝯ땭] 
+[Transition] [BG:BG_ConventionHall3_Blur2] [popup:誦Ꝯ땭] 
+[popup:誦Ꝯ땭] 
+[SE:SnapPrepare] [popup:誦Ꝯ땭] 
+[Transition] [BG:BG_ConventionHall3] [SE:Snap] 
+와일드헌트 매니아 J: 감사합니다!! 인화해서 집에 걸어둘게요!! [반짝]
+[SE:Run] 
+스즈미 매지컬: 이 캐릭터, 인기가 아주 많군요……. …
+[s]"스즈미가 예뻐서 그런가 봐."
+스즈미 매지컬: ……다시 순찰에 집중해야겠습니다.
+스즈미 매지컬: (선생님은 또…… 예쁘다는 말을 아무렇지도 않게…….)
+[BG:BG_Black] 
+[BGM:끔] [SE:Cartoon] 
+[BG:BG_ConventionHall3] 
+[BGM:214] 
+불량배 스케반 A: 어이, 카메라 멋있는데? 좀 빌려주면 안 돼? [?]
+불량배 스케반 B: 나중에 택배로 보내줄 테니까, 내놔봐. [음표]
+관광객 매니아 F: 아, 안되오!! 이건 소생의 중요한 카메라인데……! [?!]
+[SE:Cartoon] 불량배 스케반 A: 돼!
+스즈미 매지컬: 저분들이 행사를 방해하는 사람들이었군요. …
+스즈미 매지컬: 잠시 다녀오겠습니다.
+[Transition] [BG:BG_ConventionHall3] 
+[BG:BG_Black] 
+[SE:Run] 
+[BG:BG_ConventionHall3] 
+스즈미 매지컬: 거기까지입니다!
+불량배 스케반 A: 뭐야? 코스프레냐?
+불량배 스케반 B: 사진 찍히고 싶으면 기다리라고, 곧 카메라 뺏어줄 테니까. [음표]
+[SE:Cartoon] 관광객 매니아 F: 방금 뺏는다고 말하셨다오!!
+불량배 스케반 B: 빌리건 뺏기건 비슷한 거지, 짜샤! [반응]
+스즈미 매지컬: 두 분이시군요. [한숨]
+스즈미 매지컬: 한 번에 덤벼주십시오. 그편이 더 빠르니까요.
+불량배 스케반 A: 헛소리 말고 섬광탄이나 먹어!! [빠직]
+[BG:BG_Black] 
+[SE:Run] 
+[BG:BG_ConventionHall3] [SE:Run] 
+[BG:BG_Black] 
+[Transition] [SE:Tampe] 
+[BG:BG_ConventionHall3] 
+불량배 스케반 A: 뭐, 뭐 하는 거야!! 크윽, 뭔 악력이 이렇게 세!! [땀]
+불량배 스케반 A: 섬광탄 들고 있잖아!! 손에서 터질 거야!!! 이거 놔!!
+스즈미 매지컬: 그건 제가 도와드리겠습니다. [반응]
+[BG:BG_Black] 
+[Transition] [SE:Break] 
+[BG:BG_ConventionHall3] 
+불량배 스케반 A: 아, 아야야야야야!!!!
+[SE:Cartoon] 불량배 스케반 A: 으아악!! 손이!!
+불량배 스케반 B: 제길 두고 보자!! [땀]
+[BG:BG_Black] 
+[SE:Run] 
+[Transition] [BG:BG_ConventionHall3] 
+스즈미 매지컬: 신성한 섬광탄을 함부로 쓰지 마시길.
+백귀야행 매니아 A: 지금 섬광탄을 맨손으로 구겨버린 거야? [땀]
+백귀야행 매니아 B: 그래서 망가져서 안 터진 거고……?
+백귀야행 매니아 A: 뭔가 짜고 연극 쇼 같은 걸 한 건가?
+스즈미 매지컬: 선생님. 목표는 달성했습니다. 귀환하시죠. [반응]
+[s3]"어, 으응……."
+[s4]"네, 네엡……."
+[=>ns3] 
+[=>ns4] 
+[Transition] [BG:BG_Black] 
+(스즈미와 함께 돌아왔다.)
+(사람들이 비켜줘서 인파를 헤치기 편했다.)

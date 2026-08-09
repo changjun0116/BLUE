@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoFestivalRoad] 
+[BG:BG_CS_Hyakkiyako_02] 
+다음화 느닷없는 조우 2

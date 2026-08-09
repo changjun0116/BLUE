@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_MissileSilo_Night] 
+[BG:BG_CS_Rabbit_15] 
+다음화 어제와 내일

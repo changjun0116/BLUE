@@ -1,6 +1,8 @@
 version: 1
 characters:
   airi:
+    entity_id: airi
+    phase: null
     media_code: ARI
     name: 아이리
     academy: trinity
@@ -8,9 +10,18 @@ characters:
     aliases:
     - 쿠리무라 아이리
     - 쿠리무라
-    variants: {}
-    availability: available
+    - Airi
+    - Kurimura Airi
+    - 아이리(밴드)
+    - 밴드 아이리
+    - 밴리
+    variants:
+      band: BAI
+    availability:
+      default: available
   akane:
+    entity_id: akane
+    phase: null
     media_code: AKN
     name: 아카네
     academy: millennium
@@ -19,36 +30,49 @@ characters:
     - 무로카사 아카네
     - 무로카사
     variants: {}
-    availability: available
+    availability:
+      default: available
   akari:
+    entity_id: akari
+    phase: null
     media_code: ''
     name: 와니부치 아카리
-    academy: null
+    academy: gehenna
     club: null
     aliases:
     - 아카리
     - Akari
     - Wanibuchi Akari
-    variants:
-      default: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   akemi:
+    entity_id: akemi
+    phase: null
     media_code: ''
     name: 아케미
     academy: independent
     club: seven_prisoners
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   akira:
+    entity_id: akira
+    phase: null
     media_code: ''
     name: 아키라
     academy: wildhunt
     club: dorm_supervision
-    aliases: []
+    aliases:
+    - 자애의 괴도
+    - 자애의 괴도 가면
     variants: {}
-    availability: available
+    availability:
+      default: available
   ako:
+    entity_id: ako
+    phase: null
     media_code: AKO
     name: 아코
     academy: gehenna
@@ -59,10 +83,16 @@ characters:
     - 아코
     - Ako
     - Amau Ako
+    - 아코(드레스)
+    - 드레스 아코
+    - 드아코
     variants:
       dress: DAKO
-    availability: available
+    availability:
+      default: available
   alice:
+    entity_id: alice
+    phase: null
     media_code: ARS
     name: 아리스
     academy: millennium
@@ -71,9 +101,17 @@ characters:
     - 텐도 아리스
     - 텐도
     - 아리스
-    variants: {}
-    availability: gated
+    - AL-1S
+    - アリス
+    variants:
+      maid: null
+      armed: null
+    availability:
+      default: gated
+      gate: alice_encountered
   aoba:
+    entity_id: aoba
+    phase: null
     media_code: ''
     name: 아오바
     academy: highlander
@@ -82,8 +120,11 @@ characters:
     - 우츠미 아오바
     - 우츠미
     variants: {}
-    availability: available
+    availability:
+      default: available
   aoi:
+    entity_id: aoi
+    phase: null
     media_code: ''
     name: 아오이
     academy: gsc
@@ -92,16 +133,22 @@ characters:
     - 오키 아오이
     - 재무실장
     variants: {}
-    availability: available
+    availability:
+      default: available
   arata:
+    entity_id: arata
+    phase: null
     media_code: ''
     name: 아라타
     academy: hyakkiyako
     club: chima_ichiza
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   arona:
+    entity_id: arona
+    phase: null
     media_code: ARN
     name: 아로나
     academy: shale
@@ -116,8 +163,11 @@ characters:
     - 싯딤의 상자 관리자
     - 메인 OS
     variants: {}
-    availability: available
+    availability:
+      default: available
   aru:
+    entity_id: aru
+    phase: null
     media_code: ARU
     name: 아루
     academy: gehenna
@@ -126,9 +176,18 @@ characters:
     - 리쿠하치마 아루
     - 리쿠하치마
     - 아루
-    variants: {}
-    availability: available
+    - 아루(새해)
+    - 새해 아루
+    - 아루(드레스)
+    - 드레스 아루
+    variants:
+      new_year: NAR
+      dress: DAR
+    availability:
+      default: available
   asuna:
+    entity_id: asuna
+    phase: null
     media_code: ASN
     name: 아스나
     academy: millennium
@@ -137,8 +196,11 @@ characters:
     - 이치노세 아스나
     - 이치노세
     variants: {}
-    availability: available
+    availability:
+      default: available
   atsuko:
+    entity_id: atsuko
+    phase: null
     media_code: ATK
     name: 아츠코
     academy: arius
@@ -151,8 +213,11 @@ characters:
     - Atsuko
     variants:
       swimsuit: TATK
-    availability: available
+    availability:
+      default: available
   ayame:
+    entity_id: ayame
+    phase: null
     media_code: AYA
     name: 아야메
     academy: hyakkiyako
@@ -161,8 +226,12 @@ characters:
     - 나나카도 아야메
     - 나나카도
     variants: {}
-    availability: mentioned_only
+    availability:
+      default: mentioned_only
+      note: 실종 상태. 회상·기록·대화 안에서만 다룬다.
   ayane:
+    entity_id: ayane
+    phase: null
     media_code: AYN
     name: 아야네
     academy: abydos
@@ -175,8 +244,11 @@ characters:
     - Okusora Ayane
     variants:
       swimsuit: SAY
-    availability: available
+    availability:
+      default: available
   ayumu:
+    entity_id: ayumu
+    phase: null
     media_code: ''
     name: 아유무
     academy: gsc
@@ -185,16 +257,22 @@ characters:
     - 이와비츠 아유무
     - 조정실
     variants: {}
-    availability: available
+    availability:
+      default: available
   azami:
+    entity_id: azami
+    phase: null
     media_code: ''
     name: 아자미
     academy: hyakkiyako
     club: flower_bird_wind_moon
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   azusa:
+    entity_id: azusa
+    phase: null
     media_code: AZS
     name: 아즈사
     academy: trinity
@@ -202,10 +280,12 @@ characters:
     aliases:
     - 시라스 아즈사
     - 시라스
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   cherino:
+    entity_id: cherino
+    phase: null
     media_code: CRN
     name: 체리노
     academy: redwinter
@@ -220,8 +300,11 @@ characters:
     - Cherino
     variants:
       hot_spring: HCRN
-    availability: available
+    availability:
+      default: available
   chiaki:
+    entity_id: chiaki
+    phase: null
     media_code: CAK
     name: 치아키
     academy: gehenna
@@ -230,8 +313,11 @@ characters:
     - 모토미야 치아키
     - 모토미야
     variants: {}
-    availability: available
+    availability:
+      default: available
   chihiro:
+    entity_id: chihiro
+    phase: null
     media_code: CHR
     name: 치히로
     academy: millennium
@@ -245,21 +331,31 @@ characters:
     - 치머니
     - 치쨩
     variants: {}
-    availability: available
+    availability:
+      default: available
   chinatsu:
+    entity_id: chinatsu
+    phase: null
     media_code: CHINATSU
     name: 치나츠
     academy: gehenna
     club: prefect_team
     aliases:
     - 히노미야 치나츠
+    - 히노미야
     - 치나츠
     - Chinatsu
     - Hinomiya Chinatsu
+    - 치나츠(온천)
+    - 온천 치나츠
+    - 온나츠
     variants:
-      hotspring: OCHINATSU
-    availability: available
+      hot_spring: OCHINATSU
+    availability:
+      default: available
   chise:
+    entity_id: chise
+    phase: null
     media_code: CHS
     name: 치세
     academy: hyakkiyako
@@ -268,8 +364,11 @@ characters:
     - 와라쿠 치세
     - 와라쿠
     variants: {}
-    availability: available
+    availability:
+      default: available
   eimi:
+    entity_id: eimi
+    phase: null
     media_code: EIM
     name: 에이미
     academy: millennium
@@ -277,10 +376,12 @@ characters:
     aliases:
     - 이즈미모토 에이미
     - 이즈미모토
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   eri:
+    entity_id: eri
+    phase: null
     media_code: ''
     name: 에리
     academy: wildhunt
@@ -289,8 +390,11 @@ characters:
     - 시라오 에리
     - 시라오
     variants: {}
-    availability: available
+    availability:
+      default: available
   erika:
+    entity_id: erika
+    phase: null
     media_code: ERK
     name: 에리카
     academy: gehenna
@@ -299,8 +403,11 @@ characters:
     - 하타미 에리카
     - 하타미
     variants: {}
-    availability: available
+    availability:
+      default: available
   fubuki:
+    entity_id: fubuki
+    phase: null
     media_code: FBK
     name: 후부키
     academy: valkyrie
@@ -311,8 +418,11 @@ characters:
     - 도넛 경찰
     variants:
       swimsuit: SFB
-    availability: available
+    availability:
+      default: available
   fuuka:
+    entity_id: fuuka
+    phase: null
     media_code: FKA
     name: 후우카
     academy: gehenna
@@ -321,8 +431,11 @@ characters:
     - 아이키요 후우카
     - 아이키요
     variants: {}
-    availability: available
+    availability:
+      default: available
   fuyu:
+    entity_id: fuyu
+    phase: null
     media_code: ''
     name: 후유
     academy: wildhunt
@@ -331,16 +444,22 @@ characters:
     - 와카사 후유
     - 와카사
     variants: {}
-    availability: available
+    availability:
+      default: available
   haine:
+    entity_id: haine
+    phase: null
     media_code: ''
     name: 하이네
     academy: gsc
     club: null
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   hanae:
+    entity_id: hanae
+    phase: null
     media_code: HNE
     name: 하나에
     academy: trinity
@@ -349,8 +468,11 @@ characters:
     - 아사가오 하나에
     - 아사가오
     variants: {}
-    availability: available
+    availability:
+      default: available
   hanako:
+    entity_id: hanako
+    phase: null
     media_code: HNK
     name: 하나코
     academy: trinity
@@ -359,8 +481,11 @@ characters:
     - 우라와 하나코
     - 우라와
     variants: {}
-    availability: available
+    availability:
+      default: available
   hare:
+    entity_id: hare
+    phase: null
     media_code: HRE
     name: 하레
     academy: millennium
@@ -372,8 +497,11 @@ characters:
     - Hare
     - Omagari Hare
     variants: {}
-    availability: available
+    availability:
+      default: available
   haruka:
+    entity_id: haruka
+    phase: null
     media_code: HRK
     name: 하루카
     academy: gehenna
@@ -382,13 +510,18 @@ characters:
     - 이구사 하루카
     - 이구사
     - 하루카
-    - Haruka
-    - Igusa Haruka
+    - 하루카(새해)
+    - 새해 하루카
+    - 하루카(드레스)
+    - 드레스 하루카
     variants:
       new_year: NHR
       dress: DHR
-    availability: available
+    availability:
+      default: available
   haruna:
+    entity_id: haruna
+    phase: null
     media_code: HAR
     name: 하루나
     academy: gehenna
@@ -396,10 +529,12 @@ characters:
     aliases:
     - 쿠로다테 하루나
     - 하루나
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   hasumi:
+    entity_id: hasumi
+    phase: null
     media_code: HSM
     name: 하스미
     academy: trinity
@@ -408,8 +543,11 @@ characters:
     - 하네카와 하스미
     - 하네카와
     variants: {}
-    availability: available
+    availability:
+      default: available
   hibiki:
+    entity_id: hibiki
+    phase: null
     media_code: HBK
     name: 히비키
     academy: millennium
@@ -418,8 +556,11 @@ characters:
     - 네코즈카 히비키
     - 네코즈카
     variants: {}
-    availability: available
+    availability:
+      default: available
   hifumi:
+    entity_id: hifumi
+    phase: null
     media_code: hifumi
     name: 아지타니 히후미
     academy: Trinity
@@ -428,10 +569,12 @@ characters:
     - 히후미
     - 파우스트
     - 수영복 복면단 리더
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   hikari:
+    entity_id: hikari
+    phase: null
     media_code: ''
     name: 히카리
     academy: highlander
@@ -440,8 +583,11 @@ characters:
     - 타치바나 히카리
     - 히카리
     variants: {}
-    availability: available
+    availability:
+      default: available
   himari:
+    entity_id: himari
+    phase: null
     media_code: HMR
     name: 히마리
     academy: millennium
@@ -449,10 +595,12 @@ characters:
     aliases:
     - 아케보시 히마리
     - 아케보시
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   hina:
+    entity_id: hina
+    phase: null
     media_code: HNA
     name: 히나
     academy: gehenna
@@ -463,11 +611,20 @@ characters:
     - 히나
     - Hina
     - Sorasaki Hina
+    - 히나(수영복)
+    - 수영복 히나
+    - 수히나
+    - 히나(드레스)
+    - 드레스 히나
+    - 드히나
     variants:
       swimsuit: SHNA
       dress: DHNA
-    availability: available
+    availability:
+      default: available
   hinata:
+    entity_id: hinata
+    phase: null
     media_code: HNT
     name: 히나타
     academy: trinity
@@ -477,18 +634,23 @@ characters:
     - 와카바
     - Wakaba Hinata
     variants:
-      default: null
       swimsuit: null
-    availability: available
+    availability:
+      default: available
   hiromi:
+    entity_id: hiromi
+    phase: null
     media_code: ''
     name: 히로미
     academy: wildhunt
     club: dorm_supervision
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   hiyori:
+    entity_id: hiyori
+    phase: null
     media_code: HYR
     name: 히요리
     academy: arius
@@ -501,8 +663,11 @@ characters:
     - Hiyori
     variants:
       swimsuit: THYR
-    availability: available
+    availability:
+      default: available
   hoshino:
+    entity_id: hoshino
+    phase: null
     media_code: HSN
     name: 호시노
     academy: abydos
@@ -519,8 +684,11 @@ characters:
       first_year: FHS
       second_year: SHS
       armed: AHS
-    availability: available
+    availability:
+      default: available
   ibuki:
+    entity_id: ibuki
+    phase: null
     media_code: IBK
     name: 이부키
     academy: gehenna
@@ -529,8 +697,11 @@ characters:
     - 탄가 이부키
     - 탄가
     variants: {}
-    availability: available
+    availability:
+      default: available
   ichika:
+    entity_id: ichika
+    phase: null
     media_code: ICH
     name: 이치카
     academy: trinity
@@ -539,8 +710,11 @@ characters:
     - 나카마사 이치카
     - 나카마사
     variants: {}
-    availability: available
+    availability:
+      default: available
   iori:
+    entity_id: iori
+    phase: null
     media_code: IORI
     name: 이오리
     academy: gehenna
@@ -551,10 +725,16 @@ characters:
     - 이오리
     - Iori
     - Shiromi Iori
+    - 이오리(수영복)
+    - 수영복 이오리
+    - 수오리
     variants:
       swimsuit: SIORI
-    availability: available
+    availability:
+      default: available
   iroha:
+    entity_id: iroha
+    phase: null
     media_code: IRH
     name: 이로하
     academy: gehenna
@@ -563,8 +743,11 @@ characters:
     - 나츠메 이로하
     - 나츠메
     variants: {}
-    availability: available
+    availability:
+      default: available
   izumi:
+    entity_id: izumi
+    phase: null
     media_code: IZM
     name: 이즈미
     academy: gehenna
@@ -574,10 +757,12 @@ characters:
     - 시시도우
     - Shishidou Izumi
     variants:
-      default: null
       swimsuit: null
-    availability: available
+    availability:
+      default: available
   izuna:
+    entity_id: izuna
+    phase: null
     media_code: IZN
     name: 이즈나
     academy: hyakkiyako
@@ -586,8 +771,11 @@ characters:
     - 쿠다 이즈나
     - 쿠다
     variants: {}
-    availability: available
+    availability:
+      default: available
   junko:
+    entity_id: junko
+    phase: null
     media_code: JNK
     name: 준코
     academy: gehenna
@@ -597,10 +785,12 @@ characters:
     - 아카시
     - Akashi Junko
     variants:
-      default: null
       new_year: null
-    availability: available
+    availability:
+      default: available
   juri:
+    entity_id: juri
+    phase: null
     media_code: JRI
     name: 주리
     academy: gehenna
@@ -609,8 +799,11 @@ characters:
     - 우시마키 주리
     - 우시마키
     variants: {}
-    availability: available
+    availability:
+      default: available
   kaede:
+    entity_id: kaede
+    phase: null
     media_code: KDE
     name: 카에데
     academy: hyakkiyako
@@ -619,16 +812,22 @@ characters:
     - 이사미 카에데
     - 이사미
     variants: {}
-    availability: available
+    availability:
+      default: available
   kaguya:
+    entity_id: kaguya
+    phase: null
     media_code: ''
     name: 카구야
     academy: shanhaijing
     club: peking_opera
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   kaho:
+    entity_id: kaho
+    phase: null
     media_code: KHO
     name: 카호
     academy: hyakkiyako
@@ -637,8 +836,11 @@ characters:
     - 쿠와카미 카호
     - 쿠와카미
     variants: {}
-    availability: available
+    availability:
+      default: available
   kai:
+    entity_id: kai
+    phase: null
     media_code: ''
     name: 카이
     academy: shanhaijing
@@ -647,16 +849,22 @@ characters:
     - 신타니 카이
     - 약자
     variants: {}
-    availability: available
+    availability:
+      default: available
   kanae:
+    entity_id: kanae
+    phase: null
     media_code: ''
     name: 카나에
     academy: shanhaijing
     club: black_dragon
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   kanna:
+    entity_id: kanna
+    phase: null
     media_code: CH0170
     name: 칸나
     academy: valkyrie
@@ -679,8 +887,11 @@ characters:
     - Kanna (Swimsuit)
     variants:
       swimsuit: CH0260
-    availability: available
+    availability:
+      default: available
   kanoe:
+    entity_id: kanoe
+    phase: null
     media_code: ''
     name: 카노에
     academy: wildhunt
@@ -689,8 +900,11 @@ characters:
     - 이타가키 카노에
     - 이타가키
     variants: {}
-    availability: available
+    availability:
+      default: available
   karin:
+    entity_id: karin
+    phase: null
     media_code: KRN
     name: 카린
     academy: millennium
@@ -699,8 +913,11 @@ characters:
     - 카쿠다테 카린
     - 카쿠다테
     variants: {}
-    availability: available
+    availability:
+      default: available
   kasumi:
+    entity_id: kasumi
+    phase: null
     media_code: KSM
     name: 카스미
     academy: gehenna
@@ -709,8 +926,11 @@ characters:
     - 키누가와 카스미
     - 키누가와
     variants: {}
-    availability: available
+    availability:
+      default: available
   kaya:
+    entity_id: kaya
+    phase: null
     media_code: ''
     name: 카야
     academy: gsc
@@ -719,9 +939,12 @@ characters:
     - 시라누이 카야
     - 방위실장
     variants: {}
-    availability: available
+    availability:
+      default: available
   kayoko:
-    media_code: KYK
+    entity_id: kayoko
+    phase: null
+    media_code: KYO
     name: 카요코
     academy: gehenna
     club: problem_solver_68
@@ -729,13 +952,18 @@ characters:
     - 오니카타 카요코
     - 오니카타
     - 카요코
-    - Kayoko
-    - Onikata Kayoko
+    - 카요코(새해)
+    - 새해 카요코
+    - 카요코(드레스)
+    - 드레스 카요코
     variants:
       new_year: NYK
       dress: DYK
-    availability: available
+    availability:
+      default: available
   kazusa:
+    entity_id: kazusa
+    phase: null
     media_code: KZS
     name: 카즈사
     academy: trinity
@@ -743,22 +971,40 @@ characters:
     aliases:
     - 쿄야마 카즈사
     - 쿄야마
-    variants: {}
-    availability: available
+    - Kazusa
+    - Kyouyama Kazusa
+    - 카즈사(밴드)
+    - 밴드 카즈사
+    - 밴즈사
+    - 카스 팔루그
+    - 카스팔루그
+    variants:
+      band: BKZ
+    availability:
+      default: available
   kei:
+    entity_id: kei
+    phase: null
     media_code: KEI
     name: 케이
     academy: millennium
     club: supernatural
     aliases:
     - Key
+    - 키
     - 케이
     - 텐도 케이
     - Kei
+    - Tendo Kei
     variants:
-      base: null
-    availability: available
+      key: KEY
+    availability:
+      default: gated
+      gate: kei_student_independent
+      note: 아리스와 분리되어 자신의 몸과 학생 신분을 얻은 뒤의 현재 케이만 독립 인물로 등장한다.
   kikyou:
+    entity_id: kikyou
+    phase: null
     media_code: KKY
     name: 키쿄
     academy: hyakkiyako
@@ -766,9 +1012,18 @@ characters:
     aliases:
     - 키류 키쿄
     - 키류
-    variants: {}
-    availability: available
+    - Kiryuu Kikyou
+    - Kiryu Kikyou
+    - 키쿄(수영복)
+    - 수영복 키쿄
+    - 수키쿄
+    variants:
+      swimsuit: CH0300
+    availability:
+      default: available
   kirara:
+    entity_id: kirara
+    phase: null
     media_code: KRR
     name: 키라라
     academy: gehenna
@@ -777,8 +1032,11 @@ characters:
     - 요자쿠라 키라라
     - 요자쿠라
     variants: {}
-    availability: available
+    availability:
+      default: available
   kirino:
+    entity_id: kirino
+    phase: null
     media_code: KNO
     name: 키리노
     academy: valkyrie
@@ -797,8 +1055,11 @@ characters:
     - Kirino (Swimsuit)
     variants:
       swimsuit: SKNO
-    availability: available
+    availability:
+      default: available
   kisaki:
+    entity_id: kisaki
+    phase: null
     media_code: CH0139
     name: 키사키
     academy: shanhaijing
@@ -821,18 +1082,23 @@ characters:
     - Kisaki (Swimsuit)
     variants:
       swimsuit: CH0356
-    availability: available
+    availability:
+      default: available
   koharu:
+    entity_id: koharu
+    phase: null
     media_code: koharu
     name: 시모에 코하루
     academy: Trinity
     club: 보충수업부
     aliases:
     - 코하루
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   kokona:
+    entity_id: kokona
+    phase: null
     media_code: ''
     name: 코코나
     academy: shanhaijing
@@ -841,8 +1107,11 @@ characters:
     - 스노하라 코코나
     - 코코나 교관
     variants: {}
-    availability: available
+    availability:
+      default: available
   kokuriko:
+    entity_id: kokuriko
+    phase: null
     media_code: ''
     name: 코쿠리코
     academy: hyakkiyako
@@ -850,8 +1119,11 @@ characters:
     aliases:
     - 화조풍월부 부장
     variants: {}
-    availability: available
+    availability:
+      default: available
   konoka:
+    entity_id: konoka
+    phase: null
     media_code: KNK
     name: 코노카
     academy: valkyrie
@@ -866,8 +1138,11 @@ characters:
     - Konoka
     - 코노카 부국장
     variants: {}
-    availability: available
+    availability:
+      default: available
   kotama:
+    entity_id: kotama
+    phase: null
     media_code: KTM
     name: 코타마
     academy: millennium
@@ -879,8 +1154,11 @@ characters:
     - Kotama
     - Otose Kotama
     variants: {}
-    availability: available
+    availability:
+      default: available
   kotori:
+    entity_id: kotori
+    phase: null
     media_code: KTR
     name: 코토리
     academy: millennium
@@ -889,8 +1167,11 @@ characters:
     - 토요미 코토리
     - 토요미
     variants: {}
-    availability: available
+    availability:
+      default: available
   koyuki:
+    entity_id: koyuki
+    phase: null
     media_code: KYK
     name: 코유키
     academy: millennium
@@ -899,26 +1180,40 @@ characters:
     - 쿠로사키 코유키
     - 쿠로사키
     variants: {}
-    availability: available
+    availability:
+      default: available
   kurumi:
+    entity_id: kurumi
+    phase: null
     media_code: ''
     name: 쿠루미
     academy: srt
     club: fox
     aliases:
     - 타카쿠라 쿠루미
-    - FOX 소대
+    - 쿠루미
+    - FOX 3
+    - FOX 소대 포인트맨
+    - Takakura Kurumi
+    - Kurumi
     variants: {}
-    availability: available
+    availability:
+      default: available
   kuzunoha:
+    entity_id: kuzunoha
+    phase: null
     media_code: KZN
     name: 쿠즈노하
     academy: hyakkiyako
     club: hyakkaryouran
     aliases: []
     variants: {}
-    availability: mentioned_only
+    availability:
+      default: mentioned_only
+      note: 행방불명 상태. 회상·기록·대화 안에서만 다룬다.
   love:
+    entity_id: love
+    phase: null
     media_code: ''
     name: 라브
     academy: trinity
@@ -927,8 +1222,11 @@ characters:
     - 코마카제 라브
     - 헬멧단 간부
     variants: {}
-    availability: available
+    availability:
+      default: available
   mai:
+    entity_id: mai
+    phase: null
     media_code: ''
     name: 마이
     academy: chronos
@@ -937,8 +1235,11 @@ characters:
     - 카자마키 마이
     - 키보토스 월간
     variants: {}
-    availability: available
+    availability:
+      default: available
   maia:
+    entity_id: maia
+    phase: null
     media_code: ''
     name: 마이아
     academy: arius
@@ -947,8 +1248,11 @@ characters:
     - 타치기 마이아
     - 타치기
     variants: {}
-    availability: available
+    availability:
+      default: available
   maki:
+    entity_id: maki
+    phase: null
     media_code: MKI
     name: 마키
     academy: millennium
@@ -957,8 +1261,11 @@ characters:
     - 코누리 마키
     - 코누리
     variants: {}
-    availability: available
+    availability:
+      default: available
   makoto:
+    entity_id: makoto
+    phase: null
     media_code: MKT
     name: 마코토
     academy: gehenna
@@ -967,8 +1274,11 @@ characters:
     - 하누마 마코토
     - 하누마
     variants: {}
-    availability: available
+    availability:
+      default: available
   mari:
+    entity_id: mari
+    phase: null
     media_code: MRI
     name: 마리
     academy: trinity
@@ -978,11 +1288,13 @@ characters:
     - 마리
     - Iochi Mari
     variants:
-      default: null
-      gym: null
+      gymsuit: null
       idol: null
-    availability: available
+    availability:
+      default: available
   marina:
+    entity_id: marina
+    phase: null
     media_code: MRN
     name: 마리나
     academy: redwinter
@@ -997,8 +1309,11 @@ characters:
     - Marina
     variants:
       qipao: null
-    availability: available
+    availability:
+      default: available
   mashiro:
+    entity_id: mashiro
+    phase: null
     media_code: MSR
     name: 마시로
     academy: trinity
@@ -1007,8 +1322,11 @@ characters:
     - 시즈야마 마시로
     - 시즈야마
     variants: {}
-    availability: available
+    availability:
+      default: available
   megu:
+    entity_id: megu
+    phase: null
     media_code: MGU
     name: 메구
     academy: gehenna
@@ -1017,8 +1335,11 @@ characters:
     - 시모쿠라 메구
     - 시모쿠라
     variants: {}
-    availability: available
+    availability:
+      default: available
   meru:
+    entity_id: meru
+    phase: null
     media_code: ''
     name: 메루
     academy: redwinter
@@ -1027,8 +1348,11 @@ characters:
     - 히메키 메루
     - 히메키
     variants: {}
-    availability: available
+    availability:
+      default: available
   michiru:
+    entity_id: michiru
+    phase: null
     media_code: MCR
     name: 미치루
     academy: hyakkiyako
@@ -1037,8 +1361,11 @@ characters:
     - 치도리 미치루
     - 치도리
     variants: {}
-    availability: available
+    availability:
+      default: available
   midori:
+    entity_id: midori
+    phase: null
     media_code: MDR
     name: 미도리
     academy: millennium
@@ -1046,9 +1373,14 @@ characters:
     aliases:
     - 사이바 미도리
     - 사이바
-    variants: {}
-    availability: available
+    - 미도리
+    variants:
+      maid: null
+    availability:
+      default: available
   mika:
+    entity_id: mika
+    phase: null
     media_code: MIK
     name: 미카
     academy: trinity
@@ -1057,8 +1389,11 @@ characters:
     - 미소노 미카
     - 미카
     variants: {}
-    availability: available
+    availability:
+      default: available
   mimori:
+    entity_id: mimori
+    phase: null
     media_code: MMR
     name: 미모리
     academy: hyakkiyako
@@ -1067,8 +1402,11 @@ characters:
     - 미즈하 미모리
     - 미즈하
     variants: {}
-    availability: available
+    availability:
+      default: available
   mina:
+    entity_id: mina
+    phase: null
     media_code: ''
     name: 미나
     academy: shanhaijing
@@ -1077,8 +1415,11 @@ characters:
     - 코노에 미나
     - 미나 부장
     variants: {}
-    availability: available
+    availability:
+      default: available
   mine:
+    entity_id: mine
+    phase: null
     media_code: MNE
     name: 미네
     academy: trinity
@@ -1087,8 +1428,11 @@ characters:
     - 아오모리 미네
     - 아오모리
     variants: {}
-    availability: available
+    availability:
+      default: available
   minori:
+    entity_id: minori
+    phase: null
     media_code: MNR
     name: 미노리
     academy: redwinter
@@ -1101,16 +1445,22 @@ characters:
     - Yasumori Minori
     - Minori
     variants: {}
-    availability: available
+    availability:
+      default: available
   mirai:
+    entity_id: mirai
+    phase: null
     media_code: ''
     name: 미라이
     academy: millennium
     club: pseudoscience
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   misaki:
+    entity_id: misaki
+    phase: null
     media_code: MSK
     name: 미사키
     academy: arius
@@ -1123,16 +1473,22 @@ characters:
     - Misaki
     variants:
       swimsuit: TMSK
-    availability: available
+    availability:
+      default: available
   misuzu:
+    entity_id: misuzu
+    phase: null
     media_code: ''
     name: 미스즈
     academy: valkyrie
     club: corrections
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   miyako:
+    entity_id: miyako
+    phase: null
     media_code: CH0142
     name: 미야코
     academy: srt
@@ -1153,8 +1509,11 @@ characters:
     - Miyako (Swimsuit)
     variants:
       swimsuit: CH0215
-    availability: available
+    availability:
+      default: available
   miyo:
+    entity_id: miyo
+    phase: null
     media_code: ''
     name: 미요
     academy: wildhunt
@@ -1163,8 +1522,11 @@ characters:
     - 사쿠라이 미요
     - 사쿠라이
     variants: {}
-    availability: available
+    availability:
+      default: available
   miyu:
+    entity_id: miyu
+    phase: null
     media_code: CH0145
     name: 미유
     academy: srt
@@ -1185,8 +1547,11 @@ characters:
     - Miyu (Swimsuit)
     variants:
       swimsuit: CH0218
-    availability: available
+    availability:
+      default: available
   moe:
+    entity_id: moe
+    phase: null
     media_code: CH0143
     name: 모에
     academy: srt
@@ -1208,8 +1573,11 @@ characters:
     - Moe (Swimsuit)
     variants:
       swimsuit: CH0216
-    availability: available
+    availability:
+      default: available
   momiji:
+    entity_id: momiji
+    phase: null
     media_code: ''
     name: 모미지
     academy: redwinter
@@ -1218,8 +1586,11 @@ characters:
     - 아키이즈미 모미지
     - 아키이즈미
     variants: {}
-    availability: available
+    availability:
+      default: available
   momoi:
+    entity_id: momoi
+    phase: null
     media_code: MOM
     name: 모모이
     academy: millennium
@@ -1228,9 +1599,13 @@ characters:
     - 사이바 모모이
     - 사이바
     - 모모이
-    variants: {}
-    availability: available
+    variants:
+      maid: null
+    availability:
+      default: available
   momoka:
+    entity_id: momoka
+    phase: null
     media_code: ''
     name: 모모카
     academy: gsc
@@ -1239,8 +1614,11 @@ characters:
     - 유라키 모모카
     - 교통실장
     variants: {}
-    availability: available
+    availability:
+      default: available
   mutsuki:
+    entity_id: mutsuki
+    phase: null
     media_code: MTK
     name: 무츠키
     academy: gehenna
@@ -1249,9 +1627,18 @@ characters:
     - 아사기 무츠키
     - 아사기
     - 무츠키
-    variants: {}
-    availability: available
+    - 무츠키(새해)
+    - 새해 무츠키
+    - 무츠키(드레스)
+    - 드레스 무츠키
+    variants:
+      new_year: NMT
+      dress: DMT
+    availability:
+      default: available
   nagisa:
+    entity_id: nagisa
+    phase: null
     media_code: nagisa
     name: 키리후지 나기사
     academy: Trinity
@@ -1259,18 +1646,23 @@ characters:
     aliases:
     - 나기사
     - 의심암귀
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   nagomi:
+    entity_id: nagomi
+    phase: null
     media_code: ''
     name: 나고미
     academy: independent
     club: fledglings
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   nagusa:
+    entity_id: nagusa
+    phase: null
     media_code: NGU
     name: 나구사
     academy: hyakkiyako
@@ -1279,8 +1671,12 @@ characters:
     - 고료 나구사
     - 고료
     variants: {}
-    availability: gated
+    availability:
+      default: gated
+      gate: nagusa_returned
   natsu:
+    entity_id: natsu
+    phase: null
     media_code: NAT
     name: 나츠
     academy: trinity
@@ -1288,17 +1684,29 @@ characters:
     aliases:
     - 유토리 나츠
     - 유토리
-    variants: {}
-    availability: available
+    - Natsu
+    - Yutori Natsu
+    - 나츠(밴드)
+    - 밴드 나츠
+    - 밴나츠
+    variants:
+      band: BNT
+    availability:
+      default: available
   natsuki:
+    entity_id: natsuki
+    phase: null
     media_code: ''
     name: 나츠키
     academy: hyakkiyako
     club: rickshaw
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   neru:
+    entity_id: neru
+    phase: null
     media_code: NRU
     name: 네루
     academy: millennium
@@ -1307,18 +1715,29 @@ characters:
     - 미카모 네루
     - 미카모
     variants: {}
-    availability: available
+    availability:
+      default: available
   niko:
+    entity_id: niko
+    phase: null
     media_code: ''
     name: 니코
     academy: srt
     club: fox
     aliases:
     - 요시노 니코
-    - FOX 소대
+    - 니코
+    - FOX 2
+    - FOX 소대 부소대장
+    - FOX EATS
+    - Yoshino Niko
+    - Niko
     variants: {}
-    availability: available
+    availability:
+      default: available
   niya:
+    entity_id: niya
+    phase: null
     media_code: NYA
     name: 니야
     academy: hyakkiyako
@@ -1327,8 +1746,11 @@ characters:
     - 아마치 니야
     - 아마치
     variants: {}
-    availability: available
+    availability:
+      default: available
   noa:
+    entity_id: noa
+    phase: null
     media_code: NOA
     name: 노아
     academy: millennium
@@ -1338,8 +1760,11 @@ characters:
     - 우시오
     - 노아
     variants: {}
-    availability: available
+    availability:
+      default: available
   nodoka:
+    entity_id: nodoka
+    phase: null
     media_code: NDK
     name: 노도카
     academy: redwinter
@@ -1352,8 +1777,11 @@ characters:
     - Nodoka
     variants:
       hot_spring: null
-    availability: available
+    availability:
+      default: available
   nonomi:
+    entity_id: nonomi
+    phase: null
     media_code: NNM
     name: 노노미
     academy: abydos
@@ -1361,12 +1789,16 @@ characters:
     aliases:
     - 이자요이 노노미
     - 이자요이
+    - 노노미
     - Nonomi
     - Izayoi Nonomi
     variants:
       swimsuit: ZNM
-    availability: available
+    availability:
+      default: available
   nozomi:
+    entity_id: nozomi
+    phase: null
     media_code: ''
     name: 노조미
     academy: highlander
@@ -1375,18 +1807,28 @@ characters:
     - 타치바나 노조미
     - 노조미
     variants: {}
-    availability: available
+    availability:
+      default: available
   otogi:
+    entity_id: otogi
+    phase: null
     media_code: ''
     name: 오토기
     academy: srt
     club: fox
     aliases:
     - 텐진야마 오토기
-    - FOX 소대
+    - 오토기
+    - FOX 4
+    - FOX 소대 저격수
+    - Tenjinyama Otogi
+    - Otogi
     variants: {}
-    availability: available
+    availability:
+      default: available
   pina:
+    entity_id: pina
+    phase: null
     media_code: PNA
     name: 피나
     academy: hyakkiyako
@@ -1395,8 +1837,11 @@ characters:
     - 아사히나 피나
     - 아사히나
     variants: {}
-    availability: available
+    availability:
+      default: available
   plana:
+    entity_id: plana
+    phase: null
     media_code: PLN
     name: 프라나
     academy: shale
@@ -1405,8 +1850,13 @@ characters:
     - A.R.O.N.A
     variants:
       pre_alliance: PAN
-    availability: gated
+    availability:
+      default: gated
+      gate: plana_allied
+      note: 프라나 아군화 이후에만 현재 인물로 등장한다.
   rei:
+    entity_id: rei
+    phase: null
     media_code: REI
     name: 레이
     academy: millennium
@@ -1415,8 +1865,11 @@ characters:
     - 노마사 레이
     - 노마사
     variants: {}
-    availability: available
+    availability:
+      default: available
   reijo:
+    entity_id: reijo
+    phase: null
     media_code: ''
     name: 레이죠
     academy: shanhaijing
@@ -1425,8 +1878,11 @@ characters:
     - 카야마 레이죠
     - 카야마 매니저
     variants: {}
-    availability: available
+    availability:
+      default: available
   reisa:
+    entity_id: reisa
+    phase: null
     media_code: RES
     name: 레이사
     academy: trinity
@@ -1435,8 +1891,11 @@ characters:
     - 우자와 레이사
     - 우자와
     variants: {}
-    availability: available
+    availability:
+      default: available
   rena:
+    entity_id: rena
+    phase: null
     media_code: ''
     name: 레나
     academy: wildhunt
@@ -1445,8 +1904,11 @@ characters:
     - 키누이 레나
     - 키누이
     variants: {}
-    availability: available
+    availability:
+      default: available
   renge:
+    entity_id: renge
+    phase: null
     media_code: RNG
     name: 렌게
     academy: hyakkiyako
@@ -1455,8 +1917,11 @@ characters:
     - 후와 렌게
     - 후와
     variants: {}
-    availability: available
+    availability:
+      default: available
   rin:
+    entity_id: rin
+    phase: null
     media_code: ''
     name: 린
     academy: gsc
@@ -1465,8 +1930,11 @@ characters:
     - 나나가미 린
     - 수석행정관
     variants: {}
-    availability: available
+    availability:
+      default: available
   rio:
+    entity_id: rio
+    phase: null
     media_code: RIO
     name: 리오
     academy: millennium
@@ -1475,8 +1943,11 @@ characters:
     - 츠카츠키 리오
     - 츠카츠키
     variants: {}
-    availability: available
+    availability:
+      default: available
   ritsu:
+    entity_id: ritsu
+    phase: null
     media_code: ''
     name: 리츠
     academy: wildhunt
@@ -1485,8 +1956,11 @@ characters:
     - 우스바 리츠
     - 우스바
     variants: {}
-    availability: available
+    availability:
+      default: available
   rumi:
+    entity_id: rumi
+    phase: null
     media_code: ''
     name: 루미
     academy: shanhaijing
@@ -1495,8 +1969,11 @@ characters:
     - 아케시로 루미
     - 루미 회장
     variants: {}
-    availability: available
+    availability:
+      default: available
   saki:
+    entity_id: saki
+    phase: null
     media_code: CH0144
     name: 사키
     academy: srt
@@ -1517,8 +1994,11 @@ characters:
     - Saki (Swimsuit)
     variants:
       swimsuit: CH0217
-    availability: available
+    availability:
+      default: available
   sakurako:
+    entity_id: sakurako
+    phase: null
     media_code: SKK
     name: 사쿠라코
     academy: trinity
@@ -1528,10 +2008,12 @@ characters:
     - 우타즈미
     - Utazumi Sakurako
     variants:
-      default: null
       idol: null
-    availability: available
+    availability:
+      default: available
   saori:
+    entity_id: saori
+    phase: null
     media_code: SAO
     name: 사오리
     academy: arius
@@ -1545,8 +2027,11 @@ characters:
     variants:
       swimsuit: TSAO
       dress: DSAO
-    availability: available
+    availability:
+      default: available
   satsuki:
+    entity_id: satsuki
+    phase: null
     media_code: STK
     name: 사츠키
     academy: gehenna
@@ -1555,8 +2040,11 @@ characters:
     - 쿄고쿠 사츠키
     - 쿄고쿠
     variants: {}
-    availability: available
+    availability:
+      default: available
   saya:
+    entity_id: saya
+    phase: null
     media_code: SYA
     name: 사야
     academy: shanhaijing
@@ -1570,8 +2058,11 @@ characters:
     - Saya
     variants:
       casual: null
-    availability: available
+    availability:
+      default: available
   seia:
+    entity_id: seia
+    phase: null
     media_code: seia
     name: 유리조노 세이아
     academy: Trinity
@@ -1580,11 +2071,12 @@ characters:
     - 세이아
     - 예언의 대천사
     - 스포일러 폭스
-    - 벙어리 세이아
-    variants:
-      base: null
-    availability: available
+    variants: {}
+    availability:
+      default: available
   sena:
+    entity_id: sena
+    phase: null
     media_code: SNA
     name: 세나
     academy: gehenna
@@ -1593,8 +2085,11 @@ characters:
     - 히무로 세나
     - 히무로
     variants: {}
-    availability: available
+    availability:
+      default: available
   sensei:
+    entity_id: sensei
+    phase: null
     media_code: SNS
     name: 선생
     academy: shale
@@ -1603,8 +2098,11 @@ characters:
     - 선생님
     - Sensei
     variants: {}
-    availability: available
+    availability:
+      default: available
   serika:
+    entity_id: serika
+    phase: null
     media_code: SRI
     name: 세리카
     academy: abydos
@@ -1619,8 +2117,11 @@ characters:
       new_year: NSR
       swimsuit: ZSE
       idol: ISR
-    availability: available
+    availability:
+      default: available
   serina:
+    entity_id: serina
+    phase: null
     media_code: SRN
     name: 세리나
     academy: trinity
@@ -1629,8 +2130,11 @@ characters:
     - 스미 세리나
     - 스미
     variants: {}
-    availability: available
+    availability:
+      default: available
   shigure:
+    entity_id: shigure
+    phase: null
     media_code: SGR
     name: 시구레
     academy: redwinter
@@ -1643,8 +2147,11 @@ characters:
     - Shigure
     variants:
       hot_spring: null
-    availability: available
+    availability:
+      default: available
   shimiko:
+    entity_id: shimiko
+    phase: null
     media_code: SMK
     name: 시미코
     academy: trinity
@@ -1653,8 +2160,11 @@ characters:
     - 엔도 시미코
     - 엔도
     variants: {}
-    availability: available
+    availability:
+      default: available
   shinon:
+    entity_id: shinon
+    phase: null
     media_code: ''
     name: 시논
     academy: chronos
@@ -1663,8 +2173,11 @@ characters:
     - 카와루 시논
     - 아이돌 리포터
     variants: {}
-    availability: available
+    availability:
+      default: available
   shiroko:
+    entity_id: shiroko
+    phase: null
     media_code: SRK
     name: 시로코
     academy: abydos
@@ -1672,27 +2185,53 @@ characters:
     aliases:
     - 스나오오카미 시로코
     - 스나오오카미
+    - 시로코
     - Shiroko
     - Sunaookami Shiroko
     variants:
       alt: LSK
       swimsuit: ZSI
       young: YSR
-    availability: available
+    availability:
+      default: available
   shiroko_terror:
-    media_code: shiroko_terror
+    entity_id: shiroko_terror
+    phase: allied
+    media_code: SRK_TERROR
+    name: 시로코*테러
+    academy: abydos
+    club: student_council
+    aliases:
+    - 시로코*테러
+    - 쿠로코
+    - 스나오오카미 시로코
+    - 시로코 테러
+    - Shiroko Terror
+    - Kuroko
+    variants: {}
+    availability:
+      default: gated
+      gate: shiroko_terror_allied
+  shiroko_terror_chroma:
+    entity_id: shiroko_terror
+    phase: chroma
+    media_code: SRK_TERROR_CHROMA
     name: 스나오오카미 시로코 (테러)
-    academy: Chroma
-    club: 대책위원회
+    academy: chroma
+    club: null
     aliases:
     - 쿠로코
     - 시로코*테러
     - 시로코 테러
-    - 복면 라이더
-    variants:
-      base: null
-    availability: available
+    - Shiroko Terror
+    variants: {}
+    availability:
+      default: gated
+      gate: colour_arc_open
+      until_gate: shiroko_terror_allied
   shizuko:
+    entity_id: shizuko
+    phase: null
     media_code: SZK
     name: 시즈코
     academy: hyakkiyako
@@ -1701,8 +2240,11 @@ characters:
     - 카와와 시즈코
     - 카와와
     variants: {}
-    availability: available
+    availability:
+      default: available
   shun:
+    entity_id: shun
+    phase: null
     media_code: ''
     name: 슌
     academy: shanhaijing
@@ -1713,8 +2255,11 @@ characters:
     variants:
       young: null
       swimsuit: null
-    availability: available
+    availability:
+      default: available
   shuro:
+    entity_id: shuro
+    phase: null
     media_code: ''
     name: 슈로
     academy: hyakkiyako
@@ -1722,25 +2267,35 @@ characters:
     aliases:
     - 야부키 슈로
     variants: {}
-    availability: available
+    availability:
+      default: available
   smiling_professor:
+    entity_id: smiling_professor
+    phase: null
     media_code: ''
-    name: 니야니야 교수
+    name: 히죽히죽 교수
     academy: independent
     club: seven_prisoners
     aliases:
+    - 니야니야 교수
     - 웃는 교수
     variants: {}
-    availability: available
+    availability:
+      default: available
   sora:
+    entity_id: sora
+    phase: null
     media_code: SRA
     name: 소라
     academy: shale
     club: null
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   subaru:
+    entity_id: subaru
+    phase: null
     media_code: ''
     name: 스바루
     academy: arius
@@ -1749,16 +2304,22 @@ characters:
     - 카케하시 스바루
     - 카케하시
     variants: {}
-    availability: available
+    availability:
+      default: available
   suiko:
+    entity_id: suiko
+    phase: null
     media_code: ''
     name: 스이코
     academy: independent
     club: fledglings
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   sumire:
+    entity_id: sumire
+    phase: null
     media_code: SMR
     name: 스미레
     academy: millennium
@@ -1767,24 +2328,33 @@ characters:
     - 오토하나 스미레
     - 오토하나
     variants: {}
-    availability: available
+    availability:
+      default: available
   sumomo:
+    entity_id: sumomo
+    phase: null
     media_code: ''
     name: 스모모
     academy: gsc
     club: null
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   suou:
+    entity_id: suou
+    phase: null
     media_code: ''
     name: 스오우
     academy: highlander
     club: supervision
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   suzumi:
+    entity_id: suzumi
+    phase: null
     media_code: SZM
     name: 스즈미
     academy: trinity
@@ -1794,10 +2364,12 @@ characters:
     - 모리즈키
     - Morizuki Suzumi
     variants:
-      default: null
       magical: null
-    availability: available
+    availability:
+      default: available
   takane:
+    entity_id: takane
+    phase: null
     media_code: ''
     name: 타카네
     academy: redwinter
@@ -1806,8 +2378,11 @@ characters:
     - 미요시 타카네
     - 미요시
     variants: {}
-    availability: available
+    availability:
+      default: available
   toki:
+    entity_id: toki
+    phase: null
     media_code: TKI
     name: 토키
     academy: millennium
@@ -1816,8 +2391,12 @@ characters:
     - 아스마 토키
     - 아스마
     variants: {}
-    availability: gated
+    availability:
+      default: gated
+      gate: toki_revealed
   tomoe:
+    entity_id: tomoe
+    phase: null
     media_code: TME
     name: 토모에
     academy: redwinter
@@ -1832,8 +2411,11 @@ characters:
     - Tomoe
     variants:
       qipao: null
-    availability: available
+    availability:
+      default: available
   tsubaki:
+    entity_id: tsubaki
+    phase: null
     media_code: CBK
     name: 츠바키
     academy: hyakkiyako
@@ -1842,16 +2424,22 @@ characters:
     - 카스가 츠바키
     - 카스가
     variants: {}
-    availability: available
+    availability:
+      default: available
   tsubasa:
+    entity_id: tsubasa
+    phase: null
     media_code: ''
     name: 츠바사
     academy: millennium
     club: pseudoscience
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   tsukuyo:
+    entity_id: tsukuyo
+    phase: null
     media_code: TKY
     name: 츠쿠요
     academy: hyakkiyako
@@ -1860,16 +2448,22 @@ characters:
     - 오노 츠쿠요
     - 오노
     variants: {}
-    availability: available
+    availability:
+      default: available
   tsumugi:
+    entity_id: tsumugi
+    phase: null
     media_code: ''
     name: 츠무기
     academy: wildhunt
     club: occult
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   tsurugi:
+    entity_id: tsurugi
+    phase: null
     media_code: TRG
     name: 츠루기
     academy: trinity
@@ -1878,8 +2472,11 @@ characters:
     - 켄자키 츠루기
     - 켄자키
     variants: {}
-    availability: available
+    availability:
+      default: available
   ui:
+    entity_id: ui
+    phase: null
     media_code: UUI
     name: 우이
     academy: trinity
@@ -1888,8 +2485,11 @@ characters:
     - 코제키 우이
     - 코제키
     variants: {}
-    availability: available
+    availability:
+      default: available
   umika:
+    entity_id: umika
+    phase: null
     media_code: UMK
     name: 우미카
     academy: hyakkiyako
@@ -1898,8 +2498,11 @@ characters:
     - 사토하마 우미카
     - 사토하마
     variants: {}
-    availability: available
+    availability:
+      default: available
   utaha:
+    entity_id: utaha
+    phase: null
     media_code: UTH
     name: 우타하
     academy: millennium
@@ -1908,8 +2511,11 @@ characters:
     - 시라이시 우타하
     - 시라이시
     variants: {}
-    availability: available
+    availability:
+      default: available
   wakamo:
+    entity_id: wakamo
+    phase: null
     media_code: WKM
     name: 와카모
     academy: hyakkiyako
@@ -1920,12 +2526,19 @@ characters:
     - 와카모
     - 재액의 여우
     - 칠수인
+    - 일곱 죄수
     - Wakamo
     - Kosaka Wakamo
+    - 와카모(수영복)
+    - 수영복 와카모
+    - 수카모
     variants:
       swimsuit: SWKM
-    availability: available
+    availability:
+      default: available
   yakumo:
+    entity_id: yakumo
+    phase: null
     media_code: ''
     name: 야쿠모
     academy: redwinter
@@ -1934,8 +2547,11 @@ characters:
     - 아라마키 야쿠모
     - 아라마키
     variants: {}
-    availability: available
+    availability:
+      default: available
   yoshimi:
+    entity_id: yoshimi
+    phase: null
     media_code: YSM
     name: 요시미
     academy: trinity
@@ -1943,17 +2559,29 @@ characters:
     aliases:
     - 이바라기 요시미
     - 이바라기
-    variants: {}
-    availability: available
+    - Yoshimi
+    - Ibaragi Yoshimi
+    - 요시미(밴드)
+    - 밴드 요시미
+    - 밴시미
+    variants:
+      band: BYS
+    availability:
+      default: available
   youko:
+    entity_id: youko
+    phase: null
     media_code: ''
     name: 요우코
     academy: independent
     club: fledglings
     aliases: []
     variants: {}
-    availability: available
+    availability:
+      default: available
   yukari:
+    entity_id: yukari
+    phase: null
     media_code: YKR
     name: 유카리
     academy: hyakkiyako
@@ -1962,29 +2590,43 @@ characters:
     - 카데노코지 유카리
     - 카데노코지
     variants: {}
-    availability: available
+    availability:
+      default: available
   yukino:
+    entity_id: yukino
+    phase: null
     media_code: ''
     name: 유키노
     academy: srt
     club: fox
     aliases:
     - 시치도 유키노
+    - 유키노
     - FOX 1
+    - FOX 소대장
+    - Shichido Yukino
+    - Yukino
     variants: {}
-    availability: available
+    availability:
+      default: available
   yume:
-    media_code: ''
+    entity_id: yume
+    phase: null
+    media_code: YME
     name: 유메
     academy: abydos
-    club: countermeasure
+    club: student_council
     aliases:
     - 쿠치나시 유메
     - 유메
     - Yume
+    - Kuchinashi Yume
     variants: {}
-    availability: mentioned_only
+    availability:
+      default: mentioned_only
   yuuka:
+    entity_id: yuuka
+    phase: null
     media_code: YUK
     name: 유우카
     academy: millennium
@@ -1994,8 +2636,11 @@ characters:
     - 하야세
     - 유우카
     variants: {}
-    availability: available
+    availability:
+      default: available
   yuzu:
+    entity_id: yuzu
+    phase: null
     media_code: YUZ
     name: 유즈
     academy: millennium
@@ -2004,8 +2649,12 @@ characters:
     - 하나오카 유즈
     - 하나오카
     - 유즈
-    variants: {}
-    availability: available
+    - UZQueen
+    variants:
+      maid: null
+      armed: null
+    availability:
+      default: available
 reserved:
   STW:
     label: 상태창 배너

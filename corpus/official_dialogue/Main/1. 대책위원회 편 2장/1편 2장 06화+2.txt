@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_RailWay] 
+[BG:BG_Wilderness] 
+다음화 아비도스 사막으로 2

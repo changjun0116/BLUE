@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DemolitionCity] 
+[BG:BG_DemolitionCity] 
+다음화 증오의 확인

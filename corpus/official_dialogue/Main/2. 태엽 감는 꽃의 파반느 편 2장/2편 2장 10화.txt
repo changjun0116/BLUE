@@ -1,0 +1,233 @@
+[BGM:76] [BG:BG_Black] 
+제10화 가혹한 진실 2
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Rapid] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[SE:Drone] 
+[SE:Electric] 
+[BG:BG_Black] [SE:Boom] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+네루: 이딴 조무래기들로 날 막을 수 있으리라고 생각하냐?! 아앙?! [!]
+리오: 역시 네루. AMAS 정도로는 널 막을 수 없다는 거네.
+리오: 나로서는 이렇게까지 하고 싶지는 않았지만.
+[BG:BG_Black] 
+[BGM:끔] 
+리오: ……토키.
+토키 모드 1: 예스, 맴.
+리오: 지금부터 <무장>의 사용을 허가하겠어.
+[BG:BG_BuildingCorridor_Night] 
+토키 모드 1: 네, 알겠습니다.
+[SE:FootStep] 
+토키 모드 1: 지시에 따라 지금부터 <모드2>로 이행합니다. [반응]
+네루: 하아? 또 뭘 그렇게 궁시렁궁시렁……. [?]
+[BG:BG_Black] 
+[SE:DropGun] 
+[SE:Gear] 
+[SE:Reload] 
+[SE:Reload] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[BGM:69] 
+미도리: 어라…… 복장이……
+[ns] "……<모습>이 변했어?"
+토키 모드 2: ……! [!]
+[Transition] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+네루: 그쪽이냐?!
+[SE:Run] 
+[BG:BG_Black] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Rapid] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[SE:FootStep] 
+네루: 놓치지 않아……!
+[BG:BG_Black] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+네루: 또 빗나갔다고……?! [?!]
+미도리: 수, 순식간에 사라져버렸어…….
+네루: 이 자식 어디로……… [빠직]
+[Transition] 
+유즈: 네루 선배, 등 뒤에……!
+네루: ……뭐? [?]
+[BG:BG_Black] 
+[BGM:끔] [SE:Hit] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Hit] 
+[SE:Hit] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[BGM:92] [SE:Tampe] 
+네루: 크으윽?!
+[s] "네, 네루가 순식간에 제압당했어?!"
+미도리: 눈 깜짝할 새에…… 갑작스럽게 나타나서……
+유즈: 아, 아으………
+[SE:Tampe] 
+네루: 크아아악! 이거 못 놔?! 쳐부숴 버린다?!
+토키 모드 2: 계속 그렇게 저항하시면, 팔이 꺾일 수 없는 각도로 꺾일 거예요. 선배.
+토키 모드 2: 물론 다른 분들도 섣불리 움직이지 말아 주시길. 무의미한 저항은 추천드리지 않습니다.
+미도리: ……웃! [?!]
+유즈: ……!
+[ns] "방금 그건 대체……."
+리오: 만일을 대비해 만들어 둔 특수 호위 무장이야.
+리오: 물론 이런 곳에서 꺼내고 싶었던 물건은 아니지만.
+리오: 그럼 AMAS. 아리스를 회수해오도록. [반응]
+[BG:BG_Black] 
+[SE:Drone] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[SE:Run] 미도리: !!
+유즈: 잠깐 멈……!
+[BG:BG_Black] 
+리오: 섣불리 움직이는 건 좋지 않을 거야.
+[SE:FootStep] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+리오: 무관계한 아이들까지 상처 입히고 싶지는 않으니까.
+미도리&유즈: (움찔!)
+[ns] "멈춰. 리오."
+리오: 아니, 선생. 그건 내가 할 말이야. [반응]
+리오: 물론 나도 싸우고 싶지 않아.
+리오: 당신과 대적하고 싶지도, 솔선해서 미움을 사고 싶은 것도 아니야.
+리오: 되려 난 당신에게 묻고 싶어.
+리오: 이러한 사태에서 가장 먼저 움직여야 할 건,
+리오: 오히려 어른인 샬레의 선생. 당신이지 않아? [?]
+[s] "……뭐?"
+리오: 어린아이보다 냉철하고, 냉정하게 상황을 판단할 수 있는──
+리오: 그러한 어른인 당신이 움직여줘야 하는 거 아냐?
+[s] "학생을 상처 입히는 일 따윈………."
+[BGM:끔] 
+리오: 언제까지 그런 잠꼬대 같은 말을 늘어놓을 셈이야?!
+[s] "……!!"
+리오: ──착각해서는 안 돼. [반응]
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[BGM:134] 
+리오: <저건> 살아 있는 생명체가 아니야. 당신이 책임져야 할 학생이 아니야.
+리오: 만약 그렇게 느낀다면 그건 단순한 <일라이자 효과>에 지나지 않아.
+리오: 저건 이 세계를 멸망으로 몰아넣을 가공할 병기야.
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+리오: [ruby=아리스]저것[/ruby]과 키보토스의 모든 학생을 저울질하라면 답은 명확해.
+리오: ……그럼에도 여전히 당신이 움직이지 않겠다면.
+리오: 아리스의 헤일로는 내 손으로 파괴하겠어. 그걸 위한 준비는 모두 끝마쳐 놨으니까. [!]
+[SE:SandRun] 
+리오: …….
+미도리: 아니야…….
+미도리: 아니야! 아리스 쨩은 병기니 뭐니 하는, 그런 이상한 게 아니야! [!]
+미도리: 아리스 쨩은…… 용사야! 왜냐하면……!
+미도리: 아리스 쨩은, 빛의 검을…… 용사의 증거인 슈퍼 노바를 가지고 있으니까! [!]
+리오: 빛의 검이라면…… 엔지니어부에게서 받았다던 그 장난감?
+리오: 그래…… 너희가 그렇게 말한다면……
+리오: 알았어.
+[BG:BG_Black] 
+[SE:Confirm] 
+[SE:Beep] 
+[SE:AirRelease] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[ns] "슈퍼 노바의 전원이…… 꺼졌어?"
+미도리: ……! [?!]
+리오: 가벼운 해킹을 통한 무력화야. [반응]
+리오: 빛의 검이라는 건 이제 없어.
+리오: 그럼 이것으로 증명은 끝난 거지? [?]
+아리스N: 아리스의…… 검이……… 용사의, 증거가………
+아리스N: 아, 으……
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+아리스N: ……미도리, 유즈…….
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[SE:Tampe] 네루: 크으읏! 이 자식이?! 놔! 놓으라고! 젠장!
+네루: 어이, 꼬맹이! 가만히 있지 말고 반격하라고! 어이! 야! [!]
+토키 모드 2: ……….
+아리스N: 네루 선배………….
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+아리스N: ……선생님…………….
+[s] "……아리스."
+아리스N: ……!!
+[Transition] [BG:BG_CS_Millenium_19] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+아리스N: ……………모모이.
+아리스N: 이 모든 건 아리스가 있어서……
+아리스N: 아리스가 <마왕>이기 때문에…… 일어난, 일인가요?
+리오: …….
+아리스N: 아리스가…… 계속 이곳에 있으면…… 같은 일이…… 몇 번이고……
+아리스N: ………………
+아리스N: ……………………아리스가.
+아리스N: ……………………………아리스가 용사가 아니라면…….
+[BGM:끔] [BG:BG_Black] 
+아리스N: ……………그렇, 군요.
+[Transition] [BG:BG_GameDevRoom_Night] 
+[ns] "아리스……?"
+아리스N: 네, 아리스. 전부 이해했습니다.
+아리스N: …………아리스가 떠나도록 하겠습니다.
+미도리: 안 돼! 아리스 쨩! [?!]
+유즈: 아리, 스…… 쨩…….
+[BG:BG_Black] 
+네루: 뭣…… 너어……! [!]
+[Transition] [BG:BG_GameDevRoom_Night] 
+[ns] "아리스, 그럴 필요 없어."
+아리스N: 아니요. 괜찮습니다.
+아리스N: 아리스는…… 선생님을 다치게 하고 싶지 않습니다.
+아리스N: 아리스는…….
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_CS_Millenium_22] 
+[BGM:140] 
+아리스N: 미도리도, 유즈도, 네루 선배도, 다른 사람들도 전부…….
+아리스N: 다치게 하고 싶지 않습니다.
+아리스N: ……모모이가 아리스 때문에 다쳤을 때, 아리스의 가슴이 무척이나 아팠습니다.
+아리스N: ……어째서…… 왜 이런 일이 벌어졌던 건지, 아리스는 잘 모르겠습니다.
+[Transition] [BG:BG_CS_Millenium_23] 
+아리스N: 하지만 그래도, 말을 듣고…… 이야기를 듣고…… 이제야 이해했습니다.
+아리스N: 이 모든 건…… 아리스가 있어서 그런 거라는 걸……
+아리스N: 아리스가 이대로 계속 이곳에 있으면……
+아리스N: 결국…… 언젠가는 모두가 다치게 된다는 걸.
+[s] "아냐! 리오의 그런 말 따위 들을 필요 없어!"
+아리스N: 선생님…… 걱정하지 않으셔도 됩니다.
+[Transition] [BG:BG_CS_Millenium_24] 
+아리스N: 괜찮습니다. 아리스는 생명이 아니니까.
+아리스N: 아리스는 밀레니엄의 학생이 아니니까. 이대로 사라져도 괜찮습니다.
+아리스N: 아리스는…… 용사가 아니니까………
+아리스N: 아리스는……… 괜…… 찮습니다.
+[Transition] [BG:BG_CS_Millenium_25] 
+아리스N: 선생님. 그동안 감사했습니다.
+아리스N: 모두, 아리스와 함께 모험을 해줘서 고마웠습니다.
+아리스N: 아리스는………
+[Transition] [BG:BG_Black] 
+아리스N: 그동안 정말로 행복…… 했습니다.
+[Transition] [BG:BG_GameDevRoom_Night] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] 
+리오: 그럼. 안녕. 샬레의 선생.
+리오: 혹시라도 나의 무례한 행동에 상처받았다면……
+리오: 나중에 모든 일이 끝난 뒤에 당신에게 사과를 하러가겠어.
+리오: 그럼.
+[SE:FootStep] 
+[SE:DoorOpen] 
+[SE:DoorClose] 
+(이후 리오와 아리스가 자리를 떠날 때까지)
+(AMAS와 토키에게 제압된 우리는 손가락 하나 움직일 수가 없었다.)
+(그저 그렇게 무력하게 지켜볼 수밖에 없던 우리들 앞에서……)
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+(……아리스는 모습을 감췄다.)
+[BG:BG_MilleniumCenter] 
+다음화 그딴 건 아무래도 좋아!

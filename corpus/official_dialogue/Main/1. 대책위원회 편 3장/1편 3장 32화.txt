@@ -1,0 +1,218 @@
+[BGM:끔] [BG:BG_DesertOasis_Night] 
+제32화 유일한 진실 2
+[SE:Wind] 
+히나 부상: 저 뇌제의 병기는 상대하기가 까다롭겠지만…… 대책위원회와 선생님이라면 어떻게든 막아내겠지.
+히나 부상: 스오우의 안전을 확보한 다음 선생님은 이쪽으로 올 거야. 그러니 너는 여기서 얌전히 기다리면 돼.
+히나 부상: 너도 알고 있잖아. 이 문제들은 이렇게 해결될 거야. 타카나시 호시노.
+호시노 HWS 부상: …….
+[BGM:92] [BG:BG_Black] 
+호시노 HWS 부상: 뭔가 모든 걸 다 알고 있다는 듯이 말하네, 선도부장 쨩.
+[Transition] [BG:BG_CS_Abydos_50] 
+호시노 HWS 부상: ……그렇잖아.
+호시노 HWS 부상: 그렇게 잘난 듯이 말하고 있지만…… 이 세상엔 해결될 수 없는 것들도 있어.
+히나 부상: …….
+호시노 HWS 부상: 죽은 사람은 되살리지 못해.
+호시노 HWS 부상: 이미 벌어진 일을 없던 걸로 만들지 못해.
+호시노 HWS 부상: 유메 선배가 죽었다는 사실은, 절대로 변하지 않아.
+히나 부상: 그건…….
+호시노 HWS 부상: 어째서……?
+[BG:BG_Black] 
+호시노 HWS 부상: 유메 선배는 어째서 죽어야만 했던 거야……?
+호시노 HWS 부상: 대체 어디서부터 잘못되었던 거길래……? 선배는 그런 비참한 죽음을 맞은 거야……?
+호시노 HWS 부상: 왜……?
+[BG:BG_DesertOasis_Night] 
+히나 부상: (……상태가 이상해. 뭔가를…… 환영을 보고 있는 건가?)
+호시노 HWS 부상: ……. 수첩은……?
+히나 부상: 수첩……? [?]
+[BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_51] 
+호시노 HWS 부상: 그건 대체 어디에 있는 거야?
+호시노 HWS 부상: 거기에 유메 선배는 무슨 말을 적어놓은 거야?
+호시노 HWS 부상: 그걸 놔뒀다는 <거기>는 대체 어디인 거야……?
+[BG:BG_DesertOasis_Night] 
+히나 부상: ……?
+호시노 HWS 부상: 나는 영원히 그 안에 뭐가 적혀 있는지 모른 채로 살아야 하는 거야……?
+히나 부상: (호시노의 상태가 뭔가 이상해.)
+[Transition] [BG:BG_Black_Effect2] 
+지하생활자: 오오. 조금만 더, 조금만 더……!!
+지하생활자: 선생은 없다. 방해자는 없다.
+지하생활자: 우리는, 죽음이라는 절대적 진실에 대해서 아무것도 알지 못한다.
+지하생활자: 타카나시 호시노는 쿠치나시 유메의 죽음의 진실에 대해서 영원히 알지 못한다.
+[BG:BG_CS_Abydos_20] 
+[SE:Glitch] 지하생활자: 수첩? 그딴 건 말할 것도 없다!
+지하생활자: 이 세상의 그 누구도 쿠치나시 유메의 죽음에 대해 알 수 없다!
+지하생활자: 죽음은 그런 것이다!!
+[BG:BG_Black] [SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[BG:BG_CS_Abydos_52] 
+지하생활자: 그리고 이 세계에서 거기에 가장 근접했던 자는 네가 유일하다. 키보토스 최고의 신비. 새벽의 호루스! 새벽에 발 묶인 태양의 신이여!
+지하생활자: 너는 여섯 번째 화두의 해답으로 이어진 실마리다!
+지하생활자: 너 정도의 신성이 죽음이라는 비의와 마주하게 되면 무슨 일이 벌어지는 건지 알려다오!
+지하생활자: 그것이 바로 나에게 주어지는 승리의 보상, 즉, 트로피인 것이다!
+[Transition] [BG:BG_CS_Abydos_50] 
+호시노 HWS 부상: ……. 하지만…… 딱 한 가지…… 내가 알고 있는 진실이 있어…….
+[BG:BG_Black] 
+지하생활자: (그래…… 네가 유일하게 알고 있는 진실이 있지.)
+[BG:BG_CS_Abydos_50] 
+호시노 HWS 부상: 그리고 아마도 그 수첩엔…… 그 진실이 쓰여져 있겠지.
+[BG:BG_Black] 
+지하생활자: (그래. 네가 인정할 수밖에 없는 그 진실…… 네가 바라는 그 내용이 적혀 있겠지.)
+[BG:BG_CS_Abydos_50] 
+히나 부상: ……타카나시 호시노? 누구랑 얘기하고 있는 거야……?
+[BG:BG_Black] 
+[BG:BG_AbydosCouncilRoom_Night] 
+호시노 1학년: 이제 학생회 따위 끝이에요! 이런 소꿉장난 따위 때려치워 버릴 테니까!
+[BG:BG_Black] 
+호시노 HWS 부상: 내가 그때 화내지 않았었다면…….
+[BG:BG_CityTown] 
+유메: 이것봐, 호시노 쨩. 등에 배낭처럼 메는 물통이래. 편해 보이지? 하나 살까?
+[BG:BG_Black] 
+호시노 HWS 부상: 아니…… 내가 그때 물통을 사는 걸 반대하지 않았었다면…….
+[BG:BG_SchoolFrontGate2] 
+호시노 1학년 무소속: 자…… 선배. 받으세요.
+유메: 응? 뭐야? 이거? [?]
+[BG:BG_Black] 
+호시노 HWS 부상: 내가 그때 학생회에 가입하지 않았었다면…….
+[BG:BG_AbydosResidence2] 
+유메: 기, 기다려! 도망가지 말고!! 잠깐만! 할 말이 있어! [땀]
+[SE:FootStep] 
+유메: 후, 후엥……?! [?!]
+[BG:BG_Black] 
+[SE:Fall] 
+[BG:BG_AbydosResidence2] 
+[BG:BG_Black] 
+호시노 HWS 부상: 차라리 내가 그때 유메 선배에게 손을 내밀지 않았었다면…….
+[BG:BG_Residence] 
+유메: 아비도스의 환경 개선을 위한 주민 서명입니다! [반짝]
+[SE:Book] 유메: 기업들에게 권고하기 위해서 여러분들의 도움이 필요해요.
+호시노 1학년 무소속: …….
+[BGM:끔] [BG:BG_Black] 
+호시노 HWS 부상: 아니, 애초에 내가 유메 선배와 만나지 않았더라면…….
+호시노 HWS: 선배는…… 죽지 않았을 거야.
+[Transition] [BG:BG_AbydosCouncilRoom] 
+[Transition] [BG:BG_Black] 
+호시노 HWS 부상: 아아…… 그렇구나.
+호시노 HWS 부상: 이제야 알았어.
+호시노 HWS 부상: 유메 선배는
+[Transition] [BG:BG_CS_Abydos_53] 
+[BGM:134] 
+호시노 HWS 부상: 내가 죽인 게 맞았어.
+[BG:BG_CS_Abydos_53_3] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_2] 
+[BG:BG_CS_Abydos_53] 
+호시노 HWS 부상: 나였어.
+호시노 HWS 부상: 내가 죽였어…….
+[BG:BG_CS_Abydos_53_4] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_5] 
+[BG:BG_CS_Abydos_53_4] 
+[BG:BG_CS_Abydos_53_5] 
+[BG:BG_CS_Abydos_53_4] 
+[BG:BG_CS_Abydos_53_5] 
+[BG:BG_CS_Abydos_53] 
+호시노 HWS 부상: 내가.
+[BG:BG_Black] 
+[BG:BG_AbydosCouncilRoom_Night] 
+[BG:BG_Black] 
+내가
+[BG:BG_CS_Abydos_12] 
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+[BG:BG_CS_PV4_082] 
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+[BG:BG_CS_Abydos_54] 
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+ 내가내가내가 내가내가내가.
+[BG:BG_CS_Abydos_55] 
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가
+내가내가내가 내가내가내가 내가내가내가.
+[BG:BG_Black] 
+내가.
+[BGM:끔] 
+[SE:Break] [ff4444]죽였어[-]
+[ff4444]죽였어[-]
+[BG:BG_CS_Abydos_53] 
+[Transition] [BG:BG_Black] [SE:BoomEffect] 
+……알 수 있을 리가 없어. 너희는. 이 고통이 뭔지.
+[Transition] [BG:BG_CS_Abydos_53] 
+전혀 모르면서.
+[BG:BG_CS_Abydos_53_2] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_3] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_4] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_5] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_4] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_5] [SE:Glitch] 
+[BG:BG_CS_Abydos_53_4] 
+[BG:BG_CS_Abydos_53_5] 
+[BG:BG_Black] 
+[BG:BG_CS_Abydos_50] 
+[Transition] [BG:BG_Red] 
+[BGM:212] [BG:BG_CS_Abydos_56] [SE:BigLaser] 
+[SE:BoomEffect] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_White] [SE:Boom] 
+[Transition] [BG:BG_CS_Abydos_57] [SE:BoomEffect] 
+[Transition] [BG:BG_CS_Abydos_58] 
+[Transition] [BG:BG_Black_Effect3] 
+지하생활자: 해냈다!!
+지하생활자: 우오오오오오오오---!!! 그런가!! 저것인가!!
+지하생활자: 저것이 그 화두의 대답인가!!
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Erode] 
+[ns] "………!!!!!"
+아야네 부상: 이, 이건……? [반응]
+세리카 부상: 포, 폭발은 저쪽이야! 거기에 하늘이……? [?]
+시로코 부상: ……!! [!]
+노노미 부상: 대체……. 
+스오우 전투 부상: 으윽…….
+[BG:BG_Black] [SE:Fall] 
+[BG:BG_DesertOasis_Erode] 
+노조미: 이봐, 정신 차려, 감독관! 지금 자고 있을 때가 아니라고! [반응]
+히카리: 무리야- 완전히 기절했어-
+시로코 부상: 선생님…… 이건……. [반응]
+아야네 부상: 어떻게든 열차포는 멈추게 했지만……. 이번에는 또 뭐가……. …
+세리카 부상: 아, 아니, 지금은 이제 열차포는 아무래도 상관없을 거 같은데……. 
+[ns] "호시노……!! 히나……!!"
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+[Transition] [BG:BG_CS_Abydos_60] 
+[Transition] [BG:BG_Black] 
+[BG:BG_CS_Abydos_59] 
+다음화 현현

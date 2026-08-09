@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_MilleniumCorridor_Night] 
+[BG:BG_View_Schale] 
+다음화 샬레 탈환 작전 1

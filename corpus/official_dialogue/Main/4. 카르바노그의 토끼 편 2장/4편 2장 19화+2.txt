@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_UndergroundPassage_Night] 
+[BG:BG_MissileSilo] 
+다음화 카르바노그의 굴속에서 1

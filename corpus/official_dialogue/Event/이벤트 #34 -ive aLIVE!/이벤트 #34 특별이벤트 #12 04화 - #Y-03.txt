@@ -1,0 +1,11 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #Y-03
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 요시미 밴드: 으음. 뭔가 잘 안 되는데……. 혹시 당분이 부족한 건가? [속상함]
+[popup:popup30] 요시미 밴드: 단 걸 먹으면 머리가 좀 돌아서 잘 될지도…….
+[popup:popup30] 카즈사 밴드: 그걸 빌미로 오늘 대체 얼마나 먹는 거야, 정말 굉장한 위장이네.
+[popup:popup30] 나츠 밴드: 어허! 성장기, 성장기~.
+[popup:popup30] 요시미 밴드: 캬아아아악-!! [!]
+[popup:popup30] 아이리 밴드: 요, 요시미 쨩……! 진정, 진정을……!!
+[SE:Run] [popup:popup30] 나츠 밴드&카즈사 밴드: 도망쳐~.

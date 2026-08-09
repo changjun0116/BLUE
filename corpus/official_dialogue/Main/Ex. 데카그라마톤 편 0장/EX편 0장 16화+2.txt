@@ -1,0 +1,16 @@
+[BGM:191] [BG:BG_Black] 
+[Transition] [BG:BG_CS_PV4_5_40] 
+아인: 아아…… 이제 슬슬 마무리예요……
+[SE:Cartoon] 소프: 그래! 이제 곧 <언니>의 제작이 완료된다!
+오르: 깨어나면 우리 이름을 기억해 줄까요? 모르면 어떡하죠? 뭐 상관없지만.
+[SE:DoorOpen] 
+[SE:Fall] 
+아인: ……언니. 눈을 떠주세요.
+소프: 언니. 데카그라마톤의 왕국……
+[BG:BG_Black] 
+[BGM:끔] 
+오르: 우리들의 <말쿠트>…….
+[Transition] 
+[BG:BG_CS_PV4_5_41] [SE:Close] 
+[BG:BG_CS_PV2_66] 
+데카그라마톤 편 To be Continued in Chapter 2

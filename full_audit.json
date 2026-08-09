@@ -1,0 +1,2030 @@
+{
+  "format_non_compliant": [
+    {
+      "file": "src/20-characters\\abydos\\hoshino.md",
+      "missing": [
+        "대사 및 말투"
+      ]
+    },
+    {
+      "file": "src/20-characters\\abydos\\yume.md",
+      "missing": [
+        "핵심 정체성",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\atsuko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\hiyori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\maia.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\misaki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\saori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\arius\\subaru.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\chroma\\shiroko_terror.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\chronos\\mai.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\chronos\\shinon.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\akari.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\ako.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\aru.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\chiaki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\chinatsu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\erika.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\fuuka.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\haruka.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\haruna.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\hina.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\ibuki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\iori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\iroha.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\izumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\junko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\juri.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\kasumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\kayoko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\kirara.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\makoto.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\megu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\mutsuki.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\satsuki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gehenna\\sena.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\aoi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\ayumu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\haine.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\kaya.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\momoka.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\rin.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\gsc\\sumomo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\highlander\\aoba.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\highlander\\hikari.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\highlander\\nozomi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\highlander\\suou.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\arata.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\ayame.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\azami.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\chise.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\izuna.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\kaede.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\kaho.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\kikyou.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\kokuriko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\kuzunoha.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\michiru.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\mimori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\nagusa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\natsuki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\niya.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\pina.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\renge.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\shizuko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\shuro.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\tsubaki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\tsukuyo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\umika.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\wakamo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\hyakkiyako\\yukari.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\independent\\akemi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\independent\\nagomi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\independent\\smiling_professor.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\independent\\suiko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\independent\\youko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\akane.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\alice.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\asuna.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\chihiro.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\eimi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\hare.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\hibiki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\himari.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\karin.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\kei.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\kotama.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\kotori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\koyuki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\maki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\midori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\mirai.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\momoi.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\neru.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\noa.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\rei.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\rio.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\sumire.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\toki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\tsubasa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\utaha.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\yuuka.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\millennium\\yuzu.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\cherino.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\marina.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\meru.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\minori.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\momiji.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\nodoka.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\shigure.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\takane.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\tomoe.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\redwinter\\yakumo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shale\\arona.md",
+      "missing": [
+        "핵심 정체성",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shale\\plana.md",
+      "missing": [
+        "핵심 정체성",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shale\\sensei.md",
+      "missing": [
+        "핵심 정체성",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shale\\sora.md",
+      "missing": [
+        "핵심 정체성",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\kaguya.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\kai.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\kanae.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\kisaki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\kokona.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\mina.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\reijo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\rumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\saya.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\shanhaijing\\shun.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\kurumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\miyako.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\miyu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\moe.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\niko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\otogi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\saki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\srt\\yukino.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\airi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\azusa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\hanae.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\hanako.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\hasumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\hifumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\hinata.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\ichika.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\kazusa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\koharu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\love.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\mari.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\mashiro.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\mika.md",
+      "missing": [
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\mine.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\nagisa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\natsu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\reisa.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\sakurako.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\seia.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\serina.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\shimiko.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\suzumi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\tsurugi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\ui.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\trinity\\yoshimi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\valkyrie\\fubuki.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\valkyrie\\kanna.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\valkyrie\\kirino.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\valkyrie\\konoka.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\valkyrie\\misuzu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\akira.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\eri.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\fuyu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\hiromi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\kanoe.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\miyo.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\rena.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\ritsu.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    },
+    {
+      "file": "src/20-characters\\wildhunt\\tsumugi.md",
+      "missing": [
+        "핵심 정체성",
+        "성격",
+        "대인 관계",
+        "대사 및 말투",
+        "취급 주의"
+      ]
+    }
+  ],
+  "missing_dialogue_examples": [
+    "src/20-characters\\abydos\\hoshino.md",
+    "src/20-characters\\abydos\\yume.md",
+    "src/20-characters\\arius\\maia.md",
+    "src/20-characters\\arius\\subaru.md",
+    "src/20-characters\\chroma\\shiroko_terror.md",
+    "src/20-characters\\chronos\\mai.md",
+    "src/20-characters\\chronos\\shinon.md",
+    "src/20-characters\\gehenna\\akari.md",
+    "src/20-characters\\gehenna\\ako.md",
+    "src/20-characters\\gehenna\\chinatsu.md",
+    "src/20-characters\\gehenna\\erika.md",
+    "src/20-characters\\gehenna\\haruka.md",
+    "src/20-characters\\gehenna\\haruna.md",
+    "src/20-characters\\gehenna\\hina.md",
+    "src/20-characters\\gehenna\\iori.md",
+    "src/20-characters\\gehenna\\iroha.md",
+    "src/20-characters\\gehenna\\kasumi.md",
+    "src/20-characters\\gehenna\\kayoko.md",
+    "src/20-characters\\gehenna\\kirara.md",
+    "src/20-characters\\gehenna\\megu.md",
+    "src/20-characters\\gehenna\\sena.md",
+    "src/20-characters\\gsc\\aoi.md",
+    "src/20-characters\\gsc\\ayumu.md",
+    "src/20-characters\\gsc\\haine.md",
+    "src/20-characters\\gsc\\kaya.md",
+    "src/20-characters\\gsc\\momoka.md",
+    "src/20-characters\\gsc\\rin.md",
+    "src/20-characters\\gsc\\sumomo.md",
+    "src/20-characters\\highlander\\aoba.md",
+    "src/20-characters\\highlander\\hikari.md",
+    "src/20-characters\\highlander\\nozomi.md",
+    "src/20-characters\\highlander\\suou.md",
+    "src/20-characters\\hyakkiyako\\arata.md",
+    "src/20-characters\\hyakkiyako\\ayame.md",
+    "src/20-characters\\hyakkiyako\\azami.md",
+    "src/20-characters\\hyakkiyako\\kaede.md",
+    "src/20-characters\\hyakkiyako\\kokuriko.md",
+    "src/20-characters\\hyakkiyako\\kuzunoha.md",
+    "src/20-characters\\hyakkiyako\\mimori.md",
+    "src/20-characters\\hyakkiyako\\natsuki.md",
+    "src/20-characters\\hyakkiyako\\pina.md",
+    "src/20-characters\\hyakkiyako\\shizuko.md",
+    "src/20-characters\\hyakkiyako\\shuro.md",
+    "src/20-characters\\hyakkiyako\\tsubaki.md",
+    "src/20-characters\\hyakkiyako\\umika.md",
+    "src/20-characters\\independent\\akemi.md",
+    "src/20-characters\\independent\\nagomi.md",
+    "src/20-characters\\independent\\smiling_professor.md",
+    "src/20-characters\\independent\\suiko.md",
+    "src/20-characters\\independent\\youko.md",
+    "src/20-characters\\millennium\\eimi.md",
+    "src/20-characters\\millennium\\himari.md",
+    "src/20-characters\\millennium\\kei.md",
+    "src/20-characters\\millennium\\midori.md",
+    "src/20-characters\\millennium\\mirai.md",
+    "src/20-characters\\millennium\\rei.md",
+    "src/20-characters\\millennium\\sumire.md",
+    "src/20-characters\\millennium\\tsubasa.md",
+    "src/20-characters\\redwinter\\cherino.md",
+    "src/20-characters\\redwinter\\marina.md",
+    "src/20-characters\\redwinter\\meru.md",
+    "src/20-characters\\redwinter\\minori.md",
+    "src/20-characters\\redwinter\\momiji.md",
+    "src/20-characters\\redwinter\\nodoka.md",
+    "src/20-characters\\redwinter\\shigure.md",
+    "src/20-characters\\redwinter\\takane.md",
+    "src/20-characters\\redwinter\\tomoe.md",
+    "src/20-characters\\redwinter\\yakumo.md",
+    "src/20-characters\\shale\\arona.md",
+    "src/20-characters\\shale\\plana.md",
+    "src/20-characters\\shale\\sensei.md",
+    "src/20-characters\\shale\\sora.md",
+    "src/20-characters\\shanhaijing\\kaguya.md",
+    "src/20-characters\\shanhaijing\\kai.md",
+    "src/20-characters\\shanhaijing\\kanae.md",
+    "src/20-characters\\shanhaijing\\kokona.md",
+    "src/20-characters\\shanhaijing\\mina.md",
+    "src/20-characters\\shanhaijing\\reijo.md",
+    "src/20-characters\\shanhaijing\\rumi.md",
+    "src/20-characters\\shanhaijing\\saya.md",
+    "src/20-characters\\shanhaijing\\shun.md",
+    "src/20-characters\\srt\\kurumi.md",
+    "src/20-characters\\srt\\niko.md",
+    "src/20-characters\\srt\\otogi.md",
+    "src/20-characters\\srt\\yukino.md",
+    "src/20-characters\\trinity\\azusa.md",
+    "src/20-characters\\trinity\\hanae.md",
+    "src/20-characters\\trinity\\hanako.md",
+    "src/20-characters\\trinity\\hifumi.md",
+    "src/20-characters\\trinity\\koharu.md",
+    "src/20-characters\\trinity\\mine.md",
+    "src/20-characters\\trinity\\nagisa.md",
+    "src/20-characters\\trinity\\seia.md",
+    "src/20-characters\\trinity\\serina.md",
+    "src/20-characters\\trinity\\shimiko.md",
+    "src/20-characters\\trinity\\ui.md",
+    "src/20-characters\\valkyrie\\misuzu.md",
+    "src/20-characters\\wildhunt\\akira.md",
+    "src/20-characters\\wildhunt\\eri.md",
+    "src/20-characters\\wildhunt\\fuyu.md",
+    "src/20-characters\\wildhunt\\hiromi.md",
+    "src/20-characters\\wildhunt\\kanoe.md",
+    "src/20-characters\\wildhunt\\miyo.md",
+    "src/20-characters\\wildhunt\\rena.md",
+    "src/20-characters\\wildhunt\\ritsu.md",
+    "src/20-characters\\wildhunt\\tsumugi.md"
+  ],
+  "missing_anti_meme": [
+    "src/20-characters\\abydos\\yume.md",
+    "src/20-characters\\arius\\atsuko.md",
+    "src/20-characters\\arius\\hiyori.md",
+    "src/20-characters\\arius\\maia.md",
+    "src/20-characters\\arius\\misaki.md",
+    "src/20-characters\\arius\\saori.md",
+    "src/20-characters\\arius\\subaru.md",
+    "src/20-characters\\chroma\\shiroko_terror.md",
+    "src/20-characters\\chronos\\mai.md",
+    "src/20-characters\\chronos\\shinon.md",
+    "src/20-characters\\gehenna\\ako.md",
+    "src/20-characters\\gehenna\\chiaki.md",
+    "src/20-characters\\gehenna\\chinatsu.md",
+    "src/20-characters\\gehenna\\erika.md",
+    "src/20-characters\\gehenna\\fuuka.md",
+    "src/20-characters\\gehenna\\haruka.md",
+    "src/20-characters\\gehenna\\ibuki.md",
+    "src/20-characters\\gehenna\\iori.md",
+    "src/20-characters\\gehenna\\iroha.md",
+    "src/20-characters\\gehenna\\izumi.md",
+    "src/20-characters\\gehenna\\junko.md",
+    "src/20-characters\\gehenna\\juri.md",
+    "src/20-characters\\gehenna\\kasumi.md",
+    "src/20-characters\\gehenna\\kayoko.md",
+    "src/20-characters\\gehenna\\kirara.md",
+    "src/20-characters\\gehenna\\makoto.md",
+    "src/20-characters\\gehenna\\megu.md",
+    "src/20-characters\\gehenna\\satsuki.md",
+    "src/20-characters\\gehenna\\sena.md",
+    "src/20-characters\\gsc\\aoi.md",
+    "src/20-characters\\gsc\\ayumu.md",
+    "src/20-characters\\gsc\\haine.md",
+    "src/20-characters\\gsc\\kaya.md",
+    "src/20-characters\\gsc\\momoka.md",
+    "src/20-characters\\gsc\\rin.md",
+    "src/20-characters\\gsc\\sumomo.md",
+    "src/20-characters\\highlander\\aoba.md",
+    "src/20-characters\\highlander\\hikari.md",
+    "src/20-characters\\highlander\\nozomi.md",
+    "src/20-characters\\highlander\\suou.md",
+    "src/20-characters\\hyakkiyako\\arata.md",
+    "src/20-characters\\hyakkiyako\\ayame.md",
+    "src/20-characters\\hyakkiyako\\azami.md",
+    "src/20-characters\\hyakkiyako\\chise.md",
+    "src/20-characters\\hyakkiyako\\izuna.md",
+    "src/20-characters\\hyakkiyako\\kaede.md",
+    "src/20-characters\\hyakkiyako\\kaho.md",
+    "src/20-characters\\hyakkiyako\\kikyou.md",
+    "src/20-characters\\hyakkiyako\\kokuriko.md",
+    "src/20-characters\\hyakkiyako\\kuzunoha.md",
+    "src/20-characters\\hyakkiyako\\michiru.md",
+    "src/20-characters\\hyakkiyako\\mimori.md",
+    "src/20-characters\\hyakkiyako\\nagusa.md",
+    "src/20-characters\\hyakkiyako\\natsuki.md",
+    "src/20-characters\\hyakkiyako\\niya.md",
+    "src/20-characters\\hyakkiyako\\pina.md",
+    "src/20-characters\\hyakkiyako\\renge.md",
+    "src/20-characters\\hyakkiyako\\shizuko.md",
+    "src/20-characters\\hyakkiyako\\shuro.md",
+    "src/20-characters\\hyakkiyako\\tsubaki.md",
+    "src/20-characters\\hyakkiyako\\tsukuyo.md",
+    "src/20-characters\\hyakkiyako\\umika.md",
+    "src/20-characters\\hyakkiyako\\wakamo.md",
+    "src/20-characters\\hyakkiyako\\yukari.md",
+    "src/20-characters\\independent\\akemi.md",
+    "src/20-characters\\independent\\nagomi.md",
+    "src/20-characters\\independent\\smiling_professor.md",
+    "src/20-characters\\independent\\suiko.md",
+    "src/20-characters\\independent\\youko.md",
+    "src/20-characters\\millennium\\akane.md",
+    "src/20-characters\\millennium\\asuna.md",
+    "src/20-characters\\millennium\\chihiro.md",
+    "src/20-characters\\millennium\\hare.md",
+    "src/20-characters\\millennium\\hibiki.md",
+    "src/20-characters\\millennium\\karin.md",
+    "src/20-characters\\millennium\\kotama.md",
+    "src/20-characters\\millennium\\kotori.md",
+    "src/20-characters\\millennium\\koyuki.md",
+    "src/20-characters\\millennium\\maki.md",
+    "src/20-characters\\millennium\\midori.md",
+    "src/20-characters\\millennium\\mirai.md",
+    "src/20-characters\\millennium\\neru.md",
+    "src/20-characters\\millennium\\rei.md",
+    "src/20-characters\\millennium\\rio.md",
+    "src/20-characters\\millennium\\sumire.md",
+    "src/20-characters\\millennium\\toki.md",
+    "src/20-characters\\millennium\\tsubasa.md",
+    "src/20-characters\\millennium\\utaha.md",
+    "src/20-characters\\redwinter\\cherino.md",
+    "src/20-characters\\redwinter\\marina.md",
+    "src/20-characters\\redwinter\\meru.md",
+    "src/20-characters\\redwinter\\minori.md",
+    "src/20-characters\\redwinter\\momiji.md",
+    "src/20-characters\\redwinter\\nodoka.md",
+    "src/20-characters\\redwinter\\shigure.md",
+    "src/20-characters\\redwinter\\takane.md",
+    "src/20-characters\\redwinter\\tomoe.md",
+    "src/20-characters\\redwinter\\yakumo.md",
+    "src/20-characters\\shale\\arona.md",
+    "src/20-characters\\shale\\plana.md",
+    "src/20-characters\\shale\\sensei.md",
+    "src/20-characters\\shale\\sora.md",
+    "src/20-characters\\shanhaijing\\kaguya.md",
+    "src/20-characters\\shanhaijing\\kai.md",
+    "src/20-characters\\shanhaijing\\kanae.md",
+    "src/20-characters\\shanhaijing\\kisaki.md",
+    "src/20-characters\\shanhaijing\\kokona.md",
+    "src/20-characters\\shanhaijing\\mina.md",
+    "src/20-characters\\shanhaijing\\reijo.md",
+    "src/20-characters\\shanhaijing\\rumi.md",
+    "src/20-characters\\shanhaijing\\saya.md",
+    "src/20-characters\\shanhaijing\\shun.md",
+    "src/20-characters\\srt\\kurumi.md",
+    "src/20-characters\\srt\\miyako.md",
+    "src/20-characters\\srt\\miyu.md",
+    "src/20-characters\\srt\\moe.md",
+    "src/20-characters\\srt\\niko.md",
+    "src/20-characters\\srt\\otogi.md",
+    "src/20-characters\\srt\\saki.md",
+    "src/20-characters\\srt\\yukino.md",
+    "src/20-characters\\trinity\\airi.md",
+    "src/20-characters\\trinity\\hanae.md",
+    "src/20-characters\\trinity\\hanako.md",
+    "src/20-characters\\trinity\\hasumi.md",
+    "src/20-characters\\trinity\\hifumi.md",
+    "src/20-characters\\trinity\\hinata.md",
+    "src/20-characters\\trinity\\ichika.md",
+    "src/20-characters\\trinity\\kazusa.md",
+    "src/20-characters\\trinity\\koharu.md",
+    "src/20-characters\\trinity\\love.md",
+    "src/20-characters\\trinity\\mari.md",
+    "src/20-characters\\trinity\\mashiro.md",
+    "src/20-characters\\trinity\\mine.md",
+    "src/20-characters\\trinity\\nagisa.md",
+    "src/20-characters\\trinity\\natsu.md",
+    "src/20-characters\\trinity\\reisa.md",
+    "src/20-characters\\trinity\\sakurako.md",
+    "src/20-characters\\trinity\\seia.md",
+    "src/20-characters\\trinity\\serina.md",
+    "src/20-characters\\trinity\\shimiko.md",
+    "src/20-characters\\trinity\\suzumi.md",
+    "src/20-characters\\trinity\\tsurugi.md",
+    "src/20-characters\\trinity\\ui.md",
+    "src/20-characters\\trinity\\yoshimi.md",
+    "src/20-characters\\valkyrie\\fubuki.md",
+    "src/20-characters\\valkyrie\\kanna.md",
+    "src/20-characters\\valkyrie\\kirino.md",
+    "src/20-characters\\valkyrie\\konoka.md",
+    "src/20-characters\\valkyrie\\misuzu.md",
+    "src/20-characters\\wildhunt\\akira.md",
+    "src/20-characters\\wildhunt\\eri.md",
+    "src/20-characters\\wildhunt\\fuyu.md",
+    "src/20-characters\\wildhunt\\hiromi.md",
+    "src/20-characters\\wildhunt\\kanoe.md",
+    "src/20-characters\\wildhunt\\miyo.md",
+    "src/20-characters\\wildhunt\\rena.md",
+    "src/20-characters\\wildhunt\\ritsu.md",
+    "src/20-characters\\wildhunt\\tsumugi.md"
+  ],
+  "lore_meme_warnings": [
+    {
+      "file": "src/20-characters\\abydos\\serika.md",
+      "memes": [
+        "캬루"
+      ],
+      "has_guard": true
+    },
+    {
+      "file": "src/20-characters\\gehenna\\hina.md",
+      "memes": [
+        "정실"
+      ],
+      "has_guard": true
+    },
+    {
+      "file": "src/20-characters\\gehenna\\mutsuki.md",
+      "memes": [
+        "메스가키"
+      ],
+      "has_guard": true
+    },
+    {
+      "file": "src/20-characters\\gsc\\ayumu.md",
+      "memes": [
+        "정실"
+      ],
+      "has_guard": false
+    },
+    {
+      "file": "src/20-characters\\highlander\\nozomi.md",
+      "memes": [
+        "메스가키"
+      ],
+      "has_guard": false
+    },
+    {
+      "file": "src/20-characters\\millennium\\maki.md",
+      "memes": [
+        "100kg"
+      ],
+      "has_guard": false
+    },
+    {
+      "file": "src/20-characters\\millennium\\momoi.md",
+      "memes": [
+        "허접"
+      ],
+      "has_guard": true
+    },
+    {
+      "file": "src/20-characters\\millennium\\yuuka.md",
+      "memes": [
+        "100kg"
+      ],
+      "has_guard": true
+    }
+  ],
+  "yaml_inconsistencies": []
+}

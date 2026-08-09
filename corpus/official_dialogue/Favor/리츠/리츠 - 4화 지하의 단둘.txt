@@ -1,0 +1,48 @@
+[BGM:249] [BG:BG_WildhuntFrontGate_Night] 
+지하의 단둘
+#와일드헌트 외곽 성벽
+리츠: 선생님, 여기!
+(리츠는 성벽 하단에 설치된 작은 창살문 앞에 서 있었다.)
+[ns]"리츠? 이 문은 대체……"
+리츠: 쉬-잇. 
+리츠: 지금부터 가는 곳은 누구에게도 들키면 안 돼, 선생님! [!]
+[SE:Tampe] 리츠: 그럼 일단…… 흡! 
+[BG:BG_Black] [SE:Clatter] 
+[BG:BG_WildhuntFrontGate_Night] 
+[ns]"창살문을 뜯어냈다……?"
+리츠: 들어가자, 선생님! [음표]
+[Transition] [BG:BG_Black] 
+(그렇게 리츠를 따라 지하 통로로 들어갔다.)
+[SE:FootStep] 
+[Transition] [BGM:끔] [BG:BG_UndergroundRuin] 
+#지하 유적
+리츠: 짠! 밀수품 들여올 통로를 찾다가 발견한 지하 유적이야! [반짝]
+[s]"유적?"
+리츠: 와일드헌트는 굉장히 오래된 학원이거든. [...]
+리츠: 실제로 아직 미발굴된 유적이 수두룩하다고 하더라고.
+리츠: 심지어 말이야…… 여긴 입구에 불과하다는 사실! [!]
+[SE:FootStep_11a] 리츠: 이쪽으로 와 봐, 선생님.
+[Transition] [BG:BG_Black] 
+리츠: 여기, 이 통로를 지나면…….
+[SE:WaterOut] 
+[Transition] [BGM:263] [BG:SpineBG_LobbyCH0319] 
+[BG:SpineBG_LobbyCH0319] 
+[wa:1030]― [log=리츠]아, 아-[/log]
+― [log=리츠]시원해-.[/log]
+[ns]"이곳은……?"
+[BG:SpineBG_LobbyCH0319] 
+[wa:1140]― [log=리츠]여기, [wa:900]굉장하지?[/log]
+― [log=리츠]옛-[wa:670]날에 만들어진 [wa:700]지하 저수조인 것 같더라고.[/log]
+[BG:SpineBG_LobbyCH0319] 
+[wa:500]― [log=리츠]땅속을[wa:1330] 파내고, [wa:1620]수십 개의 [wa:840]돌기둥을 세우고……[/log]
+― [log=리츠]기둥 하나하나마다 [wa:1550]조각을 해 두었어……. [/log]
+[ns]"마치…… 신전 같은 모습이네."
+[BG:SpineBG_LobbyCH0319] 
+[wa:1160]― [log=리츠]아름답지?[/log]
+[wa:80]― [log=리츠]어떻게든 선생님한테 [wa:850]보여주고 싶었어.[/log]
+[BG:SpineBG_LobbyCH0319] 
+[wa:790]― [log=리츠]자, [wa:1590]여기로 와.[/log]
+― [log=리츠]내가 있는 곳의 풍경, [wa:1960]같이 보자.[/log]
+[Transition] [BG:BG_Black] 
+(그렇게 그곳에서 한참 동안 리츠와 놀았다.)
+(한 물에, 함께 발을 담근 채로.)

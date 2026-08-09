@@ -4,7 +4,7 @@ version: 1
 cutoff: "2026-07-30"
 
 snapshot:
-  card_count: 177
+  card_count: 179
   scope: "네이티브 플레이어블·특수 인격·반복 등장 이름 있는 학생 NPC·샬레 핵심 인격"
 
 include:

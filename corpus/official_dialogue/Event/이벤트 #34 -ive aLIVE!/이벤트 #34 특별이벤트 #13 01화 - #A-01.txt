@@ -1,0 +1,11 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #A-01
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 아이리 밴드: 생각해 보면 이런 연습도 그렇고……. 모두 처음 해보는 거겠지. [반응]
+[popup:popup30] 아이리 밴드: 앞으로도 좀 더, 다양한 것들을 시도해 보는 게 좋을까나…….
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 아이리 밴드: 응……. 역시 그래야겠어.
+[popup:popup30] 아이리 밴드: ……지금은 다 함께니까. [하트]

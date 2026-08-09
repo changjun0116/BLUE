@@ -1,0 +1,4 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_WareHouseFront_Night] 
+[BG:BG_WareHouseFront_Night] 
+다음화 변치 않는 가치

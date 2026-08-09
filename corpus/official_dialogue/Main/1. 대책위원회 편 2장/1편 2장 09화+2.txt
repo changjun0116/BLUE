@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DesertCamp] 
+[BG:BG_Wilderness] 
+다음화 카이저 PMC 2

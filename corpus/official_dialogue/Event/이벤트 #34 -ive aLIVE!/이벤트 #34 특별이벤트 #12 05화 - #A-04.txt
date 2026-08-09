@@ -1,0 +1,11 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #A-04
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 아이리 밴드: 선생님……. 어쩐지, 요새 더 자주 뵙는 느낌이 드네.
+[popup:popup30] 아이리 밴드: 역시 이번 일처럼 뭔가 계기를 만들어야…….
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 아이리 밴드: ……??? 음……? 그런데 나는 왜 이런 생각을…….
+[popup:popup30] 아이리 밴드: ……후후. 뭐, 어쩔 수 없을지도. [하트]

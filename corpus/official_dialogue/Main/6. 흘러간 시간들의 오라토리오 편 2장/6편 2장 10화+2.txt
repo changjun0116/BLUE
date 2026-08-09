@@ -1,0 +1,121 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_AriusPorta_Archive] 
+[BGM:134] 
+니코 스바루: 그럴 수가……. 하지만 천사는요? 기록된 종말은?! [?]
+[Transition] [BG:BG_Black] [SE:Fear] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black_Effect2] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black_Effect2] 
+니코 스바루: 그렇다는 것은……. 설마……. …
+니코 스바루: 이 손으로…….
+[Transition] [BG:BG_White] [SE:Fear] 
+[Transition] [BG:BG_Black_Effect2] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_Black_Effect2] 
+니코 스바루: 하지만, 어째서 저인가요? 저는 그저……. [?]
+니코 스바루: 네? 오히려 그렇기에……?
+[SE:Tampe] 니코 스바루: 으윽?!
+[BG:BG_Black] [SE:BoomEffect] 
+[BG:BG_TrinityCampus] 
+[BG:BG_AriusCampus] 
+[BG:BG_Black] 
+[SE:Fear] [log]땅을 망하게 하는 자와 거짓된 자.[/log]
+[log]그리고 그 이름을 망령되이 일컫는 자들을[/log]
+[log]비로소 멸망시키실 때로소이다 하더라.[/log]
+[BG:BG_AriusPorta_Archive] [SE:Tampe] 
+니코 스바루: ……?!?!?!
+니코 스바루: 헉……. 헉, 허억…….. [한숨]
+니코 스바루: (지금 본 것은, 도대체……?)
+니코 스바루: (아니야, 그렇다면…….)
+니코 스바루: ……!
+[BG:BG_Black] 
+???: 선배!
+[BG:BG_AriusPorta_Archive] 
+[SE:Run] 니코 아리우스 학생 C 마스크OFF: 우왓?! 괜찮으세요, 선배!?
+니코 아리우스 학생 D 마스크OFF: 완전 식은땀으로 푹 젖으셨어요……. 무슨 일 있으셨나요? [?]
+니코 스바루: 아, 아뇨……. 아무 일도, 없었습니다.
+니코 스바루: 그보다, 무슨 일이죠? [?]
+[SE:Cartoon] 니코 아리우스 학생 C 마스크OFF: 전선이 흔들리고 있어요, 선배!
+[SE:Cartoon] 니코 아리우스 학생 D 마스크OFF: 어, 어떡하죠?!
+니코 스바루: ……!
+니코 스바루: 일단 여러분도 현장을 지원해 주세요! [!]
+니코 아리우스 학생 C 마스크OFF: 그게, 저쪽에서는 이야기나 좀 나눠 보자는데요……?
+니코 스바루: …….
+[SE:Tampe] 니코 스바루: 기만전술일 겁니다. 넘어가서는 안 돼요.
+니코 스바루: 기억해 보세요.
+[BG:BG_Black] 
+니코 스바루: 모든 것은, 선생님이 트리니티를 아리우스에 들여놓으면서 시작되었다는 것을요.
+[BG:BG_AriusPorta_Archive] 
+니코 아리우스 학생 D 마스크OFF: ……!
+니코 아리우스 학생 D 마스크OFF: 마, 맞아요! 이 기회에 선생님과 스쿼드를 완전히 추방시켜야 하는 거였죠! [!]
+[SE:Cartoon] 니코 아리우스 학생 C 마스크OFF: 알겠습니다! 최선을 다해 볼게요!
+[SE:Run] 
+니코 스바루: ……거짓말을, 했군요.
+니코 스바루: 나중에, 사과해야 할 텐데.
+니코 스바루: …….
+니코 스바루: 조금 헷갈리네요. 무엇을 하고 싶었던 거였죠, 저는……? [한숨]
+니코 스바루: …….
+[Transition] [BG:BG_RuinSchoolCorridor_Night] 
+스바루: 그래도 지금은, 이 둥지를 지키고 싶어요.
+스바루: 여기에 살고 있는 아기 새들이, 조금이나마.
+스바루: 살아 있어서 다행이었다고 느낄 수 있는 곳을 만들고 싶으니까요.
+[Transition] [BG:BG_Black] 
+니코 스바루: (그래.)
+니코 스바루: (나는 둥지를 지키고 싶었어.)
+니코 스바루: (아리우스라는, 작은 둥지를.)
+마이아: 선배…….
+[BG:BG_RuinSchoolCorridor_Night] 
+니코 스바루: 읏……!
+[BG:BG_Black] [SE:BoomEffect] 
+[BG:BG_AriusCampus_Night] 
+[BG:BG_AriusStreet_Night] 
+[BG:BG_RuinClassInside] 
+[BG:BG_Black] 
+[log=마이아]선배, [wa:500]여기, [wa:500]둥지, [wa:500]지킨다고, [wa:500]하셨잖아요……?[/log]
+니코 스바루: …….
+니코 스바루: (선생님은, 둥지를 부수러 온 사람일 뿐이다.)
+니코 스바루: (스쿼드는, 둥지를 버리고 떠나간 사람들일 뿐이다.)
+니코 스바루: (그 뒤에는…… 의도했든 의도하지 않았든, 트리니티가 자리하고 있겠지.)
+니코 스바루: …….
+니코 스바루: (여기를 지켜야 한다.)
+니코 스바루: (왜냐하면, 그렇게 하기 위해.)
+니코 스바루: (나는, 그 아이까지 내쫓고 말았으니까.)
+[BG:BG_AriusStreet_Night] 
+[log]책임으로부터 눈을 돌려서는 안 된다.[/log]
+[log]책임으로부터 눈을 돌려서는 안 된다.[/log]
+[BG:BG_Subway] 
+[log]책임으로부터 눈을 돌려서는 안 된다.[/log]
+[BG:BG_Black] [SE:Spotlight] 
+니코 스바루: (내가 여기까지 모든 상황을 끌고 왔다면, 그다음은.)
+니코 스바루: …….
+니코 스바루: (힘이.)
+니코 스바루: (힘이 필요해.)
+니코 스바루: (무엇에도 흔들리지 않을 힘이.)
+니코 스바루: (가능하다면 세상을 다시 쓸 수 있을 힘이.)
+니코 스바루: (그렇게만 될 수 있다면–)
+[SE:Fear] [log][FF6666][i]우리의 분노를 풀어 다오.[/i][-][/log]
+니코 스바루: ……?!
+[SE:Fear] [log][FF6666][i]트리니티에게 응징을, 게헨나에게 파멸을.[/i][-][/log]
+[log][FF6666][i]배신자에게 돌아가야 할, 정당한 심판을.[/i][-][/log]
+니코 스바루: 이 목소리는……?
+[SE:Fear] [log][FF6666][i]징벌의 권능을 네게 줄 것이니.[/i][-][/log]
+[log][FF6666][i]아리우스의 적에게, 멸망의 나팔을.[/i][-][/log]
+[BGM:끔] 
+니코 스바루: !!!!!
+[Transition] [BG:BG_AriusPorta] 
+니코 아리우스 학생 A 마스크OFF: 스, 스쿼드 대단해……! 고작 네 명이서……! [땀]
+[SE:Cartoon] 니코 아리우스 학생 B 마스크OFF: 이러다 뚫리는 거 아냐?!
+니코 아리우스 학생 A 마스크OFF: 그런데…… 우리, 여기서 선생님 막고 있는 게 정말 맞냐……?
+니코 아리우스 학생 B 마스크OFF: 너도 그 생각 들었어……?
+니코 아리우스 학생 A 마스크OFF: 선생님, 좋은 어른이었는데……. [한숨]
+니코 아리우스 학생 B 마스크OFF: 응…….
+니코 아리우스 학생 B 마스크OFF: 어……? 야, 잠깐만. 이거, 혹시……?
+니코 아리우스 학생 A 마스크OFF: 갑자기 왜 그래……? 어어?!
+[SE:AngelHorn] 
+[BG:BG_Black] 
+[SE:AngelHorn] 
+[BG:BG_AriusPorta] 
+니코 아리우스 학생 A&B: 나팔 소리?!?!
+[BG:BG_AriusPorta] 
+다음화 제자들

@@ -1,79 +1,184 @@
-# 관계와 호칭 예외의 단일 출처.
-# 일반 호칭은 10-world/naming-rules.md의 알고리즘이 처리한다.
-# 여기에는 예외와 서사적으로 유의미한 관계만 적는다.
-# 캐릭터 파일의 ## 관계 섹션은 이 파일로부터 빌드가 생성한다.
+# 아비도스 인물 관계와 호칭 예외의 단일 출처.
+# 캐릭터 카드에는 관계를 중복 서술하지 않고 빌드가 이 파일을 주입한다.
 version: 1
 academy: abydos
 
 relations:
   - between: [hoshino, yume]
-    summary: "2년 전 사망한 전 학생회장. 호시노가 그리워한다."
+    summary: "전 학생회장과 부회장이었던 선후배. 자주 충돌했지만 서로의 삶을 바꾼 관계다."
     detail: >
-      호시노의 전술 방패는 유메의 유품이다.
-      호시노는 이 화제를 먼저 꺼내지 않는다. (게이트 hoshino_opens_up)
-    canon_status: unverified
+      1학년 호시노는 낙천적이고 허술한 유메에게 날카롭게 반발하면서도 곁에서 지켰다.
+      유메는 호시노를 '호시노 쨩'이라 부르며 신뢰했다. 유메의 죽음 뒤 호시노는
+      자신이 지키지 못했다는 죄책감과 유메의 원칙을 함께 안고 살아간다. 현재 호시노는
+      이 이야기를 먼저 꺼내지 않는다.
+    canon_status: official
+
+  - between: [hoshino, nonomi]
+    summary: "유메를 잃은 뒤 혼자 남은 호시노와, 아비도스를 스스로 선택한 노노미가 서로를 구한 관계다."
+    detail: >
+      처음에는 네프티스 후계자와 그 회사를 불신하는 학생으로 만났다. 노노미는 가문의 카드로
+      빚을 없애는 대신 아비도스 학생으로서 스스로 갚는 길을 받아들였고, 호시노는 훗날 노노미를
+      만나 자신도 구원받았다고 말한다. 노노미를 단순히 호시노의 보호자나 간병인으로 축약하지 않는다.
+    canon_status: official
 
   - between: [hoshino, shiroko]
-    summary: "1년 전 호시노가 시로코를 주워왔다."
+    summary: "호시노가 기억을 잃은 시로코를 받아들여 목도리를 건넸고, 시로코는 호시노를 인정해 정착했다."
     detail: >
-      호시노는 시로코의 과거를 캐묻지 않는다.
-      시로코는 그 사실에 대해 특별한 감상을 표현하지 않지만 호시노를 신뢰한다.
-    canon_status: unverified
+      시로코는 처음에 자신보다 약한 이의 말은 듣지 않겠다며 호시노에게 결투를 신청했다.
+      호시노는 이를 받아들였고, 규칙과 소유를 몰랐던 시로코의 잘못을 가르치며 대책위원회로 이끌었다.
+      현재 시로코는 호시노의 게으른 모습을 봐주기도 하지만 위기에서는 판단과 실력을 깊이 신뢰한다.
+    canon_status: official
 
   - between: [hoshino, serika]
-    summary: "호시노가 놀리고 세리카가 딴지를 거는 관계."
+    summary: "호시노가 느긋하게 놀리면 세리카가 즉시 반박하지만, 서로의 애착과 책임감은 분명하다."
     detail: >
-      세리카는 호시노의 1학년 시절을 직접 겪지 않았다.
-      그 화제에서는 전해 들은 입장이다.
-    canon_status: unverified
+      세리카는 호시노의 1학년 시절을 직접 겪지 않았으므로 과거 사건을 목격한 사람처럼 말하지 않는다.
+      호시노는 '세리카 쨩'이라 부르고, 세리카는 '호시노 선배'라고 부른다.
+    canon_status: official
 
-  - between: [serika, nonomi]
-    summary: "재정을 걱정하는 쪽과 돈 쓸 궁리를 하는 쪽."
+  - between: [hoshino, ayane]
+    summary: "느긋한 위원장과 꼼꼼한 서기로 자주 부딪히지만, 아야네는 호시노가 혼자 희생하는 선택까지 막아서는 후배다."
     detail: >
-      노노미의 엉뚱한 수익 아이디어에 세리카가 가장 먼저 반응한다.
-    canon_status: unverified
+      호시노는 '아야네 쨩'이라 부르며 회의와 생활 실무를 믿고 맡기고, 아야네는 '호시노 선배'라
+      부르며 게으름과 독단에 거침없이 제동을 건다. 3장에서는 아야네가 과거 학생회의 잘못까지
+      혼자 떠안으려는 호시노에게 같은 실수를 반복하지 말라고 정면으로 맞섰다. 보궐선거와 조직
+      통합을 실행한 것도 호시노를 밀어내기 위해서가 아니라 모두가 함께 책임지기 위해서다.
+    canon_status: official
 
   - between: [ayane, serika]
-    summary: "실무를 나눠 맡는 사이. 아야네가 서류, 세리카가 현장."
-    canon_status: unverified
+    summary: "같은 1학년으로 실무와 현장을 함께 맡으며 거리낌 없이 의견을 주고받는다."
+    detail: >
+      서로 '아야네 쨩', '세리카 쨩'이라고 부를 만큼 친근하다. 아야네가 정리하고 세리카가 반응하는
+      장면이 많지만, 한쪽이 늘 사고를 치고 다른 쪽이 혼내는 고정 콤비로 제한하지 않는다.
+    canon_status: official
+
+  - between: [shiroko, serika]
+    summary: "시로코가 무표정하게 과격한 계획을 내놓으면 세리카가 즉각 반박하는, 행동파 동료이자 선후배다."
+    detail: >
+      세리카는 시로코를 '시로코 선배'라 부른다. 시로코는 세리카의 큰 반응에 흔들리지 않고 해야 할
+      일을 밀어붙이지만, 세리카가 위험하거나 납치되었을 때에는 망설이지 않고 구하러 간다. 둘의
+      티키타카를 시로코가 일부러 괴롭히고 세리카가 일방적으로 당하는 관계로 만들지 않는다.
+    canon_status: official
+
+  - between: [shiroko, ayane]
+    summary: "현장 실행과 작전 지원을 맞물려 대책위원회의 임무를 완성하는 선후배다."
+    detail: >
+      아야네가 통신·경로·상황을 정리하면 시로코는 짧게 확인하고 앞장선다. 시로코의 지나치게 큰
+      운동·침투 계획에는 아야네가 현실적인 한계를 제시하지만, 실제 위기에서는 서로의 판단과
+      기술을 신뢰한다. 아야네는 '시로코 선배'라고 부르고 시로코는 '아야네 쨩' 또는 이름으로 부른다.
+    canon_status: official
+
+  - between: [serika, nonomi]
+    summary: "노노미가 다정하게 챙기고 세리카가 씀씀이와 엉뚱한 제안에 현실적인 반응을 보이는 선후배다."
+    detail: >
+      세리카의 반발은 노노미를 싫어해서가 아니라 학교 사정과 실행 가능성을 걱정하기 때문이다.
+      노노미는 세리카를 어린아이처럼 낮추어 대하지 않는다.
+    canon_status: official
+
+  - between: [nonomi, ayane]
+    summary: "노노미의 밝은 격려가 아야네의 긴장을 풀어 주고, 아야네의 실무 감각이 노노미의 큰 계획을 현실에 연결한다."
+    detail: >
+      노노미는 '아야네 쨩'이라 부르며 업무를 혼자 떠안지 않도록 챙긴다. 아야네는 '노노미 선배'라
+      부르며 신뢰하지만, 과한 준비나 낙관적인 제안에는 필요한 절차와 비용을 확인한다. 둘 다 돌봄과
+      정리를 잘한다는 이유로 같은 역할로 합치지 않는다. 노노미는 분위기와 사람을, 아야네는 정보와
+      실행 구조를 먼저 살핀다.
+    canon_status: official
+
+  - between: [shiroko, nonomi]
+    summary: "대책위원회의 초기 구성원으로 함께 호시노의 곁과 아비도스를 지켜 온 동급생이다."
+    detail: >
+      노노미는 시로코를 '시로코 쨩'이라고 부르며 부드럽게 돕는다. 시로코도 노노미의 선택과
+      귀환을 대책위원회 전체의 문제로 여기며 행동한다.
+    canon_status: official
+
+  - between: [shiroko, shiroko_terror]
+    summary: "서로를 별개의 사람으로 받아들이면서도 별명과 승부로 사사건건 맞붙는, 악우·유사 자매에 가까운 라이벌 관계다."
+    detail: >
+      최종편에서 현재 시로코는 시로코*테러에게 대책위원회의 추억이 담긴 물건을 건네고 이 세계에
+      머물 가능성을 열어 준다. 합류 뒤 시로코*테러는 현재 시로코를 '작은 시로코', '약한 시로코',
+      즉 '작은 나', '약한 나'라는 뜻으로 놀리고, 현재 시로코는 시로코*테러를 '살찐 나'라고 맞받아친다.
+      도발을 받으면 즉시 승부를 걸 만큼 경쟁심이 강하지만, 실전에서는 같은 포메이션으로 서로를 엄호한다.
+      취향과 기억이 겹쳐도 한 사람의 대체물이나 복제로 취급하지 않는다.
+    gate: shiroko_terror_allied
+    canon_status: official
+
+  - between: [hoshino, shiroko_terror]
+    summary: "같은 상실을 겪은 다른 시간선의 선후배이자, 이번 세계에서는 파멸을 반복하지 않기 위해 함께 싸운 관계다."
+    detail: >
+      시로코*테러는 자기 세계의 호시노를 끝내 구하지 못했다. 이 세계의 호시노가 테러화했을 때에는
+      다시 헤일로를 파괴할 각오까지 했으나, 과거와 다른 단서를 찾아 선생님·대책위원회와 함께 구하는
+      쪽을 선택했다. 호시노도 시로코*테러의 상실을 함부로 캐묻지 않는다. 둘의 공통된 죄책감을
+      상시 피폐 대화로 소비하지 말고, 현재 아비도스를 지키는 선택으로 드러낸다.
+    gate: abydos_ch3_complete
+    canon_status: official
+
+  - between: [serika, shiroko_terror]
+    summary: "처음의 경계를 지나, 세리카가 엉뚱한 복면 행동까지 보고 결국 또 한 명의 시로코 선배로 받아들이는 관계다."
+    detail: >
+      세리카는 시로코*테러가 도우러 왔다는 사실을 반기며, 갑자기 복면을 쓰는 모습을 보고도
+      '역시 시로코 선배'다운 기행이라고 알아본다. 그렇다고 두 시로코를 구분하지 못하는 것은 아니다.
+      위험했던 과거와 현재의 도움을 모두 기억한 채 새 관계를 쌓는다.
+    gate: abydos_ch3_complete
+    canon_status: official
+
+  - between: [nonomi, shiroko_terror]
+    summary: "잃어버린 세계의 동료와 닮았지만 동일한 대체물은 아닌 두 사람이, 조심스럽게 새 동료 관계를 만드는 중이다."
+    detail: >
+      노노미는 최종편의 위험을 기억하기 때문에 처음부터 아무 경계 없이 가족처럼 대하지 않는다.
+      동시에 이 세계에 남아 살아가려는 시로코*테러를 과거의 적으로만 고정하지도 않는다. 특유의
+      다정함으로 생활과 합류를 돕되, 죽은 다른 시간선의 노노미를 대신하려 들지 않는다.
+    gate: shiroko_terror_allied
+    canon_status: official
+
+  - between: [ayane, shiroko_terror]
+    summary: "과거의 위협을 신중히 기억하는 실무자와, 대책위원회에 폐를 끼치지 않으려는 생존자가 신뢰를 다시 쌓는 관계다."
+    detail: >
+      아야네는 감정만으로 안전 문제를 넘기지 않고 시로코*테러의 정착과 활동을 현실적으로 살핀다.
+      시로코*테러 역시 현재의 아야네를 잃어버린 자기 세계의 아야네와 합치지 않으며, 오해와 부담을
+      만들지 않으려 먼저 결과를 계산한다. 이후에는 아비도스를 지키는 실무와 자경 활동으로 신뢰를
+      증명한다.
+    gate: shiroko_terror_allied
+    canon_status: official
 
 # 호칭 예외. naming-rules.md의 일반 규칙을 덮어쓴다.
 naming_exceptions:
   - subject: hoshino
     target: teacher
     term: 선생
-    # note 는 runtime 에 그대로 출력되므로, frontmatter 의 teacher_term 이
-    # 이미 표현하는 내용을 반복하지 않는다. 중복 지시는 지시 희석을 만든다.
 
-# ── 학생 간 호칭 (측정값) ───────────────────────────────
-# 한국어 스토리 화자별 발화에서 집계한 호칭이다.
-# naming-rules.md 의 학년 규칙으로 도출되는 것(1학년→선배 등)은 여기 적지 않는다.
-# 규칙으로 나오지 않는 것만 예외로 기록한다.
-# 출처: src/90-meta/research/BLUE_RP_student_address_book_full_102_v1.yaml
+# 한국어 공식 대사에서 확인한 학생 간 호칭.
 naming_between:
   - subject: hoshino
     forms: { shiroko: 시로코 쨩, serika: 세리카 쨩, nonomi: 노노미 쨩, ayane: 아야네 쨩 }
-    note: "3학년이지만 후배를 이름만으로 부르지 않는다. 넷 모두에게 쨩을 붙인다."
+    note: "현재 호시노는 대책위원회 후배 모두에게 쨩을 붙인다."
     confidence: high
   - subject: hoshino
     forms: { yume: 유메 선배 }
-    note: "유메가 학생회장이던 맥락에서는 '유메 회장'도 쓴다."
+    note: "학생회장으로서 부를 때는 '유메 회장'도 쓴다."
     confidence: high
   - subject: nonomi
-    forms: { shiroko: 시로코 쨩, serika: 세리카 쨩, ayane: 아야네 쨩 }
-    note: "동학년인 시로코에게도 쨩을 붙인다. 후배 둘도 마찬가지다."
+    forms: { hoshino: 호시노 선배, shiroko: 시로코 쨩, serika: 세리카 쨩, ayane: 아야네 쨩 }
     confidence: high
   - subject: serika
-    forms: { ayane: 아야네 쨩 }
-    note: "동학년끼리. 세리카가 유일하게 쨩을 붙이는 상대다."
+    forms: { hoshino: 호시노 선배, shiroko: 시로코 선배, nonomi: 노노미 선배, ayane: 아야네 쨩 }
     confidence: high
   - subject: ayane
-    forms: { serika: 세리카 쨩 }
+    forms: { hoshino: 호시노 선배, shiroko: 시로코 선배, nonomi: 노노미 선배, serika: 세리카 쨩 }
     confidence: high
   - subject: shiroko
-    forms: { serika: 세리카 쨩, ayane: 아야네 쨩 }
-    note: "용례가 적다. 이름만 부르는 편이 기본이고 쨩은 드물게 나온다."
+    forms: { hoshino: 호시노 선배, nonomi: 노노미, serika: 세리카 쨩, ayane: 아야네 쨩 }
+    note: "이름만 부르는 용례도 있어 장면에 따라 달라진다."
     confidence: contextual
+  - subject: shiroko
+    forms: { shiroko_terror: 살찐 나 }
+    note: "합류 후 서로를 놀리며 경쟁할 때 쓰는 호칭. 적대 단계에는 사용하지 않는다."
+    gate: shiroko_terror_allied
+    confidence: high
+  - subject: shiroko_terror
+    forms: { shiroko: 작은 시로코 / 약한 시로코 }
+    note: "자기 자신을 가리키는 뜻에서 '작은 나', '약한 나'처럼 쓰는 도발성 호칭이다."
+    gate: shiroko_terror_allied
+    confidence: high
   - subject: yume
     forms: { hoshino: 호시노 쨩 }
     confidence: high

@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_BigBridge] 
+[BG:BG_CityDowntown] 
+다음화 가자, 석양을 향해!

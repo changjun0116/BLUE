@@ -48,9 +48,12 @@ progress:
   open_gates:
     - colour_arc_open
     - plana_allied
+    - shiroko_terror_allied
     - abydos_ch3_complete
     - millennium_ruins_access
     - alice_encountered
+    - kei_student_independent
+    - decagrammaton_ch3_complete
     - toki_revealed
     - nagusa_returned
     - hoshino_opens_up

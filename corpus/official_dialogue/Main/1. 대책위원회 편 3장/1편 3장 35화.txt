@@ -1,0 +1,61 @@
+[BGM:끔] [BG:BG_DesertRailWay_Night] 
+제35화 테러 vs 테러
+[SE:FootStep] 
+시로코 테러 언노운: …….
+시로코 테러 언노운: 이 느낌은……?
+시로코 테러 언노운: 무슨 일이 벌어지고 있는 거지……? …
+시로코 테러 언노운: ……설마, 호시노 선배?
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_S1Final_20] [SE:Color] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: 색채까지……!? 
+시로코 테러 언노운: 이건…… 설마 나를……?
+시로코 테러 언노운: 쫓아온 건가…… 결국 나 때문에…… 다시 이렇게 모든 것들이……? …
+[BG:BG_Black] 
+[BGM:219] 
+프라나: 아닙니다. 스나오오카미 시로코. 색채는 당신을 쫓아 온 것이 아닙니다. [반응]
+[BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: A.R.O.N.A……?! 어떻게?! [?!]
+[BG:BG_Black] 
+프라나: 지금 발현한 <색채>의 힘을 이용해 메시지를 전달하는 것입니다. 긴급. 시간이 없습니다.
+[BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: A.R.O.N.A.……, 아니, 이제 이름으로 불러야겠지,
+시로코 테러 언노운: 프라나……, 상황은?
+[BG:BG_Black] 
+프라나: 감사. 질문에 대해서는 일부 긍정. 이 색채는 현재 스나오오카미 시로코가 불러들인 것입니다.
+[BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: 나를 쫓아온 것이 아니지만, 스나오오카미 시로코가 불러들인 것이다…….
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_S1Final_76_3] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: 그 바보가……. …
+[BG:BG_Black] 
+프라나: 긍정. 스나오오카미 시로코, [ruby=.]다[/ruby][ruby=.]른[/ruby] [ruby=.]시[/ruby][ruby=.]간[/ruby][ruby=.]대[/ruby]의 동일 존재가 위험합니다.
+[BG:BG_DesertRailWay_Night] 
+시로코 테러 언노운: 호시노 선배 때문에…….
+[SE:Reload] 시로코 테러 언노운: ……응. 이해했어.
+[BG:BG_Black] 
+[ns] "시로코!! 시로코를 막아줘-----!!!"
+[SE:Portal] 
+시로코 테러 언노운: 물론.
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_CS_Abydos_65] [SE:Close] 
+시로코 부상: !!
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Erode] 
+아야네 부상: 다, 당신은……!!
+노노미 부상: 다, 다른 세계선의 시로코……쨩……?
+세리카 부상: 우와! 도우러 와줬구나!!  [반응]
+[BG:BG_Black] 
+[BG:BG_AronaRoom_Night] 
+아로나: 시로코 씨! 성공이에요!! 방금 전에 발현된 색채의 힘을 이용해서……. [반짝]
+프라나: 현재 색채는 소멸되었습니다. 강제 도약 시퀀스는 재현 불가. 
+프라나: 하지만 이것으로……. [!]
+[BG:BG_Black] 
+[BG:BG_CS_Abydos_66] 
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+[Transition] [BG:BG_CS_Abydos_67] 
+[Transition] [BG:BG_Black] 

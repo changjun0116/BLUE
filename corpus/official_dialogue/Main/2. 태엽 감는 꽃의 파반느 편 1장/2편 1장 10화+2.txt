@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_RuinCity] 
+[BG:BG_RuinUndergroundPassage_Night] 
+다음화 그곳에는, 그것이 있었다.

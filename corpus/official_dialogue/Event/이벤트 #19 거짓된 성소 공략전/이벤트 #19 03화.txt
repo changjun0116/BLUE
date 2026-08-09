@@ -1,0 +1,8 @@
+[BGM:56] [BG:BG_Black] 
+[Transition] [BG:BG_Amusement_Erode] 
+[Transition] [BG:BG_CS_Millenium_02] 
+[SE:Radio] 유즈: 제…… 3 성소 공략 준비 완료……!
+유즈: 지금부터 수호자 공략…… 가능해요……! [!]
+[Transition] [BG:BG_CS_PV4_049] 
+히나: 그럼 지금부터 <수호자>와의 전투를 시작한다.
+아리스: 네! 레이드 시작입니다!

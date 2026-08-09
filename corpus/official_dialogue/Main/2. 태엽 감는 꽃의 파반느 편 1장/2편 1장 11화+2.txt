@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_RuinUndergroundPassage_Night] 
+[BG:BG_ComputerCenter] 
+다음화 '거울'을 찾아서

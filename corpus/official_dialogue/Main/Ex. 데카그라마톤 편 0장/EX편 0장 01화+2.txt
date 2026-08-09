@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HQ2] 
+[BG:BG_Black] 
+다음화 정보수집 2 – PMC발굴지구

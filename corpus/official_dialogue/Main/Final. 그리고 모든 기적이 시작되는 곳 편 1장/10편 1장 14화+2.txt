@@ -1,0 +1,42 @@
+[BGM:115] [BG:BG_IndoorPlaza_Night3] 
+카이저 제너럴: SOF, 상황 보고해라! SOF!! [반응]
+[Transition] [BG:BG_BuildingCorridor_Night] 
+[SE:Radio] 카이저 제너럴: 어떻게 된 거냐!!
+[Transition] [BG:BG_BuildingRooftop] 
+[SE:Helicopter] 
+[SE:Radio] 카이저 제너럴: 응답하라!! 이봐!
+[Transition] [BG:BG_CraftChamber_Night] 
+카이저 특수부대원 A: 크윽…… 어째서…… 카이저 PMC의 정예 부대인 우리가…….
+[SE:Shot] 
+[BG:BG_Black] [SE:Fall] 
+미야코: 크래프트 챔버, 확보 완료.
+[Transition] 
+[SE:Boom] 
+[BG:BG_BuildingCorridor2_Night] [SE:PrisonDoor] 
+[ns] "린 쨩!! 구하러 왔어!!"
+린: ……선생님.
+린: 누가 린 쨩입니까.
+린: ……뭐, 어차피 저를 지금 그렇게 부르는 건 선생님밖에 없으니까…… 상관없을지도. …
+[SE:Radio] 통신모모카: 선배, 괜찮아?!
+[SE:Radio] 아유무: 린 선배……. 무사하셨군요. 다행이에요…….
+린: 모두들…….
+린: 죄송합니다…… 제가 부족해서……. 일이 이렇게…….
+아유무: 린 선배……. 
+[Transition] [BG:BG_Black] 
+[BG:BG_MainOffice] [SE:DoorClose] 
+카이저 제너럴: 크, 크윽……?!
+미야코: 로비, 확보 완료. 적 지휘관 포착했습니다. [반응]
+사키: 네놈이 카이저 PMC 지휘관이야? 포기하시지. 네놈들의 계획은 이걸로 끝이야!
+카이저 제너럴: 웃기지 마라!  [반응]
+[SE:Equip] 
+사키: 기폭 장치……?! [?!]
+카이저 제너럴: 이걸 누르기만 하면 이 건물은 그대로 폭발한다! 물러서!!
+사키: 뭐?! 무, 무슨 짓을……!
+미야코: ……RABBIT 4, 손의 기폭 장치를 저격할 수 있나요? …
+[SE:Wind] 
+[SE:Shot] 
+카이저 제너럴: 크, 크으윽……?!
+[BG:BG_Black] [SE:Fall] 
+[SE:Radio] 통신미유: 으, 응. 가능해……. 이미 쏴버렸지만.
+[BG:BG_MainOffice_Erode] 
+다음화 이야기의 전복

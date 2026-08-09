@@ -1,0 +1,18 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_HyakkiyakoLookOut] 
+세이아: 여기는…….
+세이아: 저로선 처음 보는 장소…… 아니, 이건…… 백귀야행 자치구……? …
+[BG:BG_Black] 
+???: 흐음. 손님인가?
+[BG:BG_HyakkiyakoLookOut] [SE:FootStep] 
+[BGM:73] 
+세이아: ……!!
+???: 이곳에 나 말고 다른 사람이 발을 들이다니…… 처음 있는 일이구만.
+???: 그래, 어인 일로 이런 꿈속까지 나를 찾아온 겐가?
+세이아: 당신은…… 누구시죠? 제가 보이나요? [반응]
+???: ……흐음?
+세이아: …….
+???: …….
+[BG:BG_AriusBasilica_Night] 
+다음화 성녀 바르바라

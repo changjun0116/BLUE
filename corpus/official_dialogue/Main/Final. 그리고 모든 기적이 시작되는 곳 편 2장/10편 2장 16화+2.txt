@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_MilleniumCampus] 
+[BG:BG_EriduCityTown_Erode] 
+다음화 제5 성소 공략 - 요새도시 에리두 근교

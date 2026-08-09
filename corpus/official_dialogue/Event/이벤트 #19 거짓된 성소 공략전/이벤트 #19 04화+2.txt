@@ -1,0 +1,6 @@
+[BGM:12] [BG:BG_Black] 
+[SE:Confirm] 
+[Transition] [BG:BG_HQ_Erode] 
+린: ……성소의 수호자 <예로니무스> 격파 확인했습니다.
+린: 이걸로 제4 성소의 파괴는 성공했습니다.
+린: 그럼, 선생님. 다음을.

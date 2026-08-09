@@ -1,0 +1,4 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_AriusPorta_Night] 
+
+다음화 가장 낮은 자리에서

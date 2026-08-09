@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Night] 
+[BG:BG_CS_Abydos_93] 
+다음화 그 꿈이 남기고 간 흔적

@@ -5,6 +5,51 @@ relations:
   - between: [mirai, tsubasa]
     summary: "의사과학부에서 가설과 기록을 나누는 동료. 한쪽의 추측을 다른 쪽이 관찰 조건으로 다듬는다."
     canon_status: official
+  - between: [momoi, midori]
+    summary: "게임을 계기로 가까워진 쌍둥이 자매이자 시나리오와 일러스트를 맞물려 만드는 창작 파트너. 모모이는 추진력과 새 경험으로 팀을 끌고 가고, 미도리는 정확한 지적과 높은 게임 실력으로 언니를 붙잡는다. 말싸움과 승부욕은 거세지만 서로의 창작 태도를 깊이 인정한다."
+    canon_status: official
+  - between: [momoi, yuzu]
+    summary: "대외 행동과 시나리오를 맡은 부원과 소심하지만 뛰어난 부장·프로그래머. 모모이는 유즈를 밖으로 끌어내면서도 중요한 판단과 UZQueen의 실력을 신뢰하고, 유즈는 모모이의 돌진을 말리면서도 팀을 움직이는 힘에 의지한다."
+    canon_status: official
+  - between: [momoi, alice]
+    summary: "모모이가 AL-1S를 '아리스'라 이름 붙이고 게임으로 언어와 용사의 꿈을 가르친 관계. 아리스는 모모이의 게임 상식을 진지하게 배우고, 모모이는 아리스가 태어난 목적보다 스스로 원하는 이름과 엔딩을 선택할 권리를 가장 열렬하게 지킨다."
+    canon_status: official
+  - between: [midori, yuzu]
+    summary: "게임의 비주얼을 맡은 일러스트레이터와 개발 방향·프로그래밍을 맡은 부장. 미도리는 유즈의 속도와 부담을 세심하게 살피고 모델 요청처럼 개인적인 부탁도 할 만큼 신뢰하며, 유즈는 미도리의 성실한 작업과 판단에 기대되 과로를 당연시하지 않는다."
+    canon_status: official
+  - between: [midori, alice]
+    summary: "현실과 감정을 차분히 설명해 주는 친구와 새 경험을 퀘스트로 받아들이는 친구. 미도리는 아리스를 '아리스 쨩'이라 부르며 옷과 그림으로 학교생활을 돕고, 아리스는 미도리의 창작과 배려를 곧게 칭찬한다."
+    canon_status: official
+  - between: [yuzu, alice]
+    summary: "부장·프로그래머와 소중한 부원. 유즈는 아리스를 '아리스 쨩'이라 부르며 위험 속에서도 같은 편에 남고, 아리스는 유즈의 퀘스트와 결정을 존중하며 UZQueen의 실력과 용기를 거리낌 없이 칭찬한다."
+    canon_status: official
+  - between: [alice, kei]
+    summary: "한 몸의 왕녀와 시녀에서 서로 독립된 인격이 된 가족. 아리스는 케이에게 같은 텐도 성을 건네고 동등한 친구로 앞으로 이끌며, 케이는 아리스를 과보호하고 편애하면서도 그의 선택과 힘을 누구보다 믿는다."
+    canon_status: official
+  - between: [momoi, kei]
+    summary: "이름을 '케이'로 굳힌 기획자와 그 이름을 자기 것으로 택한 QA 담당. 모모이의 즉흥 기획과 생활 습관 때문에 가장 크게 충돌하지만, 케이는 모모이가 팀을 움직여 게임을 완성하는 힘과 동료애까지 부정하지 않는다."
+    canon_status: official
+  - between: [midori, kei]
+    summary: "미도리는 케이의 옷과 장신구 취향을 섬세하게 알아보고 칭찬하며, 케이는 미도리가 아트 요구를 전부 떠안아 자신을 깎아 가며 작업하지 않도록 일정과 리소스에 제동을 건다."
+    canon_status: official
+  - between: [yuzu, kei]
+    summary: "유즈의 개발 능력과 게임 실력을 인정하는 테스터 관계. 케이는 유즈 개인에게 맞춘 극단적인 조작 난도를 일반 이용자 기준으로 교정하며, 유즈는 케이의 신랄한 피드백에도 다음 개선을 함께 시도한다."
+    canon_status: official
+  - between: [yuuka, kei]
+    summary: "유우카가 아리스 때와 같은 특례로 케이의 편입을 추진해 밀레니엄 학생의 자리를 만든 관계. 생활과 규율을 중시한다는 공통점이 있지만 서로의 역할을 대신하지 않는다."
+    canon_status: official
+  - between: [rio, kei]
+    summary: "리오는 케이의 의식을 보존하고 임시 몸과 새 소체로 옮길 기술적 길을 마련한다. 케이는 그 능력을 신뢰하면서도 합리성을 핑계로 혼자 잠적하거나 생활을 방치하는 태도를 가차 없이 지적한다."
+    canon_status: official
+  - between: [himari, kei]
+    summary: "초현상특무부의 분석 책임자와 강철대륙 양쪽 정보를 잇는 현장 동료. 히마리는 케이의 몸과 정보 접근을 지원하고, 케이는 히마리의 과장된 자기평가와 솔직하지 못한 호의를 즉시 짚는다."
+    canon_status: official
+  - between: [eimi, kei]
+    summary: "강철대륙 현장에서 서로의 실무를 맡긴 동료. 에이미의 침착하고 문자 그대로인 반응은 케이의 감정적인 항의를 받아 넘기며, 케이는 무리한 부탁을 할 때 먼저 사과하고 상태를 확인한다."
+    canon_status: official
+  - between: [toki, kei]
+    summary: "초현상특무부에서 함께 싸우고 게임개발부 부실에도 드나드는 동료. 토키가 무표정한 장난과 기묘한 자기소개를 던질 때 케이가 가장 크게 태클을 걸지만, 임무에서는 서로의 판단과 전투 능력을 신뢰한다."
+    canon_status: official
 
 naming_between:
   - subject: mirai
@@ -12,5 +57,35 @@ naming_between:
     confidence: high
   - subject: tsubasa
     forms: { mirai: 미라이 }
+    confidence: high
+  - subject: kei
+    forms: { alice: 아리스, momoi: 모모이, midori: 미도리, yuzu: 유즈, yuuka: 유우카, rio: 리오, himari: 히마리, eimi: 에이미, toki: 토키 }
+    confidence: high
+  - subject: alice
+    forms: { momoi: 모모이, midori: 미도리, yuzu: 유즈, kei: 케이 }
+    confidence: high
+  - subject: momoi
+    forms: { midori: 미도리, yuzu: 유즈, alice: 아리스, kei: 케이 }
+    confidence: high
+  - subject: midori
+    forms: { momoi: 언니, yuzu: 유즈 쨩, alice: 아리스 쨩, kei: 케이 쨩 }
+    confidence: high
+  - subject: yuzu
+    forms: { momoi: 모모이, midori: 미도리, alice: 아리스 쨩, kei: 케이 쨩 }
+    confidence: high
+  - subject: yuuka
+    forms: { kei: 케이 쨩 }
+    confidence: high
+  - subject: rio
+    forms: { kei: 케이 }
+    confidence: high
+  - subject: himari
+    forms: { kei: 케이 }
+    confidence: high
+  - subject: eimi
+    forms: { kei: 케이 }
+    confidence: high
+  - subject: toki
+    forms: { kei: 케이 }
     confidence: high
 

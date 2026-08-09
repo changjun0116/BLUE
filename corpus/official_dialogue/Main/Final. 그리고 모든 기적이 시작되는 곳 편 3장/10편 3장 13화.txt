@@ -1,0 +1,229 @@
+[BGM:49] [BG:BG_UtnapishtimBridge_V3] 
+제13화 빛의 자격 2
+[SE:Radio] 리오: ……시작되었어.
+리오: 아트라하시스의 방주의 기본 개념은 주변의 데이터를 <수집>해서 <변형>시키는 것.
+리오: 게다가 카피가 아니라 오리지널의 존재 개입이라면…… 다차원해석과 무관하게 저 배리어를 꿰뚫을 수 있을 거야.
+히마리 승무원: 그때, 요새도시의 데이터로 만들어지려 한 방주는…… 거대한 쉘터의 모습이었죠. [반응]
+히마리 승무원: 그건 아마도 리오, 당신의 마음속 공포가 투영된 요새도시를 존재 기반으로 구축되었기 때문이었겠죠.
+리오: ……아아. 그렇다면 지금 아리스가 만들어내고 있는 방주는 대체…….
+히마리 승무원: 후후. 그런 거라면…… 이미 답은 나와 있지 않나요? [음표]
+[Transition] [BGM:끔] [BG:BG_White] 
+[Transition] [BGM:32] [BG:BG_CS_S1Final_27_3] [SE:Wind] 
+[SE:Electric] 
+[SE:Electric] 
+[Transition] [BG:BG_ComputerCenter] 
+우타하: <우트나피쉬팀>의 데이터들이 분해되어 한 곳으로 재구축되고 있어!! 이거 괜찮은 거 맞지? [!]
+히비키: 저, 저건……!!?
+히비키: 저 모습, 총이라기엔 너무 큰 저건 설마……! [?!]
+코토리: 네? 저건 저희 엔지니어부의 회심의 역작…… [?]
+[SE:Cartoon] 코토리:  아니, 그런데 크기가 다르잖아요?
+우타하: 저건……
+[BG:BG_Black] 
+[SE:Close] 우타하: 빛의 검!!?
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+히마리 승무원: 저것이 진정한 <아트라하시스의 방주>이자, 아리스의 [ruby=용기]마음[/ruby]을 존재 기반으로 구축된 <용사의 증거> 바로 그 자체……. …
+히마리 승무원: 그러네요. 굳이 이름을 붙이자면……
+히마리 승무원: <빛의 검: 아트라하시스의 슈퍼 노바>라고 불러야겠군요. [음표]
+[Transition] [BG:BG_CS_PV4_112] 
+[SE:Electric] 아리스: 타깃 확인. 출력 임계점 돌파……!
+[SE:Beep] 아리스: 마력 충전…… 100% 갑니다!
+아리스: 사악을 분쇄하는 정의의 일격…….
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+리오: ……그래. 아리스. [반응]
+리오: 여기서 너희 식대로 확실하게 말하겠어.
+[BG:BG_Black] 
+리오: 가라, [ruby=·]용[/ruby][ruby=·]사[/ruby]여!! 우리 세계를 구해줘!! [!]
+[Transition] [BG:BG_CS_PV4_113] 
+아리스: 물론입니다!! 아리스는 동료들의 부탁을 저버리지 않습니다!
+[SE:BigLaser] 아리스: 빛-----------
+[Transition] [BG:BG_White] 
+아리스: -----이여!!!!!!!!!!!!!!!
+[BGM:끔] [BG:BG_CS_PV4_114] 
+[SE:BigLaser] 
+[Transition] [BG:BG_CS_S1Final_28] 
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+[BGM:101] 
+유우카 승무원: 빛의 검에서 초고위급 에너지 사출!!! [!]
+카요코 승무원: 발사된 에너지는 <아트라하시스의 방주>로 곧바로 날아가고 있어!!
+아코 승무원: 사출 궤적 계산 중! ……오차, 0.003% !! 이대로 문제없어요! [반응]
+아코 승무원: 사출된 에너지는 곧 아트라하시스의 방주 정중앙에 닿을 거예요! 하지만…….
+[Transition] [BG:BG_CS_S1Final_28_2] [SE:Wind] 
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+하나코 승무원: 네. 하지만…… 방주의 <다차원 배리어>를, 빛의 검이 꿰뚫을 수 있을지--!?
+[BG:BG_Black] 
+[SE:StrongWind] 
+[BG:BG_CS_S1Final_28] 
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+히마리 승무원: 아리스……!! [!]
+리오: 아리스------!!
+[Transition] [BG:BG_White] 
+[BGM:끔] [BG:BG_CS_S1Final_28_3] 
+[SE:Boom] 
+[BG:BG_Black] 
+[SE:Blow] 
+[SE:Boom] 
+[BG:BG_CS_PV4_116] 
+[SE:BoomEffect] 
+[BG:BG_Black] 
+[BG:BG_CS_PV4_118] 
+[BG:BG_Black] 
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+[BGM:76] 
+하나코 승무원: 직격했어요!! 다차원 배리어 분쇄!!! [!]
+[s] "해냈어!!!"
+리오: --------------!!!
+히마리 승무원: 진짜로 물리 법칙에 영향받지 않는 다차원 배리어를 꿰뚫었어요……!!
+하나코 승무원: 다차원 배리어, 확률적 중첩 상태를 유지하지 못하고 붕괴되기 시작했습니다! [반응]
+[Transition] [BG:BG_CS_PV4_036_3] 
+[BG:BG_Black] 
+[SE:Fall] 
+유즈: 아, 앗……?!
+모모이: 아, 아리스?!
+미도리: 아리스 쨩!! 정신 차려……!
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+유우카 승무원: 아, 아리스 쨩은?! 어떻게 됐어? [?]
+[SE:Radio] 모모이: 아리스는 지금 우리가 안전한 곳으로 데려가는 중이야!
+히마리 승무원: 네?! 서, 설마……!? [?!]
+[SE:Radio] 미도리: 아, 아니에요! 의식을 잃긴 했지만 아리스 쨩은 멀쩡해요!
+유즈: 네. 그냥 잠든 것뿐이에요…… 저희가 의무실로 데려가서 보살피고 있을게요……. [반응]
+유우카 승무원: 으, 으응! 부탁해!
+[Transition] [BG:BG_CS_PV4_106] 
+[BGM:끔] [SE:StrongWind] 
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+[BGM:101] 
+아코 승무원: 약 5초 뒤에 충격파가 이쪽을 덮칠 거예요! 다들 충격에 대비하세요!! [!]
+카요코 승무원: 다차원 배리어, 확률적 중첩 상태를 소실! 최종 기능 정지된 걸 확인했어!!
+유우카 승무원: 좋아! 그렇다면 방주는 이제 무방비해진 상태란 거지? [반응]
+[BG:BG_CS_PV4_107] [SE:Boom] 
+[SE:BoomEffect] 
+모모카 승무원: 크, 크으으윽-!!
+아유무 승무원: 서, 선배……!
+린 승무원: 이 기회를 놓쳐선 안 됩니다……!!
+모모카 승무원: 으, 으응?
+[BG:BG_CS_PV4_108] 
+린 승무원: 우트나피쉬팀, 최대 속도 돌진!!!
+아코 승무원: 여, 여기서-?!
+[Transition] [BG:BG_UtnapishtimBridge_V3] 
+카요코 승무원: 아니, 맞아! 아까처럼 또 적이 대응책을 꺼내기 전에 최대한 빠르게 돌파해야 해! [!]
+아야네 승무원: 네! 아, 알겠어요!! [반응]
+아야네 승무원: 최대 출력으로 돌진합니다-!!! [!]
+[Transition] [BG:BG_CS_PV4_106] [SE:ElectricEngine] 
+[SE:ElectricEngine] 
+[BG:BG_CS_PV4_109] 
+[Transition] [BG:BG_CS_PV4_107] 
+[SE:Boom] 
+[SE:Alarm] 
+[SE:Alarm] 
+아유무 승무원: 배, 배리어 충돌까지 약 3초……!!
+모모카 승무원: 으, 으으으…… 괘, 괜찮은 거지?
+아유무 승무원: 지금 다차원 배리어는 무력화된 상태예요, 괜찮을 거예요……!
+린 승무원: 네, 이대로 배리어를 뚫고 들어가 방주 내부로 돌입합니다!!
+모모카 승무원: ……오, 온다!! 꽉 잡아!!
+[BG:BG_Black] 
+[SE:Start] 
+[BG:BG_CS_PV4_110] [SE:Boom] 
+[SE:Clink] 
+[Transition] [BG:BG_CS_PV4_111] 
+아코 승무원: 배리어 돌파!!! 아야네 씨! 긴급 제동을!
+아야네 승무원: 네! 긴급 제동 시퀀스 가동!!
+[BG:BG_Black] 
+[SE:ElectricEngine] 
+[SE:Alarm] 
+[SE:Siren] 
+[Transition] [BG:BG_CS_Millenium_02] 
+카요코 승무원: 우트나피쉬팀의 배, 최대 출력 역추진!! 엔진 과부하 경고!! [반응]
+하나코 승무원: 곧 방주의 본체와 충돌할 거예요!! 모두 2차 충격에 대비하세요!! [!]
+아야네 승무원: 방주 외벽 충돌!!
+[Transition] [BG:BG_White] [SE:StrongWind] 
+[BG:BG_CS_PV4_117] [SE:BigLaser] 
+[BG:BG_Black] 
+[BG:BG_CS_PV4_119] [SE:BoomEffect] 
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_UtnapishtimBridge_V4] 
+[Transition] 
+[BGM:149] 
+린 승무원: ……. …
+모모카 승무원: 하아, 하아……
+모모카 승무원: 서, 성공한 거야? 방주 내부로 돌입했어? [?]
+아유무 승무원: 그, 그런 것 같아요. [...]
+모모카 승무원: 여, 여기가…… 방주 안이야?
+린 승무원: 네…… 마침내 방주 내부 진입에 성공한 것입니다. [반응]
+[s] "성공이야!!"
+아야네 승무원: 하아…… 십년 감수했어요……. [한숨]
+카요코 승무원: ……설마 진짜로 이런 식으로 성공할 줄은…….
+하나코 승무원: 하아아아아……. 긴장이 풀려서…… 다리가 후들거려요……. [속상함]
+[Transition] 
+[SE:Wheelchair] 히마리 승무원: 정말로 방주로 방주를 처리하다니……. 이런 방법이 통할 줄은…….
+[SE:Radio] 리오: 그래. 아리스가…… 정말로 세계를 구한 거야.
+히마리 승무원: 아뇨. 아리스라면 이렇게 말했겠죠. [반응]
+히마리 승무원: 동료들의 도움이 있었기에 해낼 수 있었다, 라고요…….
+리오: …….
+히마리 승무원: 정확히는…… 리오, 당신이 있었기 때문이겠죠. 당신의 그 발상이 있었기에.
+히마리 승무원: 아무리 천재미소녀인 저라도 그런 생각은 못 했을 거예요.
+[SE:Radio] 리오: 히마리…… 나는…….
+히마리 승무원: ……아직은 아니지만, 만약 우리가 세계를 구하는데 성공한다면.
+히마리 승무원: 그건 분명 리오의 덕분일 거예요.
+[s] "그래. 리오, 네가 세계를 구한 거야."
+리오: 나는…….
+리오: ……….
+리오: …….
+[SE:Confirm] 
+히마리 승무원: 리오……? [?]
+[Transition] [BGM:끔] [BG:BG_Black] 
+[Transition] [BG:BG_CS_S1Final_29] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_RuinCenter] 
+[BGM:55] 
+[Transition] 
+케이: 아리스…….
+아리스: 안녕. 케이…….
+아리스: 이걸로 아리스는…….
+아리스: ……미안합니다.
+[BG:BG_Black] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+[SE:Gear] 
+[Transition] [BG:BG_RuinCenter] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [SE:FootStep] 
+[SE:Fall] 
+[Transition] [BG:BG_CS_S1Final_30] 
+케이: ……왕녀여.
+케이: 당신은…… 그 힘을 사용하면 위험하다는 걸 알고 있었으면서도…….
+케이: …….
+케이: 당신이라는 존재가 사라질지도 모르는데도……. 목숨이 사라질지도 모르는데도…….
+[Transition] [BG:BG_CS_S1Final_30_2] 
+케이: 저를, 모두를 구하기 위해서라면 죽음도 두려워하지 않는 건가요…….
+케이: 그게 바로 용기…… 그게 바로 용사라는 건가요……?
+[Transition] [BG:BG_CS_S1Final_30_3] 
+케이: ……아뇨. 당신은 사라지면 안 됩니다. 그건 싫습니다.
+케이: ……. 걱정하지 마세요. 당신은 죽지 않습니다. 그렇게 두지 않습니다.
+[Transition] [BG:BG_CS_S1Final_30_4] 
+케이: 사라지는 건 용사가 아니라 세상을 멸망시키는 도구여야 합니다.
+케이: 그게 맞습니다. 그러니 당신은…….
+[Transition] [BG:BG_CS_S1Final_30_5] 
+케이: ……이걸로 괜찮을 거예요.
+[Transition] [BG:BG_Black] 
+케이: 그리고……
+케이: ……저에게 사과하지 말아 주세요.
+[Transition] [BG:BG_White] 
+[SE:Book] 
+[Transition] [BG:BG_CS_S1Final_31] 
+아리스: 케이…….
+[Transition] [BG:BG_CS_S1Final_31_2] 
+[Transition] [BG:BG_VehiclePowerRoom] 
+모모이: 아리스, 뭔가 꿈을 꾸고 있나 봐. 표정이 편안해 보여. [반응]
+아리스: …….
+미도리: 으, 응? 지, 지금 아리스 쨩이 뭔가 말한 것 같았는데……. [?]
+유즈: 아, 아리스 쨩……? 케…… 뭐라고?
+모모이: 으, 으응? 아리스? 지금…… 우는 거야?
+[Transition] [BG:BG_CS_S1Final_31_3] 
+[BG:BG_Black] 
+[SE:TearDrop] 
+[Transition] [BG:BG_CS_S1Final_32] 
+[BG:BG_UtnapishtimBridge_V4] 
+다음화 돌입

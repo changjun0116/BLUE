@@ -1,0 +1,216 @@
+[BGM:끔] [BG:BG_CS_Millenium_02] 
+제24화 자신이 되고 싶은 것
+[Transition] [BG:BG_RuinCity] [SE:Bell] 
+[Transition] [BG:BG_RuinUndergroundPassage] [SE:Bell] 
+[Transition] [BG:BG_RuinUndergroundPassage_Night] [SE:Bell] 
+[Transition] [BG:BG_RuinCenter] [SE:Bell] 
+모모이: 이곳이 아리스의……. …
+유즈: ……마음속……?
+미도리: 저기! [반응]
+미도리: 언니! 유즈! 선생님! 저기에……!
+모모이: 아리스!! [반응]
+아리스N: …………누구?
+[SE:Cartoon] 모모이: 우리야!
+미도리: 아리스 쨩! 우리가 왔어! [!]
+유즈: 아리스 쨩! [속상함]
+[s] "아리스! 괜찮아?!"
+아리스N: 모모이와 미도리……? 유즈……? 선생님까지……? …
+아리스N: 왜, 여기에……?
+모모이: 그야 당연히 멋대로 가출한 아리스를 데리러 왔다구! [!]
+미도리: 아리스 쨩. 이러고 있지 말고, 얼른 나가자!
+유즈: 돌아가자. 아리스 쨩.
+아리스N: 아…….
+아리스N: 아리스는…… 아리스, 는…….
+???: 왕녀여, 당신이 보아온 광경을 잊었습니까?
+모모이: 누구?! [?!]
+[SE:FootStep] 
+[ns] "……<Key>."
+[BGM:93] 
+모모이: 앗, 선생님. 그렇다는 건……! [!]
+미도리: 아리스 쨩이랑 똑같은 얼굴을 가진 저 사람이……? …
+유즈: 아리스 쨩을 이곳에 가둔 사람……? [?]
+[ns] "아리스가 보아온 광경이라니, 뭘 말하는 거야?"
+<Key>: 말 그대로의 의미입니다.
+<Key>: <왕녀께서> 이곳, 이 자리에서 보고 맞닥뜨린 광경들.
+[Transition] [BG:BG_EriduCityTown] [SE:Confirm] 
+[SE:Drone] 
+[SE:Drone] 
+[Transition] [BG:BG_EriduCityTown_Night] 
+[Transition] [BG:BG_EriduCityTown_Night] [popup:popup92] 
+[SE:Close] [popup:popup92] 
+[Transition] 
+[Transition] 
+[SE:Fall] 
+[BG:BG_Black] [SE:Confirm] 
+[Transition] [BG:BG_RuinCenter] 
+[ns] "이것들은 혹시 전부 다……."
+모모이: 우리들이 여기까지 오면서…… 싸웠던 장면들, 이야? …
+미도리: 왜 이런 걸…….
+<Key>: 에리두의 감시망을 통해 보아온 광경들.
+<Key>: 그것은 전부 당신들이 이 자리에 오기까지 싸우고, 달리고, 넘어지고, 상처 입는 광경들이었지요.
+<Key>: 어찌하여 이런 일이 벌어지고야 마는가…….
+[BGM:끔] 
+<Key>: 그 답을, <왕녀>께서는 이미 알고 계시지 않나요?
+아리스N: ………아리스는. …
+[Transition] [BGM:140] [BG:BG_GameDevRoom_Night] 
+[Transition] [BG:BG_RuinCenter] 
+아리스N: 아리스는, 돌아갈 수 없습니다.
+[s] "아리스……?"
+아리스N: 아리스가 계속해서 모두의 곁에 있으면……
+아리스N: 모두는 그만큼, 상처를 입게 됩니다.
+미도리: 아리스 쨩! 그런 게 아냐! 그렇지 않아! [반응]
+유즈: 미도리 말이 맞아. 아리스 쨩. 우리는 그런 생각은 전혀……. …
+아리스N: 미도리…… 유즈…… 하지만 정말로 아리스 때문에, 모두가 다쳤습니다…….
+아리스N: 모모이도…….
+[Transition] [BG:BG_CS_Millenium_19] 
+[Transition] [BG:BG_Black] 
+아리스N: 미도리와 유즈도…… 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[Transition] [BG:BG_Black] 
+아리스N: 네루…… 선배도…….
+[Transition] [BG:BG_EriduCityTown_Night] 
+[Transition] [BG:BG_RuinCenter] 
+아리스N: 아리스는…… 용사가 아닌, 마왕이니까.
+아리스N: 언젠가 세계를……
+아리스N: 키보토스를 멸망시킬지도 모르는 마왕으로 태어났으니까………
+아리스N: 아리스가 있기 때문에……… 그곳에 있고 싶어 하기 때문에………
+아리스N: 그런…… 마왕은…… 모두의 곁에 있으면 안 됩니다.
+아리스N: 소중한 사람들이…… 괴로워하고 상처 입을 바엔……
+아리스N: 차라리………
+아리스N: 아리스는……
+[Transition] [BG:BG_Black] 
+아리스N: 아리스는 이대로 사라지는 게 맞습니다.
+[Transition] 
+[BGM:끔] 
+모모이: <테일즈 사가 크로니클 2>는……!
+[BG:BG_RuinCenter] 
+모모이: 우리들이 함께 만든 게임은 특별상을 받았어!!! [!]
+[ns] "모모이?"
+[BGM:32] 
+모모이: 키보토스의 멸망? 무슨 소리야? [반응]
+모모이: 아리스가 있는 것만으로 모두가 상처받아?
+[SE:Cartoon] 모모이: 누가 그런 말도 안 되는 소리를 하는 건데?!
+모모이: 아리스를 만나서……  …
+모모이: 아리스를 만날 수 있어서……!
+모모이: 우리는 게임을 만들었고! 밀레니엄 프라이스에서 상을 받아서 동아리를 지켜냈어! [!]
+미도리: 응.
+유즈: ……응!
+[ns] "그랬지. 확실히."
+아리스N: 모모이……? …
+모모이: 동아리를 지킬 수 있었던 것도. 게임을 만들고, 함께 즐기고, 놀고!
+모모이: 그 무섭기만한 네루 선배와 게임을 같이 하는 친구가 될 수 있었던 것도!
+모모이: 전부! 아리스가 있어줬기 때문이야! [반응]
+모모이: 근데 아리스가 마왕이라니, 그렇게 태어났다느니. 그래서 사라져야 한다느니. 그런 게 어디 있어!
+[SE:Cartoon] 모모이: 그런 건 절대로 용납 못해!
+미도리: 응, 절대로.
+유즈: 사라지도록…… 내버려 두지…… 않을 거야……. …
+아리스N: ……왜, 왜, 인, 가요? 모두…… 왜…….
+아리스N: 아리스는…… 마왕인데……
+아리스N: 아리스 때문에…… 다들 다쳤는데……
+아리스N: 왜, 다들…… 아리스를 무서워하지도…… 미워하지도 않고……
+아리스N: 그렇게……
+유즈: 왜냐하면! 아리스 쨩은……
+유즈: 우리의 [ruby=친구]동료[/ruby]니까……! [반응]
+아리스N: ……! [!]
+미도리: 예전에…… 아리스 쨩이 말해준 적이 있었지?
+미도리: 파이널 판타지아, 드래곤 테스트, 테일즈 오브 페이트, 용기전송, 영웅신화, 아이즈 이터널…… 그리고 테일즈 사가 크로니클…… …
+미도리: 그 어떤 게임에서도 주인공들은…….
+[s] "결코, 동료를 포기하지 않는다고."
+모모이: 설사 아리스가 마왕이라고 해도 그건 아무래도 좋아……! [반응]
+모모이: 그런 건 단순한 <직업>에 불과해!
+모모이: 원래부터 자기가 누구인지. 그건 자신이 정하는 법이야!
+모모이: 아리스는 그냥 되고 싶은 직업을 골라! 그걸로 전직하는 거야! [!]
+미도리: 전사, 기사, 법사, 승려, 뭐든 좋아. 아리스 쨩.
+미도리: 물론 그런 직업들 말고도 당연히…….
+유즈: 그…… 용사도 있어.
+[ns] "그러니 아리스, 진심을 들려줘."
+[Transition] [BGM:끔] [BG:BG_CS_Millenium_51] 
+아리스N: 아리스는…… 마왕인데……
+아리스N: 세계를…… 멸망시킬……. 마왕………일, 텐데.
+아리스N: ………그런데……
+[Transition] [BG:BG_CS_Millenium_52] 
+아리스N: ……그렇더라도……… 아리스는……
+아리스N: 그래도 되는 겁니까?
+[Transition] [BG:BG_CS_Millenium_53] 
+아리스N: 모험을…… 모두와 함께……
+아리스N: 퀘스트를 계속해도…… 되나요?
+[Transition] [BG:BG_CS_Millenium_54] 
+아리스N: 이런 아리스라도……? 정말……?
+[ns] "응."
+[ns] "물론이야."
+[Transition] [BG:BG_RuinCenter] 
+[BGM:10008] 
+[Transition] [BG:BG_CS_Millenium_54] 
+아리스N: 그렇다면 ……도 ……이 하고 싶습니다……
+[Transition] [BG:BG_CS_Millenium_55] 
+아리스N: 아리스도! 용사가 되어……! 모두와……
+[Transition] [BG:BG_CS_Millenium_56] 
+아리스N: 모모이와 미도리, 유즈. 그리고 선생님과 모험을 계속하고 싶습니다……!
+[Transition] [BG:BG_CS_Millenium_57] 
+아리스N: 마왕인…… 아리스가 그래도 된다면……!
+[Transition] [BG:BG_RuinCenter] 
+모모이: 응! 아리스가 하고 싶다면 그걸로 충분해! [재잘]
+미도리: 마왕도 용사가 될 수 있어. [음표]
+[SE:Cartoon] 모모이: 오히려 요즘 세상엔 그런 게 히트 치고 있다고!
+유즈: 만약…… 그런 게 없다고 하더라도…… 우리가, 차기작으로 만들면 돼…….
+모모이: 여기 모인 우리 네 명은 원하는 게 있다면 뭐든지 할 수 있는……! [반응]
+미도리: 무엇이든지 만들 수 있는………!
+[Transition] [BG:BG_White] 
+<게임개발부>니까!
+[Transition] [BG:BG_RuinCenter] 
+아리스N: 그럼 아리스는 용사가 되고 싶습니다.
+[ns] "하면 돼!"
+아리스N: 아리스는…… 아리스가 되고 싶습니다……!
+[ns] "네가 되고 싶은 존재는 네가 결정해도 돼. 아리스."
+[Transition] [BG:BG_RuinCenter] 
+[SE:RetroSuccess] [popup:popup94] 
+아리스N: ……이건…… …
+[SE:Cartoon] [popup:popup94] 모모이: 용사의 검…… 아리스! 이거야!
+[popup:popup94] 미도리: 용사의 검을……!
+유즈: 뽑는 거야. 아리스 쨩!
+아리스N: ……! [!]
+아리스N: ……네! [반응]
+[SE:Equip] 
+[Transition] [SE:Magic] 
+<Key>: 그건…… <왕녀>여……! 당신의 그 능력은……! [땀]
+[SE:Cartoon] <Key>: 당신이 가진 그 힘은 어디까지나 세계를 멸망시키기 위해 존재하는 힘인데……!
+아리스: 아닙니다! 아리스의 이건 용사의 무기입니다! [!]
+아리스: 왜냐하면 아리스가 그렇게 정했기 때문입니다!
+아리스: 지금의 아리스는 명속성 빛의 용사……!
+[SE:BigLaser] 
+아리스: 빛이여--------------!!!! [!]
+[Transition] [BG:BG_White] [SE:BigLaser] 
+<Key>: 왕녀여…… 당신……은…….
+아리스: 아리스의 클래스는 왕녀가 아닙니다! [!]
+아리스: 아리스는……
+아리스: 용사입니다!! [반짝]
+<Key>: 이해…… 불가능…….
+<Key>: …….
+[Transition] [BG:BG_EriduCityTown_Night] 
+[SE:Vanish] 
+[Transition] [BG:BG_EriduTowerEntrance_Night] 
+[SE:Vanish] 
+[Transition] [BG:BG_EriduTowerInside_Night] 
+[SE:Vanish] 
+[Transition] [BG:BG_BigSisterRoom2] 
+[BG:BG_BigSisterRoom] [SE:Confirm] 
+리오: ……정말로 이런 게 가능, ……하다고?
+[s] "응, 가능해."
+리오: 하지만 내 계산으로는…… 이런 건………
+리오: 어떻게…… 그런 말도 안 되는……
+[s] "저 애들에게 불가능한 건 없어."
+[ns] "그도 그럴 게 누가 뭐라고 해도……."
+[Transition] 
+모모이: 핫?! 아리스는?! [?!]
+미도리: 아리스 쨩! 일어났어?! [!]
+유즈: ……아리스 쨩! [반응]
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_White] [SE:FootStep] 
+[ns] "저 아이들은 용사와 그 [ruby=게임개발부]파티 멤버[/ruby]들이니까."
+[Transition] [BG:BG_CS_Millenium_58] 
+[BG:BG_RuinCenter] 
+다음화 밀레니엄 사이언스 스쿨

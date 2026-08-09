@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BG:BG_RuinInside] 
+다음화 고성당의 지하

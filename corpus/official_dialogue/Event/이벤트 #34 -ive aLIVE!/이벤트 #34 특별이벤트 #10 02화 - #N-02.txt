@@ -1,0 +1,17 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #N-02
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 나츠 밴드: 그러고 보니 항상 이렇게 넷이 모여 있는 것과는 별개로, 이런 거대한 목표를 가지고 움직였던 적은 많지 않군.
+[popup:popup30] 나츠 밴드: 아주 훌륭해. 역시 세상만사는 다 '계기'가 있어야 한다는 걸까.
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 나츠 밴드: 그렇다면 모두를 위해, 앞으로는 내가 다양한 계기를 준비해야…….
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 카즈사 밴드: 누가 저거 좀 말려라.
+[popup:popup30] 요시미 밴드: ……??? 네가 해야지. 피해자 1순위잖아. [?]
+[popup:popup30] 
+[popup:popup30] 아이리 밴드: 아하하하……. [땀]

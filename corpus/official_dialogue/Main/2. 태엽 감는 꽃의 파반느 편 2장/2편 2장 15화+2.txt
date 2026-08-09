@@ -1,0 +1,40 @@
+[BGM:75] [BG:BG_EriduCityTown_Night] 
+[SE:Alarm] [popup:popup92] 
+[Transition] [BG:BG_Black] 
+[SE:Rapid] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:MGShot] 
+[SE:Boom] 
+[Transition] [BG:BG_EriduCityTown_Night] 
+히비키: 역시나 생긴 거랑 다르게 엄청난 화력이네……. [땀]
+모모이: 여전히 생긴 건 엄청 구리지만! 엄청 강해! 어쩌지?! [?!]
+[Transition] 
+[SE:Drone] 
+[ns1] "가장 큰 장애물은 토키가 되리라고 생각해서 C&C에게 부탁했던 건데……."
+[ns2] "설마 이런 복병이 기다리고 있었을 줄은……."
+[=>ns1] 히비키: 과연, 처음부터 토키를 대동하고 나타났던 건 이 순간을 위해, 오판을 유도하려고……. …
+[=>ns2] 히비키: 과연, 처음부터 토키를 대동하고 나타났던 건 이 순간을 위해, 오판을 유도하려고……. …
+우타하: 그 결과 C&C가 빠진 지금이야말로…….
+유즈: 회장에게 있어…… <선생님>을 제압할 수 있는 확실한 기회…….
+모모이: 우와앗?! 모두 회장의 손에 놀아났단 거?!
+미도리: 처음부터 준비된…… 함정……. …
+[SE:Radio] 통신리오: C&C와 선생님을 떨어트린다.
+통신리오: 그것도 내 손이 아닌, 내부의 손으로 하여금 그렇게 하도록.
+통신리오: 그럼 이쪽의 의도를 들킬 여지도, 혹시나 하는 만약의 가능성조차 떠올리지 못하게 될 테지.
+우타하: 과연 완벽하게 허를 찔렸다는 건가. [속상함]
+통신리오: 끝을 내도록 하자. 아방가르드군.
+[SE:Tank] 
+[popup:popup92] 
+[BG:BG_Black] [SE:Rapid] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Boom] 
+[SE:Boom] 
+[SE:MGShot] 
+[BG:BG_BigSisterRoom] 
+다음화 체크메이트 선언

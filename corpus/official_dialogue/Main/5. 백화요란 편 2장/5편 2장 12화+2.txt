@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoRuinedMansion] 
+[BG:BG_Black] 
+다음화 뱀의 아가리 속에서

@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DestructionFront_Fire] 
+[BG:BG_Black] 
+다음화 인법연구부의 특별 임무

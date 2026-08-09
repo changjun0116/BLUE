@@ -1,0 +1,288 @@
+[BGM:27] [BG:BG_UtnapishtimBridge_V4] 
+제16화 역습
+유우카 승무원: ……빨리, 빨리 오라고. [반응]
+아코 승무원: 서두르세요!! [!]
+하나코 승무원: …….
+린 승무원: …….
+모모카 승무원: 서둘러, 다들……. [땀]
+아유무 승무원: ……. …
+[Transition] [BG:BG_ComputerCenter] 
+하레: <자폭 시퀀스> 구성 완료했어. 이제 실행 버튼을 누르기만 하면 돼. [반응]
+코타마: 시뮬레이션 결과값도 문제없습니다. 이거라면 확실하게 <아트라하시스의 방주>는 파괴될 겁니다.
+마키: 엄청 거대한 폭발이 발생할 거야. 파편들이 키보토스 곳곳으로 날아갈걸? [재잘]
+치히로: ……이쪽 준비는 모두 끝났어. 다들, 탈출 준비가 끝나면 알려줘. [반응]
+[BGM:끔] [BG:BG_BigSisterRoom] 
+리오: 잠깐 기다려!!! [!]
+[SE:Radio] 통신히마리 승무원: 리오?
+리오: 뭔가 이상해…… 지금 우리는 분명 방주를 장악하고 있을 텐데…….
+리오: 히마리!! 지금 우트나피쉬팀의 중추 시스템을 확인해 줘!  [!]
+통신히마리 승무원: 시스템 중추를요……? [?!]
+[SE:Typing] 
+리오: …….
+통신히마리 승무원: 어라……. 뭐, 뭔가……. …
+리오: ……해킹당했어.
+[BGM:149] 
+리오: 이 데이터가 지금 이런 값이면 안 돼……. 대체 어느 틈에…….
+리오: <우트나피쉬팀의 배>는 지금 해킹당한 상태야……!!
+[Transition] [BG:BG_ComputerCenter] [SE:Alarm] 
+치히로: 지금 상황은…… 이건……?! [?!]
+코타마: 뭐, 뭔가 이상합니다……!! 지, 지금 <자폭 시퀀스>가 가동이라고……?! [땀]
+마키: 뭐, 뭐야?! 설마 누른 거야? 아직 탈출 준비가 안 끝났는데?!
+하레: 아, 아냐! 이건……. 
+[Transition] [BG:BG_Black] 
+[SE:Beep] 시스템: <자폭 시퀀스> 가동. 시행합니다.
+[Transition] [BG:BG_Black] 
+[BG:BG_BigSisterRoom] 
+[BG:BG_Black] 
+[BG:BG_ComputerCenter] 
+[BG:BG_Black] 
+[BG:BG_ComputerCenter] 
+[BG:BG_Black] 
+[BG:BG_ComputerCenter] 
+[BG:BG_Black] 
+[BG:BG_ComputerCenter] 
+[Transition] [BG:BG_Black] 
+전원: -----??!!!
+[Transition] [BG:BG_UtnapishtimBridge_V4] 
+유우카 승무원: 응? <자폭 시퀀스> 가동……? [?]
+아코 승무원: 네? 지금 무슨…….
+하나코 승무원: 어…… 이건……. …
+[BGM:끔] 
+카요코 승무원: 다들 피해!! [!]
+[Transition] [BG:BG_White] 
+[SE:Blow] 
+[SE:Boom] 
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+[SE:Alarm] 
+[SE:Boom] 
+[SE:Boom] 
+[SE:Creaking] 
+[Transition] [BG:BG_ComputerCenter] 
+[SE:Alarm] 치히로: ……. …
+마키: ……. 뭐, 뭐가…….
+하레: 무, 무슨 일이……. [땀]
+[BGM:76] 
+코타마: 이건…… <우트나피쉬팀의 배>가…… 자폭한 건가요? 어, 어째서?
+치히로: 무, 뭐가 어떻게 된 거야……?
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+아유무 승무원: 콜록, 콜록…… 괘, 괜찮으세요? 다들? [속상함]
+모모카 승무원: 무, 무슨 일이야? 무슨 일이 벌어지고 있는 거야?!
+린 승무원: 큭……!!
+유우카 승무원: 다행히 폭발의 규모가 크진 않지만……. …
+유우카 승무원: ……이 상태는, 괜찮은 거……야?
+[Transition] [BG:BG_CS_PV4_131] 
+[SE:Alarm] 
+유우카 승무원: 히마리 선배. 뭐야, 지금 무슨 일인지 알 수 있어?
+히마리 승무원: ……당했어요.
+유우카 승무원: 뭐? 무슨 소리야? 뭘 당해?
+히마리 승무원: ……. 우리가 아트라하시스의 방주를 점령하고 있는 사이…….
+히마리 승무원: 적은…… 아무도 모르게…… 백도어를 통해 <우트나피쉬팀>을 역으로 장악하고 있었어요.
+유우카 승무원: ……뭐?!
+[Transition] [BG:BG_CS_PV4_130] 
+히마리 승무원: 현재…… 우트나피쉬팀의 배의 소유권이…… 적에게 넘어가 있어요.
+유우카 승무원: 어, 어느 틈에……?! 이런 게 가능하게 하려면 적이 내부에서 물리적인 접촉을 해야 하잖아!
+유우카 승무원: 우리는 내부를 내어준 적이…… 아!
+[Transition] [BG:BG_UtnapishtimBridge_V4] 
+[SE:FootStep_10d] 
+[BG:BG_Black] 
+[SE:DropGrenade] 
+[BG:BG_UtnapishtimBridge_V4] 
+[SE:Vanish] 
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+유우카 승무원: 서, 설마 그때가…….
+히마리 승무원: <방주>의 자폭은커녕, <방주>의 다차원연산을 우트나피쉬팀이 도와주고 있는 꼴이 되어버렸어요……. …
+히마리 승무원: 이대로라면…… <거짓된 성소>가…….
+[Transition] [BG:BG_View_Atrahasis] 
+[Transition] [BG:BG_View_Atrahasis_erode] 
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+린 승무원: 이건……. …
+모모카 승무원: 하, 하, 하늘이?! [?!]
+아유무 승무원: 다, 다시…… 거짓된 성소가……?!
+[Transition] [BG:BG_View_Schale_Erode] 
+[Transition] [BG:BG_MainOffice_Erode] 
+[Transition] [BG:BG_Wilderness_Erode] 
+[Transition] [BG:BG_RuinCity_Erode] 
+[Transition] [BG:BG_RiversideRoad_Erode] 
+[Transition] [BG:BG_SlumFront] 
+이오리: 뭐, 뭐야……. [땀]
+치나츠: 다, 다시 하늘이…….
+히나: ……. …
+[Transition] [BG:BG_EriduCityTown_Erode] 
+토키 모드 2: …….
+토키 모드 2: 비상사태 확인. 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_HyakkiyakoFestivalRoad] [SE:FootStep] 
+니야: ……. 
+카호: 선생님…….
+[Transition] [BG:BG_MilleniumCampus] 
+코유키: 하, 하늘이……?! 서, 선배? 어떡하죠? [?!]
+노아: 유우카 쨩……. 선생님……. …
+[Transition] [BG:BG_CityDowntown] 
+사키: 하늘이…….
+미유: 서, 선생님께 무슨 일이 생긴 건……. [속상함]
+모에: 이런…….
+미야코: ……. …
+[Transition] [BG:BG_TrinityTerrace] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:DoorClose] 
+나기사 스탠딩: 세, 세이아 씨! 미카 씨! [!]
+미카: 늦었네, 나기 쨩. 세이아 쨩은 먼저 자리를 비웠어. [반응]
+나기사 스탠딩: ……네? [?]
+미카: 응. 뭔가 불길한 <감>이 느껴진다면서, 혹시 모르니 대비를 하고 싶다면서. 
+미카: 자기가 없는 동안 혹시 무슨 일이 생기면 부탁한다고 하던데.
+나기사 스탠딩: ……그렇군요. 그럼 저희도 바로 준비하시죠. …
+미카: 응, 바로 움직일게.
+미카: 선생님이 돌아왔을 때, 제대로 대응하지 못한다면 실망할 게 분명해!
+미카: 걱정이나 고민은 나중에 하는 거야! [반짝]
+[Transition] [BG:BG_AriusStreet] 
+히요리: 하, 하늘이……?! [?!]
+미사키: 히요리, 그 대사는 꺼내지 마. [반응]
+[SE:Cartoon] 히요리: 네? 무, 무슨 대사요? 제가 무슨 대사를 꺼낸다고 그러죠? 미사키 씨? 저, 맨날 망했다고 징징거리는 그런 이미지였나요? ……사실이지만!
+사오리: ……움직이자.
+아츠코: 응. 어떤 일이 있어도 노력을 멈추지 말아야 해. 
+히요리: 네! 가요! [!]
+미사키: ……그래. 우리가 할 수 있는 걸 할 수밖에 없어.
+[Transition] [BG:BG_ComputerCenter_Erode] 
+하레: 지금 우트나피쉬팀의 통제권은 상대에게 넘어가 있어……. [속상함]
+[SE:Typing] 코타마: 해킹 위치 추적 중입니다.
+코타마: 확인, 아트라하시스의 방주 제4구역의 중앙에 있는 장소입니다.  [반응]
+마키: 이거……? 이게 이름이야? [?]
+치히로: 다차원해석엔진관제실, <나람신의 왕좌>……. …
+하레: 여기서 우트나피쉬팀을 해킹하고 있는 거야!! 막아야 해! [반응]
+[Transition] [BG:BG_ArkCorridor] 
+[SE:Radio] 통신아야네 승무원: 다들 괜찮아요?
+세리카: 아아…… 괜찮아. 다치진 않았어. 하지만……. [속상함]
+세리카: 지금 이거…… 그거 맞지?
+통신아야네 승무원: …….
+호시노: 설마…… 그 시로코가 몇 번이고 방해를 하면서 우리를 가로막은 것은 사실……. …
+노노미: ……단지 시간을 끌고 있었을 뿐이었던 건가요?
+세리카: 이, 이렇게 되면…….
+통신아야네 승무원: ……. 작전은 실패……. 지금까지 해온 모든 노력이……. 헛되게…….
+[SE:Radio] 통신시로코: 아니, 아직 아니야.
+통신아야네 승무원: 시, 시로코 선배? [?]
+[Transition] [BG:BG_CS_PV4_128_2] 
+[ns] "아직이야. 아직 포기하기엔 일러."
+통신아야네 승무원: 서, 선생님까지? 지, 지금 어디에 계세요?! [?!]
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_CS_PV4_141] 
+시로코: 응. 선생님과 함께 지금 제4구역 중앙에 있는, 우트나피쉬팀을 해킹한 장소로 가고 있어.
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+아야네 승무원: ……네?! [?!]
+[s] "나랑 시로코가 어떻게든 해킹을 막아볼 테니까, 그다음을 부탁해."
+아야네 승무원: ……!! [!]
+모모카 승무원: 뭐, 뭐라고? [땀]
+아유무 승무원: ……!!
+린 승무원: ……선생님. …
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_CS_PV4_141] [SE:FootStep] 
+시로코: 앞에 관제실이 보여.
+시로코: 바로 돌입해서 적을 제압할게. 
+[s] "……가자!"
+[BG:BG_Black] [SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] [SE:FootStep] 
+[BGM:끔] 
+[Transition] [BG:BG_CS_PV4_144_2] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] (여기는…….)
+시로코: 적 발견!
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_PV4_142] [SE:Reload] 
+시로코: 나를 납치했던 바로 그자야!
+[Transition] [BG:BG_CS_PV4_143] 
+시로코: 멈춰-!!
+시로코: 움직이면 발포하겠어!!
+[Transition] [BG:BG_CS_PV4_144] 
+시로코: 허튼 수작할 생각은 하지 마. 상황은 모두 끝났어.
+시로코: 응. 여기엔 <샬레>의 선생님이 함께 있어. 그러니까 상황은 종료야. 
+시로코: 그러니 포기하고…… 지금 당장…….
+[Transition] [BG:BG_CS_PV4_145] 
+프레나파테스: "…………."
+시로코: 우, 움직이지 마!! 손을 보이게 머리 위로 올려!!
+[Transition] [BG:BG_CS_PV4_145] 
+시로코: 아니면 쏘겠어.
+시로코: ……멈춰!
+[BG:BG_Black] 
+[BG:BG_CS_PV4_145] 
+[BG:BG_Black] 
+[BG:BG_CS_PV4_145] 
+[BG:BG_Black] 
+[BG:BG_CS_PV4_145] 
+[BG:BG_Black] 
+[BG:BG_CS_S1Final_33] 
+[BG:BG_Black] 
+[BG:BG_CS_S1Final_33] [SE:Glitch] 
+[BG:BG_Black] 
+프레나파테스: "……우리는 원한다. 예리코의 통곡을."#n"……우리는 기억한다. 일곱 개의 화두話頭를."
+[BG:BG_CS_PV4_144_2] 
+시로코: 크읏-------------?!!
+[BG:BG_Black] 
+[BG:BG_CS_PV4_146] [SE:Rapid] 
+[BG:BG_Black] 
+[Transition] [BG:BG_CS_PV4_147] 
+[BGM:157] 
+[Transition] [BG:BG_CS_PV4_149] 
+시로코: 공격이…… 전부 빗나갔어……?
+시로코: 어째서……? 이 거리인데…….
+[Transition] [BG:BG_CS_PV4_144_2] 
+[ns1] (방금 그건…….)
+[ns2] (잘못 들은 게 아니라면 그건 분명……….)
+[=>ns1] 시로코: 서, 선생님……!?
+[=>ns2] 시로코: 서, 선생님……!?
+시로코: 선생님……. 뭐, 뭔가…… 이상해…….
+[s] "시로코…… 물러서는 게 좋을 것 같아."
+시로코: 으, 으응?
+[Transition] [BG:BG_CS_PV4_147] [SE:DustWind] 
+???: [USERNAME] 선생님. 생체인증 확인. 완료.
+[s3] "내 이름…………?"
+[s4] "나를 불렀어………?"
+[=>ns3] 
+[=>ns4] 
+[Transition] [BG:BG_CS_S1Final_34] 
+???: <싯딤의 상자>에 상주하는 시스템 관리자이자 메인 OS,
+[Transition] [BG:BG_CS_S1Final_35] 
+???: A.R.O.N.A, 명령 대기 중.
+[s5] "……………………???"
+[s6] "……………아……로나?"
+[=>ns5] 
+[=>ns6] 
+[Transition] [BG:BG_CS_PV4_144_2] 
+블랙 아로나: 아트라하시스의 방주 복구 시스템 기동 시작. 
+블랙 아로나: <싯딤의 상자>의 권한으로, 현재까지 파괴된 아트라하시스의 방주를 다중차원의 동일 존재와 교체해서 수복시킵니다. 
+블랙 아로나: 약 30분 뒤에 완전 수복 예상.
+블랙 아로나: 방주에 침입한 <우트나피쉬팀의 배>는 800초 후에 최종 자폭 시퀀스 발동.
+[Transition] [BG:BG_Black] 
+???: ……그래서 내가 말했잖아.
+[SE:FootStep] 
+[Transition] [BG:BG_CS_PV4_148] [SE:FootStep] 
+시로코 테러 언노운: 결정된 미래를 바꿀 수는 없다고.
+[Transition] [BG:BG_CS_PV4_149] 
+[Transition] [BG:BG_CS_PV4_150] 
+시로코 테러 언노운: 키보토스는 예정대로 멸망하게 될 거야.
+[Transition] [BG:BG_Black] 
+시로코 테러 언노운: ……나의 [USERNAME] 선생님.
+[BG:BG_CS_PV4_145] 
+최종편 To be Continued in Chapter 4

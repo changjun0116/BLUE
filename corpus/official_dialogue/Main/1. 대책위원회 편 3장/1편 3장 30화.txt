@@ -1,0 +1,122 @@
+[BGM:끔] [BG:BG_Black] 
+제30화 알 수 없는 것
+호시노 1학년: 대체 무슨 짓을 저지른 거예요!!
+[Transition] [BG:BG_AbydosCouncilRoom_Night] 
+[BGM:218] 
+유메: 호, 호시노 쨩. 미안. 내가 실수해서 그만…….  …
+호시노 1학년: 실수가 아니잖아요! 왜 또 속아 넘어가는 거예요! [반응]
+유메: 미, 미안해……
+호시노 1학년: 정말이지…… 꿈과 희망으로 가득 찬 아비도스? 그런 걸 하려면 혼자서 하세요!!
+유메: 호, 호시노 쨩……?
+호시노 1학년: 이제 학생회 따위 끝이에요! 이런 소꿉장난 따위 때려치워 버릴 테니까!
+호시노 1학년: 절 찾지 마시고 이제 혼자서 해결하시라구요! [!]
+[SE:FootStep] 
+[SE:DoorClose] 
+유메: …….
+[Transition] [BG:BG_Black] 
+호시노: 아니에요. 선배……. 진심이 아니었어요.
+호시노: 그냥 단순히 화가 나서…… 선배에게 화풀이를 했던 것이었어요…….
+호시노: 적당히 연락을 끊었다가…… 돌아올 생각이었어요…….
+호시노: 설마 그게 유메 선배의 마지막이라고는…… 저는 절대……. 상상도 하지 못했으니까…….
+[Transition] [BG:BG_AbydosCouncilRoom] 
+[SE:DoorOpen] 
+호시노 1학년: 유메 선배. 저 왔어요. [반응]
+[SE:FootStep] 호시노 1학년: ……뭐, 지난 일은 됐어요. 다 잊어버렸으니까.
+[SE:FootStep] 호시노 1학년: 그것보다…….
+[Transition] 
+호시노 1학년: ……유메 선배?
+호시노 1학년: 이상하네…… 이 시간엔 언제나 여기에 있었는데…… 선배…….
+호시노 1학년: 이건…… 종이쪽지……?
+[SE:Book] [popup:誦Ꝯ둭] 
+[popup:誦Ꝯ둭] 호시노 1학년: "언제나 고마워. 호시노 쨩! 건강해야 해!" ……?
+[popup:誦Ꝯ둭] 
+[popup:誦Ꝯ둭] 
+[BG:BG_Black] 
+호시노 1학년: 유, 유메 선배?!
+[Transition] [BG:BG_DesertResidence_Night] 
+호시노 1학년: 유메 선배.
+[Transition] [BG:BG_MountainTop_Night] 
+호시노 1학년: 유메 선배.
+[Transition] [BG:BG_Wilderness_Night] 
+호시노 1학년: 유메 선배.
+[Transition] [BG:BG_DesertOasis_Night] 
+[Transition] [BG:BG_CS_Abydos_15_2] 
+[Transition] [BG:BG_Wilderness] 
+[Transition] [BG:BG_RailWay_Night] 
+[Transition] [BG:BG_CS_Abydos_14] 
+[Transition] [BG:BG_Black] 
+[SE:MomoTalk] 유메: 미안해…… 호시노 쨩. 지금 전파가 잘 터지@#$%
+[SE:MomoTalk] 유메: 급한 볼일이 있어서 사막을 가로지르다가@#&%모래 폭풍을 만나서&#@
+[SE:MomoTalk] 유메: 호시노 쨩…… 미안해.
+[SE:MomoTalk] 유메: 또 나침반을 안 챙겨왔어.
+[SE:MomoTalk] 유메: 쪽지로도 남겼는데 여기도 보낼게. 내 수첩은 거기 놔뒀으니까, 나중에 찾아가 줘.
+[SE:MomoTalk] 유메: 거기는 호시노 쨩도 알고 있@$^$%@#$야. 눈에 잘 띄게 뒀으니 찾기 쉬울 거야.
+[SE:MomoTalk] 유메: 호시노 쨩. 나는
+[Transition] [BG:BG_AbydosCouncilRoom2] 
+호시노: 유메 선배…….
+호시노: 선배는 어째서 그 사막으로 갔던 거예요?
+호시노: 그 급한 볼일이라는 건 무슨 일이었나요? 제가 없는 동안 무슨 일들이 있었나요?
+호시노: 수첩을 놔뒀다는 <거기>는 어디죠? 어디를 가야 선배의 수첩을 찾을 수 있나요?
+호시노: 저에게 남겨 주려고 했던 그 수첩에는…… 선배의 어떤 말들이 적혀 있었나요?
+호시노: 제가 그걸 볼 방법이 있을까요? 그런 게 가능할까요?
+[BG:BG_Black] 
+호시노 1학년: 이제 학생회 따위 끝이에요! 이런 소꿉장난 따위 때려치워 버릴 테니까!
+[Transition] [BG:BG_AbydosCouncilRoom2] 
+호시노: 유메 선배.
+호시노: 제가 마지막으로 했던 말을 듣고 선배는 어떤 생각을 하셨나요? 어떤 기분을 느꼈나요?
+호시노: <호시노 쨩. 나는>
+호시노: 그 마지막 메시지의 뒷부분은 무슨 말이 적혀 있었나요?
+호시노: 저는 어째서 그것들을 알지 못하는 걸까요?
+호시노: 유메 선배. 저는…….
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+호시노: 저는…….[wa:1000] 어째서…….
+[Transition] 
+[Transition] [BG:BG_DesertRailWay_Ruin] 
+[SE:Gear] 
+호시노 HWS 부상: ……. …
+호시노 HWS 부상: 여기는…….
+호시노 HWS 부상: 선도부장은……?! [!]
+[Transition] [BG:BG_DesertRailWay_Ruin] 
+[Transition] [BG:BG_DesertRailWay_Ruin] 
+호시노 HWS 부상: ……. 함께 떨어졌는데. 
+호시노 HWS 부상: 괜찮겠지……. 엄청 튼튼한 녀석이니까…….
+호시노 HWS 부상: 여기 어딘지 알 거 같아. …
+호시노 HWS 부상: 대 오아시스 역 근처…… 맞아. 유메 선배와 와본 곳이야…….
+호시노 HWS 부상: 여기서 조금만 더 가면…… 말라버린 오아시스가 나올 거고…… 거기에…….
+호시노 HWS 부상: <열차포>가…….
+[BG:BG_Black] 
+호시노 HWS 부상: 열차포를 부숴야 해…….
+호시노 HWS 부상: 그래. 그러지 않으면……
+호시노 HWS 부상: 나는…….
+[BG:BG_DesertRailWay_Ruin] [SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] [SE:FootStep] 
+[Transition] [BGM:끔] [BG:BG_DesertOasis_Night] 
+[SE:Wind] 
+[SE:SandFootStep] 
+[SE:SandFootStep] 
+[SE:SandFootStep] 
+호시노 HWS 부상: 곧…… 오아시스가…….
+[SE:Henshin] 
+[SE:Reload] 히나 부상: 여기까지야. 타카나시 호시노.
+호시노 HWS 부상: 크윽……!!
+[SE:Gear] 
+[BG:BG_Black] [SE:MGShot] 
+[SE:Reload] 
+[SE:MGShot] 
+[SE:MGShot] 
+[SE:MGShot] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Night] 
+호시노 HWS 부상: ……. 쿨럭.
+호시노 HWS 부상: 쿨럭. ……쿨럭. ……유메…….
+[BG:BG_Black] 
+호시노 HWS 부상: 유메…… 선배…….
+[SE:Fall] 
+[Transition] [BG:BG_DesertOasis_Night] 
+히나 부상: ……. 
+[SE:Wind] 히나 부상: 쿠치나시 유메…… 아비도스의 학생회장……. …
+[BG:BG_DesertOasis_Night] 
+다음화 유일한 진실 1

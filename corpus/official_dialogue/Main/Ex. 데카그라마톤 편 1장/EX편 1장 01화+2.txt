@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_FrozenSea] 
+[Transition] 
+[BG:BG_CS_PV4_5_40] 
+다음화 조사

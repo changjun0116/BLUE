@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_FrozenSea] 
+[BG:BG_FrozenSeaBreaker] 
+다음화 재회

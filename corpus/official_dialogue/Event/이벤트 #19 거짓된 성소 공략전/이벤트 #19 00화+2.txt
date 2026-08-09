@@ -1,0 +1,30 @@
+[BGM:41] [BG:BG_Black] 
+[Transition] [BG:BG_CS_S1Final_14] 
+[Transition] [BG:BG_CS_PV4_008_2] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_BigBridge] 
+[BG:BG_CityOffice_Ruin] 
+[BG:BG_Residence] 
+[BG:BG_Park_Erode] 
+[Transition] [BG:BG_View_Schale_Erode] 
+[SE:ClockAlarm] 
+[Transition] [BG:BG_HQ_Erode] 
+아유무: 시간이 됐어요! 린 선배! [반응]
+린: 네. 지금부터 모든 성소의 총공격을 시작하기 위한 카운트 다운을 시작하겠습니다.
+린: 5…….
+[Transition] 
+린: 4…….
+[Transition] 
+[SE:Eat] 린: 3…….
+[Transition] [BG:BG_AronaRoom_Night] 
+린: 2…….
+[Transition] [BG:BG_HQ_Erode] 
+린: 1…….
+린: 총공격, 개시합니다!!!
+[BG:BG_Black] 
+[BG:BG_CS_PV4_044] [SE:Confirm] 
+아유무: 타이머 동작!
+아유무: 각 성소의 수호자 공략까지, 남은 시간 앞으로…….
+[Transition] [BG:BG_HQ_Erode] 
+린: 그럼…….
+린: ……키보토스를 잘 부탁드리겠습니다. 여러분.

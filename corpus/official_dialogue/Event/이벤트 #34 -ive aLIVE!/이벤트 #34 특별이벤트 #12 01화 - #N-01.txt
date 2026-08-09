@@ -1,0 +1,14 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #N-01
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] [SE:Run] [popup:popup30] 
+[SE:Close] [popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 나츠 밴드: ……!! 서, 성공……!!
+[SE:Cartoon] [popup:popup30] 나츠 밴드: 성공했다……! 성공해 버렸다고……!!
+[popup:popup30] 나츠 밴드: 스틱 돌리기에……. 성공했어……!! 이걸로 나도 명명백백한 전문 프로 드러머가……!! [!]
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 요시미 밴드: 부탁이니 밖에서는 그런 소리 하지 마라. [땀]
+[popup:popup30] 카즈사 밴드: 아니, 해도 되니까 우리 있을 때만 하지 마라. [세로선]

@@ -1,0 +1,136 @@
+[BGM:240] [BG:BG_CraftChamber] 
+I hate being alone 
+[SE:Typing] 
+[SE:DoorBell] 
+(아오바와 모모톡을 나눈 지 얼마 되지 않아……)
+[SE:DoorOpen] 
+[SE:Run] 
+아오바: 헉, 허억…… 서, 선생님…… [땀]
+[s1] "엄청 빨리왔네, 아오바!"
+[s2] "괜찮아?! 이거 마시고 숨 좀 돌려!"
+[=>ns1] 
+[=>ns2] 
+아오바: 헉, 허억…… 가, 감사합니다……
+[SE:Gear] 
+아오바: 후우…… [한숨]
+아오바: 그, 그럼…… 환자, 아니 망가진 기계는 어디 있나요……?
+[s3] "이쪽에 있는 커피포트야."
+[s4] "얼마 전부터 작동을 안 해."
+[=>ns3] 
+[=>ns4] 
+아오바: 네, 네에…… 한번 볼게요……!
+[SE:FootStep] 
+아오바: 으음…… 일단 외형상으로는 문제없고……
+아오바: 내부……
+[SE:Gear] 
+[SE:Hit] 
+[SE:Hit] 
+[ns5] "아, 아오바……!"
+[ns6] "때려도 되는 걸까……!"
+[=>ns5] 
+[=>ns6] 
+아오바: 이, 일단 때려보면 대부분 해결되니까요……!
+아오바: 너무 걱정하지 마세요……! [반짝]
+[s] "으, 으응!"
+(아무래도 걱정이 되었지만, 일단 아오바를 믿어보기로 했다.)
+[SE:Gear] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:Hit] 
+아오바: ……아, 아직 작동을 안 하네요…… [땀]
+(귀퉁이가 살짝 찌그러진 커피머신…… 괜찮겠지?)
+[SE:FootStep] 아오바: 이, 이렇게 된 이상…… 완전 분해 후에 조립을 시도해 볼게요……!
+(분명 커피머신은 처음이라고 했었는데……)
+(걱정되지만, 믿어보기로 했다.)
+[Transition] [BG:BG_View_Sky] 
+[SE:Gear] 
+[SE:Beat] 
+[SE:Drill] 
+[Transition] [BG:BG_CraftChamber] 
+아오바: 조, 조립 완료했어요! [반짝]
+아오바: 헤헤…… 한번 작동시켜 볼까요……
+[SE:Button] 
+[BG:BG_Black] 
+[SE:Work] 
+[SE:Denied] 
+[BG:BG_CraftChamber] [SE:Earthquake] 
+[ns] "어, 엄청난 진동……!!"
+아오바: 워, 원래 이런 기계는 아니죠?!
+[s] "아니었던 것 같아……!"
+아오바: 죄, 죄송해요…… 이게 아니었나 봐요…… [속상함]
+아오바: 그럼, 다시 도전……!
+[Transition] [BG:BG_View_Sky] 
+[SE:Beat] 
+[SE:Drill] 
+[Transition] [BG:BG_View_Sky_Sunset] 
+[Transition] [BG:BG_CraftChamber] 
+아오바: 자아, 이번에는……!
+[SE:Button] 
+[BG:BG_Black] 
+[SE:Work] 
+[SE:Denied] 
+[BG:BG_CraftChamber] [SE:WaterShot] 
+[ns7] "엄청난 수압……!!"
+[ns8] "테이블이 갈라졌어?!"
+[=>ns7] 
+[=>ns8] 
+[SE:Cartoon] 아오바: 이, 이것도 아니겠죠오~!!!
+[Transition] [BG:BG_View_Sky_Sunset] 
+[SE:Beat] 
+[SE:Drill] 
+[SE:Drill] 
+[Transition] [BG:BG_View_Sky_Night] 
+[Transition] [BGM:끔] [BG:BG_Black] 
+(그렇게 몇 번의 추가 시도 후……)
+[Transition] [BG:BG_CraftChamber] 
+아오바: 너, 너무 오래 걸려서 죄송해요……
+아오바: 이번에는 꼭…… 작동할 거예요……
+[s] "과연……!"
+[SE:Button] 
+[BG:BG_Black] 
+[SE:Work] 
+[SE:Denied] 
+[BG:BG_CraftChamber] 
+[SE:Cup] 
+[ns9] "돼…… 됐다!!"
+[ns10] "해냈구나, 아오바!"
+[=>ns9] 
+[=>ns10] 
+[BGM:221] 
+아오바: 와, 와아!! 해냈어요!
+아오바: 수, 수리 완료예요! 와아~!! [///]
+아오바: 후후, 후후후…… 드디어 신세를 약간이라도 갚은 걸까요……
+[SE:FootStep] 
+아오바: 그, 그럼…… 아무튼 수리도 끝났으니 저는 이만 가보겠습니다.
+아오바: 빠르게 못 끝내고 늦어져서 죄송했습니다, 선생님……
+[BGM:끔] 
+[ns] "무슨 말이야? 아오바."
+아오바: 예, 옛?!
+아오바: 뭐, 뭔가 잘못된 게 또 있을까요……? [땀]
+[BG:BG_Black] 
+[SE:Gear] 
+[ns11] "이렇게 고생해 줬는데, 저녁이라도 대접할게."
+[ns12] "같이 밥 먹고 가자."
+[=>ns11] 
+[=>ns12] 
+[BGM:215] [BG:BG_CraftChamber] 
+아오바: 아, 아으……
+아오바: ……히잉……
+[SE:Cartoon] 아오바: 우아앙-!!
+[s] "우, 우는 거야?! 미, 미안……! 내가 괜한 말을……"
+아오바: 그, 그게 아니라요오…… [속상함]
+아오바: ……누, 누가 밥 먹으러 가자고 한 게 오랜만이라……
+아오바: 이, 일이 끝나면 항상…… 편의점에서 산 도시락을…… 혼자 숙직실에서 먹곤 했는데……
+아오바: 가, 갑자기 그런 말을 들어버려서…… 히끅……
+[ns] "오늘은! 아주 멋진 저녁을 먹자!"
+아오바: 으, 으아아아……
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_FineDining_Night] 
+[Transition] [BG:BG_View_Sky2_Night] 
+(아오바와 함께 근사한 레스토랑에서 맛있는 저녁을 먹었다.)
+[Transition] [BG:BG_Black] 
+(왠지, 평소보다 더 맛있게 느껴졌다.)

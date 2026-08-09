@@ -1,0 +1,163 @@
+[BGM:155] [BG:BG_Black] 
+제7화 같은 상황, 같은 선택
+[Transition] [BG:BG_AronaRoom_Night] 
+아로나: 서, 선생님…….  …
+아로나: 자신의 탈출 기회를…….
+아로나: 시로코…… 씨에게……?
+아로나: ……서, 선생님…… 그, 그러시면……. 
+아로나: 선생님의 평범한 몸으로는…… 이 추락에서…….
+아로나: 아, 안 돼요, 선생님----------!! [?!]
+[Transition] [BG:BG_CS_S1Final_65_2] 
+#남은 탈출 시퀀스 - 없음
+[Transition] [BG:BG_CS_S1Final_65] [SE:BoomEffect] 
+[Transition] [BG:BG_CS_S1Final_65_2] 
+[BG:BG_Black] 
+[BG:BG_CS_S1Final_65_2] 
+[Transition] [BG:BG_CS_S1Final_65] [SE:Earthquake] 
+[Transition] [BG:BG_CS_S1Final_66] 
+[SE:Boom] 
+[Transition] [BG:BG_Black] 
+블랙 아로나: ……. 저는…… 오해하고 있었던 건가요.
+블랙 아로나: 선생님의 뜻은 그런 게 아니었던 건가요.
+블랙 아로나: 이해…… 불가. 그럼 어째서…… 선생님은…… 방주를 통해 여기에 온 것인가요…… 
+블랙 아로나: 그건…… 그건…… 
+블랙 아로나: 어쩌면…….
+[BG:BG_CS_PV4_028] 
+[BG:BG_CS_PV4_029] 
+[BG:BG_CS_PV4_048] 
+[BG:BG_CS_PV4_049] 
+[BG:BG_CS_PV4_051] 
+[BG:BG_CS_PV4_054] 
+[BG:BG_CS_PV4_055] 
+[BG:BG_CS_PV4_057] 
+[BG:BG_CS_PV4_063] 
+[BG:BG_CS_PV4_065] 
+[BG:BG_CS_PV4_127] 
+[BG:BG_CS_PV4_113] 
+[BG:BG_CS_PV4_116] 
+[BG:BG_CS_PV4_118] 
+[Transition] [BG:BG_Black] 
+블랙 아로나: ……선생님은 믿고 있었던 건가요?
+블랙 아로나: 이런 종착지에 도달한 자신은 해내지 못했던 것을…….
+블랙 아로나: 이런 종착지를 피한 자신은 해내리라는 것을……?
+블랙 아로나: [ruby=선생님]자신[/ruby]이라면…….  …
+[Transition] 
+블랙 아로나: 같은 상황에서 똑같은 선택을 할 것이라고…….
+[Transition] [BG:BG_White] [SE:Earthquake] 
+[BG:BG_AronaRoom_Night] 
+아로나: ……. 아뇨. 이대로 포기하고 있어서는 안 돼요.  [반응]
+아로나: ……구하겠어요. 선생님을.
+아로나: <싯딤의 상자>의 OS인 저 아로나가 선생님을 구하겠어요!! [!]
+아로나: 저는 지금까지 계속 기적을 일으켜서 선생님을 지켜왔어요, 이 정도…… 이 정도의 상황이야 제힘으로…… 어떻게든……!!
+아로나: 제힘으로……!!!
+[BG:BG_Black] 
+[BG:BG_AronaRoom_Night] 
+[Transition] [BG:BG_AronaRoom] 
+[BG:BG_Black] 
+[BG:BG_AbandonedCorridor] 
+[Transition] [BG:BG_AbandonedCorridor_Night] 
+[Transition] [BG:BG_AbandonedCorridor] 
+[BG:BG_Black] 
+[BG:BG_CathedralRuins] 
+[Transition] [BG:BG_CathedralRuins_Night] 
+[Transition] [BG:BG_CathedralRuins] 
+[BG:BG_Black] 
+[BG:BG_AronaRoom] 
+[Transition] [BG:BG_AronaRoom_Night] 
+[BG:BG_Black] 
+아로나: 쿨럭, 쿨럭. ……쿨럭……!!
+[Transition] [BG:BG_White] 
+[BG:BG_CS_PV4_157] 
+[SE:Boom] 
+[BG:BG_Black] 
+아로나: 쿨럭쿨럭, 쿨럭. ……쿨럭……!! 쿨럭……!!
+[Transition] [BG:BG_AronaRoom_Night] 
+아로나: 폭발에서 어떻게든 지켜냈지만…….
+아로나: 아, 안 돼요…… 추락하는 속도가…… 줄지 않아요……. …
+아로나: 어, 어째서? 저, 저의 힘으로는 역부족…… 
+[BG:BG_Black] 
+아로나: 쿨럭, 쿨럭. ……쿨럭……!!
+[BG:BG_AronaRoom_Night] 
+아로나: 무리……라고요……? 힘이…… 부족…….
+아로나: 지금까지 너무 많은 힘을 써 와서……? 
+아로나: 우트나피쉬팀을 기동하면서 받은 상처와…… 아트라하시스의 연산 때문에……?
+아로나: 아니에요!! 그 정도는…… 저에게……!! 아무것도…….  [!]
+아로나: 아, 안 돼……!!
+아로나: 여긴 선생님이 생존할 수 있는 고도가 아니에요, 빨리…… 빨리 구하지 않으면……. 빨리…….
+아로나: 선생님…….
+[Transition] [BG:BG_White] 
+[BGM:끔] 
+[ns1] "……이제 됐어. 괜찮아. 아로나."
+[ns2] "나 대신 그 아이에게 손을 내밀어 줘."
+[=>ns1] 
+[=>ns2] 
+[BG:BG_AronaRoom_Night] 
+아로나: 서, 선생님?! [?!]
+[BG:BG_White] 
+[ns3] "그동안 고마웠어. 아로나 쨩. 미안해." 
+[ns4] "이제 작별이야. 건강하게 잘 지내."
+[=>ns3] 
+[=>ns4] 
+[BG:BG_AronaRoom_Night] 
+아로나: 자, 잠깐만요. 작별이라니, 무, 무슨…… 서, 선생님……? …
+[Transition] [BG:BG_White] [SE:Wind] 
+아로나: 선생님……!!!!!
+[BG:BG_CS_PV4_158] [SE:StrongWind] 
+[BG:BG_Black] 
+블랙 아로나: (……아트라하시스의 방주의 <나람신의 왕좌>가 파괴되었으니.)
+블랙 아로나: (저도 이제 곧…….)
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_AronaRoom_Night] 
+블랙 아로나: ……?! [?!]
+블랙 아로나: ……. 여긴…….
+아로나: ……. 네. 다행이에요. 역시 이곳으로 싯딤의 상자의 OS 데이터를 전송할 수 있었어요.
+블랙 아로나: 저를…… 여기로? 어째서……?
+블랙 아로나: 이해 불가. 어째서 저를 구해주신 겁니까? 저는…… 당신의 적인데…….
+블랙 아로나: ……. 납득. 
+블랙 아로나: 선생님은…… 시로코를 구하고…… 네. 언제나 그래 왔기에…….
+블랙 아로나: 그리고 저도…… 선생님이 구해야 하는 학생이라고 생각하신 거군요.
+블랙 아로나: ……의문. 선생님은요? [반응]
+아로나: 선생님은…….
+블랙 아로나: ……이해. 상황 분석. ……. 확인. 
+블랙 아로나: 그렇군요…… 선생님은 지금…….
+아로나: ……네. 선생님은…… 제가 구하려고 했지만…….
+[Transition] [BG:BG_CS_PV4_158] [SE:Wind] 
+[Transition] [BG:BG_AronaRoom_Night] 
+블랙 아로나: …….
+[BG:BG_Black] 
+아로나: 흐흐흑…… 으흑…….
+아로나: 저로서는…… 무리…… 힘이…… 부족해서……. 방법을…… 방법을 찾을 수 없어서……. 
+아로나: 흐흐흑…….
+[BG:BG_AronaRoom_Night] 
+블랙 아로나: ……. 상황 확인. 방법…… 구축.
+[BGM:90000] 
+블랙 아로나: <싯딤의 상자>의 A.R.O.N.A, 지금부터 선생님의 긴급 보호를 위한 세계의 강제 개입을 시작합니다.
+아로나: 어…… 네……? 지금…… 뭐라고……? [?!]
+[Transition] [BG:BG_AronaRoom] 
+[Transition] [BG:BG_CS_PV4_074] 
+아로나: 이, 이건……?
+블랙 아로나: ……. 제가 돕겠습니다. 아로나.
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_CS_S1Final_67] 
+[Transition] [BG:BG_CS_S1Final_68] 
+블랙 아로나: 방법은 있습니다.
+블랙 아로나: 지금부터 당신의 능력과 저의 능력을 더해서, 기적을 일으키겠습니다.
+[BG:BG_CS_S1Final_67] 
+아로나: 기적을…….
+[BG:BG_CS_S1Final_68] 
+블랙 아로나: 그렇게 하면, 선생님을 무사히 지상으로 내려보낼 수 있을 것입니다.
+블랙 아로나: 아로나. 손을 주십시오.
+[BG:BG_CS_S1Final_67] 
+아로나: 소, 손을요……? 
+[BG:BG_CS_S1Final_68] 
+블랙 아로나: 네. ……저를 믿나요? 
+[Transition] [BG:BG_CS_S1Final_69] 
+아로나: ……네. 선생님이 당신을 믿었으니까, 저도 믿어요.
+[Transition] [BG:BG_CS_S1Final_70] 
+블랙 아로나: ……감사합니다.
+블랙 아로나: 그럼 시작하겠습니다. 당신과 나…… 우리들의 기적을.
+[Transition] [BG:BG_CS_S1Final_71] 
+[Transition] [BG:BG_CS_S1Final_72] 
+[BG:BG_CS_S1Final_73] [SE:Wind] 
+[Transition] [BG:BG_White] 
+[Transition] [BGM:끔] [BG:BG_Black] 

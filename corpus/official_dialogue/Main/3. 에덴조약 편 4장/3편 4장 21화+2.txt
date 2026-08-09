@@ -1,0 +1,17 @@
+[BGM:끔] [BG:BG_SanctumOfBeatrice] 
+[SE:Run] 
+사오리 부상: ……하아, 하아. [속상함]
+히요리: 여기가…… 지성소…….
+[Transition] [BG:BG_CS_Arius_02] 
+[Transition] [BG:BG_SanctumOfBeatrice] 
+사오리 부상: 공주님……!! [!]
+미사키: 아니…… 정신을 잃은 것 같아. 
+히요리: 빠, 빨리 공주님을……. 
+[BG:BG_Black] 
+베아트리체: 마침내 여기에 도래했군요. [USERNAME] 선생. 나의 대적자여.
+[BG:BG_SanctumOfBeatrice] [SE:FootStep] 
+[BGM:122] 
+[ns] "베아트리체……!!"
+베아트리체: 후후후후후…….
+[BG:BG_CS_Arius_02] 
+다음화 AGNUS DEI

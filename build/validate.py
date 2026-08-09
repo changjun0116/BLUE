@@ -15,7 +15,8 @@ import sys
 from pathlib import Path
 
 from common import (CANON_LEVELS, ROOT, SRC, BuildError, Issue, Project,
-                    load_project, load_yaml, open_gates, split_tag)
+                    character_available, load_project, load_yaml, open_gates,
+                    resolve_character_ids, split_tag)
 
 REQUIRED_CHAR_FIELDS = ["id", "name", "academy", "card_tier", "canon_status", "provenance"]
 VALID_AVAILABILITY = {"available", "gated", "mentioned_only", "forbidden"}
@@ -91,38 +92,38 @@ def check_roster_scope(p: Project) -> list:
 
 
 def check_all_cast_bundle(p: Project) -> list:
-    """The full bundle must track the character-card SSOT without silent omissions."""
+    """Full bundles must track the character-card SSOT without copied lists."""
     issues = []
     where = "build/config.yaml"
     config = load_yaml(ROOT / "build" / "config.yaml")
-    bundle = ((config.get("bundles") or {})
-              .get("all-cast-after-stories-peaceful") or {})
-    ids = bundle.get("characters") or []
-    if len(ids) != len(set(ids)):
-        issues.append(Issue("error", where, "전 캐릭터 번들에 중복 id가 있다"))
-
-    card_ids = set(p.characters)
-    bundle_ids = set(ids)
-    missing = sorted(card_ids - bundle_ids)
-    unknown = sorted(bundle_ids - card_ids)
-    if missing:
-        issues.append(Issue(
-            "error", where,
-            f"전 캐릭터 번들에서 누락된 카드: {', '.join(missing)}"
-        ))
-    if unknown:
-        issues.append(Issue(
-            "error", where,
-            f"전 캐릭터 번들이 존재하지 않는 카드를 참조한다: {', '.join(unknown)}"
-        ))
-
-    for academy in bundle.get("academies") or []:
-        path = SRC / "10-world" / "academies" / f"{academy}.md"
-        if not path.exists():
+    for name, bundle in (config.get("bundles") or {}).items():
+        selector = bundle.get("characters") or []
+        try:
+            ids = resolve_character_ids(bundle, p)
+        except BuildError as exc:
+            issues.append(Issue("error", where, f"{name}: {exc}"))
+            continue
+        if len(ids) != len(set(ids)):
+            issues.append(Issue("error", where, f"{name}: 캐릭터 id가 중복됐다"))
+        unknown = sorted(set(ids) - set(p.characters))
+        if unknown:
             issues.append(Issue(
                 "error", where,
-                f"전 캐릭터 번들의 학교 세계관 파일이 없다: {academy}.md"
+                f"{name}: 존재하지 않는 카드를 참조한다: {', '.join(unknown)}"
             ))
+        if name.startswith("all-cast-") and selector != "all":
+            issues.append(Issue(
+                "error", where,
+                f"{name}: 전 캐릭터 번들은 characters: all 을 사용해야 한다"
+            ))
+
+        for academy in bundle.get("academies") or []:
+            path = SRC / "10-world" / "academies" / f"{academy}.md"
+            if not path.exists():
+                issues.append(Issue(
+                    "error", where,
+                    f"{name}: 학교 세계관 파일이 없다: {academy}.md"
+                ))
     return issues
 
 
@@ -179,8 +180,9 @@ def check_characters(p: Project) -> list:
             issues.append(Issue("error", where,
                                 "캐릭터 카드에 TODO 임시 표식이 남아 있다"))
         
-        if r"C:\Users" in raw_text:
-            issues.append(Issue("error", where, "절대경로(C:\\Users\\...)가 포함되어 있다"))
+        if re.search(r"(?:file:///)?[A-Za-z]:[/\\]Users[/\\]", raw_text, re.IGNORECASE):
+            issues.append(Issue("error", where,
+                                "사용자 PC 절대경로가 포함되어 있다. BLUE 상대경로를 사용한다"))
             
         if "{{char}}" in raw_text:
             issues.append(Issue("error", where, "구형 전역 템플릿({{char}})이 남아 있다"))
@@ -200,7 +202,10 @@ def check_characters(p: Project) -> list:
             issues.append(Issue("error", where, f"id 중복: {cid}"))
         seen_ids.add(cid)
 
-        if cid and ch.path.stem != cid:
+        # A deliberate phase card may keep the stable entity filename while
+        # using a phase-specific card id (for example Shiroko*Terror).
+        if (cid and ch.path.stem != cid
+                and ch.meta.get("entity_id") != ch.path.stem):
             issues.append(Issue("warn", where, f"파일명({ch.path.stem})과 id({cid}) 불일치"))
 
         # canon status / provenance
@@ -208,19 +213,55 @@ def check_characters(p: Project) -> list:
         if status and status not in CANON_LEVELS:
             issues.append(Issue("error", where, f"알 수 없는 canon_status: {status}"))
         prov = ch.meta.get("provenance") or {}
+        if not isinstance(prov, dict):
+            issues.append(Issue("error", where, "provenance 는 매핑이어야 한다"))
+            prov = {}
         srcs = prov.get("canon_sources") or []
+        if not isinstance(srcs, list):
+            issues.append(Issue("error", where,
+                                "provenance.canon_sources 는 source id 목록이어야 한다"))
+            srcs = []
         if status == "official" and not srcs:
             issues.append(Issue("error", where,
                                 "canon_status=official 인데 provenance.canon_sources 가 비어 있다"))
         for sid in srcs:
+            if not isinstance(sid, str):
+                issues.append(Issue(
+                    "error", where,
+                    f"canon_sources 항목은 문자열 source id여야 한다: {sid!r}"
+                ))
+                continue
             entry = p.sources.get(sid)
             if entry is None:
                 issues.append(Issue("error", where, f"sources.yaml 에 없는 출처 id: {sid}"))
             elif entry.get("kind") != "canon":
                 issues.append(Issue("error", where,
                                     f"canon_sources 에 canon 이 아닌 출처: {sid} (kind={entry.get('kind')})"))
+        refs = prov.get("reference_sources") or []
+        if not isinstance(refs, list):
+            issues.append(Issue("error", where,
+                                "provenance.reference_sources 는 source id 목록이어야 한다"))
+            refs = []
+        for sid in refs:
+            if not isinstance(sid, str):
+                issues.append(Issue(
+                    "error", where,
+                    f"reference_sources 항목은 문자열 source id여야 한다: {sid!r}"
+                ))
+                continue
+            entry = p.sources.get(sid)
+            if entry is None:
+                issues.append(Issue("error", where,
+                                    f"reference_sources 가 sources.yaml 에 없는 출처를 참조: {sid}"))
+            elif entry.get("kind") != "reference":
+                issues.append(Issue(
+                    "error", where,
+                    f"reference_sources 에 reference 가 아닌 출처: {sid} (kind={entry.get('kind')})"
+                ))
         mig = prov.get("migrated_from")
-        if isinstance(mig, dict) and mig.get("file") and mig["file"] not in p.sources:
+        if mig is not None and not isinstance(mig, dict):
+            issues.append(Issue("error", where, "provenance.migrated_from 은 매핑 또는 null이어야 한다"))
+        elif isinstance(mig, dict) and mig.get("file") and mig["file"] not in p.sources:
             issues.append(Issue("error", where, f"sources.yaml 에 없는 출처 id: {mig['file']}"))
 
         # speech register: 존댓말은 해요체/합쇼체를 반드시 지정한다.
@@ -271,6 +312,19 @@ def check_characters(p: Project) -> list:
                 issues.append(Issue("error", where, "availability.default=gated 인데 gate 가 없다"))
             elif gate not in p.gates:
                 issues.append(Issue("error", where, f"정의되지 않은 게이트 참조: {gate}"))
+            elif cid not in (((p.gates[gate].get("unlocks") or {})
+                              .get("characters") or [])):
+                issues.append(Issue(
+                    "error", where,
+                    f"availability.gate={gate} 이 이 카드 id를 unlocks.characters에 포함하지 않는다"
+                ))
+        until_gate = av.get("until_gate")
+        if until_gate and until_gate not in p.gates:
+            issues.append(Issue("error", where,
+                                f"availability.until_gate 가 정의되지 않은 게이트를 참조: {until_gate}"))
+        if until_gate and until_gate == av.get("gate"):
+            issues.append(Issue("error", where,
+                                "availability.gate 와 until_gate 는 같을 수 없다"))
 
         # variants
         for key, var in (ch.meta.get("variants") or {}).items():
@@ -427,7 +481,7 @@ def bundled_ids(p: Project) -> set:
     cfg = load_yaml(ROOT / "build" / "config.yaml")
     out = set()
     for spec in (cfg.get("bundles") or {}).values():
-        out |= set(spec.get("characters") or [])
+        out |= set(resolve_character_ids(spec, p))
     return out
 
 
@@ -482,26 +536,75 @@ def check_template_reuse(p: Project) -> list:
 
 
 def check_name_collision(p: Project) -> list:
-    """같은 이름이 두 카드에 걸치면 설계 오류다.
-
-    같은 개체의 상태 변화는 variants 로 합쳐야 하는데 별도 카드로 만들면
-    이름이 겹치고, 지문에서 어느 쪽인지 구별할 수 없게 된다.
-    아로나(A.R.O.N.A)와 색채 쪽 개체에서 실제로 발생한 오류다.
-    """
+    """Reject accidental name collisions, allowing explicit phase cards."""
     issues = []
     owners: dict = {}
     # aliases 는 검색용이므로 제외한다. 자매의 성(사이바 모모이 / 사이바 미도리)
     # 처럼 당연히 공유되는 값이 들어 있어 오탐을 만든다.
     for cid, ch in p.characters.items():
+        entity_id = ch.meta.get("entity_id")
+        phase = ch.meta.get("phase")
+        if bool(entity_id) != bool(phase):
+            issues.append(Issue(
+                "error", ch.path.name,
+                "분리 상태 카드는 entity_id 와 phase 를 함께 지정해야 한다"
+            ))
         labels = {ch.meta.get("name"), ch.meta.get("name_full")}
         for label in {l for l in labels if l}:
             key = label.replace(".", "").replace(" ", "").lower()
-            if key in owners and owners[key] != cid:
-                issues.append(Issue("error", ch.path.name,
-                                    f"이름 '{label}' 이 {owners[key]} 카드와 겹친다. "
-                                    "같은 개체라면 variants 로 합친다"))
+            if key in owners and owners[key][0] != cid:
+                other_id, other_entity, other_phase = owners[key]
+                same_phased_entity = (
+                    entity_id and entity_id == other_entity
+                    and phase and phase != other_phase
+                )
+                if not same_phased_entity:
+                    issues.append(Issue(
+                        "error", ch.path.name,
+                        f"이름 '{label}' 이 {other_id} 카드와 겹친다. "
+                        "의도한 상태 분리라면 같은 entity_id와 서로 다른 phase를 지정한다"
+                    ))
             else:
-                owners[key] = cid
+                owners[key] = (cid, entity_id, phase)
+    return issues
+
+
+def check_phase_exclusivity(p: Project) -> list:
+    """Phase cards of one entity must never coexist in a configured snapshot."""
+    issues = []
+    groups: dict[str, list] = {}
+    for ch in p.characters.values():
+        entity_id = ch.meta.get("entity_id")
+        if entity_id:
+            groups.setdefault(entity_id, []).append(ch)
+
+    config = load_yaml(ROOT / "build" / "config.yaml")
+    for entity_id, cards in groups.items():
+        phases = [ch.meta.get("phase") for ch in cards]
+        if len(phases) != len(set(phases)):
+            issues.append(Issue(
+                "error", "20-characters",
+                f"entity_id={entity_id}: phase 값이 중복됐다"
+            ))
+        if len(cards) < 2:
+            issues.append(Issue(
+                "warn", cards[0].path.name,
+                f"entity_id={entity_id}: phase 카드가 하나뿐이다"
+            ))
+            continue
+
+        for bundle_name, spec in (config.get("bundles") or {}).items():
+            state = load_yaml(ROOT / spec["state"])
+            opened = open_gates(state)
+            selected = set(resolve_character_ids(spec, p))
+            active = [ch.id for ch in cards
+                      if ch.id in selected and character_available(ch, opened)]
+            if len(active) > 1:
+                issues.append(Issue(
+                    "error", "build/config.yaml",
+                    f"{bundle_name}: entity_id={entity_id} phase가 동시에 활성화됨: "
+                    f"{', '.join(active)}"
+                ))
     return issues
 
 
@@ -745,6 +848,7 @@ def run(state_path: Path | None, strict: bool = False) -> tuple[list, Project]:
     issues += check_example_naming(p)
     issues += check_template_reuse(p)
     issues += check_name_collision(p)
+    issues += check_phase_exclusivity(p)
     issues += check_gates(p)
     issues += check_facts(p, strict=strict)
     issues += check_relations(p)

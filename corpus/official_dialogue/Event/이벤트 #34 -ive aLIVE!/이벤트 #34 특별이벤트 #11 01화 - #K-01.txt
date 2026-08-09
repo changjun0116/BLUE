@@ -1,0 +1,13 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #K-01
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 카즈사 밴드: 살다 보니 남들 앞에서 노래할 일도 다 있고, 참……. …
+[popup:popup30] 
+[popup:popup30] 요시미 밴드: ……어라. 의외네? 흥얼거림 같은 건 되게 많이 하고 다녔을 줄 알았는데.
+[popup:popup30] 
+[popup:popup30] 카즈사 밴드: 흥얼거리는 거랑 노래는 다르니까……. 아니, 그 이전에 무슨 이미지였던 거야.
+[popup:popup30] 
+[popup:popup30] 나츠 밴드: 길게 설명해 주길 바라는 거야? [?]
+[popup:popup30] 
+[popup:popup30] 카즈사 밴드: ……아니. 내가 잘못했다……. [땀]

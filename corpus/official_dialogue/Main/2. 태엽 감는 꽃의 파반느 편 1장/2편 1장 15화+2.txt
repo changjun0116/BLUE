@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_IndoorPlaza_Night2] 
+[BG:BG_ComputerCenter_Off] 
+다음화 앞으로 단 한 걸음!

@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_PresidentsValley] 
+[BG:BG_DesertRailWay_Sunset] 
+다음화 열차포

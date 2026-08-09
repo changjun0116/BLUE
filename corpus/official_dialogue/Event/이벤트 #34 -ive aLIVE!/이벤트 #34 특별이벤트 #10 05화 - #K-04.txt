@@ -1,0 +1,15 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #K-04
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 카즈사 밴드: ……음. 방금 건 꽤 괜찮았어. 이렇게만 가자. [음표]
+[popup:popup30] 카즈사 밴드: 시험이랑 본 공연 때에도 이 정도로만 나왔으면 좋겠는데 말이지.
+[popup:popup30] 카즈사 밴드: 괜히 긴장하면 어쩌지, 하는 걱정이 좀 되는데……. [땀]
+[SE:Cartoon] [popup:popup30] 나츠 밴드: 나의 회전 회오리 드럼 스틱을 보라-!!
+[popup:popup30] 아이리 밴드: 나, 나츠 쨩……! 최소한 끝까지 치고 나서……!!
+[popup:popup30] 요시미 밴드: 셈라 먹을 생각, 있는 거 맞지?
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 카즈사 밴드: ……뭐…….
+[popup:popup30] 카즈사 밴드: ……적어도 긴장이 유지될 거 같진 않네.

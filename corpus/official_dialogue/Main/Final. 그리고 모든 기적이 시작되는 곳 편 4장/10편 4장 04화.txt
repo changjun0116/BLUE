@@ -1,0 +1,95 @@
+[BGM:149] [BG:BG_Black] 
+제4화 저항 3
+[BG:BG_CS_PV4_135] 
+치히로: 큰일이야, 해석억제한계 시간이 다시 줄어들기 시작했어……!!
+코타마: 방금 전보다 훨씬 빠릅니다……!!
+마키: 으아아아………!! 4분 58초, ……4분 11초…… 3분 19초…… 너무 빨라!!
+[BG:BG_CS_PV4_138] [SE:Beep] 
+[BG:BG_Black] 
+[BG:BG_CS_PV4_138_2] 
+[SE:Close] 치히로: 남은 시간 60초!!
+히마리 승무원: 그렇다는 건……!
+[BG:BG_Black] 
+[SE:Radio] 통신리오: ……토키!!
+[Transition] [BG:BG_RuinCity_Erode] 
+토키 모드 3 부상: 하아…… 하아……. …
+토키 모드 3 부상: ……. 크윽…….
+[BG:BG_Black] [SE:Fall] 
+[BG:BG_RuinCity_Erode] [SE:Vanish] 
+[SE:Vanish] 
+[SE:Vanish] 
+[SE:FootStep] 
+토키 모드 3 부상: 하아…… 하아…….
+[BG:BG_Black] [SE:MGShot] 
+[BG:BG_UtnapishtimBridge_V5] 
+[SE:Radio] 통신리오: 빨리…… 연결이 해제되어야만 해석억제 상태를 지속시킬 수 있어……. 빨리……!!
+[SE:Radio] 후우카: 도착했어!! 방벽 앞이야!!
+아코 승무원: 미식연구회!!!
+[SE:Radio] 하루나: 방벽의 비상해제 장치 파괴를!! 빨리!!
+아야네 승무원: 호시노 선배, 지금이에요!! [!]
+유우카 승무원: 게임개발부!! [반응]
+[Transition] [BG:BG_CS_PV4_141_2] 
+[SE:Blow] 
+호시노: 오케이!! 기다리고 있었다고. [반응]
+노노미: 네! 동쪽 비상해제 장치 파괴 완료!! [반짝]
+[Transition] [BG:BG_CS_PV4_141_3] 
+[SE:BigLaser] 
+아리스: 빛이여---!! [!]
+[Transition] [BG:BG_White] 
+[SE:BigLaser] 
+[Transition] [BG:BG_CS_PV4_141_3] 
+유즈: 파, 파괴했습니다. 서쪽 비상해제 장치도……! [반응]
+[Transition] [BG:BG_Black] 
+[SE:Earthquake] 
+[SE:Creaking] 
+[BG:BG_CS_PV4_128] 
+하루나: 후후후, 네. 방벽이 열리고 있습니다.
+이즈미: 으아아-! 그럼 저걸 부수면 되는 거지?
+준코: 얼른 해!! 이거 5초 뒤에 닫힌다고!!
+하루나: 그럼 피날레를 부탁드립니다. 아카리 씨.
+아카리: 후후후, 드디어 와장창~★ 의 시간이네요.
+[BG:BG_CS_PV4_135] 
+치히로: 서둘러…… 시간이 이제…….
+코타마: 다차원해석 억제 한계까지…… 남은 시간 9초…….
+마키: 으, 으윽…….
+하레: 빨리…… 빨리…….
+[BG:BG_Black] 
+[SE:VehicleStop] 
+[BG:BG_CS_PV4_125] 
+[SE:Reload] 아카리: 장전 완료, 조준합니다……!
+아카리: 특별한 거 한 방, 갑니다!
+[SE:Radio] 코타마: ……7초!!
+[Transition] [BG:BG_White] [SE:Boom] 
+[BG:BG_CS_PV4_126] [SE:Boom] 
+준코: 됐어!! <통신 단말기> 파괴!!!
+아카리: 네~ 뜨거울 때 드세요~
+이즈미: 으아아-- 그치만 뜨거운데? 너무 뜨거운데-!?
+[BG:BG_CS_PV4_140] 
+유우카 승무원: 연결 해제해!!
+[BG:BG_CS_PV4_138_3] 
+코타마: 1초!!
+[BGM:끔] [BG:BG_CS_PV4_137] 
+치히로: 연결 해제!!
+[BG:BG_CS_PV4_132] [SE:Spotlight] 
+[BG:BG_CS_PV4_139] [SE:Granted] 
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+[BGM:150] 
+카요코 승무원: 연결 해제 승인!! [반응]
+통신리오: 됐어!! 해석억제 안정화!! [!]
+[Transition] [BG:BG_CS_PV4_144_2] 
+[SE:Earthquake] 
+시로코 테러 언노운: ……. …
+[Transition] [BG:BG_UtnapishtimBridge_V5] 
+아유무 승무원: ……어, 어떻게 됐죠?
+모모카 승무원: 되, 된 거야……?
+린 승무원: ……네. 성공했습니다. …
+유우카 승무원: 해냈어!! 연결 해제 완료야!!!  [반짝]
+아코 승무원: 하아아……  [훌쩍]
+아야네 승무원: 하아…… 하아……  [속상함]
+모모카 승무원: 후아아아…… 십년감수했네……. [땀]
+[Transition] [BG:BG_Black] 
+[BG:BG_CS_PV4_139] 
+[BG:BG_CS_PV4_138_3] 
+[BG:BG_CS_PV4_129] 
+[BG:BG_CS_S1Final_36] 
+다음화 편리한 선택지

@@ -1,0 +1,11 @@
+[BGM:끔] [BG:BG_Black] 
+시로코 테러 언노운: 이제 선생님을 지키는 수단은 더 이상 없어.
+시로코 테러 언노운: [USERNAME] 선생님.
+시로코 테러 언노운: 이걸로…… 
+시로코 테러 언노운: 이걸로 전부…… 끝나게 될 거야.
+[Transition] [BG:BG_CS_S1Final_04] [SE:Rain] 
+[BG:BG_Black] [SE:Shot] 
+[Transition] [BG:BG_FrenapatisLobby] 
+[BGM:157] 
+시로코 테러 언노운: 전투, 시작한다. [반응]
+[SE:Radio] 블랙 아로나: 지시 확인. <싯딤의 상자> 지원 개시합니다. [!]

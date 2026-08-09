@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_WinterRoad] 
+[BG:BG_RuinCity_Erode] 
+다음화 제2 성소 공략 - 밀레니엄 폐허 지구

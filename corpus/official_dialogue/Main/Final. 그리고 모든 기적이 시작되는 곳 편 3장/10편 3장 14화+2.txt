@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_ArkCorridor] 
+[BG:BG_UtnapishtimBridge_V4] 
+다음화 아트라하시스의 방주 점령전

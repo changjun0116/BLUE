@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_RuinInside] 
+[BG:BG_RuinBuildingCorridor] 
+다음화 우리의 것이 아닌 증오

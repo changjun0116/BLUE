@@ -1,0 +1,140 @@
+[BGM:끔] [BG:BG_View_Sky2] 
+제9화 작전의 시작
+[SE:Bird] 
+(시간이 흘러 작전 당일…….)
+[Transition] [BG:BG_OccultRoom] 
+[BGM:22] 
+에리: 마스터~! 드디어 이날이 왔습니다! [재잘]
+[ns] "응? 그런데 레나가 안 보이네?"
+에리: 레나 쨩은…… 이번 일에서 빠지기로 했어요. …
+카노에: 아마 오늘은…… 여기 오지 않을 거야……. 다른 곳에서 잔다고 했거든.
+츠무기: 이해한답니다. 이번 작전은 정말 위험하니까요.
+츠무기: 또한 믿지 않는 것을 억지로 상대에게 강요하는 건, 예술의 발전에도 긍정적이지 못한 일.
+츠무기: 다양함을 인정할 수 있어야 모두가 앞으로 나아갈 수 있는 것이죠.
+[SE:Clothes] 
+에리: 뉴후후, 그럼 작전을 확인하며 밤이 되길 기다리죠. [재잘]
+[Transition] [BG:BG_View_Sky] 
+[Transition] [BGM:끔] [BG:BG_View_Sky_Night] [SE:Cricket] 
+[Transition] [BG:BG_OccultRoom_Night] 
+에리: 자. 시간이 됐습니다. 그럼 거리로 나가죠.
+[SE:Clothes] 
+[Transition] [BG:BG_Black] 
+[SE:DoorSlowOpen] 
+[Transition] [BG:BG_WildhuntCorridor_Night] 
+[SE:Cricket] 
+[BGM:247] 
+[SE:SlipperFootStep] 
+[SE:SlipperFootStep] 
+[SE:SlipperFootStep] 
+[BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_WildhuntCorridor_Night] 
+[SE:BushRusting] 
+[SE:FootStep] 
+[SE:FootStep] 
+사감대원 A: 흐아아암, 졸려……. 얼른 순찰하고 들어가서 자야지. [한숨]
+사감대원 B: 그래. 설마 오늘처럼 달이 밝은 밤에 누가 이상한 짓 하겠어? [재잘]
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:BushRusting] 
+에리: 뉴후후, 보름달이 뜨는 날엔 마력이 충만해진다는 걸 모르나 보네요. [재잘]
+츠무기: 아무튼 덕분에 감시가 느슨해진 느낌이네요. 좋은 징조예요.
+카노에: 그럼…… 흩어지자…….
+에리: 넵! 그럼 각자 지도에 표시된 구역을 잘 부탁드립니다!
+에리: 일을 마치고 무사히 합류 포인트에서 만나는 거예요!
+에리: 모두에게 마법의 가호가 함께 하길!
+[SE:Gear] 
+[SE:Run] 
+[ns] (나도 서둘러 이동하자.)
+[SE:Run] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_WildhuntStreet_Night] 
+[ns1] "우선 여기부터 시작인가?"
+[ns2] 마법진을 그릴 재료들을 확인한다.
+[=>ns1] 
+[=>ns2] 
+[SE:ShovelSand] 
+[SE:ShovelSand] 
+(지도에 표시된 장소를 파보니, 와이어 led 전구와 축광 테이프가 잔뜩 나왔다.)
+[Transition] [BG:BG_OccultRoom_Night] 
+카노에: 마법진은 led 전구와 축광 테이프를 사용해 그릴 거야.
+카노에: 전구는 신호가 가면 연쇄적으로 켜지게 해 뒀어.
+카노에: 어때, 선생? 말했던 대로 안전한 재료지? 히히……. [재잘]
+[Transition] [BG:BG_WildhuntStreet_Night] 
+[ns3] "……확실히 안전한 재료긴 하네."
+[ns4] (사감대에 들키기 전에 재빨리 마무리하자.)
+[=>ns3] 
+[=>ns4] 
+[SE:ShovelSand] 
+[SE:ShovelSand] 
+[Transition] [BG:BG_OldHouseOutside_Night] 
+[SE:Gear] 
+[SE:Run] 
+[SE:Gear] 
+[Transition] [BG:BG_WildhuntFrontGate_Night] 
+[SE:Gear] 
+[SE:Run] 
+[SE:Gear] 
+[Transition] [BG:BG_WildhuntCampus_Night] 
+[SE:Gear] 
+[SE:Run] 
+[SE:Gear] 
+[Transition] [BG:BG_Black] 
+(모두가 열심히 작업을 이어 나갔다.)
+(그렇게 모든 것이 순조롭게 진행되는 것 같았지만…….)
+[Transition] [BGM:끔] [BG:BG_OldHouseOutside_Night] 
+[ns] "휴우, 이제 남은 건 사감대 기숙사 쪽 정도네."
+사감대원: 음……? 잠깐만! 거기 누구야!
+[SE:Run] 
+[BGM:257] 
+사감대원: 어라? 당신은 샬레의 선생님? 이 시간에 여기서 뭘 하고 계신 거죠? [?]
+[s] "어…… 그, 그게 말이야……."
+[ns5] "아! 그, 그래! 화, 화단에 전구를 달면 예쁠 것 같아서……!"
+[ns6] "이것도 예술 활동의 하나인 거지!"
+[=>ns5] 
+[=>ns6] 
+사감대원: 그런 일정은 들은 적 없는데요……. …
+[SE:Confirm] 
+[SE:Radio] 사감대원: 통신보안. 여기는 올빼미 3호. 오늘 심야에 작품활동 있다는 소식 있었습니까?
+[SE:Radio] 사감대원: ……그렇군요. 알겠습니다. 이쪽에서 적절히 대응하겠습니다.
+[SE:Confirm] 
+[SE:FootStep] 
+사감대원: 선생님. 지금부터 얌전히 저의 통제에 따라주시죠.
+[ns] "크윽……!"
+[Transition] [BG:BG_Black] 
+(그 시각, 다른 아이들도…….)
+[Transition] [BG:BG_WildhuntClassRoom_Night] 
+[SE:Run] 
+[SE:Cartoon] 
+[Transition] [BG:BG_WildhuntStreet_Night] 
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_WildhuntCampus_Night] 
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Run] 
+[Transition] [BG:BG_OldHouseOutside_Night] 
+[SE:Confirm] 
+사감대원: 선생님. 지금 여기저기서 무전이 들어오는데, 404호 녀석들이랑 뭘 하고 계신 거죠? …
+사감대원: 솔직하게 말씀해 주세요. 정상참작 정도는 해드릴 테니까.
+[s] "그, 그건……!"
+[SE:BirdFlapping] 
+[SE:Bird] 까마귀: 까악! 까아아악!
+[SE:Book] 
+사감대원: 까마귀가 뭘 떨어뜨린 거지?
+[SE:Book] 
+사감대원: ……기숙사 특별 지침 문서? [?]
+사감대원: 만약 이 문서의 폐기가 용이하지 않을 경우, 1층 로비의 붉은색 전화기를 이용해 666번을 눌러주세요.
+사감대원: 그럼 전문가가 찾아가 해당 문서의 폐기를 도울 것입니다……?
+사감대원: 666번은 특수 에이전트의 비밀 회선인데 설마 유출된 건가?! [?!]
+[SE:Cartoon] 사감대원: 불길한 번호라 아무도 안 누를 줄 알았는데!
+[ns7] (뭔진 모르겠지만 지금이다!)
+[ns8] (한눈을 판 사이에 도망가자!)
+[=>ns7] 
+[=>ns8] 
+[BG:BG_Black] 
+[BG:BG_OldHouseOutside_Night] 
+사감대원: 아앗! 거기 서세요!! [스팀]

@@ -1,0 +1,36 @@
+[BGM:58] [BG:BG_EriduCityTown] 
+[SE:Drone] 
+아스나: 얏호~! 빵야빵야!
+[SE:Electric] 
+[SE:Electric] 
+[SE:Electric] 
+[SE:Boom] 
+아스나: 아하핫! 전부 화려하게 폭발하네! [재잘]
+카린: 이것으로 부순 것만 해도 벌써 30대째……가 된다만. …
+[Transition] 
+[SE:Drone] 
+카린: 여전히 끝날 기미가 보이질 않는군. [속상함]
+아카네: 네, 예상했던 것보다도 엄청 많네요.
+아카네: 덕분에 처음에 약속했던 <화려하게 날뛰고, 요란하게 소동을 일으켜 시선을 집중시킨다.> 라는 목적에는 부족함이 없지만……. …
+[BGM:끔] [BG:BG_Black] [SE:FootStep] 
+[BG:BG_EriduCityTown] 
+카린: ……! 그쪽인가! [!]
+[SE:Reload] 
+[BG:BG_Black] 
+[BG:BG_EriduCityTown] 
+[SE:Shot] 
+[Transition] 
+아카네: 어머나.
+아스나: 와~ 몸놀림이 가볍네!  [재잘]
+카린: ……역시 납시었나. …
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+토키 모드 1: 기다리고 있었습니다. 선배님들.
+[Transition] [BGM:60] [BG:BG_EriduCityTown] 
+[SE:Wind] 
+토키 모드 1: C&C 소속 콜사인 제로포. 아스마 토키. 선배님들께 인사드립니다.
+[BG:BG_EriduCityTown_Night] 
+다음화 요새도시 에리두

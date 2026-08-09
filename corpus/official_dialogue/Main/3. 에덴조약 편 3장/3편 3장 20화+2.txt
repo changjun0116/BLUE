@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_DemolitionCity] 
+[BG:BG_CityOffice_Ruin] 
+다음화 낙원의 이름 2

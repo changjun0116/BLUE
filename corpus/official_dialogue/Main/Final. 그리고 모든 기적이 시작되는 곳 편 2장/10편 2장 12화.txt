@@ -1,0 +1,42 @@
+[BGM:74] [BG:BG_Black] 
+제12화 제3 성소 공략 - 버려진 유원지
+[SE:Run] 
+[Transition] [BG:BG_CS_PV4_048] 
+[SE:Reload] 
+[SE:Reload] 
+[Transition] 
+히나: 우리도 시작한다. 준비해.
+아리스: 네! 모두들 보스 앞에서 만나는 겁니다!
+[Transition] 
+미도리: 으, 으응. 조심해, 아리스 쨩…….
+사키: 그런데 저 둘이서만 정말 괜찮을까……?
+미야코: ……네. 문제없을 겁니다.
+[Transition] [BG:BG_Black] 
+유즈: 그, 그럼……
+유즈: 아, 아방가르드군…… 출동! [!]
+[SE:Confirm] 
+[SE:Beep] 
+[SE:Tank] 
+[Transition] [BG:BG_Amusement_Erode] 
+[SE:Close] [popup:popup92] 
+[popup:popup92] 사키: 저건 뭐야?! [?!]
+[popup:popup92] 아리스: 나왔습니다! 저번에 동료가 된 아방가르드군입니다!! [반응]
+[popup:popup92] 
+[popup:popup92] 
+[BG:BG_Black] 
+[BG:BG_Amusement_Erode] 
+[SE:Radio] 코토리: 오오-! 드디어 여기서 아방가르드군 Ver.3의 등장인가요?
+코토리: 참고로 Ver.1은 리오 회장의 오리지널, Ver.2가 저번에 베리타스가 개조한 것이고, 이건 무려 유즈 전용기체인 Ver.3입니다! [재잘]
+코토리: 아방가르드군 Ver.3의 특징이라면! 프레임 단위로 입력이 가능한 유즈의 동체 시력에 맞게 특수 제작된 컨트롤러로 조종할 수 있다는 것이에요! [!]
+[SE:RetroSuccess] 아리스: 그렇습니다! UZQueen 전용기체인 것입니다!
+히나: 음…….
+[SE:Radio] 유즈: 으으…… 부담이…….
+우타하: 코토리! 설명은 그만하고 이쪽에 데이터 결과 좀 해석해 줘!
+코토리: 앗, 또 다른 누군가가 저의 설명을 필요로 하는군요! 그럼 저는 이만! 무운을 빕니다, UZQueen!
+[SE:Confirm] 
+히나: ……그럼 시작하지. [반응]
+유즈: 네, 네……! [?!]
+유즈: 제3 성소 공략…….
+[BG:BG_Black] 
+[Transition] [BG:BG_Amusement_Erode] 
+유즈: 시작하겠습니다……!!

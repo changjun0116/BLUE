@@ -1,0 +1,18 @@
+[BGM:끔] [BG:BG_Black] 
+[Transition] [BGM:142] [BG:BG_CS_PV4_028_2] 
+[Transition] [BG:BG_CS_S1Final_05] 
+[Transition] [BG:BG_Wilderness_Erode] 
+[BG:BG_RailWay_Erode] 
+[BG:BG_AriusCampus] 
+[BG:BG_DemolitionCity] 
+[BG:BG_RiversideRoad_Erode] 
+[BG:BG_RuinCity_Erode] 
+[Transition] [BG:BG_HQ_Erode] 
+[SE:FootStep] 
+린: 모든 자치구의 방어 작전 완료.
+린: 모든 성소의 <수호자> 공략 준비 완료. [반응]
+린: 그럼 이것으로 <거짓된 성소 공략전>의 총공격 준비는 모두 끝마쳤습니다.
+린: 곧 모든 성소의 총공격을 시작하기 위한 카운트 다운을 시작하겠습니다.
+린: 제 신호를 기다려주십시오, 선생님.
+[s] "알겠어, 신호 부탁할게, 린 쨩!"
+린: ……네!

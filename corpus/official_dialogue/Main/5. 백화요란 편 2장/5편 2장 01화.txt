@@ -1,0 +1,109 @@
+[BGM:끔] [BG:BG_Black] 
+제1화 닿지 못한 옷자락
+[SE:Cherryblossom] 
+[Transition] [BG:BG_HyakkiyakoObservatory] 
+[Transition] [BG:BG_HyakkayouranGarden] 
+[Transition] [BG:BG_KendoDojo] 
+[BG:BG_Black] 
+[SE:Taiko] 
+[BG:BG_KendoDojo] [SE:Taiko] 
+[BGM:231] 
+나레이션 백화요란 부원: ……백화요란 분쟁조정위원회 1학년, 고료 나구사.
+[SE:FootStep] 
+[BG:BG_Black] [SE:Taiko] 
+나레이션 백화요란 부원: ……그리고, 백화요란 분쟁조정위원회 1학년, 나나카도 아야메.
+[SE:FootStep] 
+[BG:BG_KendoDojo] 
+[BG:BG_Black] 
+나레이션 백화요란 부원: 두 사람 모두 앞으로.
+[Transition] [BG:BG_View_Sky] 
+나레이션 백화요란 부원: 예로부터 전해 내려오는 백화요란의 관례에 따라—
+나레이션 백화요란 부원: 자, 정정당당하게.
+[BG:BG_KendoDojo] [SE:Wind] 
+[BG:BG_Black] 
+[SE:Taiko] 
+[BG:BG_White] 
+나레이션 백화요란 부원: 승부!
+[Transition] [BG:BG_KendoDojo] 
+[SE:Blow] 
+[SE:Gear] 
+[SE:Run] 
+나구사ND: ……빈틈. [반응]
+[BG:BG_Black] 
+[SE:Rapid] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[BG:BG_KendoDojo] [SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[BG:BG_Black] 
+[SE:Run] 
+[BG:BG_KendoDojo] 
+아야메: 머리—! [!]
+[BG:BG_Black] 
+[Transition] [SE:Hit] 
+[SE:Hit] 
+[BG:BG_KendoDojo] [SE:Fall] 
+나구사ND: ……윽.
+[SE:Cartoon] 나레이션 백화요란 부원: 나나카도 아야메, 승!
+[SE:FootStep] 
+아야메: ……이걸로 201전, 201승. 전승인가. [한숨]
+아야메: 이번에도 좋은 대련이었어. 고마워, 나구사.
+[SE:Gear] 
+나구사ND: 우으, 우으으…… [속상함]
+아야메: 나, 나구사 쨩?
+나구사ND: 아야메에게 또 지고 말았어……
+아야메: 우, 울지 마. 나구사 쨩도 충분히 잘했으니까! [땀]
+나구사ND: 하지만…… 이런 실력으로는 아야메에게 도움이 될 수 없는 걸.
+나구사ND: 그렇게 오랫동안 단련했지만 여전히 아야메의 옷깃조차 스치지 못하다니…… 이런 내가 너무 한심해…… [세로선]
+아야메: 자책하지 마. 그래서 너를 돕기 위해 내가 곁에 있는 거잖아. [반응]
+[SE:FootStep] 
+[BG:BG_Black] 
+[SE:Gear] 
+아야메: 자, 내 손 잡아.
+[Transition] 
+아야메: 네가 넘어지더라도 언제든 손을 내밀어 줄 수 있도록 곁에 있어 줄게.
+나구사ND: 내가 도움이 되기는커녕 네 발목만 잡는다 해도?
+아야메: 물론이야.
+나구사ND: 나는 무슨 일이 있으면 울음부터 터트리는 울보인데도?
+아야메: 알고 있어.
+나구사ND: 우유부단한 성격 탓에 중요한 순간에는 얼어붙기 일쑤인데—
+아야메: 괜찮아. 그러니까 나는 너를—
+[BG:BG_Black] 
+[BGM:끔] [SE:Glitch] 
+[SE:Glitch] 
+아야메: 단 한 번도 친구라고 생각한 적이 없었어.
+[SE:Glitch] 
+[SE:Glitch] 
+[SE:Glitch] 
+[SE:Glitch] 
+[SE:Glitch] 
+[SE:Glitch] 
+[SE:Glitch] 
+[BG:BG_Black] 
+[BG:BG_Black] [SE:Bedding] 
+[Transition] [BG:BG_HyakkayouranTatamiRoom_Night] 
+[SE:Gear] 
+나구사ND: ………!
+[BGM:92] 
+나구사ND: 하아, 하아…… 꿈이었구나…… [속상함]
+나구사ND: 아직도 아야메의 옷깃이 손에서 빠져나가는 감촉이 생생한데, 이게 꿈이라니.
+[SE:Glitch] 
+[BG:BG_Black] 
+나구사ND: ……윽.
+[Transition] [BG:BG_HyakkayouranTatamiRoom_Night] 
+나구사 각성ND: 아파…… [속상함]
+나구사 각성ND: ……날이 지날수록 팔이 안쪽에서 타들어 가는 것 같아.
+나구사 각성ND: 그때 아야메를 붙잡았더라면 애초에 이런 고통을 느낄 필요도 없었을 텐데.
+나구사 각성ND: 우으으……
+나구사 각성ND: ……미안해, 아야메. [속상함]
+나구사 각성ND: 정말 미안해……
+[Transition] [BG:BG_Black] 
+나구사 각성ND: 내가 아무짝에도 쓸모없는 나라서.
+나구사 각성ND: 너를 붙잡을 힘조차 없는 나약한 나라서……
+[BGM:끔] 
+나구사 각성ND: 정말로 미안해, 아야메……
+[BG:BG_TraditionalCorridor_Night] 
+다음화 새로운 괴담

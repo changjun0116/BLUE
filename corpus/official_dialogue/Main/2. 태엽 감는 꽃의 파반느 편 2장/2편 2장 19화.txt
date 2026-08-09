@@ -1,0 +1,217 @@
+[BGM:137] [BG:BG_EriduCityTown_Night] 
+제19화 치트 플레이어
+[SE:Boom] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [SE:Henshin] 
+[Transition] 
+네루: ……!! [!]
+[ns] "C&C 전원이 공격을 퍼부어도…… 상처 하나 없이……."
+통신치히로: 특수금속을 사용한 내구력의 증대…… 아니, 단순히 버틴다. 수준의 이야기가 아니야. …
+통신치히로: 능동적으로 모든 공격을 방어하고 무력화시키고 있어.
+[SE:Loading] 
+[SE:Motor] 
+[SE:Henshin] 
+통신치히로: 투사체는 전부 격추하고, 사각에서 일어나는 공격은 전부 회피 기동으로 피해낸다.
+통신치히로: 잠깐만, 이상해. 이 데이터량은…… 말도 안 돼…….
+통신치히로: 요새도시 에리두 전역의 전력과 네트워크 연산 기능이 전부 저 정체불명의 <기체>에 집중되고 있어……!
+통신치히로: 이 정도의 데이터량과 연산 기능으로 강화된 성능이라면…… 사실상 이미 그 수준은…… 가까운 미래를 예지하고 확정 짓는 것조차 가능할 정도…… …
+[s] "미래를 예지하는 능력, 이라고……?"
+[SE:Cartoon] 모모이: 뭐, 뭐야! 그런 최종보스나 가지고 있을 법한 사기 능력은?!
+미도리: 그런 건 단순한 치트잖아요!
+유즈: 아, 아으……. [속상함]
+통신치히로: 이래서야 이미 전략과 전술을 논할 단계의 레벨이 아니야…….
+통신리오: 유일한 변수. 선생님의 지휘 능력을 빼앗는 것으로 종지부를 찍겠어.
+토키 모드 3: 예스, 맴.
+통신치히로: 선생님! 도망쳐! 회장이 노리는 대로 흘러가면 끝장이야! [!]
+[s] "큭……! 하지만!"
+[ns] (어쩌지?! 어떻게 하면 이 상황을 타개할 수 있지……?!)
+[BGM:끔] [SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] 
+아카네: 선생님…… 상대는 육…… 상, 전용의…….
+[SE:Fall] 
+[BG:BG_EriduCityTown_Night] 
+[ns] "!!"
+[ns] "……네루! 장소를 바꾸자!"
+네루: 뭐?! [?!]
+[s] "목표는…… 옥상이야!"
+네루: ……!! [!]
+네루: 하……! 알았다고! 선생!
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+네루: 그럼 선생을 붙잡고 뛸 테니까. 혀 깨물지 않게 이 악물라고!
+[Transition] [BG:BG_Black] 
+[BGM:75] 
+[SE:Run] [ns] "우왓?!"
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+리오: 여기서 도망을 치다니……! 토키! 쫓아!
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_EriduCityTown_Night] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_IndoorPlaza_Night3] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] 
+[SE:Ladder] 
+[SE:Ladder] 
+[SE:Ladder] 
+[SE:Ladder] 
+[BGM:끔] [SE:PrisonDoor] 
+[Transition] [BG:BG_EriduTowerRooftop_Night] 
+[SE:DustWind] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Henshin] 토키 모드 3: 목표물을 추격한 끝에 현장에 도착, 옥상에 올랐습니다.
+통신리오: 도망치기 위해 고른 곳이, 하필이면 건물의 옥상이라니.
+통신리오: ……좁은 곳이라면 토키를 상대할 수 있다.
+통신리오: 샬레의 선생, 당신은 그렇게 판단한 모양이지?  [?]
+[s] "아니, 겨우 그런 걸 노린 게 아니야."
+[ns] "네루!"
+
+[SE:Run] 
+[BGM:74] [BG:BG_Black] 
+토키 모드 3: ……머리 위!
+네루: 하!
+[SE:Rapid] 
+[BG:BG_EriduTowerRooftop_Night] 
+토키 모드 3: 소용, 없습니다! 바로 회피기동을……! [!]
+[SE:FootStep] 
+[SE:FootStep] 
+네루: 물론 그 잘난 장난감이라면 열불 터지게 이리저리 잽싸게 튀겠지만 말이야.
+네루: 그건 어디까지나 땅 위에 있을 때의 이야기잖아?
+네루: 하지만 반대로 하늘에 있을 때라면 어때?! [!]
+토키 모드 3: ……?! [?!]
+[BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_EriduTowerRooftop_Night] [SE:Rappel] 
+[BG:BG_Black] 
+[BG:BG_CS_Millenium_42] [SE:Boom] 
+[SE:DustWind] 
+토키 모드 3: ……건물 밖으로 튕겨 나갔……?
+[Transition] [BG:BG_CS_Millenium_43] [SE:Rappel] 
+네루: 어이어이, 설마 하늘을 나는 것까지 가능하다고 하진 않겠지? 앙?
+[SE:Wind] 네루: 어디, 그 거구로 추락하는 도중에도 도망칠 수 있는지 보자고!! 짜샤!
+[Transition] [BG:BG_EriduCityTown_Night] 
+[SE:Run] 
+모모이: 하아하아……! 어디야?! 어디로 갔지?! [땀]
+미도리: 네루 선배랑 선생님이 향한 방향은 분명 이곳……. …
+유즈: ……!! 저, 저기! 모모이! 위에……! [!]
+[Transition] [BGM:49] [BG:BG_Black] 
+[SE:Clink] 
+[BG:BG_CS_Millenium_44] 
+[BG:BG_Black] [SE:MGShot] 
+[BG:BG_CS_Millenium_44] 
+[SE:Cartoon] 네루: 으랴아앗!
+[BG:BG_Black] [SE:Rapid] 
+토키 모드 3: 피탄 대미지 경미……!
+[SE:Beep] 토키 모드 3: 추락 도중에 발생하는 중력 가속도에 대한 연산 보정 개시.
+토키 모드 3: 에리두의 백업이 있는 이상…… 추락하고 있을지라도 움직임에 문제는 없습니다.
+토키 모드 3: 대응 사격을 개시합니다.
+[BG:BG_CS_Millenium_44] [SE:MGShot] 
+네루: 앗뜨뜨뜨!! 뭐냐고! 진짜?!
+네루: 무거운 쇳덩이를 입고도 미끄러지면서 도망친다니……?!
+네루: 아니아니아니!! 진짜! 사기 치고 있네! 이 자식!!
+토키 모드 3: 네루 선배.
+토키 모드 3: 여기서 마무리를 짓겠습니다.
+[SE:Reload] 
+토키 모드 3: 발ㅍ………!
+[SE:Cartoon] 네루: 멍청하게 당해주고만 있을까 보냐……!
+[SE:Rapid] 
+[BG:BG_EriduCityTown_Night] 
+유즈: (방금……!) [!]
+[BG:BG_Black] 
+네루: 뒤가 텅 비어있……!
+토키 모드 3: 연전에 이은 대미지……… 제로.
+토키 모드 3: 대응, 재개합니다.
+네루: ………?!?!
+[BGM:끔] [BG:BG_CS_Millenium_44_2] [SE:MGShot] 
+[Transition] [BG:BG_White] 
+[BG:BG_Black] [SE:StrongWind] 
+[Transition] 
+[BG:BG_EriduCityTown_Night] [SE:Boom] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] "하아…… 하아……! 네루!"
+네루 부상: ……선생, 그 망할 놈의 후배 녀석은?
+[s] "토키는 아직…… 그보다, 네루?! 괜찮아?! 너 상처가……!"
+네루 부상: ……아아. [반응]
+네루 부상: 이 정도는 아무것도…….
+[SE:Fall] 
+[ns] "네루?!"
+[Transition] 
+모모이: 네루 선배! [!]
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [SE:FootStep] 
+[BGM:137] 
+모모이: 마, 말도 안 돼……. 쇳덩어리를 입고 빌딩에서 떨어졌는데……. …
+유즈: 상처 하나 없는……. 모습……이라니……. [땀]
+통신리오: 애당초 <무장>은 앞으로 찾아올 키보토스의 위협을 대비해 만든 물건. [반응]
+통신리오: 요새도시의 기능과 능력을 전부 집결한 그 성능은── 요컨대 요새도시 그 자체라 해도 과언이 아니야.
+통신리오: 나아가…… 이번 경우처럼 너희 C&C가 나를 배신했을 때를 대비하여 준비한 대응책이기도 했지.
+통신리오: 네루, 너는 분명 우수하지만…… …
+통신리오: 너와, 네가 이끄는 C&C 멤버들은 내게 있어 불안 요소이기도 했어.
+통신리오: 그렇기에 대비를 해둔 거야.
+[s] "이것이 <무장>이 가진…… 진가."
+통신리오: 토키, 샬레의 선생을 회수해. [반응]
+토키 모드 3: ……예스. 맴.
+[BG:BG_Black] [SE:Electric] 
+[BG:BG_EriduCityTown_Night] 
+토키 모드 3: 이건, 기체에 대미지가……? [?]
+통신치히로: 빈틈……! 모모이! 이때야! 우타하에게 받았던 그걸……! [!]
+모모이: 아……! 알았어! [반응]
+[SE:Equip] 
+[BGM:끔] 
+모모이: 이야아압!! [!]
+[Transition] [BG:BG_White] [SE:Magic] 
+[SE:Run] 
+[Transition] [BG:BG_EriduCityTown_Night] 
+토키 모드 3: 목표물의 도주를 확인. 쫓을까요? [반응]
+통신리오: 아니…… 그럴 필요까진 없겠지.
+통신리오: 우리의 목적은 남은 시간까지 이곳을 방어하는 것뿐이니까.
+토키 모드 3: ……알겠습니다.
+통신리오: 하지만 또다시 재정비를 하고, 마음을 다잡고 돌아올 거야.
+통신리오: 저들은 그런 자들이니까.
+통신리오: 그럼 그때야말로……. …
+[Transition] [BG:BG_Black] 
+통신리오: ───전부 끝을 내면 돼.
+[BG:BG_GameDevRoom_Night] 
+다음화 게이머로서, 친구로서

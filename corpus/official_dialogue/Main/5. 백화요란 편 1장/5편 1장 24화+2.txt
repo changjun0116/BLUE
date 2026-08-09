@@ -1,0 +1,260 @@
+[BGM:끔] [BG:BG_Black] [SE:Rapid] 
+[BGM:20003] [BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Blow] 
+유카리: 꺄악?! [?!]
+렌게: 크으윽?! [땀]
+키쿄: ………! [속상함]
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+[ns] (끝없이 늘어나는 데다가…… 기세가 전혀 줄어들질 않아……!)
+[BG:BG_Black] 
+[SE:FootStep] 
+슈로: 닥쳐.
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] 
+[SE:Cartoon] 슈로: 전부 다! 닥쳐닥쳐닥쳐닥쳐!!
+슈로: 소용없어. 너희들이 무엇을 하든, 쓰러트릴 수 없어.
+슈로: 제아무리 번지르르한 말을 떠들어대도.
+슈로: 이 이야기를 역전하겠다고 발버둥을 친다 해도.
+슈로: 이미 말했잖아. 이야기의 절대적인 전제 조건은 비틀 수 없어. 처음부터 그건 이번 이야기에서 결정된 사항이니까. [반응]
+[BG:BG_Black] 
+슈로: <자격>이 없는 자는 <백물어>를 쓰러트릴 수 없다.
+슈로: 이건 그러한 이야기. 첫 단추를 꿰던 시작부터 모든 결말이 정해져 있던 이야기.
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+슈로: 그래…… …
+슈로: ────<백화요란의 부장>이 돌아오지 않는 이상, 아야메가 없는 이상…….
+[SE:BoomEffect] 슈로: 네놈들도 아야메와 마찬가지로 내 백물어를 이용해 전부 황혼으로 떨어 트려………!!!!
+[BG:BG_Black] 
+[BGM:끔] [SE:Reload] 
+[BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Shot] 
+[BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+슈로: 뭐야……?
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[SE:FootStep] 
+슈로: 뭐냐고. 
+슈로: 응? 저기~ 대체 어떻게 된 거야?
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] 
+슈로: 분명 궁지에 몰렸었잖아요.
+슈로: 제가 당신에게 몇 번이고 말해, 마음을 꺾었잖아요.
+슈로: 그런데.
+[SE:Gear] 
+슈로: 보라고요. 나구사 쨩. 당신의 꼬라지를.
+슈로: 다리는 후들거리고. 얼굴엔 눈물 콧물이 가득한 주제에.
+슈로: 지금이라도 도망치고 싶어 어쩔 줄 몰라 하는 주제에.
+[BGM:끔] [BG:BG_Black] 
+[SE:Gear] 
+[Transition] 
+[BG:SpineBG_SC51000_02] 
+슈로: 뭘, 이제와서 그런 <부장>이 된 것 같은 행동을 하고 있는 거야……? 나구사 쨩……!
+[SE:BoomEffect] 슈로: 여기까지 와서 무슨 염치로…… 아야메의 흉내 따위를 내고 있는 거냐고!
+[BG:SpineBG_SC51000_02] 
+[log=나구사ND]난, 아야메가 아니야.[/log]
+[BGM:190] [BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]난 [wa:2600]아야메가 될 수 없어.[/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]부족한 내가 손을 뻗으면,[wa:400] [/log]
+[log=나구사ND]모두, [wa:1550]망가질 뿐.[wa:580] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]그래서 무서웠어.[/log]
+모두 내 잘못이라고.[wa:280] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]전부 내 잘못이라고.[wa:80] [/log]
+[log=나구사ND]비난받는 게……[wa:640] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]모두에게 진짜 모습을 [wa:900]들킬까 [wa:2570]무서웠어.[wa:200] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]하지만──[/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]그 이상으로…… [wa:2620]아야메 때와 마찬가지로……[wa:160] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]유카리를……[/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]키쿄를…… [wa:2160]렌게를…… [wa:1790]모두를 잃는 게, [wa:1630]더 무서워! [wa:50] [/log]
+슈로
+[7cd0ff]화조풍월부[-]
+[SE:Tampe] [log=슈로]나[wa:500]구……[wa:1000]사……![/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]네 말이 맞아. [wa:2200]슈로.[/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]내가 할 줄 아는 건 [wa:2000]고작 <연기>뿐.[wa:80] [/log]
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]지금도 간신히 버티고 서서, [wa:2830]거짓된 나를 연기할 뿐이야.[wa:120] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]하지만, [wa:1870]이런 나라도, [wa:2930]모두를 지킬 수 있다면……[wa:320] [/log]
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]손가락질을 받더라도, [wa:3360]<연기>를 계속하겠어.[wa:200] [/log]
+[BG:SpineBG_SC51000_02] 
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]……백화요란의 부장 대리, [wa:2920]고료 나구사라는 역할을,[/log]
+나구사
+[7cd0ff]백화요란 분쟁조정위원회[-]
+[log=나구사ND]계속해서![/log]
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] 
+[SE:Gear] 
+나구사ND: 그러니 유카리, 렌게, 키쿄…… 그리고 선생님.  …
+나구사ND: 부디, 도와줘.
+유카리: 네! [반짝]
+렌게: 그 말을 얼마나 기다리고 있었는데! [반응]
+키쿄: ……응.
+[Transition] [BG:BG_White] 
+[ns] "응. 얼마든지."
+[BGM:195] [BG:BG_HyakkiyakoLanternSquare_Ruin] 
+슈로: ……! [?!]
+[SE:Tampe] 슈로: 아직, 아직이야……!
+[SE:Gear] 
+유카리: 앗! 수상한 행동은 용납할 수 없사와요! [!]
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+슈로: 어차피 네 녀석들의 총알은 내게 통하지 않아…… …
+슈로: 그것은 괴서를 지닌 나에게 있어 불변의 진리……! 하! 처음부터 무의미한……!
+[BG:BG_Black] 
+[ns] "지금이야!"
+[BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Rapid] 
+슈로: 아, 욱……?! [?!]
+슈로: 어, 떻게, 공격이……!
+[BG:BG_Black] 
+[SE:Gear] 
+[Transition] [BG:BG_HyakkiyakoLanternSquare_Ruin] 
+[SE:Gear] 
+나구사 각성ND: ……….
+슈로: 자격……? 정말……로?
+슈로: 나구사 쨩…… 나구사 쨩 따위가……!
+슈로: 겨우, 마음가짐을 바꿔 먹은 것, 그 행위 하나로…… 괴서의 신비에 닿는, 다고? …
+나구사 각성ND: 하앗! [!]
+[SE:Rapid] 
+[SE:BoomEffect] 슈로: 크, 앗! 아니! 아직이야!
+[BG:BG_Black] 
+[SE:Flick] 
+[SE:Book] 
+[SE:Book] 
+[SE:Book] 
+[SE:Book] 
+[SE:Book] 
+[BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+슈로: 나의 백물어라면………!
+[ns] "렌게! 부탁할게!"
+렌게: 하! 맡겨만 줘!
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+[SE:Boom] 
+[SE:Vanish] 
+슈로: 뭣?! 한순간에……?! [?!]
+[BG:BG_Black] 
+[SE:Reload] 
+[BG:BG_HyakkiyakoLanternSquare_Ruin] [SE:Blow] 
+[SE:FootStep] 
+렌게: 백화요란의 돌격대장. 후와 렌게. [반응]
+렌게: 백화요란 분쟁조정위원회에서 사격술을 단련해 오기를 2년.
+렌게: 이쪽이 청춘을 바쳐 갈고 닦아온 백화요란식 사격술 앞에서 머릿수 따윈 무의미하다는 걸 아는 게 좋을 거다! [!]
+슈로: 제기이이일! [속상함]
+[SE:Run] 
+[Transition] 
+[SE:Run] 
+슈로: 우선은 뒤로 빠져나가서!
+슈로: 퇴로에서……?!
+???: 시야가 차단되었다고 판단한 순간, 우선 퇴각을 선택. 이후 안전을 확보한 뒤에 백물어를 불러내겠다……는 심산이겠지만.
+[SE:Gear] 
+키쿄: 미안하지만 너의 단순한 사고를 읽는 건, 식은 죽 먹기보다도 쉽거든.
+슈로: 웃기지 마! 키류 키쿄! 
+슈로: 어차피 네놈의 공격은, 내게 통하지도……!
+[BG:BG_Black] 
+[SE:Rapid] 
+[SE:Boom] 
+[SE:Blow] 
+슈로: 어……?! 바닥이……?
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+키쿄: 공격이 통하지 않는다고 해서 뭐? 그럼 딛고 있는 바닥을 쏴서 넘어트리면 될 일이잖아?  [?]
+키쿄: 설마 괴서를 가지고 있으니 하늘도 날 수 있다고까진 하지 않겠지?
+[SE:Gear] 
+[SE:BoomEffect] 슈로: ……! 그래. 카타시로……! 카타시로라면……! 
+슈로: 만들다 만 것이라 할지라도! 그것이라면! [!]
+[SE:Wind] 
+슈로: ……없어? 어째서?
+[SE:FootStep] 
+유카리: 카타시로라면…… 이미 이 자리에 없사와요. [반응]
+유카리: 소녀의 <감정>을, 더 이상 당신 멋대로 하도록 내버려 두지 않겠다. 결심했으니까.
+슈로: ……카데노코지 유카리. …
+유카리: 네, 저 카데노코지 유카리.
+유카리: 백화요란 분쟁조정위원회의 일원으로서…… 
+유카리: 야부키 슈로── 당신을 체포하겠사와요! [!]
+[SE:Tampe] 슈로: !!
+[SE:Book] 
+[SE:Shot] 
+[SE:Shot] 
+슈로: 크……윽……!
+나구사 각성ND: 더 이상의 저항은 무의미해. [반응]
+슈로: 어째서야……?
+슈로: ……아까까지만 해도 서로를 헐뜯고, 비방하고, 싸우고 있었잖아요?
+슈로: 자신을 상처 입힌 거짓말에 대해 성토하고, 상대를 비난하고 있었잖아요? [?]
+슈로: 그런데 이제와서…… 싸울 수 있다고? 어째서? 어째서죠? 대체 왜……?
+나구사 각성ND: ……지금이라도 늦지 않게, 마주 보고 싶다고 생각했으니까. …
+나구사 각성ND: 설사 그것이 <연기>에 지나지 않을지라도. 
+나구사 각성ND: 백화요란으로서 모두를 마주하고 싶었으니까──
+유카리: 네! 그렇사와요! [반짝]
+슈로: ……!!!
+[ns] "이걸로 끝이야. 슈로."
+슈로: 샬레의 선생, 까지…… 
+[BG:BG_Black] 
+[BGM:끔] 
+슈로: 하, 하하.
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+슈로: 아하핫, 아하핫!!
+슈로: 아하하하하하하하하핫!!! [재잘]
+슈로: 나구사 쨩………
+[SE:BoomEffect] 슈로: 나구-사아아!! 쨔아앙!
+[BGM:178] 
+슈로: ……그래. 좋아. 좋다고. 정말 정말 마음에 안 들지만……!
+슈로: 이번 이야기만큼은 네놈들의 승리야…… 그런 결말……이라고 납득, 하겠어.
+슈로: 하지만…… 아직 전부 끝난 건 아니야.
+슈로: 다음번엔 반드시…… 나의 손으로…… 
+슈로: 코쿠리코 님에게 바칠 <백물어>를………
+[SE:Gear] 
+[ns] "잠깐! 모두 조심해!"
+[BGM:끔] 
+[BG:BG_Black] 
+[SE:TearDoll] 
+[BG:BG_HyakkiyakoLanternSquare_Ruin] 
+렌게: 저 녀석 갑자기 책을?! [?!]
+[SE:Boom] 
+[Transition] [BG:BG_White] [SE:Magic] 
+[SE:BoomEffect] 
+[BG:BG_CS_PV4_5_25] 
+다음화 지금 당신에게

@@ -1,0 +1,59 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Rapid] 
+[Transition] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[BGM:1202] 
+에이미: 방어 부대와 강하 부대 합류 완료. 현재 마지막 교전 중. [!]
+[Transition] [BG:BG_White] 
+[BG:BG_CS_PV4_052] [SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+네루: 하하하하하-! 꽤 하잖아, 네 녀석! 마음에 들었어!
+츠루기: 캬하하하하-!
+[Transition] [BG:BG_DestructionFrontPublic] 
+에이미: ……. 신났네, 두 사람. [...]
+이치카: 이건 꽤 희귀한 장면이지 말임다. 흐음. [속상함]
+카린: 으, 으음.
+아카네: 하지만 그래도…….
+[Transition] 
+[SE:Army] 
+[SE:Army] 
+아카네: 적들의 숫자는 줄어들지 않고 있어요.
+아카네: 끝이 없겠는걸요, 이거……. [땀]
+[BG:BG_White] 
+[BGM:끔] [SE:Spotlight] 
+[SE:Flick] ???: ……수고했네, 제군들!
+[BG:BG_DestructionFrontPublic] 
+아카네: 으, 으응? [?]
+[SE:Army] 
+[BGM:84] [SE:Army] 
+이치카: 어라…… 저 교복은…….
+아카네: 붉은겨울……? [?]
+[SE:Salute] 
+[SE:FootStep] 
+체리노: 이 몸이 바로 체리노! [반응]
+[SE:Cartoon] 체리노: 붉은겨울의 학생회장이자, 미화부장이자, 서기장이자 청소부장이자, 선도부장이자 급식부장인 중요하신 몸이다!!
+체리노: 콤라드의 부탁으로 제군들을 도우러 온 것이야! 이 몸은 중요하신 몸이니 이런 중요한 일에 빠질 수 없는 법이지! [!]
+[BGM:끔] [SE:Wind] 
+[Transition] 
+[BGM:3] 
+카린: …….
+츠루기: …….
+이치카: 어…… 굉장한 악세서리…….
+아스나: 수염?! 아하하하! 굉장해! 뭐야, 저거? [재잘]
+네루: (뭐야, 저 수염……?! 엄청 멋지잖아!?) [!]
+에이미: ……. …
+아카네: 그러니까…… 지원군이 도착한 거네요? [?]
+[Transition] [BGM:끔] [BG:BG_CS_PV4_051] 
+[BGM:1203] 
+에이미: 응. 붉은겨울의 지원군 확인했어. 이제 해볼 만하겠네.
+네루: 좋아, 그럼 다시 시작해 보자고!
+츠루기: 킥킥킥…….
+[Transition] [BG:BG_CS_PV4_053] 
+체리노: 제군들! 전열을 가다듬어라!
+체리노: 지금부터 붉은겨울의 총력전을 시작한다!

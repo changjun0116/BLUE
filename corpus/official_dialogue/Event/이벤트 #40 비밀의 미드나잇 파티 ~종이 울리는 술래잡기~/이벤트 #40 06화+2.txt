@@ -1,0 +1,158 @@
+[BGM:101] [BG:BG_UndergroundPassage_Night] 
+코유키 파자마: 하아, 하아……. 진짜……. [땀]
+코유키 파자마: 진짜 다 끝나는 줄 알았어요……. 이번에는…….
+[s1] "오늘따라 뛰는 일이 많네."
+[s2] "어떤 의미로는 제대로 벌받고 있네."
+[=>ns1] 
+[=>ns2] 
+코유키 파자마: 그러고 보니 베리타스 분들이랑은 연락되시나요? 지하 깊은 구간은 지난 것 같은데. [?]
+코유키 파자마: 슬슬 연락이 돼야 되는 거 아닌가요?
+코유키 파자마: 혹시 길을 잘못 들었다거나, 뭔가 잘못됐다거나…….
+코유키 파자마: ……어쩌면……!! [!]
+[SE:Radio] 
+코타마 파자마: 아니요. 잘 들립니다. 두 분 모두 제대로 도착하신 것 같네요. [반응]
+코타마 파자마: 이제 그 앞의 문을 열고 지상으로 올라가시면, 세미나 소유라고 할 수 있는 토지로부터는 완전히 빠져나가는 것입니다.
+코타마 파자마: 그 옆쪽으로 더 나아가면 작은 길이 하나 더 있지만, 지금까지의 통계상으론 그 문이 가장 사용된 적이 적은 문입니다.
+하레 파자마: 이런저런 일들이 많았지만, 그래도 어떻게든 해내긴 해내네. 수고했어, 선생님. [음표]
+하레 파자마: 조금만 기다려 줘. 지금 곧 마키에게 연락해서 문을 열라고 할 테니까.
+하레 파자마: 그럼 연락을…….
+[BGM:끔] [SE:Typing] 
+하레 파자마: 음? 이게 무슨 소리지……?
+[s3] "……? 소리? 무슨 소리?"
+[s4] "아무 소리 안 나는데?"
+[=>ns3] 
+[=>ns4] 
+하레 파자마: 아, 아니. 그쪽이 아니라……. 이쪽의…….
+[SE:DoorSlowOpen] 
+[SE:SlipperFootStep] 
+하레 파자마: 으, 으응……!? 어……!?
+하레 파자마: ……어……? [...]
+하레 파자마: ………….
+하레 파자마: ……부부장!?!? [?!]
+코타마 파자마: 치, 치히로!? 치히로……! 어, 어째서 여기에……!!
+코타마 파자마: 아, 아닙니다. 이, 이건 아무것도……!! [땀]
+[SE:Radio] 
+[ns5] "치히로라고……!?"
+[ns6] "무슨 일이야! 하레! 코타마……!!"
+[=>ns5] 
+[=>ns6] 
+하레 파자마: 이, 이건 말할 수 없어! 비밀 작전……! 비밀 작전이라고……!!
+코타마 파자마: 설마……! 함정이었던 겁니까, 치히로!! 이런 식으로 함정을 파다니……!!
+하레 파자마: 작전 취소, 작전 취소!! 함정이야!! 모두 자리에서 피신-!!
+코타마 파자마: 으아아앗-!! 강제 종료-!!!
+[SE:HangUp] 
+코유키 파자마: 어……. 어, 음……. [...]
+코유키 파자마: 서, 선생님……? 이건 대체…….
+[SE:PrisonDoor] 
+코유키 파자마: ……! 때마침 문이……! [!]
+코유키 파자마: 어쩔 수 없어요, 선생님! 저쪽 두 분은 뭔가 일이 잘 안 풀린 것 같지만, 그래도 저희는 어떻게든……!
+코유키 파자마: 마키 씨와 접선해서, 탈출……을……! [반응]
+[SE:PrisonDoor] 
+코유키 파자마: ……? [?]
+코유키 파자마: 잠깐……. ……이건?
+[s7] "……코유키!?"
+[s8] "……?? 왜 그래?"
+[=>ns7] 
+[=>ns8] 
+코유키 파자마: 아뇨. 뭔가……. 지금 잠깐, 느낌이 이상해서…….
+코유키 파자마: 아주 굉장히 불길한 느낌이……. [땀]
+[BGM:218] 
+코유키 파자마: …………. [...]
+코유키 파자마: ……후후.
+코유키 파자마: 후후……. 후후후후…….
+코유키 파자마: 그렇군요. 결국 이렇게 돼 버리는 거군요. 니하하……. [한숨]
+[SE:Clothes] 
+[SE:Fall] 
+[SE:Fall] 
+[ns9] "……코유키!?"
+[ns10] (밀쳐냈어……?)
+[=>ns9] 
+[=>ns10] 
+[SE:Cartoon] 코유키 파자마: ……쉿. 조용히.
+코유키 파자마: 아무 말씀 마세요. 거긴 어둠 속이니, 들키지 않을 거예요.
+코유키 파자마: 시간이 없으니 짧게만 말씀드릴게요. [반응]
+코유키 파자마: 선생님…….
+코유키 파자마: ……꼭 살아 나가요. [반짝]
+[BGM:끔] 
+[BG:BG_Black] 
+[SE:Boom] ???: 코유키이이이이이이-!!
+[BG:BG_UndergroundPassage_Night] [SE:Glitch] 
+[BG:BG_Black] 
+[BG:BG_UndergroundPassage_Night] [SE:Glitch] 
+[BG:BG_Black] 
+[BG:BG_UndergroundPassage_Night] [SE:Glitch] 
+[BG:BG_Black] 
+[BG:BG_UndergroundPassage_Night] [SE:Magic] 
+[SE:Tampe] 
+[BG:BG_Black] 
+[SE:Fall] 
+[SE:Hit] 
+[SE:Clink] 
+[SE:Hit] 
+[SE:Hit] 
+[SE:SlapFace] 
+[SE:Hit] 
+유우카 파자마: 안 그래도 바빠 죽겠는데, 어!!
+[SE:SlapFace] 
+유우카 파자마: 연말까지 이렇게 사고를 쳐대고 말이야, 어!!
+[SE:SlapFace] 
+유우카 파자마: 도대체가 어!! 오늘은 진짜 가만 안 둬, 너!! 이리 와!!!
+유우카 파자마: 오늘은 절대 그냥 안 넘어갈 줄 알아!!
+[SE:SlapFace] 
+코유키 파자마: 끼야아아아아아악-!!
+[SE:Tampe] 
+[SE:Tampe] 
+코유키 파자마: 날 기억해줘어어어어-!!!
+[SE:Tampe] 
+[SE:PrisonDoor] 
+[Transition] [BG:BG_UndergroundPassage_Night] 
+[SE:Wind] 
+[ns] "…………."
+[ns11] 코타마가 말한 '다른 문'을 찾아 나선다.
+[ns12] 손을 머리 위로 모아 조의를 표하며 떠난다.
+[=>ns11] 
+[=>ns12] 
+[Transition] 
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] "……?"
+[BGM:134] 
+[ns13] "……? 뭐지?"
+[ns14] "잠깐, 방금 발소리가 하나 더……."
+[=>ns13] 
+[=>ns14] 
+[SE:TearDrop] 
+[ns] 다시 걸어 나간다.
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] 걷는 속력을 올린다.
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[ns] 살금살금 소리 나지 않게 걷는다.
+[SE:FootStep] 
+[SE:SandFootStep] 
+[SE:FootStep] 
+[SE:SandFootStep] 
+[SE:FootStep] 
+[SE:SandFootStep] 
+[SE:FootStep] 
+[SE:SandFootStep] 
+[ns] "…………."
+[ns] 전력 질주한다.
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BGM:끔] [BG:BG_Black] [SE:Magic] 
+[SE:Scream] 

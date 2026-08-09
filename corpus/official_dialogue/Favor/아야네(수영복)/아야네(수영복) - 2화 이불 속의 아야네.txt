@@ -1,0 +1,83 @@
+[BGM:끔] [BG:BG_ResortLobby] 
+이불 속의 아야네
+(무슨 일인지 확인하기 위해 아야네가 쉬는 방을 찾아갔다.)
+[SE:FootStep] 
+[Transition] [BG:BG_BuildingCorridor] 
+[SE:Knock] 
+(대답이 없다.)
+[SE:Knock] 
+아야네 수영복ND: 음…… 으음……? 세리카 쨩…….
+아야네 수영복ND: 선배들이 보낸 거야……?
+아야네 수영복ND: 음……. 미안……. 오늘은 5분만 더 잘게…….
+[SE:Gear] 
+(………….)
+[SE:Knock] 
+아야네 수영복ND: ……5분만 더 잔다고 했잖아…….
+아야네 수영복ND: 세리카 쨩이 깨워도 안 나갈 거야. 오늘은 그렇게 정했어.
+[SE:Knock] 
+아야네 수영복ND: ……오늘따라 끈질기네, 세리카 쨩.
+아야네 수영복ND: 그래도 소용없어. 오늘은 절대 밖으로 안 나갈 거니까……. 세리카 쨩이 포기해…….
+[SE:Gear] 
+[ns] "……."
+[ns] 문을 열고 들어간다.
+[BG:BG_Black] [SE:DoorOpen] 
+[Transition] [BG:BG_LuxuriousRooms] 
+(문을 열고 들어가자 깔끔한 객실 중앙의 침대 위로 '무언가'가 눈에 들어온다.)
+[SE:FootStep] 
+[BGM:3] [SE:Close] [popup:popup74] 
+[popup:popup74] 
+[ns] "…………."
+아야네 수영복ND: 문 열리는 소리가 들렸어……. 기어이 방 안으로 들어왔구나, 세리카 쨩.
+아야네 수영복ND: 하지만 말했듯이……. 이 이불은 누구도 뚫을 수 없다…….
+아야네 수영복ND: 난 이 안에서 모자란 잠을 보충할 거야…….
+아야네 수영복ND: ……이곳은 나의 비밀 기지…….
+[s] "…………."
+[ns] 아야네를 흔들어 본다.
+[SE:Gear] [popup:popup74] 
+[popup:popup74] 아야네 수영복ND: 오옷……. 평소보다 부드러운 것 같으면서도 더 묵직한 느낌…….
+[popup:popup74] 아야네 수영복ND: 하지만 이 정도로 내 기지는 흔들리지 않아……. 더 잘 거라니까……!
+[s] 아야네를 흔들어 본다.
+[popup:popup74] 
+[popup:popup74] 
+[SE:Gear] [popup:popup74] 
+[popup:popup74] 아야네 수영복ND: ……저기, 세리카 쨩…….
+[popup:popup74] 아야네 수영복ND: 이쯤 했으면 오늘은 그만 포기하는 게 어때…….
+[popup:popup74] 아야네 수영복ND: 아무리 나라도……. 참는 데에는 한계가 있어…….
+[s] 아야네를 흔들어 본다.
+[BGM:끔] [SE:Gear] 
+아야네 수영복ND: …….
+아야네 수영복ND: 세……리카……쨩……!!
+아야네 수영복ND: 그만큼이나……. 그만하라고 말했는데!
+[SE:BoomEffect] 
+[BGM:7] 
+[SE:Boom] [popup:popup75] 아야네 수영복ND: 도대체가 말이야, 사람이 말을 하면 좀……!!
+[popup:popup75] 
+[popup:popup75] 
+[popup:popup75] 아야네 수영복ND: ……들……어야…….
+[popup:popup75] 
+[popup:popup75] 
+[BGM:끔] [popup:popup75] 
+[popup:popup76] 아야네 수영복ND: ……하…………?
+[BGM:38] 
+[s1] "……안녕, 아야네."
+[s2] "미안. 세리카가 아니었어."
+[popup:popup76] [=>ns1] 아야네 수영복ND: ……어라……?
+[popup:popup76] [=>ns2] 아야네 수영복ND: ……어라……?
+[popup:popup76] 아야네 수영복ND: 어……. 음…….
+[popup:popup76] 아야네 수영복ND: 아, 안녕하세요, 선생님……. 선생님께서……. 왜 여기에…….
+[popup:popup76] 아야네 수영복ND: 네? ……모모톡이요?
+[popup:popup76] 
+[popup:popup76] 
+[SE:Confirm] [popup:popup76] 
+[popup:popup76] 아야네 수영복ND: ……아.
+[popup:popup76] 아야네 수영복ND: 이게 무슨……. 자다가 실수로 누른 모양이네요…….
+[Transition] 
+[SE:Gear] 
+아야네 수영복ND: 그……. 선생님…….
+아야네 수영복ND: 이건, 그게……. 저기……. 그러니까……. [///]
+[s3] "……슬슬 나갈까. 다들 기다리고 있어."
+[s4] "밥 다 됐으니 먹으러 가자."
+[=>ns3] 
+[=>ns4] 
+아야네 수영복ND: ……네. [속상함]
+[Transition] [BG:BG_Black] 

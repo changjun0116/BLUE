@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_37] 
+[BG:BG_PresidentsValley_Sunset] 
+다음화 최후의 전투 1

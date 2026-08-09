@@ -1,0 +1,22 @@
+[BGM:끔] [BG:BG_Black] 
+프롤로그 소녀여, 지옥행 열차를 타라
+[SE:TrainSteamWhistle] 
+[SE:TrainMove] 
+[SE:Rapid] 
+[SE:Rapid] 
+[SE:Boom] 
+[Transition] [BG:BG_TrainFreight_Cabin_Ruin] 
+[BGM:30] 
+노조미: 이야~ 이거 진짜 위험한 상황인데? [재잘]
+히카리: 대- 핀치-
+아오바: 처, 처음부터 느낌이 안 좋았어요…… 하아…… [세로선]
+[Transition] [BG:BG_Black] 
+[SE:VehicleEngine] 
+???: 크하하! 그 열차는 우리가 갖는다!!
+[SE:Rapid] ???: 갖지 못한다면, 부숴버리겠어!!
+[SE:Boom] 
+[Transition] [BG:BG_TrainFreight_Cabin_Ruin] 
+아오바: 대, 대체 왜 이렇게 된 거죠~~~!!!
+[Transition] [BG:BG_Black] 
+[BGM:끔] 
+

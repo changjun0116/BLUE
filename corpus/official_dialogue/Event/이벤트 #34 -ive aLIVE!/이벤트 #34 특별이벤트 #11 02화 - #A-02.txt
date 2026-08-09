@@ -1,0 +1,17 @@
+[BGM:끔] [BG:BG_Black] 
+[SE:REC] #A-02
+[BG:BG_PracticeRoom] [SE:REC] [popup:popup30] 
+[BGM:210] 
+[popup:popup30] 아이리 밴드: ……어라, 뭐지? 살짝 어지러운데…….
+[popup:popup30] 
+[popup:popup30] 
+[SE:Hungry] [popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 아이리 밴드: 아, 아무도 못 들었겠지……?
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 
+[popup:popup30] 요시미 밴드: ……? 방금 무슨 소리 못 들었어? [?]
+[popup:popup30] 카즈사 밴드: 하아……. 나츠, 집중 좀 해라. [한숨]
+[SE:Close] [popup:popup30] 나츠 밴드: ……???????
+[popup:popup30] 아이리 밴드: 미안해……!! 나츠 쨩……!!

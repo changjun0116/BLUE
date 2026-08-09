@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_HyakkiyakoObservatory_Sunset] 
+[BG:BG_HyakkiyakoLookOut_Sunset] 
+다음화 끝내 붙잡은 옷자락

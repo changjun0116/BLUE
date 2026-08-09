@@ -1,0 +1,162 @@
+[BGM:252] [BG:BG_Black] 
+프롤로그 오늘 날씨는 흐림
+아나운서: 오 마이 갓!!!!
+[Transition] [BG:BG_ValkyrieStudentRoom2] 
+아나운서: ……그런 당신의, 이번 주 운세는……!
+아나운서: 크로노스 보도 방송 역사상 최악의 운세!
+[SE:Despair] 아나운서: 사흘 후, 당신에게 인생 최악의 날이 찾아옵니다!
+[SE:Tampe] 
+코노카: 끄…….
+코노카: 끝장이다, 내 인생.
+[SE:Fall] 
+[BG:BG_Black] 
+[SE:Answer] @konoka0819
+[log=@konoka0819]＼(^o^)／[/log]
+[SE:Answer] @konoka0819
+＼(^o^)／
+@konoka0819
+[log=@konoka0819]인생 끝났다[/log]
+[SE:Answer] @konoka0819
+＼(^o^)／
+@konoka0819
+인생 끝났다
+@konoka0819
+[log=@konoka0819]바이바이, 내 청춘[/log]
+[SE:Answer] @konoka0819
+＼(^o^)／
+@konoka0819
+인생 끝났다
+@konoka0819
+바이바이, 내 청춘
+@mo_channel
+[log=@mo_channel]konoka군, 무슨 문제라도?[/log]
+[SE:Answer] @konoka0819
+＼(^o^)／
+@konoka0819
+인생 끝났다
+@konoka0819
+바이바이, 내 청춘
+@mo_channel
+konoka군, 무슨 문제라도?
+@neko_me_me
+[log]또 운세 그거겠지[/log]
+[SE:Answer] @konoka0819
+인생 끝났다
+@konoka0819
+바이바이, 내 청춘
+@mo_channel
+konoka군, 무슨 문제라도?
+@neko_me_me
+또 운세 그거겠지
+@anemone
+[log]오늘은 좀 심하긴 했지 ㅋ[/log]
+[SE:Answer] @konoka0819
+바이바이, 내 청춘
+@mo_channel
+konoka군, 무슨 문제라도?
+@neko_me_me
+또 운세 그거겠지
+@anemone
+오늘은 좀 심하긴 했지 ㅋ
+@gurumin_official
+[log]방금 보고 왔는데 저런 악담하는 운세 방송에 왜 수요가 있어?[/log]
+[SE:Answer] @mo_channel
+konoka군, 무슨 문제라도?
+@neko_me_me
+또 운세 그거겠지
+@anemone
+오늘은 좀 심하긴 했지 ㅋ
+@gurumin_official
+방금 보고 왔는데 저런 악담하는 운세 방송에 왜 수요가 있어?
+@anemone
+[log=@anemone]아니, 나도 매일 보는데, 그런 멘트는 처음 봄[/log]
+[SE:Answer] @neko_me_me
+또 운세 그거겠지
+@anemone
+오늘은 좀 심하긴 했지 ㅋ
+@gurumin_official
+방금 보고 왔는데 저런 악담하는 운세 방송에 왜 수요가 있어?
+@anemone
+아니, 나도 매일 보는데, 그런 멘트는 처음 봄
+@anemone
+[log=@anemone]진짜 방송 사상 최초일걸[/log]
+[SE:Answer] @anemone
+오늘은 좀 심하긴 했지 ㅋ
+@gurumin_official
+방금 보고 왔는데 저런 악담하는 운세 방송에 왜 수요가 있어?
+@anemone
+아니, 나도 매일 보는데, 그런 멘트는 처음 봄
+@anemone
+진짜 방송 사상 최초일걸
+@mo_channel
+[log=@mo_channel]진지하게 위험한 거 아닌가?[/log]
+[SE:Answer] @gurumin_official
+방금 보고 왔는데 저런 악담하는 운세 방송에 왜 수요가 있어?
+@anemone
+아니, 나도 매일 보는데, 그런 멘트는 처음 봄
+@anemone
+진짜 방송 사상 최초일걸
+@mo_channel
+진지하게 위험한 거 아닌가?
+@mo_channel
+[log=@mo_channel]대책을 모색해야 하는 것이…[/log]
+[SE:Answer] @anemone
+아니, 나도 매일 보는데, 그런 멘트는 처음 봄
+@anemone
+진짜 방송 사상 최초일걸
+@mo_channel
+진지하게 위험한 거 아닌가?
+@mo_channel
+대책을 모색해야 하는 것이…
+@anonymous
+[log=@anonymous]이야기 도중에 끼어들어 죄송합니다.[/log]
+[SE:Answer] @anemone
+진짜 방송 사상 최초일걸
+@mo_channel
+진지하게 위험한 거 아닌가?
+@mo_channel
+대책을 모색해야 하는 것이…
+@anonymous
+이야기 도중에 끼어들어 죄송합니다.
+@anonymous
+[log=@anonymous]퍽 흥미로운 대화를 나누고 계시길래. 저에게 마침 적절한 '텍스트'가 있어서요.[/log]
+[SE:Answer] @mo_channel
+진지하게 위험한 거 아닌가?
+@mo_channel
+대책을 모색해야 하는 것이…
+@anonymous
+이야기 도중에 끼어들어 죄송합니다.
+@anonymous
+퍽 흥미로운 대화를 나누고 계시길래. 저에게 마침 적절한 '텍스트'가 있어서요.
+@anonymous
+[log=@anonymous]오래전부터, 행운의 상징으로 여겨지던 크립티드가 있습니다.[/log]
+[SE:Answer] @mo_channel
+대책을 모색해야 하는 것이…
+@anonymous
+이야기 도중에 끼어들어 죄송합니다.
+@anonymous
+퍽 흥미로운 대화를 나누고 계시길래. 저에게 마침 적절한 '텍스트'가 있어서요.
+@anonymous
+오래전부터, 행운의 상징으로 여겨지던 크립티드가 있습니다.
+@anonymous
+[log=@anonymous]오랫동안 실존하지 않는다고 여겨졌지만,[/log]
+[SE:Answer] @anonymous
+이야기 도중에 끼어들어 죄송합니다.
+@anonymous
+퍽 흥미로운 대화를 나누고 계시길래. 저에게 마침 적절한 '텍스트'가 있어서요.
+@anonymous
+오래전부터, 행운의 상징으로 여겨지던 크립티드가 있습니다.
+@anonymous
+오랫동안 실존하지 않는다고 여겨졌지만,
+@anonymous
+[log=@anonymous]어떤 영문인지 최근 그것의 목격담이 동일한 지역에서 반복적으로 제보되고 있죠.[/log]
+[Transition] [BG:BG_ValkyrieStudentRoom2] 
+코노카: 행운의…… 상징……?
+아나운서: 하지만, 걱정 마시라! 이 행운의 동물만 곁에 둔다면, 불행을 면할 수 있으니!
+아나운서: 그 행운의 동물은 바로~~~!
+[BG:BG_Black] 
+[BGM:끔] 
+[SE:Answer] @anonymous
+[log=@anonymous]혹시 <츠치노코>라고 들어보셨는지?[/log]
+[BG:BG_ValkyrieStudentRoom2] 
+[SE:Crowd] 아나운서: 뱀입니다!!!!

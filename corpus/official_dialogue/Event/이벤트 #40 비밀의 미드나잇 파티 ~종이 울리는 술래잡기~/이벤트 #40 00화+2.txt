@@ -1,0 +1,32 @@
+[BGM:끔] [BG:BG_Black] 
+프롤로그 캐비닛 안에서
+[SE:DoorOpen] 
+[SE:Fall] 
+[SE:DoorClose] 
+[SE:Rattle] 
+???: 서, 선생님……. 아읏……!
+???: 아, 아니……. 잠깐만요, 조금……!
+???: ……윽!
+코유키 파자마: 자, 잠깐만요……. 너무 좁아…….
+코유키 파자마: 어쩔 수 없다곤 하지만, 만일 들키면 무슨 소릴 들을지……. [...]
+[SE:SlipperFootStep] 
+[SE:Tampe] 
+코유키 파자마: 우웁!? 우우우웁-!?
+[ns1] "……쉿."
+[ns2] "조용히……."
+[=>ns1] 
+[=>ns2] 
+[SE:HeartBeat] 
+[SE:HeartBeat] 
+[SE:SlipperFootStep] 
+[SE:HeartBeat] 
+[SE:SlipperFootStep] 
+[SE:HeartBeat] 
+[SE:SlipperFootStep] 
+[SE:HeartBeat] 
+[SE:SlipperFootStep] 
+코유키 파자마: 어, 어쩌다……. [훌쩍]
+[BG:BG_Black] 
+코유키 파자마: 어쩌다 이렇게 된 거죠, 저희…….
+[Transition] [BG:BG_Black] 
+

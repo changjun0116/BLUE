@@ -1,0 +1,4 @@
+[BGM:12] 
+[Transition] [BG:BG_DecagrammatonTipheret3rd_Ruin] 
+[BG:BG_CargoLauncher] 
+다음화 화물 운송

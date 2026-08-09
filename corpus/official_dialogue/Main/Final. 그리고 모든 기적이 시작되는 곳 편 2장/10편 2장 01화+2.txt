@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_BuildingRooftop] 
+[BG:BG_SchaleOperationRoom2] 
+다음화 작전 회의

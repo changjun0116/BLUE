@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_AriusBasilica_Night] 
+[BG:BG_CS_Arius_02_2] 
+다음화 돌파

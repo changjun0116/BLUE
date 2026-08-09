@@ -1,0 +1,73 @@
+[BGM:18] [BG:BG_Black] 
+[SE:Reload] 
+[BG:BG_HyakkiyakoMeetingroom_Night] [SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Vanish] 
+[SE:Fear] 
+[SE:Fear] 
+[SE:Fear] 
+나구사ND: 하아, 하아…… [속상함]
+나구사ND: ……아직, 아직이야!
+슈로: ……나구사 쨩 주제에 끈질기네요. …
+슈로: 예상했던 것보다 시간이 오래 걸리는데—
+[BG:BG_Black] [SE:Run] 
+[BG:BG_HyakkiyakoMeetingroom_Night] 
+키쿄: 나구사 선배! [!]
+렌게: 방금 총성이 들린 것 같은데…… 이게 무슨 일이야?
+유카리: 선배, 무사하셔요? [반응]
+[BG:BG_Black] 
+[SE:Run] 
+[ns] "나구사, 괜찮아?!"
+[BG:BG_HyakkiyakoMeetingroom_Night] 
+나구사ND: 나는 괜찮아. 그보다 화조풍월부의 괴담가가……
+슈로: 윽, 백화요란 녀석들과 샬레의 선생이 벌써 와버렸나요.
+유카리: 저 소녀는……
+렌게: 앗, 그때의 건방진 꼬맹이 녀석이잖아!
+[SE:Cartoon] 슈로: 누가 건방진 꼬맹이라는 거야! 
+슈로: 쳇, 조금만 더 빠르게 몰아붙였으면 나구사를 제압할 수 있었을텐데.
+슈로: ……하는 수 없지요. 어차피 여러분이 북쪽의 땅에 발을 들인 이상 이야기를 재개할 기회는 또 있을 테니. [한숨]
+[SE:FootStep] 
+슈로: 오늘은 여기서 이만 물러나도록 할까요. [음표]
+렌게: 누가 이대로 보내줄 것 같으냐!
+키쿄: 렌게, 유카리. 이번에야말로 놓쳐서는 안 돼! [반응]
+[BG:BG_Black] 
+[SE:Run] 
+[Transition] [BG:BG_TraditionalRoom_Night] 
+[SE:Run] 
+[BG:BG_Black] 
+[SE:Run] 
+[BG:BG_TraditionalRoom_Night] 
+[BG:BG_Black] 
+[SE:Run] 
+[BG:BG_TraditionalRoom_Night] 
+[SE:Cartoon] 유카리: 아, 아앗! 놓쳤사와요!
+렌게: 제길! 콩알만한 주제에 족제비처럼 재빠르기는…… [속상함]
+슈로: 후후, 그런 굼벵이 같은 속도로는 십 년이 지나도 날 못 따라잡을걸? [음표]
+[SE:FootStep] 슈로: 그럼 다음을 기약하며 오늘은 이만—
+[BGM:끔] [SE:Shot] 
+[SE:Shot] 
+슈로: 어, 어라……?
+[SE:Shot] 
+[SE:Shot] 
+[BG:BG_Black] 
+[SE:Cartoon] 슈로: 우냐아아아아악!
+[BG:BG_TraditionalRoom_Night] [SE:Blow] 
+[BG:BG_Black] 
+???: ……다행히 좋은 타이밍에 도착한 것 같네.
+???: 모두 다치지는 않았지?
+[BG:BG_TraditionalRoom_Night] 
+나구사ND: 이 목소리는……
+키쿄: 설마……
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[Transition] [BG:BG_TraditionalRoom_Night] 
+???: 오랜만이야, 나구사.
+아야메: 다들 정말 보고 싶었어. [음표]
+[BG:BG_Black] 
+나구사ND: ………아야메!
+[BG:BG_Tatamihall] 
+다음화 백화요란의 부장

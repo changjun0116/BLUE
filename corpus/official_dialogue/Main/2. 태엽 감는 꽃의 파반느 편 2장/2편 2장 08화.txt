@@ -1,0 +1,144 @@
+[BGM:55] [BG:BG_Black] 
+제8화 무너진 일상
+[Transition] [BG:BG_View_Sky] 
+[Transition] [BG:BG_Infirmary] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Clock] 
+[SE:Gear] 
+[Transition] [BG:BG_White] [SE:FootStep] 
+[Transition] [BG:BG_CS_Millenium_19] [SE:Slideopen] 
+모모이: …………
+[s] "모모이……."
+[Transition] 
+[Transition] [BG:BG_Black] 
+[SE:SlideOpen] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_CraftChamber] 
+(모모이가 쓰러졌다.)
+(아리스가 난데없이 폭주했던 그 날.)
+(모모이는 그 소동에 휘말려 의식을 잃은 것이다.)
+(다급한 상황 속에서 쓰러진 모모이를 서둘러 샬레의 의무실로 데려왔지만…….)
+(그로부터 꼬박 이틀이 지날 때까지,)
+(모모이는 아직도 의식을 잃은 채 자리에서 깨어나지 못했다.)
+[Transition] [BG:BG_Black] 
+[SE:Burning] 
+[Transition] [BG:BG_DestructionFrontPublic] 
+[Transition] [BG:BG_Black] 
+(아리스가 폭주하기 시작하면서 동시에 갑작스레 작동을 시작한 정체불명의 기계 로봇들……… 그렇게 순식간에 벌어진 아수라장………)
+(다행히 뒤늦게 나타난 네루를 비롯한 C&C 멤버들 덕분에 사태는 진정시킬 수 있었지만…….)
+[ns] (그때의 그건……. 아리스가 보여주었던 모습은 대체…….)
+(상황을 수습했다고 해서 모든 것이 끝났다는 것은 아니다. 그러한 일이 벌어진 만큼이나 많은 것들이 의문으로 남았다.)
+(하레는 말했다.)
+(아리스가 보여준 행동은 명백히 그 기이한 로봇들과 <접촉>한 뒤에 벌어진 이상행동이었다고.)
+(미도리 또한 이야기했다.)
+(아리스의 분위기가 바뀌고, 로봇이 움직이는 바로 그때.)
+[SE:Vibration] [popup:popup15] 
+[SE:Confirm] [popup:popup14] 
+[popup:popup14] (모모이가 일전에 가지고 있던 <게임기>가 갑자기 작동하기 시작했다고.)
+[ns] "모모이의 게임기라면…… 분명 폐허에서……."
+[Transition] [BG:BG_RuinUndergroundPassage_Night] 
+[SE:Work] [popup:popup16] ……
+[SE:Confirm] [popup:popup16] (삐빅-)
+[SE:Beep] [popup:popup16] ［Divi:Sion System에 오신 걸 환영합니다. 도움이 필요한 항목을 입력하세요.］
+[Transition] [BG:BG_CS_Millenium_02] 
+[SE:Beep] [56cd7b]<당신은 AL-1S 입니까?>
+[Transition] [BG:BG_Black] 
+[ns] "폐허…… 컴퓨터…… 그리고…… Divi:Sion System……"
+(아리스가 폭주한 이유는 뭘까? 로봇의 정체는 무엇이고, 아리스는 왜 갑자기 그런 행동을 한 것일까.)
+(또한 그때 아리스가 폭주했을 당시 작동했던 모모이의 게임기는?)
+(폐허에서 발견했던 <Key>라는 폴더와 관계가 있는 걸까?)
+[ns] "바로 모모이의 게임기를 확인해보긴 했지만……."
+[SE:Gear] [popup:popup15] 
+[popup:popup15] (이번엔 아예 전원조차 들어오지 않았다. 마치 원래부터 작동한 적이 없다는 듯이.)
+[popup:popup15] (혹은 그 내용물 자체가 아예 텅 비어 버렸다는 듯이.)
+[popup:popup15] 
+[popup:popup15] 
+[popup:popup15] 
+(그렇게 아무런 답도 나오지 않는 생각이 꼬리에 꼬리를 물고 반복되고 있을 때였다.)
+[BG:BG_CraftChamber] 
+[BGM:끔] [SE:Ring] 
+[Transition] [BG:BG_Black] 
+[SE:Gear] 
+[Transition] [BG:BG_CraftChamber] 
+[SE:Radio] 
+미도리: 선생님……. 아리스 쨩이…….
+[Transition] [BG:BG_Black] 
+[SE:SandRun] 
+[Transition] [BG:BG_BuildingCorridor] 
+미도리: 아…… 선생님…… [반응]
+[ns] "아리스는?"
+유즈: 아리스 쨩은…… 그게……. 아직……
+미도리: 부실에 혼자 남아, 나오지 않고 있어요.
+[s] "……그래."
+미도리: 몇 번이나 문 너머로 말을 걸어봤지만…… 아무래도…….
+유즈: 저…… 이럴 때…… 어떻게 해야 할지……
+유즈: 흑……
+[s] "괜찮아."
+미도리: ……선생님? [?]
+유즈: ………!
+[s] "괜찮아. 여기에선 선생님에게 맡겨줘."
+[Transition] [BG:BG_Black] 
+[SE:FootStep] 
+[ns] "………후우."
+[SE:Knock_Soft] 
+[ns] "아리스? 안에 있지? 잠깐 들어가도 될까?"
+[SE:Book] 
+[ns] "허락했다는 걸로 알고, 들어갈게."
+[SE:DoorOpen] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[ns] "아리스."
+[ns] "아리스. 괜찮아?"
+아리스N: ………………
+[s] "밥도 안 먹고 부실에만 틀어박혀 있다고 모두가 걱정하고 있어."
+아리스N: 선, 생님……
+[s] "다들 기다리고 있으니까. 자, 여기에만 있지 말고 밖으로……."
+[Transition] [BG:BG_CS_Millenium_20] 
+[BGM:35] 
+아리스N: 아리스는, 그럴 수 없습니다.
+[s] "……응?"
+아리스N: 아리스…… 아리스…… 때문에……
+아리스N: 아리스 때문에 모모이가 다쳤습니다…….
+[s] "아리스………."
+아리스N: 전부, 아리스가…… 한 일입니다.
+아리스N: 대체, 어떻게 된 건지…… 아리스도…… 모르겠습니다.
+아리스N: 그때…… 무언가가……
+아리스N: 마치………. 마치 아리스가 모르는 '세이브 데이터'를 가지고 있는 것처럼…….
+[s] "……아."
+[Transition] [BG:BG_White] 
+[Transition] [BG:BG_RuinUndergroundPassage_Night] 
+아리스: 아리스는 이곳, 기억에 없습니다. 하지만, 마치 '세이브 데이터'를 가지고 있는 것처럼.
+아리스: 몸이 반응하고 있습니다.
+아리스: 어떠한 튜토리얼이나 설명이 없음에도, 마치 익숙한 장르의 게임을 하는 것처럼. …
+[Transition] [BG:BG_CS_Millenium_20] 
+아리스N: ……아리스의 몸이, 반응했습니다. 움직였습니다.
+아리스N: 그때, 아리스가 무슨 짓을 했는지…… 어째서인지 아무것도 기억이 나질 않지만…….
+[Transition] [BG:BG_CS_Millenium_21] 
+아리스N: 그래도 분명한 건…… 아리스가…… 아리스가…………
+아리스N: 아리스가, 모모이를 다치게 만들어서……!
+[s] "잠깐, 아리스! 조금은 진정하고……."
+아리스N: 선생님, 아리스는…… 아리스는 어떡해야……!
+[BGM:끔] [BG:BG_Black] 
+???: 맞아. 네가 다치게 한 거야. 그건 부정할 수 없는 진실이지.
+[Transition] [BG:BG_GameDevRoom_Night] 
+[ns] "누구?!"
+[SE:DoorOpen] 
+미도리: 선생님!
+유즈: 회, 회장이……! [!]
+[BG:BG_Black] 
+[SE:FootStep] 
+[Transition] [BG:BG_GameDevRoom_Night] 
+[BGM:92] 
+리오: 결국 걱정했던 대로 일이 벌어지고야 말았네.
+[s] "너는……?"
+리오: 당신이 말로만 듣던 샬레의 선생? [?]
+리오: ……당신과의 기념비적인 첫 만남이 이렇게 된 건 지극히 유감이지만.
+리오: 소개할게. 내 이름은 츠카츠키 리오.
+리오: 내가 이렇게 찾아온 이유는 당신에게……… [반응]
+리오: 그리고 거기 있는 아이들에게 <진실>을 알려주기 위해서야.
+[BG:BG_GameDevRoom_Night] 
+다음화 가혹한 진실 1

@@ -1,0 +1,4 @@
+[BGM:12] [BG:BG_Black] 
+[Transition] [BG:BG_TrinityCampus] 
+[BG:BG_Cathedral] 
+다음화 자치구 방어 작전 - 트리니티 2

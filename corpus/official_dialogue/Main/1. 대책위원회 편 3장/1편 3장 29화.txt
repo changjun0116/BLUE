@@ -1,0 +1,100 @@
+[BGM:203] [BG:BG_Black] 
+제29화 격전 2
+[BG:BG_TrainCabin_Ruin2] [SE:Boom] 
+[SE:Blow] 
+[SE:Gear] 
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_TrainRestaurant_Night] 
+[SE:Run] 
+[SE:Henshin] 
+[BG:BG_Black] [SE:MGShot] 
+[SE:Clink] 
+[SE:Clink] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_TrainRestaurant_Ruin2] 
+[SE:Run] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_TrainCabin_Night] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+히나: ……사라졌다? [?]
+[BG:BG_Black] 
+호시노 HWS: 이쪽이야.
+[BG:BG_TrainCabin_Night] 
+[BG:BG_Black] [SE:Fall] 
+[SE:Clothes] 
+[SE:DropGun] 
+[Transition] [SE:Hit] 
+[SE:Hit] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[Transition] [SE:Hit] 
+[SE:Gear] 
+[SE:DropGun] 
+[BG:BG_CS_Abydos_48] 
+[SE:Tampe] 히나: 큭……!
+호시노 HWS: ……!!
+[BG:BG_CS_Abydos_48_2] 
+호시노 HWS: 뭐야…… 어째서 네가……?
+호시노 HWS: 이건 너랑 아무 상관 없는 일이야……!! 비켜!
+[BG:BG_Black] 
+[Transition] [BG:BG_Black] [SE:Hit] 
+[BG:BG_CS_Abydos_48_3] 
+[SE:Tampe] 히나: ……, 으그으윽……!!
+호시노 HWS: 방해, 하지 마……! 선도부장……, 이건……!
+[BG:BG_CS_Abydos_48_2] 
+호시노 HWS: 내 문제……야! 아비도스의……!
+[BG:BG_CS_Abydos_48_3] 
+히나: 상관……, 있어.
+호시노 HWS: 뭐……?!
+[BG:BG_CS_Abydos_48_2] 
+호시노 HWS: 설마 선생님이 보낸 거야? 그치만…….
+[BG:BG_CS_Abydos_48_3] 
+히나: 흐읍-!
+[BG:BG_Black] 
+
+[Transition] [BG:BG_TrainCabin_Ruin2] [SE:BoomEffect] 
+[SE:Boom] 
+[SE:Boom] 
+호시노 HWS: (이대로라면 열차 칸이 떨어져 나갈 거야……!!)
+호시노 HWS: (위로 올라가지 않으면……!)
+[BG:BG_Black] [SE:Run] 
+[BG:BG_TrainCabin_Ruin2] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BGM:끔] [BG:BG_Black] [SE:FootStep] 
+[BGM:20005] 
+[SE:Ladder] 
+[SE:Ladder] 
+[SE:Ladder] 
+[Transition] [BG:BG_Black] [SE:Ladder] 
+[Transition] [BG:BG_CS_Abydos_49_2] 
+[SE:Gear] 
+호시노 HWS: 하아…… 하아…….
+[SE:Gear] 히나: ……하아.
+호시노 HWS: ……. 꽤 끈질기네. 선도부장 쨩.
+히나: 아아. 자주 듣는 말이야.
+호시노 HWS: (선도부장이 선생님의 부탁으로 온 거면…… 내가 오아시스역으로 가지 못하게 저지하는 것이 목표…….)
+호시노 HWS: (아마 기차의 최선두 엔진 칸을 파괴하거나, 아니면 나를 여기서 떨어트릴 셈이겠지.)
+히나: …….
+[Transition] [BGM:끔] [BG:BG_Black] 
+호시노 HWS: (선도부장을 기차에서 떨어트리고 내가 이 기차에 계속 남아 있을 수 있는 방법을 찾아야 해…….)
+호시노 HWS: (그런 방법은…….) …
+[Transition] [BGM:20005] [BG:BG_CS_Abydos_49] 
+[BG:BG_Black] 
+
+[BG:BG_DesertRailWay_Ruin] 
+다음화 알 수 없는 것

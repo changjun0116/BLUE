@@ -1,0 +1,4 @@
+[BGM:12] 
+[Transition] [BG:BG_IronContinent_Outside] 
+[BG:BG_DecagrammatonAircraftCockpit] 
+다음화 예소드

@@ -1,0 +1,210 @@
+[BGM:229] [BG:BG_DesertOasis_Erode] 
+제33화 현현
+[SE:BoomEffect] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+호시노 테러 언노운: …….
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+호시노 테러 언노운: ……유…… 메…… 선……
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_AronaRoom_Night] 
+[ns] "대체 호시노에게 무슨 일이 벌어진 거야……!!"
+아로나: 지, 지금 호시노 씨는……. …
+프라나: ……존재가 반전되었습니다.  [반응]
+프라나: 이제 호시노 씨는…… 더 이상…….
+아로나: 바, 방법이 없는 건가요?! [?!]
+[BG:BG_Black] 
+프라나: ……. 부정. 없습니다.
+[ns] "………!!!!"
+[BG:BG_AronaRoom_Night] 
+아로나: 그, 그럴 수가…….
+프라나: 불가능합니다. 그건 죽은 자를 되살리는 방법이 없는 것과도 같은 의미입니다……. …
+[ns] "호시노……!!"
+[BG:BG_Black] 
+[BG:BG_Black_Effect3] 
+지하생활자: 그래, 그 열차포는 미끼였다. 처음부터 끝까지.
+지하생활자: 나의 목표는 바로 저 아비도스의 최고의 신비. 새벽의 호루스.
+지하생활자: 여섯번째 화두. 존재한 적 없는 진실은 진실인가? 저것이 그 화두의 대답이다. …
+지하생활자: 언젠가 우리는 죽는다. 그것은 결정되어 있는 확고한 진실.
+지하생활자: 하지만 우리는 그것을 알지 못한다. 우리에게 죽음은 아직 존재한 적이 없기 때문이다.
+지하생활자: 우리가 인식할 수 있는 것은 오직 타인의 죽음뿐. 그렇기 때문에 우리는 죽음에 대해 어떤 이해도 해석도 불가능하다!! 그게 죽음이다!
+지하생활자: ……하지만 동시에 저 호시노의 고통을 통해 깨닫게 된 비의가 있다.
+지하생활자: 우리는 이미 죽음과 흡사한 개념을 알고 있었던 것이다.
+[BG:BG_Black] 
+지하생활자: 고통.
+지하생활자: 나의 고통은 타인이 알지 못한다. 타인의 고통은 내가 알지 못한다. <고통>. 그것이야말로 죽음과 같은 관념.
+지하생활자: ……그래, 이것은 <고통>을 통해 반전되는 신비. 즉, 공포의 현현이다.
+[Transition] [BG:BG_CS_Abydos_59] [SE:BoomEffect] 
+지하생활자: 신성 중의 신성. 가장 오래되고 가장 위대한 신들의 원전이자 근원. 호루스.
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_AronaRoom_Night] 
+프라나: ……. 호시노 씨를 막아야 합니다. 아로나 선배. 선생님. …
+아로나: 네?  [?]
+프라나: 지금 타카나시 호시노 씨는 호루스라는 존재로 반전되었습니다. 저 존재를…… 그대로 놔두면…… 필연적으로 그 본질에 이끌려…… 이 세계를…… 전복시킬 것입니다.
+프라나: 즉…… 이대로라면 호시노 씨에 의해 이 세계가 멸망하게 됩니다. [반응]
+아로나: ……!! [!]
+[ns] "…………!!!!"
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Erode] 
+호시노 테러 언노운: ……. 선……
+호시노 테러 언노운: ……유…… 메…….
+[Transition] [BG:BG_DesertOasis_Erode] 
+아야네 부상: ……!!? [?!]
+시로코 부상: ……. 호시노 선배.
+세리카 부상: 호, 호시노 선배……!? 저, 저게 호시노 선배야……?! [?!]
+노노미 부상: 대, 대체…… 무슨 일이……. …
+[ns] "히나!!"
+[BG:BG_Black] [SE:Run] 
+[Transition] [BG:BG_CS_Abydos_60] 
+히나 부상: 선……생님…….
+[s] "히나! 괜찮아?!"
+히나 부상: ……호시……노……를…… 막지…… 못…….
+[BG:BG_CS_PV4_090] [SE:Glitch] 
+[BG:BG_Black] 
+[ns] "………!!!"
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_DesertOasis_Erode] 
+[SE:SandFootStep] 
+세리카 부상: 우, 우와앗-?! [?!]
+호시노 테러 언노운: ……. 수……, ……첩…….
+시로코 부상: 호시노 선배! 정신 차려!  [반응]
+[SE:Reload] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_Red] [SE:Boom] 
+[SE:BoomEffect] 아야네 부상: 꺄아아악-!?
+[Transition] [BG:BG_DesertOasis_Erode] 
+[ns] "호시노----!!"
+호시노 테러 언노운: …….
+[SE:Reload] 
+[BG:BG_AronaRoom_Night] 
+아로나: 선생님!! 조심하세요!! 저 공격은 저희도 막을 수가……!! [?!]
+프라나: 선배! 손을……!! [반응]
+[BG:BG_DesertOasis_Erode] 
+[Transition] [BG:BG_Black] 
+[Transition] [BGM:끔] [BG:BG_Red] [SE:Boom] 
+[SE:BoomEffect] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_Black] 
+[SE:Fall] 
+[ns] (틀렸어…… 아무것도 할 수 없어…….)
+[BG:BG_CS_S1Final_48] 
+[BG:BG_CS_S1Final_47] 
+[BG:BG_CS_S1Final_46] 
+[BG:BG_CS_PV4_081] 
+[BG:BG_Black] 
+[ns] (나는 아무것도 하지 못했어…….)
+[ns] (……아무것도.)
+[ns1] (죽은 사람을 되살리는 것도)
+[ns2] (이미 벌어진 일을 되돌리는 것도 나는 불가능해.)
+[=>ns1] 
+[=>ns2] 
+[ns] (나는 무력해…… 프라나.)
+[Transition] [BG:BG_Black] 
+[BGM:212] 
+[BG:BG_Black_Effect3] 
+지하생활자: 오, 오오오-!
+지하생활자: 우오오오오오오---!!
+지하생활자: 그런가, 이번에는 자네인가! [반응]
+지하생활자: 그래, 원초의 신격, 호루스. 그래, 그 호루스의 숙적. 대적자. 이 세계의 창생을 두고 격돌했던 신화의 존재.
+지하생활자: 자네가 호루스의 신격에 응하여 나타났구나!!
+[BG:BG_Black] 
+[SE:Close] 지하생활자: <세트의 분노>여!! 
+[Transition] 
+[Transition] [BG:BG_CS_Abydos_61] [SE:BoomEffect] 
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_61] 
+지하생활자: 비록 룰이 개정되기 전의 텍스쳐지만, 상관없다. 그래!
+지하생활자: <세트의 분노>와 <새벽의 호루스>의 격전!! 이것은 세계의 창생을 두고 벌이는 신들의 충돌!!
+지하생활자: 자아, 이 나에게 신화를 보여다오, 세트와 호루스의 격돌! 이것이야말로 가장 강대하고 가장 찬란한, 이야기되어야 할 [ruby=신화]신비와 공포의 이야기[/ruby]!!
+[BG:BG_Black] 
+[BG:BG_CS_Abydos_20] 
+[SE:Glitch] 지하생활자: 존재한 적 없는 진실은 진실인가?
+지하생활자: 그 불가해한 질문에 저 신비는, 저 공포는 이렇게 대답하고 있는 것이다!!
+지하생활자: 분명히 관측되는 진실이지만, 그것은 어디까지나 내가 경험한 적 없는 진실. 경험할 수 없는 진실.
+지하생활자: 우리는 타인의 고통을 알지 못한다! 그렇기 때문에 이 진실은 영원히 해석되지 못한다! 그래, 그렇다, 그것이다!
+지하생활자: 이 세계는 파멸하게 된다.
+지하생활자: 그러한 운명의 세계였다. 우리는 타인의 고통을 이해하지 못하기에, 멸망당해 마땅한 존재인 것이다.
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_CS_Abydos_61] [SE:BoomEffect] 
+지하생활자: 아아, 그래, 검은 양복. 네가 하지 못한 것을 내가 대신 이루어주었다.
+지하생활자: 네가 보고 싶었던 광경이 바로 이런 것이었겠지?
+[BG:BG_Black] 
+지하생활자: 이 세계의 멸망 말이다.
+[Transition] [BGM:끔] 
+프라나: 상황 확인. [USERNAME] 선생님. 이대로라면 이 세계는 멸망하게 됩니다. …
+[s] 그걸 어떻게 막지?
+프라나: 답변. ……. 호시노 씨의 헤일로를 파괴해야만 합니다.
+[BG:BG_CS_S1Final_42] [SE:Glitch] 
+[BG:BG_Black] 
+[ns] 그건 안돼.
+프라나: 호시노 씨는 현재 공포로 반전되어 있는 상태입니다. 저 가공할 신성에 맞먹는 신성이 있어야만 그녀를 저지할 수 있습니다. [반응]
+[s] 다른 방법이 있을 거야.
+프라나: ……하지만 그조차도 역부족입니다.
+프라나: 저 <공포>에 필적하는 <공포>가 있어야만…….
+[s] 그건 안돼.
+프라나: 선생님. 이대로라면 선생님은…….  …
+[BG:BG_Black] 
+[BG:BG_DesertOasis_Erode] [SE:BoomEffect] 
+세리카 부상: 쿨럭, 쿨럭…… 시로코 선배…….
+아야네 부상: 도망……쳐요…….
+노노미 부상: 시로코 쨩…….
+호시노 테러 언노운: 유……메…… 선……, ……배…….
+[BG:BG_CS_S1Final_15] 
+[BG:BG_CS_S1Final_16] 
+[BG:BG_CS_S1Final_17] 
+[BG:BG_Black] 
+[BG:BG_DesertOasis_Erode] 
+시로코 부상: …….
+[BG:BG_Black] 
+시로코 부상: 이제 알 것 같아.
+시로코 부상: 내가 약했기 때문에…… 이렇게 된 거니까.
+[BG:BG_DesertOasis_Erode] 
+시로코 부상: 지금 호시노 선배를 막을 수 있는 건 나뿐이야.
+시로코 부상: 내가 막아야 해.
+[BG:BG_CS_S1Final_20] 
+[BG:BG_Black] 
+[BG:BG_DesertOasis_Erode] 
+시로코 부상: 아야네도, 노노미도, 세리카도, 호시노 선배도, 선생님도. 모두…… 다. 내가 구해야만 해.
+[BGM:156] [BG:BG_Black] 
+시로코 부상: 응, 이해했어. 나는…… [ruby=.]그[/ruby][ruby=.]걸[/ruby] [ruby=.]위[/ruby][ruby=.]해[/ruby] [ruby=.]여[/ruby][ruby=.]기[/ruby] [ruby=.]존[/ruby][ruby=.]재[/ruby][ruby=.]하[/ruby][ruby=.]는[/ruby] [ruby=.]거[/ruby][ruby=.]니[/ruby][ruby=.]까[/ruby].
+[Transition] [BG:BG_CS_S1Final_20] [SE:Color] 
+[BG:BG_Black] 
+[BG:BG_AronaRoom_Night] 
+아로나: <색채>가 관측되었어요!! [?!]
+아로나: 어, 어째서……?! 지금 이 순간에……?! 
+아로나: 서, 선생님은요?! [반응]
+프라나: 확인. 선생님은 의식을 잃으셨습니다. 맥박, 위험 수치까지 떨어지고 있습니다. 심장 박동 패턴 불안전.
+프라나: 선생님의 목숨이 위험합니다……! 아로나 선배……!! [!]
+아로나: ……!!
+[BG:BG_Black] 
+시로코 부상: 내가 막아야 해……!
+[BG:BG_CS_Abydos_62] 
+[BG:BG_Black] 
+시로코 부상: 내가.
+[BG:BG_CS_Abydos_63] 
+[BG:BG_Black] 
+[BG:BG_CS_S1Final_20] 
+[Transition] [BG:BG_CS_Abydos_64] 
+[Transition] [BG:BG_Black] 
+[BGM:끔] [SE:Confirm] 
+[BG:BG_Black] 
+[BGM:20004] 
+[BG:BG_CS_PV4_076] 
+[BG:BG_CS_PV4_073] 
+[BG:BG_CS_PR_10] 
+[BG:BG_CS_PV_03] 
+[BG:BG_CS_PR_02] 
+[BG:BG_CS_PV_23] 
+[BG:BG_CS_PV_21] 
+[BG:BG_CS_PV_19] 
+[BG:BG_CS_PR_01] 
+[BG:BG_CS_PR_00] 
+[BGM:끔] [BG:BG_Black] 
+부드러운 목소리: ……저기.
+부드러운 목소리: ……선생님? 이제 슬슬 일어나셔야…….
+부드러운 목소리: [USERNAME] 선생님?
+[Transition] [BG:BG_Black] 
+[Transition] [BG:BG_AbydosCouncilRoom] 
+[BG:BG_AbydosCouncilRoom] 
+다음화 사과

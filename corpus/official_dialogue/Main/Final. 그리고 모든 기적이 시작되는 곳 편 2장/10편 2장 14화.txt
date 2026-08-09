@@ -1,0 +1,103 @@
+[BGM:29] [BG:BG_TrinityCampus] 
+제14화 자치구 방어 작전 - 트리니티 2
+하스미: 이쪽은 어느 정도 마무리가 된 것 같네요…….
+세이아: 잠시만요, 아직 뭔가가……. [...]
+나기사 스탠딩: 세이아 씨……? [?]
+세이아: 대피하지 못한 시민들이 있는 것 같은데……. 저쪽의 유적지 부근에…….
+[SE:Radio] 하스미: (치익) 마시로, 그쪽 유적지 확인 부탁해요. 특이 사항이 있나요?
+마시로: 네, 선배. 지금 확인 중인데…….
+[BGM:끔] 
+마시로: ……!! 미처 대피하지 못한 시민들과 학생들이 유적 성당 쪽에 모여 있는 걸 확인했습니다! [?!]
+[SE:Close] 하스미: 네?! 뭐라고요?!
+[Transition] [BGM:41] [BG:BG_View_TrinityFrontGate] 
+[Transition] [BG:BG_AbandonedCorridor] 
+[Transition] [BG:BG_CathedralRuins] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] [BG:BG_Black] 
+마시로: 어, 어라……?! 그리고 거길 방어하고 있는 사람이……! [반응]
+[Transition] [BG:BG_Cathedral] 
+[SE:Crowd] 
+[Transition] 
+트리니티 학생: 으, 으으……! [속상함]
+[BG:BG_Black] 
+[SE:Boom] 
+[SE:FootStep] 
+[Transition] [BG:BG_Cathedral] 
+[BG:BG_Black] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[Transition] [BG:BG_Cathedral] 
+[SE:Vanish] 
+[Transition] 
+[SE:FootStep] 
+코하루: 하아…… 하아…… [속상함]
+[SE:FootStep] 
+[SE:FootStep] 
+코하루: 고, 곧…… 하스미 선배랑 정의실현부가 구하러 올 거니까…… 조금만 기다리면…….
+[Transition] [BG:BG_TrinityCampus] 
+하스미: 코하루가 혼자서 거길 지키고 있다고요?! 어, 어째서……?! [?!]
+[SE:Radio] 미카: 코하루 쨩이 갇혀 있다고?! 거기가 어디야?
+하스미: 분명 코하루는 대피 임무에 투입되었는데……. 어디서 엇갈린 거죠…… 아뇨, 제가 바로 그쪽으로 가겠습니다!
+마시로: 네! 저도 가겠습니다, 선배!! 하지만 병력의 숫자가 너무 많아서……. [반응]
+하스미: 지원 병력을 유적 성당으로 보내주세요! [!]
+[Transition] [BGM:끔] [BG:BG_Black] 
+[SE:Boom] 
+[Transition] [BG:BG_Cathedral] [SE:BoomEffect] 
+[BGM:122] 
+[SE:FootStep] 
+[SE:FootStep] 
+[BG:BG_Black] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[SE:Shot] 
+[Transition] [BG:BG_Cathedral] 
+[SE:Vanish] 
+[SE:Vanish] 
+[SE:Vanish] 
+코하루: 아, 아으으…….
+[SE:Vanish] 
+코하루: 가, 가까이 오지 마……!!  [!]
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:Vanish] 
+[BG:BG_Black] 
+코하루: 으, 으으…….
+[BG:BG_Cathedral] [SE:reload] 
+[BG:BG_White] 
+[BGM:끔] [SE:Blow] 
+[Transition] [BG:BG_Cathedral] 
+???: 응. 저기, 저기. 조금 실례할게.
+[BGM:118] 
+코하루: 어, 벼, 벽을……?
+[Transition] [BG:BG_CS_S1Final_18] 
+[Transition] 
+트리니티 학생 C: 저, 저건…… 배신자 미카?!
+트리니티 학생 D: 저 마녀가 여기에……?!
+[Transition] [BG:BG_CS_S1Final_19] 
+미카: 응! 코하루 쨩이 여기 있다고 해서, 서둘러 왔지 뭐야.
+코하루: 어…… 그, 그러니까…… 티, 티파티의 높으신 분인…….
+[Transition] [BG:BG_Cathedral] 
+미카: 괜찮아, 코하루 쨩? 다치진 않았어? ……응, 다쳤네. [땀]
+코하루: 어…… 네…… 이건 조, 조금 긁힌 정도라서……. 어……. [///]
+미카: ……응. 그렇구나.
+[Transition] 
+[SE:FootStep] 
+[SE:FootStep] 
+[SE:FootStep] 
+[Transition] 
+미카: 그러네. 네 녀석들, 그랬다는 거지? 응. 정말이지……. 하하하하.
+[BG:BG_Cathedral] 
+[SE:Tampe] 미카: ……감히 내 소중한 친구한테 무슨 짓을 한 거야?
+[BG:BG_Black] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+[SE:Run] 
+[BG:BG_Cathedral] 
+[BG:BG_Black] 
