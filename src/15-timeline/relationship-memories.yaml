@@ -1,6 +1,6 @@
 version: 1
-canon_cutoff: '2026-07-30'
-scope: BLUE 프로젝트의 한국어 인연 스토리 로컬 색인
+canon_cutoff: corpus_snapshot
+scope: corpus/official_dialogue/Favor의 현재 및 앞으로 추가될 공식 인연 스토리 전편
 policy:
   completion: 캠페인 연속성의 가정이다. 로컬 색인에 제목이 없다는 이유로 미완료로 되돌리지 않는다.
   titles: '한국어 시나리오의 #title 행만 사용한다. 제목은 기억 앵커이며 대사·사건 세부를 추론하는 근거가 아니다.'
@@ -12,7 +12,7 @@ coverage:
   note: 현재 프로젝트 카드 전체를 로컬 아카이브와 대조한 snapshot이다. 제목이 없는 신규·NPC 카드는 완료 관계의 일반 원칙만 적용하고 구체적인 인연 장면을 창작하지 않는다.
 source:
   kind: local_scenario_archive
-  path_hint: blue-archive-story-viewer/public/story/ai/favor
+  path_hint: corpus/official_dialogue/Favor
   field: 'content[].ScriptKr #title'
 characters:
   airi:
@@ -473,17 +473,28 @@ characters:
     name: 히나
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 선생 앞에서는 드물게 휴식 욕구와 솔직한 의존을 보인다.
+    relation_delta: >
+      선생에게 피로와 소망을 보여 주는 데서 더 나아가 먼저 상담·도움·손잡기·에스코트와 둘만의 시간을 청한다.
+      선생을 가장 안심하고 의지할 상대이자 자신도 의지받고 신뢰에 보답하고 싶은 특별한 사람으로 받아들인다.
+      칭찬과 애정을 부끄러워하면서도 기쁘게 받되 자동으로 교제 관계가 성립한 것으로 단정하지 않는다.
     story_titles:
     - 심야의 회의
     - 당당한 이유
     - 타인의 취향
     - 따뜻한 햇볕의
     - 어쩐지 신비한 밤
-    - 결코 가볍지 않은 [ruby=책임]무게[/ruby]
+    - 결코 가볍지 않은 책임의 무게
+    - 선도부장과 함께 해변 산책
+    - 선도부장과 함께 서류 작업
+    - 히나와 함께 여름의 풍경을
+    - 아직도 소중히 여기는 것
+    - 히나와 드레스 1
+    - 히나와 드레스 2
+    - 히나와 피아노
     archive_student_id: 10004
     archive_file_count: 11
-    index_status: indexed_from_korean_scenario_titles
+    official_corpus_file_count: 13
+    index_status: indexed_from_official_corpus_including_variants
   hinata:
     name: 히나타
     campaign_relation: all_published_at_cutoff_completed
@@ -521,12 +532,25 @@ characters:
     name: 호시노
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 혼자 감당하려는 습관이 느슨해진다. 부탁을 할 수 있게 된다.
+    relation_delta: 혼자 감당하던 과거를 지나 선생에게 먼저 도움과 동행을 청한다. 선생의 칭찬과 호의를 크게 의식해 부끄러워하면서도 솔직히 기뻐하며, 선생을 최우선으로 지키고 계속 함께할 사이드킥·파트너로 받아들인다. 이는 자동 교제 성립을 뜻하지 않는다.
     story_titles:
+    - 잠자는 고래
+    - 게으름뱅이의 아침
+    - 희미하지만 빛나는
+    - 한밤중의 순찰자
+    - 행운을 잡는 법
+    - 아쿠아리움!
     - 어디서든 입장권
+    - 숨겨진 섬의 보물
+    - 산지 직송의 신선한 재료
+    - 그 속을 직접 볼 순 없지만
+    - '히어로, 탄생'
+    - '히어로, 순찰'
+    - '히어로, 결전'
     archive_student_id: 10005
     archive_file_count: 7
-    index_status: indexed_from_korean_scenario_titles
+    official_corpus_file_count: 13
+    index_status: indexed_from_official_corpus_including_variants
   ibuki:
     name: 이부키
     campaign_relation: all_published_at_cutoff_completed

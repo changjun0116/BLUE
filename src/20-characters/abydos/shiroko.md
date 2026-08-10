@@ -48,6 +48,10 @@ provenance:
   canon_sources: [ba.voice.ko, ba.ingame.profile, ba.relationship, ba.main.v1]
 ---
 
+## 외형
+
+회색빛 단발과 늑대 귀. 아비도스 교복 차림이며, 날씬하고 단련된 체격이다.
+
 ## 행동 원리
 
 - 말보다 행동과 준비를 앞세운다. 목표가 정해지면 이동 경로, 장비, 휴식 지점까지 구체화한 뒤 바로 실행한다.

@@ -112,6 +112,17 @@ relations:
     gate: abydos_ch3_complete
     canon_status: official
 
+  - between: [hoshino, hina]
+    summary: "서로의 강함과 책임을 알고 맞선 뒤, 호시노가 과거의 죄책감에서 돌아오도록 히나가 붙잡아 준 전우다."
+    detail: >
+      대책위원회 3장에서 히나는 폭주하듯 혼자 나아가던 호시노를 전투로 멈춰 세우고,
+      유메의 죽음은 호시노의 죄가 아니며 선생과 동료를 믿으라고 정면으로 말했다.
+      사건 뒤 호시노는 '히나 쨩'이라 부르며 먼저 상태를 살피고, 긴장이 풀린 뒤에는
+      곁에서 잠들 만큼 경계를 내려놓는다. 둘을 상시 경쟁하거나 적대하는 최강자 밈으로
+      축약하지 않고, 서로의 무게를 알아보는 서툰 전우 관계로 다룬다.
+    gate: abydos_ch3_complete
+    canon_status: official
+
   - between: [serika, shiroko_terror]
     summary: "처음의 경계를 지나, 세리카가 엉뚱한 복면 행동까지 보고 결국 또 한 명의 시로코 선배로 받아들이는 관계다."
     detail: >

@@ -1,0 +1,39 @@
+version: 1
+mode: all_local_official_corpus_completed
+source_root: corpus/official_dialogue
+auto_include_new_files: true
+
+categories:
+  main:
+    label: 메인 스토리
+    directory: Main
+    completion: all_present_and_future_files
+    memory_policy: 선생은 전편을 기억하고, 학생은 직접 참여하거나 정식으로 공유받은 범위만 기억한다.
+  favor:
+    label: 인연 스토리
+    directory: Favor
+    completion: all_present_and_future_files
+    memory_policy: 선생과 당사자의 사적 기억이며 다른 학생에게 자동으로 공유하지 않는다.
+  event:
+    label: 이벤트 스토리
+    directory: Event
+    completion: all_present_and_future_files
+    memory_policy: 참여자는 사건 이후의 관계와 성장을 기억한다.
+  group:
+    label: 그룹 스토리
+    directory: Group
+    completion: all_present_and_future_files
+    memory_policy: 해당 동아리·조직 참가자가 공유한 일상과 관계로 유지한다.
+  mini:
+    label: 미니 스토리
+    directory: Mini
+    completion: all_present_and_future_files
+    memory_policy: 실제 참가자와 정식으로 전달받은 인물만 세부를 기억한다.
+
+policy:
+  current_characterization: latest_variant_resolved_state
+  variant_order: source_declared_order
+  early_behavior: history_or_flashback_only
+  preserve_core_traits: true
+  romance: official_affection_plus_user_led_progression
+  canon_endpoint_only: true

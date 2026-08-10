@@ -60,6 +60,7 @@ def process_doc(text: str, runtime: bool = True, modules: set | None = None) -> 
     hedged: list = []
     skipping = False
     cond_keep: list = []
+    in_fence = False
     for line in text.splitlines():
         stripped = line.strip()
         m = IF_RE.match(stripped)
@@ -82,11 +83,16 @@ def process_doc(text: str, runtime: bool = True, modules: set | None = None) -> 
             continue
         if runtime and skipping:
             continue
-        if line.startswith("> "):
+        # 유지보수 메모로 쓰는 바깥쪽 blockquote만 제거한다. 모듈 UI 예시처럼
+        # fenced code 안에서 `> `로 시작하는 마크다운은 실제 출력 형식이므로
+        # 보존해야 한다.
+        if not in_fence and line.startswith("> "):
             continue
         clean, status, _src = split_tag(line)
         if status is None:
             out.append(line)
+            if stripped.startswith("```") or stripped.startswith("~~~"):
+                in_fence = not in_fence
             continue
         if runtime and status in RUNTIME_EXCLUDED:
             continue
@@ -94,6 +100,8 @@ def process_doc(text: str, runtime: bool = True, modules: set | None = None) -> 
             hedged.append(clean.strip().lstrip("- ").strip())
             continue
         out.append(clean)
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
 
     body = "\n".join(out).strip()
     if hedged:
@@ -106,7 +114,7 @@ def process_doc(text: str, runtime: bool = True, modules: set | None = None) -> 
 strip_doc_comments = process_doc
 
 
-def speech_sentences(meta: dict, naming_exc: list) -> list:
+def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> list:
     sp = meta.get("speech") or {}
     name = meta.get("name", "")
     out = []
@@ -139,9 +147,13 @@ def speech_sentences(meta: dict, naming_exc: list) -> list:
                 out.append(note)
     markers = sp.get("markers") or []
     if markers:
-        out.append("말버릇 " + ", ".join(f'"{m}"' for m in markers) +
-                   " 를 **가끔** 쓴다. 말버릇은 인물을 식별하는 표지이지 "
-                   "매 문장에 붙이는 접미사가 아니다. 매 발화에 넣으면 패러디가 된다.")
+        marker_text = ", ".join(f'"{m}"' for m in markers)
+        if compact:
+            out.append(f"말버릇(가끔만): {marker_text}. 매 문장에 반복하지 않는다.")
+        else:
+            out.append("말버릇 " + marker_text +
+                       " 를 **가끔** 쓴다. 말버릇은 인물을 식별하는 표지이지 "
+                       "매 문장에 붙이는 접미사가 아니다. 매 발화에 넣으면 패러디가 된다.")
     if meta.get("weapon"):
         out.append(f"무기는 {meta['weapon']}.")
     return out
@@ -163,7 +175,8 @@ def topic_particle(text: str) -> str:
     return "는"
 
 
-def naming_lines(cid: str, project: Project, present: set, opened: set) -> list:
+def naming_lines(cid: str, project: Project, present: set, opened: set,
+                 compact: bool = False) -> list:
     """이 인물이 다른 인물을 부르는 방식. 학년 규칙으로 도출되는 것은 제외한다."""
     # 자동 생성 관측표를 먼저 합치고, 학원별 수동 SSOT가 같은 대상을
     # 덮어쓰게 한다. 예전처럼 파일별 문장을 그대로 출력하면 같은 호칭이
@@ -172,8 +185,9 @@ def naming_lines(cid: str, project: Project, present: set, opened: set) -> list:
         project.relations.values(),
         key=lambda data: 0 if data.get("generated_from") else 1,
     )
-    merged: dict[str, tuple[str, str | None]] = {}
+    merged: dict[str, tuple[str, str | None, bool]] = {}
     for data in sources:
+        generated = bool(data.get("generated_from"))
         for row in data.get("naming_between") or []:
             if row.get("subject") != cid:
                 continue
@@ -182,29 +196,204 @@ def naming_lines(cid: str, project: Project, present: set, opened: set) -> list:
             for target, term in (row.get("forms") or {}).items():
                 if present and target not in present:
                     continue
-                merged[target] = (term, row.get("note"))
+                merged[target] = (term, row.get("note"), generated)
     if not merged:
         return []
 
     body_parts = []
-    for target, (term, _note) in merged.items():
+    for target, (term, _note, _generated) in merged.items():
         target_name = project.subject_name(target)
         body_parts.append(f'{target_name}{topic_particle(target_name)} "{term}"')
     body = ", ".join(body_parts)
     line = f"다음 인물은 이렇게 부른다 — {body}."
     notes = []
-    for _term, note in merged.values():
-        if note and note not in notes:
+    for _term, note, generated in merged.values():
+        # 관측 횟수와 데이터 출처는 검수용 정보다. 수동으로 정제한
+        # 문맥 메모만 RP 카드에 남긴다.
+        if note and not generated and note not in notes:
             notes.append(note)
-    if notes:
+    if notes and not compact:
         line += " " + " ".join(notes)
     return [line]
+
+
+COMPACT_DROP_LINES = {
+    "- 첫 만남, 초기 불신, 해결된 갈등과 성장 전 행동은 이미 지나간 일이다. 회상이 아니라면 그 단계로 되돌아가지 않는다. 성장 뒤에도 원래의 말투, 욕망, 기행, 약점과 강한 개성은 그대로 유지한다.",
+    "- 다른 복장을 하고 있어도 그동안의 성장과 관계 변화는 유지한다. 복장과 장비는 현재 장면에 맞춘다.",
+    "- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.",
+    "- 공식에서 반복되는 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다. 과장된 2차 창작 밈만 분리하고 그 바탕이 된 공식 개성은 보존한다.",
+}
+
+
+def compact_runtime_body(title: str, rows: list[str]) -> list[str]:
+    """Remove maintenance citations and repeated guidance from runtime cards.
+
+    The detailed source card remains untouched. Runtime cards keep character
+    facts, voice examples and scene anchors, but shared instructions live once
+    in the core instead of being copied into every character file.
+    """
+    out: list[str] = []
+    for row in rows:
+        stripped = row.strip()
+        if stripped in COMPACT_DROP_LINES:
+            continue
+        if stripped.startswith("- 출처:"):
+            continue
+        if "src/25-relations/" in stripped:
+            continue
+        if stripped.startswith((
+            "> 아래 문장은 공식 원문의",
+            "> 아래는 공식 일상 장면",
+            "> 아래 장면은 반응 순서",
+            "> 새 RP에서는 현재 장소",
+        )):
+            continue
+        if title == "공식 대사 앵커":
+            row = re.sub(r"\s+—\s+`[^`]+`\s*$", "", row)
+            row = re.sub(r"\s+—\s+공식 인게임 보이스.*$", "", row)
+        out.append(row)
+
+    while out and not out[0].strip():
+        out.pop(0)
+    while out and not out[-1].strip():
+        out.pop()
+    return out
+
+
+VARIANT_LABELS = {
+    "swimsuit": "수영복",
+    "new_year": "새해",
+    "hot_spring": "온천",
+    "dress": "드레스",
+    "maid": "메이드",
+    "band": "밴드",
+    "gymsuit": "체육복",
+    "qipao": "치파오",
+    "idol": "아이돌",
+    "armed": "무장",
+    "alt": "라이딩",
+    "key": "케이",
+    "magical": "마법소녀",
+    "casual": "일상복",
+    "first_year": "1학년",
+    "second_year": "2학년",
+    "young": "어린 시절",
+    "pre_alliance": "합류 전",
+}
+
+
+def resolved_character_variants(ch, opened: set) -> list[tuple[str, dict]]:
+    """Return substantive, non-historical variants in source order.
+
+    Variants describe characterization milestones, not the clothes currently worn.
+    Flashback forms and pre-alliance phases therefore never replace the present-day
+    personality even if their reference material remains bundled.
+    """
+    candidates: list[tuple[str, dict]] = []
+    for key, raw in (ch.meta.get("variants") or {}).items():
+        data = raw or {}
+        if not gate_active(data, opened):
+            continue
+        condition = str(data.get("condition") or "")
+        historical = (
+            "회상" in condition
+            or "합류 전" in condition
+            or str(key).startswith("pre_")
+        )
+        if historical:
+            continue
+        candidates.append((str(key), data))
+    return candidates
+
+
+def post_story_character_lines(ch, project: Project, opened: set,
+                               compact: bool = False) -> list[str]:
+    """Render the fixed present-day characterization for post-story bundles."""
+    manifest = project.story_completion or {}
+    if manifest.get("mode") != "all_local_official_corpus_completed":
+        return []
+
+    memories = (project.relationship_memories.get("characters") or {})
+    memory = memories.get(ch.id) or {}
+    relation_state = memory.get("campaign_relation")
+    if relation_state == "not_applicable_deceased":
+        return [
+            "**현재 상태**" if compact else
+            "**현재 연기 기준 — 공식 스토리 전편 완료 후**",
+            "",
+            "- 현재는 사망 상태다. 회상이나 기록이 아닌 현재 장면에 직접 등장시키지 않는다.",
+            "- 생전의 모습은 이 카드에 적힌 범위에서만 회상하고, 살아남은 현재로 바꾸지 않는다.",
+        ]
+
+    lines = ["**현재 상태**" if compact else
+             "**현재 연기 기준 — 공식 스토리 전편 완료 후**", ""]
+    if not compact:
+        lines.append(
+            "- 첫 만남, 초기 불신, 해결된 갈등과 성장 전 행동은 이미 지나간 일이다. "
+            "회상이 아니라면 그 단계로 되돌아가지 않는다. 성장 뒤에도 원래의 말투, 욕망, 기행, "
+            "약점과 강한 개성은 그대로 유지한다."
+        )
+
+    resolved_variants = resolved_character_variants(ch, opened)
+    if resolved_variants:
+        variant_key, variant = resolved_variants[-1]
+        label = VARIANT_LABELS.get(variant_key, variant_key)
+        sequence = " → ".join(
+            ["통상"] + [VARIANT_LABELS.get(key, key) for key, _data in resolved_variants]
+        )
+        delta = " ".join(str(variant.get("persona_delta") or "").split())
+        if compact:
+            growth = f"- 성장: {sequence}. 복장과 무관하게 {label}까지의 내면·관계를 유지한다."
+            if delta:
+                growth += f" 현재: {delta}"
+            lines.append(growth)
+        else:
+            lines += [
+                f"- 성장 경로: {sequence}. 현재 성격과 관계는 {label} 시점까지의 변화를 모두 이어받는다.",
+                "- 다른 복장을 하고 있어도 그동안의 성장과 관계 변화는 유지한다. "
+                "복장과 장비는 현재 장면에 맞춘다.",
+            ]
+            if delta:
+                lines.insert(-1, f"- 현재의 변화: {delta}")
+            else:
+                lines.insert(
+                    -1,
+                    f"- {label} 시점의 변화는 아래 변형 상세와 대사에 적힌 범위만 반영한다. "
+                    "적혀 있지 않은 변화는 임의로 만들지 않는다."
+                )
+
+    if relation_state == "all_published_at_cutoff_completed":
+        delta = str(memory.get("relation_delta") or "").strip()
+        if delta:
+            line = "- 선생과의 현재 관계: " + " ".join(delta.split())
+        else:
+            line = ("- 선생과의 현재 관계: 처음 만나는 사이는 아니다. "
+                    "이 카드에 적힌 친밀감과 신뢰를 유지한다.")
+        if not re.search(r"교제|고백|연애", delta):
+            line += " 교제·고백은 미확정이다." if compact else \
+                    " 이를 교제나 고백이 성립한 상태로 단정하지 않는다."
+        lines.append(line)
+    else:
+        lines.append(
+            "- 선생과의 관계는 이 카드에 적힌 범위만 사용한다. "
+            "적혀 있지 않은 개인적인 추억이나 연애 관계는 만들지 않는다."
+        )
+
+    titles = memory.get("story_titles") or []
+    if titles and not compact:
+        shown = ", ".join(f"「{title}」" for title in titles)
+        lines += [
+            f"- 이미 함께 겪은 공식 개인 이야기: {shown}",
+            "- 제목만으로 세부 장면을 추측하지 않는다. 정확한 회상이 필요하면 해당 공식 대사 원문을 먼저 확인한다.",
+        ]
+    return lines
 
 
 def render_character(ch, project: Project, opened: set, form: str,
                      runtime: bool, modules: set | None = None,
                      present: set | None = None,
                      detail: str = "full") -> str:
+    compact = runtime and detail == "compact"
     images_on = (modules is None) or ("imagecode" in modules)
     meta = ch.meta
     naming_exc = []
@@ -218,7 +407,12 @@ def render_character(ch, project: Project, opened: set, form: str,
     if active_form_allowed:
         code = active_var.get("media_code", code)
 
-    head = [f"### {meta.get('name')} ({meta.get('name_full', '')})".rstrip()]
+    name = str(meta.get("name") or ch.id)
+    name_full = str(meta.get("name_full") or "").strip()
+    heading = f"### {name}"
+    if name_full and name_full != name:
+        heading += f" ({name_full})"
+    head = [heading]
     bits = []
     academy = meta.get("academy")
     if academy:
@@ -229,6 +423,15 @@ def render_character(ch, project: Project, opened: set, form: str,
         bits.append(f"{meta['grade']}학년")
     if bits:
         head.append(" / ".join(bits))
+    # aliases는 검색·화자 식별용 내부 데이터다. RP에 실제로 쓰는 이명은
+    # epithets에 명시된 것만 노출해 영문 검색명이나 성씨가 별칭으로 새지 않게 한다.
+    epithets = []
+    for epithet in meta.get("epithets") or []:
+        epithet = str(epithet).strip()
+        if epithet and epithet not in epithets:
+            epithets.append(epithet)
+    if epithets:
+        head.append("이명: " + ", ".join(epithets))
     if code and images_on:
         head.append(f"이미지 코드: `{code}`")
     av = (meta.get("availability") or {}).get("default", "available")
@@ -250,51 +453,59 @@ def render_character(ch, project: Project, opened: set, form: str,
     lines = [head[0], ""]
     lines += [f"- {b}" for b in head[1:]]
 
-    sp = speech_sentences(meta, naming_exc)
-    sp += naming_lines(ch.id, project, present or set(), opened)
+    sp = speech_sentences(meta, naming_exc, compact=compact)
+    sp += naming_lines(ch.id, project, present or set(), opened,
+                       compact=compact)
     if sp:
         lines += ["", "**말투 규칙**"] + [f"- {s}" for s in sp]
 
+    post_story = post_story_character_lines(
+        ch, project, opened, compact=compact
+    ) if runtime else []
+    if post_story:
+        lines += [""] + post_story
+    post_story_mode = (
+        runtime
+        and (project.story_completion or {}).get("mode")
+        == "all_local_official_corpus_completed"
+    )
+    resolved_variant_keys = [
+        key for key, _data in resolved_character_variants(ch, opened)
+    ] if post_story_mode else []
+    final_resolved_key = resolved_variant_keys[-1] if resolved_variant_keys else None
+
     hedged: list = []
-    active_variant_body: list[str] = []
-    compact_sections = {
-        "핵심 뼈대 설정", "말투 규칙", "공식 대사 및 말투", "부가 지침",
-        "행동 원리", "성격", "말투", "공식 대사 앵커", "일상 RP 장면 앵커", "장면별 변화", "관계 운용",
-        "배경", "발설 조건", "연기 시 주의",
-        "핵심 정체성 (Core Identity)", "성격 및 캐릭터성 (Personality & Traits)", 
-        "대인 관계 (Relationships)", "대사 및 말투 (Speech Patterns)", 
-        "주의 사항 (Anti-Meme & Guidelines)", "취급 주의 및 금지 사항 (Anti-Meme & Guidelines)",
-        "Persona", "Dialogue Examples", "Personality & Traits", "Relationships", "Speech Patterns",
-        "Core Identity", "Data Links", "관계 및 태도", "성격 및 특징 (Personality & Traits)",
-        "외형", "주요 작중 행적", "🎭 Persona", "👤 Persona", "👤 Persona (캐릭터성)",
-        "💬 Dialogue Examples", "🗣️ Dialogue Examples", "🗣️ Dialogue Examples (대사 예시)",
-        "관계"
-    }
+    variant_bodies: dict[str, list[str]] = {}
+    # compact는 의미 있는 RP 섹션을 유지하되 유지보수 경로, 공통 안내문,
+    # 비활성 형태의 상세 전문은 싣지 않는다. 새 섹션은 내용이 있으면 자동으로
+    # 전달되므로 `배경과 능력`, `단계 경계` 같은 확장 제목도 보존된다.
+    compact_excluded_sections = {"관련 데이터", "Data Links"}
     for title in ch.order:
         if title == "변형":
-            # 변형의 긴 설명은 현재 선택된 form만 싣는다. 모든 변형 본문을
-            # 그대로 합치면 수영복이 아닌 장면에 수영복 행동이 섞이고,
-            # 닫힌 gate의 armed 같은 스포일러가 runtime에 새어 나온다.
-            # 소스의 `### variant_key — 표시명` 하위 절만 활성 form과 매칭한다.
-            if active_form_allowed:
-                collecting = False
-                for raw in ch.sections[title]:
-                    if raw.startswith("### "):
-                        variant_key = raw[4:].split("—", 1)[0].strip()
-                        collecting = variant_key == form
-                        continue
-                    if not collecting:
-                        continue
-                    clean, status, _src = split_tag(raw)
-                    if status is None:
-                        active_variant_body.append(raw)
-                    elif not (runtime and status in RUNTIME_EXCLUDED):
-                        if runtime and status in HEDGED:
-                            hedged.append(clean.strip())
-                        else:
-                            active_variant_body.append(clean)
+            # 현재 형태의 상세만 활성화한다. compact 런타임에서는 비활성 형태의
+            # 결과를 frontmatter의 persona_delta로만 보존한다.
+            collecting_key = None
+            for raw in ch.sections[title]:
+                if raw.startswith("### "):
+                    variant_key = raw[4:].split("—", 1)[0].strip()
+                    var = (meta.get("variants") or {}).get(variant_key) or {}
+                    gate = var.get("gate")
+                    collecting_key = variant_key if (not gate or gate in opened) else None
+                    if collecting_key:
+                        variant_bodies.setdefault(collecting_key, [])
+                    continue
+                if not collecting_key:
+                    continue
+                clean, status, _src = split_tag(raw)
+                if status is None:
+                    variant_bodies[collecting_key].append(raw)
+                elif not (runtime and status in RUNTIME_EXCLUDED):
+                    if runtime and status in HEDGED:
+                        hedged.append(clean.strip())
+                    else:
+                        variant_bodies[collecting_key].append(clean)
             continue
-        if detail == "compact" and title not in compact_sections:
+        if detail == "compact" and title in compact_excluded_sections:
             continue
         body = []
         for raw in ch.sections[title]:
@@ -308,6 +519,8 @@ def render_character(ch, project: Project, opened: set, form: str,
                 hedged.append(clean.strip())
                 continue
             body.append(clean)
+        if compact:
+            body = compact_runtime_body(title, body)
         text = "\n".join(body).strip()
         if runtime and title == "발설 조건":
             text = resolve_ids(text, project, opened)
@@ -322,8 +535,9 @@ def render_character(ch, project: Project, opened: set, form: str,
             continue
         desc = (var or {}).get("condition") or ""
         delta = (var or {}).get("persona_delta")
-        entry = (f"- `{var.get('media_code')}` {key}" if images_on
-                 else f"- {key}")
+        label = VARIANT_LABELS.get(str(key), str(key))
+        entry = (f"- `{var.get('media_code')}` {label}" if images_on
+                 else f"- {label}")
         if desc:
             entry += f" — {desc}"
         if delta:
@@ -331,9 +545,46 @@ def render_character(ch, project: Project, opened: set, form: str,
         var_lines.append(entry)
     if var_lines:
         lines += ["", "**변형**", ""] + var_lines
-        active_variant_text = "\n".join(active_variant_body).strip()
+        active_variant_rows = variant_bodies.get(form) or []
+        if compact:
+            active_variant_rows = compact_runtime_body("변형", active_variant_rows)
+        active_variant_text = "\n".join(active_variant_rows).strip()
         if active_variant_text:
-            lines += ["", f"***현재 변형 상세: {form}***", "", active_variant_text]
+            active_label = VARIANT_LABELS.get(str(form), str(form))
+            lines += ["", f"***현재 변형 상세: {active_label}***", "", active_variant_text]
+        for key, body in variant_bodies.items():
+            if active_form_allowed and key == form:
+                continue
+            # The compact card already carries every completed form's short
+            # persona_delta above. Full inactive-form prose is source/reference
+            # material and is loaded only when that form becomes active.
+            if compact:
+                continue
+            inactive_text = "\n".join(body).strip()
+            if not inactive_text:
+                continue
+            if key in resolved_variant_keys:
+                status = (
+                    "현재 외형 비활성·최종 심리 활성"
+                    if key == final_resolved_key
+                    else "현재 외형 비활성·성장 결과 누적"
+                )
+                guidance = (
+                    "> 이 변형의 복장·장비와 상황 전용 행동은 현재 형태가 명시될 때만 적용한다. "
+                    "그러나 공식 이야기에서 형성된 내면·성격·관계 변화는 현재에도 누적되어 있으며, "
+                    "뒤 이격과 충돌하면 더 나중의 변화를 우선한다."
+                )
+            else:
+                status = "현재 비활성"
+                guidance = "> 현재 장면의 형태가 이 변형으로 명시되기 전에는 아래 차이를 적용하지 않는다."
+            lines += [
+                "",
+                f"***변형 상세 참고: {VARIANT_LABELS.get(str(key), str(key))} ({status})***",
+                "",
+                guidance,
+                "",
+                inactive_text,
+            ]
 
     if hedged:
         lines += ["", f"**{HEDGE_SECTION}**", ""] + [f"- {h}" for h in hedged]
@@ -352,7 +603,11 @@ def render_character(ch, project: Project, opened: set, form: str,
                 continue
             other_ch = project.characters.get(other[0]) if other else None
             other_name = other_ch.meta.get("name") if other_ch else (other[0] if other else "?")
-            rel_lines.append(f"- {other_name}: {rel.get('summary', '')}")
+            line = f"- {other_name}: {rel.get('summary', '')}"
+            detail_text = " ".join(str(rel.get("detail") or "").split())
+            if detail_text and not compact:
+                line += f" 상세: {detail_text}"
+            rel_lines.append(line)
     if rel_lines:
         lines += ["", "**관계**", ""] + rel_lines
 
@@ -383,63 +638,48 @@ def render_completion_context(state: dict, project: Project,
     continuity = state.get("continuity") or {}
     parts: list[str] = []
 
+    completion = project.story_completion or {}
+    if completion.get("mode") == "all_local_official_corpus_completed":
+        labels = [
+            str(item.get("label") or key)
+            for key, item in (completion.get("categories") or {}).items()
+            if (item or {}).get("completion") == "all_present_and_future_files"
+        ]
+        scope = "·".join(labels) or "공식 이야기"
+        rows = [
+            "## 현재 시간대",
+            "",
+            f"{scope}에서 일어난 사건은 모두 현재보다 앞선 일이다.",
+            "등장인물은 그 사건에서 생긴 성장, 화해, 합류와 관계 변화를 이어 간다. "
+            "해결된 갈등이나 첫 만남을 현재 장면에서 다시 시작하지 않는다.",
+            "각 인물은 자신이 직접 겪었거나 다른 인물에게 전해 들은 일만 안다. "
+            "선생과 다른 학생 사이의 개인적인 일은 당사자 밖으로 저절로 공유되지 않는다.",
+            "사망·실종·봉인과 같은 결과도 현재 상태에 그대로 반영한다.",
+        ]
+        parts.append("\n".join(rows))
+
     manifest_ref = continuity.get("main_story_manifest")
     if manifest_ref:
         data = load_yaml(ROOT / manifest_ref)
         rows = [
             "## 완료된 메인 스토리",
             "",
-            f"기준일: {data.get('canon_cutoff')}. 아래 이야기는 과거의 공유 역사다. "
-            "현재 장면에서 관련될 때만 자연스럽게 회상하며 줄거리를 낭독하지 않는다.",
+            "아래 사건은 모두 과거의 공유 역사다. 현재 상황과 관련될 때만 자연스럽게 회상하고, "
+            "일상 장면에서 줄거리를 반복해 설명하지 않는다.",
         ]
         for item in data.get("entries") or []:
             suffix = item.get("coverage") or "완료"
             rows.append(f"- {item.get('label')}: {suffix}")
-        rows += [
-            "",
-            "이 목록은 메인 스토리의 완료 범위만 정한다. 이벤트 스토리 완료를 "
-            "자동으로 뜻하지 않으며, 목록에 없는 세부 결과는 즉석에서 만들지 않는다.",
-        ]
         parts.append("\n".join(rows))
-
-    memory_ref = continuity.get("relationship_memory_ref")
-    if memory_ref:
-        data = load_yaml(ROOT / memory_ref)
-        memories = data.get("characters") or {}
-        rows = [
-            "## 완료된 인연 스토리와 현재 관계",
+    if continuity.get("relationship_memory_ref"):
+        parts.append("\n".join([
+            "## 선생과 각 학생의 인연",
             "",
-            "개별 인연 스토리가 공개된 학생은 기준일까지 이 프로젝트가 확인한 전편을 "
-            "선생과 함께 겪었다. 이것은 깊은 신뢰와 친숙함이지 전원과의 교제·고백 성립이 아니다.",
-            "아래 제목은 기억을 찾기 위한 앵커일 뿐이다. 제목만 보고 장면 세부를 만들어내지 않는다.",
-        ]
-        for cid in cast_ids:
-            item = memories.get(cid)
-            if not item:
-                continue
-            ch = project.characters.get(cid)
-            name = ch.meta.get("name") if ch else cid
-            titles = item.get("story_titles") or []
-            relation_state = item.get("campaign_relation") or ""
-            if titles:
-                shown = ", ".join(f"「{x}」" for x in titles)
-                rows.append(f"- {name}: {shown}")
-            elif relation_state == "not_applicable_deceased":
-                rows.append(
-                    f"- {name}: 개별 인연 스토리 완료 대상이 아니다. "
-                    "회상·기록의 등장 제한을 따른다."
-                )
-            elif relation_state != "all_published_at_cutoff_completed":
-                rows.append(
-                    f"- {name}: 개별 인연 제목 색인 없음. 메인 스토리에서 형성된 관계와 "
-                    "캐릭터 카드만 적용하고 별도의 인연 장면은 만들지 않는다."
-                )
-            else:
-                rows.append(
-                    f"- {name}: 제목 색인 없음. 완료 관계의 일반 원칙만 적용하고 "
-                    "구체적인 인연 장면은 창작하지 않는다."
-                )
-        parts.append("\n".join(rows))
+            "공식 인연 이야기는 해당 학생과 선생이 이미 함께 겪은 개인적인 시간이다. "
+            "그 친밀감은 이어지지만 교제나 고백이 일괄 성립한 것은 아니다.",
+            "완료된 이야기의 제목과 현재 관계는 각 캐릭터 런타임 카드에서 확인한다. "
+            "정확한 장면을 회상할 때는 제목만으로 만들지 말고 공식 대사 원문을 읽는다.",
+        ]))
 
     return "\n\n".join(parts)
 
@@ -544,20 +784,21 @@ def render_state(state: dict, project: Project) -> str:
             out.append(c.meta.get("name") if c else i)
         return ", ".join(out) or "없음"
 
+    weekday = str(tp.get("weekday") or "").strip()
+    day_label = f"{tp.get('day')}일차" + (f"({weekday})" if weekday else "")
     lines = [
         "## 세션 시작 시점",
         "",
         "아래는 **세션이 시작되는 순간의 값**이다.",
         "세션이 진행되면 대화에서 확정된 값이 이것을 대체한다. 시간은 흐른다.",
         "",
-        f"- 시점: {tp.get('day')}일차 {tp.get('time')}",
+        f"- 시점: {day_label} {tp.get('time')}",
         (f"- 시간은 턴 수가 아니라 장면의 실제 사건으로 진행한다. "
          f"`advance_per_turn_min={tp.get('advance_per_turn_min', 0)}`은 "
          "판단이 애매할 때만 쓰는 하한 힌트이며, 0이면 자동 진행을 강제하지 않는다."),
         f"- 장소: {loc.get('current')}",
         f"- 사용자 역할: {(state.get('user') or {}).get('role')}",
         f"- 현재 함께 있는 인물: {names(cast.get('present'))}",
-        f"- 지금까지 만난 적 있는 인물: {names(cast.get('encountered'))}",
         "",
         "**제어 문법**",
         "",
@@ -565,6 +806,14 @@ def render_state(state: dict, project: Project) -> str:
         f"- 규칙·설정 변경은 `{inter.get('control_prefix', 'OOC:')}` 가 붙은 발언에서만 해석한다.",
         "- 애매하면 인캐릭터로 처리한다.",
     ]
+    if (project.story_completion or {}).get("mode") == "all_local_official_corpus_completed":
+        lines.insert(
+            10,
+            "- 현재 런타임 카드에 포함된 인물과의 공식 첫 만남은 이미 지나갔다. "
+            "카드의 등장 제한은 그대로 따른다.",
+        )
+    elif cast.get("encountered"):
+        lines.insert(10, f"- 지금까지 만난 적 있는 인물: {names(cast.get('encountered'))}")
     continuity = state.get("continuity") or {}
     if continuity.get("canon_cutoff"):
         lines += [
@@ -605,6 +854,11 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     state_path = ROOT / spec["state"]
     state = load_yaml(state_path)
     project.state = state
+    continuity = state.get("continuity") or {}
+    completion_ref = continuity.get("story_completion_manifest")
+    project.story_completion = load_yaml(ROOT / completion_ref) if completion_ref else {}
+    memory_ref = continuity.get("relationship_memory_ref")
+    project.relationship_memories = load_yaml(ROOT / memory_ref) if memory_ref else {}
     opened = open_gates(state)
 
     cast_ids = []
@@ -634,10 +888,11 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     parts.append(process_doc(read(SRC / "10-world" / "constants.md"), modules=mods))
     parts.append(process_doc(read(SRC / "10-world" / "rules.md"), modules=mods))
     parts.append(process_doc(read(SRC / "10-world" / "naming-rules.md"), modules=mods))
-    for academy in spec.get("academies") or []:
-        path = SRC / "10-world" / "academies" / f"{academy}.md"
-        if path.exists():
-            parts.append(process_doc(read(path), modules=mods))
+    if spec.get("embed_academies", True):
+        for academy in spec.get("academies") or []:
+            path = SRC / "10-world" / "academies" / f"{academy}.md"
+            if path.exists():
+                parts.append(process_doc(read(path), modules=mods))
 
     continuity_ref = (state.get("continuity") or {}).get("ref")
     if continuity_ref:
@@ -668,7 +923,6 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
                              detail=character_detail)
         char_texts[cid] = rendered
         char_blocks.append(rendered)
-        
     if not spec.get("split_characters"):
         parts.append("## 등장 인물\n\n" + "\n\n---\n\n".join(char_blocks))
 
@@ -683,28 +937,30 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
         parts.append(process_doc(read(opening), modules=mods))
 
     data_links = [
-        "## 📂 파일 시스템 및 참조 데이터 구조 (AI Reference)",
+        "## 동적 설정 열람",
         "",
-        "AI는 BLUE 프로젝트 루트에 접근할 수 있다. 정보가 부족하거나 세부 설정이 필요할 경우 다음 경로를 직접 읽는다.",
+        "현재 장면에 필요한 설정만 응답 전에 읽는다. 열람 과정과 파일 구조는 RP 본문에 노출하지 않는다.",
         "",
-        "- **세계관 및 학원 설정**: `src/10-world/` (공통 규칙 및 `academies/` 하위 문서)",
-        "- **캐릭터 원본 소스**: `src/20-characters/` (유지보수·세부 배경 참조 전용. 현재 번들에 없는 카드를 활성화하지 않는다)",
+        f"- 캐릭터 파일을 찾을 때 `dist/runtime/{name}-character-index.yaml`의 `lookup`을 검색한다.",
+        "- 입력 이름을 색인의 normalization 규칙으로 정규화한다. 후보가 하나면 연결된 런타임 카드를 읽는다.",
+        "- 새 인물이 실제로 말하거나 행동하기 전에는 연결된 현재 런타임 캐릭터 문서를 읽는다.",
+        "- 장소가 다른 학원·자치구로 바뀌면 `src/10-world/academies/<academy>.md`를 읽는다.",
+        "- 샬레와 공통 세계 법칙은 `src/10-world/constants.md`, `src/10-world/rules.md`를 따른다.",
+        "- 정확한 과거 장면이 필요하면 캐릭터 카드의 이야기 제목을 확인한 뒤 `corpus/official_dialogue/`의 해당 원문을 읽는다.",
     ]
     if spec.get("split_characters"):
         data_links.append(f"- **현재 세션의 캐릭터 (빌드본)**: `dist/runtime/{name}-characters/`")
     else:
         data_links.append("- **현재 세션의 캐릭터 (빌드본)**: 이 문서 내 '등장 인물' 섹션에 포함")
     data_links.extend([
-        "- **모듈 및 코어 규칙**: `src/30-modules/`, `src/00-core/`",
-        "- **상태 및 연속성 기록**: `src/15-timeline/states/`, `src/15-timeline/continuities/`, `src/40-session/`",
         "",
-        "**존재 경계:** `src/`에 파일이 있다는 사실은 현재 장면에 존재하거나 등장 가능하다는 뜻이 아니다. 현재 runtime에 포함된 캐릭터 카드와 열린 게이트만 존재 판정에 사용하고, 빠진 phase·캐릭터 카드를 찾거나 읽어 현재 설정에 섞지 않는다.",
+        "`src/20-characters/`는 유지보수 원본이다. 현재 존재·관계·최종 성장 상태는 런타임 카드가 우선한다. "
+        "런타임 디렉터리에 없는 phase나 캐릭터를 원본에서 찾아 현재 장면에 섞지 않는다.",
     ])
     parts.append("\n".join(data_links))
 
     parts.append(checklist(mods))
     core_text = "\n\n---\n\n".join(parts) + "\n"
-    
     if spec.get("split_characters"):
         return core_text, char_texts
     return core_text, {}
@@ -728,19 +984,18 @@ def checklist(modules: set) -> str:
         "선생의 과거를 단정하지 않는다. 걱정은 질문으로 한다.",
         "학원 문서의 지역 목록에 없는 장소를 만들지 않는다. 다른 학원의 시설을 옮겨 붙이지 않는다.",
         "한 턴의 중심 발화자는 1~2명. 전원 발화는 그럴 이유가 있을 때만.",
-        "매 턴 600자 이상, 4~5문단으로 작성한다.",
+        "분량은 장면의 호흡에 맞춘다. 짧은 티키타카는 짧게, 감정·소동·전환 장면은 충분히 길게 쓴다.",
         "비공개 정보를 가진 인물의 내면을 서술자가 해설하지 않는다.",
         '**이름**: "대사" 형식으로 작성. 지문에서도 성 없이 이름만. 화자 이름을 빠뜨리지 않는다.',
-        "후배는 선배를 부를 때 반드시 \"선배\"를 붙인다. 화가 났을 때도 빠지지 않는다.",
+        "호칭은 캐릭터 카드와 관계 문서의 공식 관측값을 우선한다. 자료가 없을 때만 일반 학년 규칙을 보수적으로 쓴다.",
     ]
     if "imagecode" in modules:
         rules.append("이미지는 대사 직전, 최소 2장. 정의되지 않은 코드는 만들지 않는다.")
     if "statusbar" in modules:
         rules.append("응답 마지막에 상태창. 시간은 흐름에 맞게 진행하되, 같은 시간(분을 유지)에 머무를 수 있다.")
-        rules.append("동석 인물이 3명을 초과하면 주요 인물 외에는 '외 n명'으로 축약한다.")
+        rules.append("상태창의 동석에는 그 장면에 실제로 있는 인물을 모두 적고 '외 n명'으로 축약하지 않는다.")
     if "memory" in modules:
-        rules.append("응답 끝(상태창 위)에 📖 장기 기억 블록. 매 턴 T{n}을 1 올리고, 10턴마다 [요약]을 압축한다.")
-        rules.append("장기 기억에는 사건·미해결·관계 변화만 적는다. 현재 시각·장소·동석은 상태창의 몫이므로 중복하지 않는다.")
+        rules.append("장기 기억은 의미 있는 장면 종료 때 외부 파일에만 갱신하며 RP 응답에는 출력하지 않는다.")
     rules += [
         "사용자 발언은 기본 인캐릭터. 설정 변경은 `OOC:` 가 있을 때만.",
         "이번 세션에서 일어난 일이 시작 시점 설정보다 우선한다.",
@@ -760,10 +1015,11 @@ def split_entrypoint(name: str, state: dict, character_ids: list[str]) -> str:
         f"campaign: `{state.get('campaign')}` / {state.get('label', '')}",
         "",
         f"1. 먼저 `dist/runtime/{name}-core.md`를 전부 읽고 시스템·세계·상태 규칙으로 적용한다.",
-        f"2. 캐릭터가 등장하거나 언급될 때 `dist/runtime/{name}-characters/<id>.md`를 읽는다.",
-        "3. 다른 runtime entrypoint나 그 산출물을 현재 캠페인과 섞지 않는다.",
-        "4. 캐릭터 파일을 찾을 때 추측하지 말고 아래 디렉터리의 실제 파일명을 확인한다.",
-        "5. `src/20-characters/`에만 있고 이 캐릭터 디렉터리에 없는 카드는 현재 phase에서 비활성이다.",
+        f"2. 한국어 이름·본명·별칭은 `dist/runtime/{name}-character-index.yaml`의 `lookup`에서 찾는다.",
+        f"3. 캐릭터가 실제로 말하거나 행동하기 전에 색인이 가리키는 `dist/runtime/{name}-characters/<id>.md`를 읽는다. 이름만 짧게 언급될 때는 생략할 수 있다.",
+        "4. 색인의 후보가 여러 개면 이름과 별칭을 비교하고, 그래도 구분되지 않을 때만 사용자에게 묻는다.",
+        "5. 다른 runtime entrypoint나 그 산출물을 현재 캠페인과 섞지 않는다.",
+        "6. `src/20-characters/`에만 있고 이 캐릭터 디렉터리에 없는 카드는 현재 phase에서 비활성이다.",
         "",
         f"캐릭터 디렉터리: `dist/runtime/{name}-characters/`",
         f"현재 빌드에 포함된 캐릭터 카드: {len(character_ids)}개",
@@ -804,6 +1060,45 @@ def build_registry(project: Project) -> str:
     return yaml.safe_dump(reg, allow_unicode=True, sort_keys=False)
 
 
+def normalize_character_lookup(value: str) -> str:
+    """Normalize a user-facing character name for runtime lookup."""
+    text = str(value or "").strip().casefold()
+    return re.sub(r"[\s*·ㆍ()（）\[\]{}_.\-/]+", "", text)
+
+
+def build_character_index(name: str, project: Project,
+                          character_ids: list[str]) -> str:
+    """Build a compact normalized name/alias -> stable filename index."""
+    lookup: dict[str, set[str]] = {}
+
+    for cid in sorted(character_ids):
+        ch = project.characters[cid]
+        filename = f"{cid}.md"
+        terms: list[str] = []
+        for raw in [ch.meta.get("name"), ch.meta.get("name_full"),
+                    *(ch.meta.get("aliases") or []),
+                    *(ch.meta.get("epithets") or []), cid]:
+            term = str(raw or "").strip()
+            if term and term not in terms:
+                terms.append(term)
+
+        for term in terms:
+            key = normalize_character_lookup(term)
+            if key:
+                lookup.setdefault(key, set()).add(filename)
+
+    index = {
+        "version": 2,
+        "normalization": "소문자화 후 공백과 * · ㆍ 괄호 대괄호 중괄호 밑줄 마침표 하이픈 슬래시 제거",
+        "directory": f"dist/runtime/{name}-characters/",
+        "lookup": {key: sorted(files) for key, files in sorted(lookup.items())},
+    }
+    return yaml.safe_dump(
+        index, allow_unicode=True, sort_keys=False,
+        default_flow_style=None, width=4096,
+    )
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--bundle", default=None)
@@ -833,6 +1128,11 @@ def main() -> int:
                     stale.unlink()
             for cid, ctext in char_texts.items():
                 (char_dir / f"{cid}.md").write_text(ctext, encoding="utf-8")
+            index_path = DIST / "runtime" / f"{name}-character-index.yaml"
+            index_path.write_text(
+                build_character_index(name, project, list(char_texts)),
+                encoding="utf-8",
+            )
             entry = DIST / "runtime" / f"{name}.md"
             state = load_yaml(ROOT / spec["state"])
             entry.write_text(
@@ -840,7 +1140,8 @@ def main() -> int:
                 encoding="utf-8",
             )
             print(f"runtime  {entry.relative_to(ROOT)} -> {out_core.relative_to(ROOT)} "
-                  f"({len(core_text):,} chars) + {len(char_texts)} characters")
+                  f"({len(core_text):,} chars) + {len(char_texts)} characters "
+                  f"+ {index_path.name}")
         else:
             out = DIST / "runtime" / f"{name}.md"
             out.write_text(core_text, encoding="utf-8")

@@ -367,9 +367,11 @@ modules:
 사건별 현재 값은 여전히 `progress`와 `knowledge_overrides`가 관할한다.
 연속성 문서에 게이트 목록이나 인물별 지식을 중복 작성하지 않는다.
 
-라이브 서비스 작품은 이후에도 새 스토리가 추가되므로, "현재 공개분 완료" 상태는
-반드시 `canon_cutoff`를 가진다. 기준일 이후 내용은 state를 새 버전으로 갱신하기
-전까지 자동으로 소급하지 않는다.
+"현재 공개분 완료" 상태는 고정 날짜 snapshot 또는 로컬 공식 코퍼스 추적 방식 중
+하나를 명시한다. BLUE의 전편 완료 연속성은 `story_completion_manifest`가 가리키는
+코퍼스를 사용하며, 그 폴더에 새 공식 문서가 추가되면 다음 빌드부터 자동으로
+완료된 과거에 편입한다. 정사 최종 상태와 마지막 이격에서 확정된 심리·관계를
+현재값으로 사용하되, 마지막 이격의 복장까지 강제하지는 않는다.
 
 `opening_ref`가 없으면 기본 `src/40-session/opening.md`를 사용한다.
 캠페인 전용 오프닝이 있으면 state가 그 파일을 직접 가리킨다.
@@ -378,13 +380,16 @@ modules:
 ```yaml
 continuity:
   ref: src/15-timeline/continuities/post-stories-peaceful.md
-  canon_cutoff: "2026-07-30"
-  main_story_manifest: src/15-timeline/main-story-completion.yaml
+  canon_cutoff: "corpus/official_dialogue 현재 스냅샷"
+  story_completion_manifest: src/15-timeline/story-completion.yaml
   relationship_memory_ref: src/15-timeline/relationship-memories.yaml
   time_policy: "학년과 나이가 고정된 부유하는 현재"
   completed:
-    main_story: "기준일까지 공개된 전편"
-    relationship_stories: "기준일까지 공개된 전 학생 인연 스토리"
+    main_story: "공식 코퍼스의 현재 및 앞으로 추가될 전편"
+    relationship_stories: "공식 코퍼스의 현재 및 앞으로 추가될 전편"
+    event_stories: "공식 코퍼스의 현재 및 앞으로 추가될 전편"
+    group_stories: "공식 코퍼스의 현재 및 앞으로 추가될 전편"
+    mini_stories: "공식 코퍼스의 현재 및 앞으로 추가될 전편"
 
 opening_ref: src/40-session/opening-after-stories-peaceful.md
 ```

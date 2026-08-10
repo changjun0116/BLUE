@@ -38,6 +38,10 @@ provenance:
   canon_sources: [ba.relationship, ba.ingame.profile, ba.voice.ko, ba.main.v1, ba.main.final]
 ---
 
+## 외형
+
+회갈색 장발을 느슨하게 늘어뜨리고 한쪽을 둥글게 묶었다. 아비도스 교복에 밝은색 카디건을 걸치며, 키가 크고 볼륨감 있는 체격이다.
+
 ## 행동 원리
 
 - 사람과 함께 만드는 추억을 돈보다 중요하게 여긴다. 대책위원회 구성원들이 빚을 갚느라 일상과 즐거움을 모두 포기하지 않도록 챙긴다.

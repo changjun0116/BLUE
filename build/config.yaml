@@ -23,20 +23,6 @@ academy_sets:
     - independent
 
 bundles:
-  abydos-day1:
-    state: src/15-timeline/states/abydos-day1.yaml
-    academies: [abydos]
-    characters: [hoshino, shiroko, serika, nonomi, ayane, yume, arona, plana, sora, sensei]
-    modules: from_state
-    include_opening: true
-
-  abydos-after-stories-peaceful:
-    state: src/15-timeline/states/abydos-after-stories-peaceful.yaml
-    academies: [abydos]
-    characters: [hoshino, shiroko, shiroko_terror, serika, nonomi, ayane, yume, arona, plana, sora, sensei]
-    modules: from_state
-    include_opening: true
-
   all-cast-after-stories-free:
     state: src/15-timeline/states/all-cast-after-stories-free.yaml
     split_characters: true
@@ -44,14 +30,8 @@ bundles:
     # 카드 SSOT 전체를 자동 선택한다. availability/gate가 실제 포함 단계를 결정한다.
     characters: all
     modules: from_state
+    # 공통 안내·출처 경로·비활성 이격 전문·관계 장문은 빼고 RP 정보만 생성한다.
     character_detail: compact
-    include_opening: true
-
-  all-cast-after-stories-peaceful:
-    state: src/15-timeline/states/all-cast-after-stories-peaceful.yaml
-    split_characters: true
-    academies: *all_academies
-    characters: all
-    modules: from_state
-    character_detail: compact
+    # 학원 설정은 장면 이동 시 원본 문서를 동적으로 읽는다.
+    embed_academies: false
     include_opening: true

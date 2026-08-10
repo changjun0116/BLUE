@@ -460,7 +460,7 @@ PER_CHARACTER_AXES = [
     ("행동 원리", "우선하는 것"),
     ("행동 원리", "회피하는 것"),
     ("행동 원리", "압박받을 때"),
-    ("행동 원리", "관계가 깊어지면"),
+    ("행동 원리", "선생과 있을 때"),
     ("장면별 변화", "전투·위기"),
     ("장면별 변화", "진지"),
     ("장면별 변화", "당황"),
@@ -741,10 +741,28 @@ def check_state(p: Project) -> list:
     if continuity_ref and not (ROOT / continuity_ref).exists():
         issues.append(Issue("error", where, f"존재하지 않는 continuity.ref: {continuity_ref}"))
     continuity = p.state.get("continuity") or {}
-    for field in ("main_story_manifest", "relationship_memory_ref"):
+    for field in ("main_story_manifest", "story_completion_manifest",
+                  "relationship_memory_ref"):
         ref = continuity.get(field)
         if ref and not (ROOT / ref).exists():
             issues.append(Issue("error", where, f"존재하지 않는 continuity.{field}: {ref}"))
+    completion_ref = continuity.get("story_completion_manifest")
+    if completion_ref and (ROOT / completion_ref).exists():
+        completion = load_yaml(ROOT / completion_ref)
+        if completion.get("mode") != "all_local_official_corpus_completed":
+            issues.append(Issue(
+                "error", where,
+                "story_completion_manifest.mode는 all_local_official_corpus_completed여야 한다"
+            ))
+        source_root = ROOT / str(completion.get("source_root") or "")
+        if not source_root.is_dir():
+            issues.append(Issue("error", where,
+                                f"공식 코퍼스 폴더가 없다: {source_root}"))
+        for key, category in (completion.get("categories") or {}).items():
+            category_dir = source_root / str((category or {}).get("directory") or key)
+            if not category_dir.is_dir():
+                issues.append(Issue("error", where,
+                                    f"공식 코퍼스 분류 폴더가 없다: {category_dir}"))
     opening_ref = p.state.get("opening_ref")
     if opening_ref and not (ROOT / opening_ref).exists():
         issues.append(Issue("error", where, f"존재하지 않는 opening_ref: {opening_ref}"))

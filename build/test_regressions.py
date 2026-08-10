@@ -5,11 +5,15 @@ import unittest
 import sys
 from pathlib import Path
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import (ROOT, character_available, load_project, load_yaml,
                     open_gates, resolve_character_ids)
-from build import render_character
+from build import (VARIANT_LABELS, build_character_index, build_runtime,
+                   normalize_character_lookup, process_doc, render_character,
+                   render_completion_context)
 from validate import check_characters
 
 
@@ -20,11 +24,157 @@ class BundleRegressionTests(unittest.TestCase):
         cls.config = load_yaml(ROOT / "build" / "config.yaml")
 
     def test_all_selector_tracks_every_card(self):
-        spec = self.config["bundles"]["all-cast-after-stories-peaceful"]
+        spec = self.config["bundles"]["all-cast-after-stories-free"]
         self.assertEqual(
             set(resolve_character_ids(spec, self.project)),
             set(self.project.characters),
         )
+
+    def test_only_free_runtime_bundle_is_configured(self):
+        self.assertEqual(
+            list(self.config["bundles"]),
+            ["all-cast-after-stories-free"],
+        )
+
+    def test_every_variant_key_has_a_korean_runtime_label(self):
+        keys = {
+            str(key)
+            for ch in self.project.characters.values()
+            for key in (ch.meta.get("variants") or {})
+        }
+        self.assertEqual(set(), keys - set(VARIANT_LABELS))
+
+    def test_post_story_bundle_uses_latest_characterization_milestone(self):
+        project = load_project()
+        spec = self.config["bundles"]["all-cast-after-stories-free"]
+        core, characters = build_runtime("all-cast-after-stories-free", spec, project)
+        completion_context = render_completion_context(
+            project.state, project, list(characters)
+        )
+
+        self.assertIn("현재 시간대", core)
+        for category in ("메인 스토리", "인연 스토리", "이벤트 스토리",
+                         "그룹 스토리", "미니 스토리"):
+            self.assertIn(category, core)
+        for leaked_meta in ("현재 파일", "자동 편입", "프로젝트가 확인", "제목 색인"):
+            self.assertNotIn(leaked_meta, completion_context)
+
+        hoshino = characters["hoshino"]
+        self.assertIn("통상 → 수영복 → 무장", hoshino)
+        self.assertIn("복장과 무관하게 무장까지의 내면·관계를 유지한다", hoshino)
+        self.assertIn("선생님을 최우선으로 지키고", hoshino)
+        self.assertIn("후배들을 보호 대상만이 아니라 함께 책임질 동료", hoshino)
+        self.assertIn("이명: 새벽의 호루스", hoshino)
+        self.assertNotIn("Hoshino", hoshino)
+        self.assertNotIn("Takanashi", hoshino)
+        self.assertNotIn("active_forms", hoshino)
+        self.assertNotIn("persona_delta", hoshino)
+        self.assertNotIn("선생은 코퍼스의 모든 이야기를 경험했다", hoshino)
+        self.assertNotIn("변형 상세 참고:", hoshino)
+        self.assertNotIn(
+            "현재 장면의 형태가 이 변형으로 명시되기 전에는 아래 차이를 적용하지 않는다",
+            hoshino,
+        )
+        self.assertIn("히나: 서로의 강함과 책임을 알고 맞선 뒤", hoshino)
+        self.assertNotIn("이미 함께 겪은 공식 개인 이야기", hoshino)
+        self.assertNotIn("통상 → 수영복 → first_year", hoshino)
+
+        hina = characters["hina"]
+        self.assertIn("통상 → 수영복 → 드레스", hina)
+        self.assertIn("자신도 선생이 의지할 사람이 되어", hina)
+        self.assertIn("먼저 상담·도움·손잡기·에스코트", hina)
+        self.assertIn("마코토:", hina)
+        self.assertNotIn(
+            "선생 앞에서는 드물게 휴식 욕구와 솔직한 의존을 보인다",
+            hina,
+        )
+        self.assertNotIn("이미 함께 겪은 공식 개인 이야기", hina)
+        self.assertNotIn("[ruby=책임]", hina)
+
+        shiroko = characters["shiroko"]
+        self.assertIn("통상 → 라이딩 → 수영복", shiroko)
+        self.assertNotIn("마지막 `young` 단계", shiroko)
+
+        atsuko = characters["atsuko"]
+        self.assertIn("통상 → 수영복", atsuko)
+        self.assertIn("복장과 무관하게 수영복까지의 내면·관계를 유지한다", atsuko)
+
+        self.assertNotIn("공식 대사 코퍼스 직접 관측", characters["airi"])
+        self.assertEqual("### 와니부치 아카리", characters["akari"].splitlines()[0])
+
+        self.assertIn("**현재 상태**", characters["kikyou"])
+        self.assertFalse([
+            cid for cid, card in characters.items()
+            if "\n- 별칭:" in card
+        ])
+        for conditional_relation in (
+                "관계가 깊어지면", "관계가 깊어질수록", "가까워지면"):
+            self.assertFalse([
+                cid for cid, card in characters.items()
+                if conditional_relation in card
+            ])
+        self.assertNotIn("shiroko_terror_chroma", characters)
+        self.assertIn("shiroko_terror", characters)
+
+        self.assertLess(len(core), 50_000)
+        self.assertNotIn("# 아비도스 고등학교", core)
+        self.assertNotIn("# 모듈: 샬레 서류 결재", core)
+        self.assertNotIn("# 모듈: 샬레 일일 당번", core)
+        self.assertNotIn("# 모듈: 인연 랭크", core)
+        self.assertNotIn("# 모듈: 크로노스 뉴스", core)
+        self.assertNotIn("📖 **장기 기억", core)
+        self.assertIn("장기 기억은 의미 있는 장면 종료 때 외부 파일에만 갱신", core)
+        self.assertIn("'외 n명'으로 축약하지 않는다", core)
+        self.assertNotIn("주요 인물 외에는 '외 n명'으로 축약", core)
+        self.assertNotIn("매 턴 600자 이상", core)
+        self.assertIn("시점: 1일차(월) 10:20", core)
+        self.assertLess(sum(map(len, characters.values())), 600_000)
+        self.assertFalse([
+            cid for cid, card in characters.items()
+            if "src/25-relations/" in card or "\n- 출처:" in card
+        ])
+
+    def test_runtime_preprocessor_preserves_blockquotes_inside_fences(self):
+        source = "\n".join([
+            "> 유지보수 메모",
+            "```markdown",
+            "> 실제 UI 예시",
+            "```",
+        ])
+        rendered = process_doc(source)
+        self.assertNotIn("유지보수 메모", rendered)
+        self.assertIn("> 실제 UI 예시", rendered)
+
+    def test_character_index_maps_korean_names_and_aliases_to_ascii_files(self):
+        spec = self.config["bundles"]["all-cast-after-stories-free"]
+        _core, characters = build_runtime(
+            "all-cast-after-stories-free", spec, self.project,
+        )
+        rendered_index = build_character_index(
+            "all-cast-after-stories-free", self.project, list(characters),
+        )
+        data = yaml.safe_load(rendered_index)
+
+        lookup = data["lookup"]
+        self.assertEqual(
+            ["plana.md"], lookup[normalize_character_lookup("프라나")]
+        )
+        self.assertEqual(
+            ["alice.md"], lookup[normalize_character_lookup("텐도 아리스")]
+        )
+        self.assertEqual(
+            ["shiroko_terror.md"],
+            lookup[normalize_character_lookup("시로코*테러")],
+        )
+        self.assertEqual(
+            ["shiroko_terror.md"],
+            lookup[normalize_character_lookup("시로코 테러")],
+        )
+        valid_files = {f"{cid}.md" for cid in characters}
+        for candidates in lookup.values():
+            self.assertIsInstance(candidates, list)
+            self.assertTrue(set(candidates) <= valid_files)
+        self.assertLess(len(rendered_index), 25_000)
 
     def test_shiroko_terror_phase_switch_is_exclusive(self):
         before = {"colour_arc_open"}
@@ -82,17 +232,59 @@ class BundleRegressionTests(unittest.TestCase):
     def test_compact_character_bundle_keeps_official_and_everyday_anchors(self):
         hifumi = self.project.characters["hifumi"]
         text = render_character(
-            hifumi, self.project, set(), "compact", runtime=True,
-            present={"hifumi"},
+            hifumi, self.project, set(), "base", runtime=True,
+            present={"hifumi"}, detail="compact",
         )
 
         self.assertIn("공식 대사 앵커", text)
-        self.assertIn("Favor/히후미/", text)
+        self.assertNotIn("Favor/히후미/", text)
         self.assertIn("이벤트 표본", text)
-        self.assertIn("Event/이벤트 #02 여름 하늘의 위시리스트", text)
+        self.assertNotIn("Event/이벤트 #02 여름 하늘의 위시리스트", text)
         self.assertIn("일상 RP 장면 앵커", text)
         self.assertIn("가볍게 단 둘이 산책", text)
         self.assertIn("시라스 아즈사", text)
+
+    def test_compact_bundle_does_not_drop_new_rp_section_titles(self):
+        expected = {
+            "alice": ("핵심 정체성", "욕망과 행동 패턴", "서사 단계 경계",
+                      "변형 레이어", "장면별 운용"),
+            "kei": ("단계 경계", "배경과 능력"),
+            "shiroko_terror": ("단계 경계",),
+            "miyu": ("배경과 능력", "변형 운용: 수영복"),
+            "yukino": ("시기별 운용", "전술과 생활 능력"),
+        }
+        for cid, titles in expected.items():
+            text = render_character(
+                self.project.characters[cid], self.project,
+                {"shiroko_terror_allied", "kei_student_independent"},
+                "base", runtime=True, present={cid}, detail="compact",
+            )
+            for title in titles:
+                self.assertIn(f"**{title}**", text, f"{cid}: {title}")
+            self.assertNotIn("**관련 데이터**", text)
+
+    def test_compact_bundle_preserves_every_meaningful_runtime_section_title(self):
+        opened = set(self.project.gates)
+        excluded = {"변형", "관련 데이터", "Data Links"}
+        for cid, character in self.project.characters.items():
+            text = render_character(
+                character, self.project, opened, "base", runtime=True,
+                present={cid}, detail="compact",
+            )
+            for title in character.order:
+                if title in excluded:
+                    continue
+                source_body = character.sections[title]
+                meaningful = any(
+                    line.strip()
+                    and line.strip() not in {
+                        "- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.",
+                        "- 공식에서 반복되는 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다. 과장된 2차 창작 밈만 분리하고 그 바탕이 된 공식 개성은 보존한다.",
+                    }
+                    for line in source_body
+                )
+                if meaningful:
+                    self.assertIn(f"**{title}**", text, f"{cid}: {title}")
 
     def test_variant_detail_follows_active_form_and_gate(self):
         shiroko = self.project.characters["shiroko"]
@@ -117,11 +309,18 @@ class BundleRegressionTests(unittest.TestCase):
         )
 
         self.assertNotIn("현재 변형 상세", shiroko_base)
-        self.assertIn("현재 변형 상세: swimsuit", shiroko_swimsuit)
+        self.assertIn(
+            "변형 상세 참고: 수영복 (현재 외형 비활성·최종 심리 활성)",
+            shiroko_base,
+        )
+        self.assertIn("선생님의 페이스에 맞춰서 가자", shiroko_base)
+        self.assertIn("현재 변형 상세: 수영복", shiroko_swimsuit)
         self.assertIn("선생님의 페이스에 맞춰서 가자", shiroko_swimsuit)
-        self.assertNotIn("현재 변형 상세: armed", hoshino_armed_closed)
+        self.assertNotIn("변형 상세 참고: 수영복", shiroko_swimsuit)
+        self.assertNotIn("현재 변형 상세: 무장", hoshino_armed_closed)
+        self.assertNotIn("변형 상세 참고: 무장", hoshino_armed_closed)
         self.assertNotIn("AHS", hoshino_armed_closed)
-        self.assertIn("현재 변형 상세: armed", hoshino_armed_open)
+        self.assertIn("현재 변형 상세: 무장", hoshino_armed_open)
         self.assertIn("아직 선생을 놔줄 생각이 없다구", hoshino_armed_open)
 
     def test_problem_solver_68_variant_detail_is_form_scoped(self):
@@ -150,14 +349,36 @@ class BundleRegressionTests(unittest.TestCase):
                 ch, self.project, set(), "base", runtime=True, present={cid},
             )
             self.assertNotIn("현재 변형 상세", base)
+            final_form = next(reversed(forms))
             for form, marker in forms.items():
+                label = VARIANT_LABELS[form]
+                status = (
+                    "현재 외형 비활성·최종 심리 활성"
+                    if form == final_form
+                    else "현재 외형 비활성·성장 결과 누적"
+                )
+                self.assertIn(f"변형 상세 참고: {label} ({status})", base)
+                self.assertIn(marker, base)
+            for form, marker in forms.items():
+                label = VARIANT_LABELS[form]
                 rendered = render_character(
                     ch, self.project, set(), form, runtime=True, present={cid},
                 )
-                self.assertIn(f"현재 변형 상세: {form}", rendered)
+                self.assertIn(f"현재 변형 상세: {label}", rendered)
                 self.assertIn(marker, rendered)
+                self.assertNotIn(f"변형 상세 참고: {label}", rendered)
                 other_form = "dress" if form == "new_year" else "new_year"
-                self.assertNotIn(forms[other_form], rendered)
+                other_label = VARIANT_LABELS[other_form]
+                other_status = (
+                    "현재 외형 비활성·최종 심리 활성"
+                    if other_form == final_form
+                    else "현재 외형 비활성·성장 결과 누적"
+                )
+                self.assertIn(
+                    f"변형 상세 참고: {other_label} ({other_status})",
+                    rendered,
+                )
+                self.assertIn(forms[other_form], rendered)
 
     def test_manual_address_rules_override_generated_rows_without_duplicates(self):
         mutsuki = self.project.characters["mutsuki"]
@@ -198,15 +419,37 @@ class BundleRegressionTests(unittest.TestCase):
                 ch, self.project, set(), "base", runtime=True, present={cid},
             )
             self.assertNotIn("현재 변형 상세", base)
+            final_form = next(reversed(forms))
             for form, marker in forms.items():
+                label = VARIANT_LABELS[form]
+                status = (
+                    "현재 외형 비활성·최종 심리 활성"
+                    if form == final_form
+                    else "현재 외형 비활성·성장 결과 누적"
+                )
+                self.assertIn(f"변형 상세 참고: {label} ({status})", base)
+                self.assertIn(marker, base)
+            for form, marker in forms.items():
+                label = VARIANT_LABELS[form]
                 rendered = render_character(
                     ch, self.project, set(), form, runtime=True, present={cid},
                 )
-                self.assertIn(f"현재 변형 상세: {form}", rendered)
+                self.assertIn(f"현재 변형 상세: {label}", rendered)
                 self.assertIn(marker, rendered)
+                self.assertNotIn(f"변형 상세 참고: {label}", rendered)
                 for other_form, other_marker in forms.items():
                     if other_form != form:
-                        self.assertNotIn(other_marker, rendered)
+                        other_label = VARIANT_LABELS[other_form]
+                        other_status = (
+                            "현재 외형 비활성·최종 심리 활성"
+                            if other_form == final_form
+                            else "현재 외형 비활성·성장 결과 누적"
+                        )
+                        self.assertIn(
+                            f"변형 상세 참고: {other_label} ({other_status})",
+                            rendered,
+                        )
+                        self.assertIn(other_marker, rendered)
 
     def test_prefect_team_manual_address_rules_are_preserved(self):
         expected = {
@@ -245,9 +488,14 @@ class BundleRegressionTests(unittest.TestCase):
         )
 
         self.assertNotIn("현재 변형 상세", base)
-        self.assertNotIn("급수탱크 폭파", base)
-        self.assertIn("현재 변형 상세: swimsuit", swimsuit)
+        self.assertIn(
+            "변형 상세 참고: 수영복 (현재 외형 비활성·최종 심리 활성)",
+            base,
+        )
+        self.assertIn("급수탱크 폭파", base)
+        self.assertIn("현재 변형 상세: 수영복", swimsuit)
         self.assertIn("급수탱크 폭파", swimsuit)
+        self.assertNotIn("변형 상세 참고: 수영복", swimsuit)
         self.assertIn("패배 판정을 깨끗이 받아들인다", swimsuit)
 
     def test_wakamo_teacher_address_uses_manual_rule(self):
@@ -276,11 +524,16 @@ class BundleRegressionTests(unittest.TestCase):
         )
 
         self.assertNotIn("현재 변형 상세", base)
-        self.assertNotIn("가슴 높이까지 들어간 뒤", base)
+        self.assertIn(
+            "변형 상세 참고: 수영복 (현재 외형 비활성·최종 심리 활성)",
+            base,
+        )
+        self.assertIn("가슴 높이까지 들어간 뒤", base)
         self.assertIn("지금부터 당신의 시간은, 전부 내가 독점할 예정", base)
         self.assertIn("고양이 같은 몸짓과 영역 의식", base)
-        self.assertIn("현재 변형 상세: swimsuit", swimsuit)
+        self.assertIn("현재 변형 상세: 수영복", swimsuit)
         self.assertIn("가슴 높이까지 들어간 뒤", swimsuit)
+        self.assertNotIn("변형 상세 참고: 수영복", swimsuit)
         self.assertIn("팀의 승률을 위해 일부러 패배", swimsuit)
         self.assertIn("고양이는 낯선 영역엔 소심해지는 법", swimsuit)
 
@@ -300,6 +553,9 @@ class BundleRegressionTests(unittest.TestCase):
         self.assertIn('유카리는 "유카리"', address_lines[0])
         self.assertIn('나구사는 "나구사 선배"', address_lines[0])
         self.assertIn('아야메는 "아야메 부장"', address_lines[0])
+        self.assertNotIn("별칭:", rendered)
+        self.assertNotIn("Kiryuu Kikyou", rendered)
+        self.assertIn("이 욕망은 공식 특징으로 유지하되", rendered)
 
 
 if __name__ == "__main__":

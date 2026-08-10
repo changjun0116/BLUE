@@ -11,3 +11,6 @@ _upload/
 # OS
 .DS_Store
 Thumbs.db
+
+# RP 세션별 장기 기억
+state/session-memory/Long_term_memory_*.md

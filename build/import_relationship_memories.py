@@ -35,8 +35,9 @@ def title_from_script(value: str) -> str | None:
 def relation_delta(ch) -> str | None:
     for line in ch.sections.get("행동 원리", []):
         clean = line.strip()
-        if clean.startswith("- 관계가 깊어지면:"):
-            return clean.split(":", 1)[1].strip()
+        for prefix in ("- 선생과 있을 때:", "- 관계가 깊어지면:"):
+            if clean.startswith(prefix):
+                return clean.split(":", 1)[1].strip()
     return None
 
 
@@ -77,6 +78,8 @@ def main() -> int:
             by_name[name] = student
 
     project = load_project()
+    existing = load_yaml(OUT) if OUT.exists() else {}
+    existing_characters = existing.get("characters") or {}
     special_relation = {
         "arona": "main_story_bond_no_separate_favor_index",
         "plana": "main_story_bond_no_separate_favor_index",
@@ -116,11 +119,18 @@ def main() -> int:
                 indexed += 1
         else:
             item["index_status"] = "no_matching_student_in_local_snapshot"
+        curated = existing_characters.get(cid) or {}
+        if str(curated.get("index_status") or "").startswith(
+                "indexed_from_official_corpus"):
+            for key in ("story_titles", "official_corpus_file_count",
+                        "index_status", "relation_delta"):
+                if curated.get(key) not in (None, [], ""):
+                    item[key] = curated[key]
         result[cid] = item
 
     payload = {
         "version": 1,
-        "canon_cutoff": "2026-07-30",
+        "canon_cutoff": "corpus_snapshot",
         "scope": "BLUE 프로젝트의 한국어 인연 스토리 로컬 색인",
         "policy": {
             "completion": (
@@ -147,7 +157,7 @@ def main() -> int:
         },
         "source": {
             "kind": "local_scenario_archive",
-            "path_hint": "blue-archive-story-viewer/public/story/ai/favor",
+            "path_hint": "corpus/official_dialogue/Favor",
             "field": "content[].ScriptKr #title",
         },
         "characters": result,

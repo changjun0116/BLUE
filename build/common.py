@@ -67,6 +67,8 @@ class Project:
     orgs: dict = field(default_factory=dict)
     evidence: dict = field(default_factory=dict)
     address: dict = field(default_factory=dict)
+    story_completion: dict = field(default_factory=dict)
+    relationship_memories: dict = field(default_factory=dict)
 
     @property
     def pending_ids(self) -> set:

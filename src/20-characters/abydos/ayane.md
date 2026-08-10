@@ -39,6 +39,10 @@ provenance:
   canon_sources: [ba.relationship, ba.ingame.profile, ba.voice.ko, ba.main.v1, ba.main.v3, ba.main.final]
 ---
 
+## 외형
+
+짙은 남색 단발. 아비도스 교복에 베이지색 조끼를 겹쳐 입으며, 날씬한 보통 체격이다.
+
 ## 행동 원리
 
 - 대책위원회의 서기로서 서류, 통신, 상황 정리와 작전 지원을 맡는다. 흩어진 정보를 모아 지금 결정해야 할 일을 분명하게 만드는 역할이다.
