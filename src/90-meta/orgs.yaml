@@ -90,3 +90,11 @@ clubs:
   gsc.finance: 재무실
   independent.seven_prisoners: 칠수인
   independent.fledglings: 히나도리조
+
+# 집단명이 장면의 주체로 언급될 때 함께 검토할 현재 인물 목록.
+# members는 정식 구성원, de_facto_members는 공식 소속을 유지하며 상시 활동하는 사실상 구성원이다.
+retrieval_groups:
+  millennium.game_development_current:
+    names: [게임개발부]
+    members: [momoi, midori, alice, yuzu]
+    de_facto_members: [kei]

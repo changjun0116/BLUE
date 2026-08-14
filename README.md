@@ -58,7 +58,7 @@ src/10-world/       세계 상수·법칙·호칭·학원
 src/15-timeline/    게이트 정의, 지식 정책, 캠페인 상태
 src/20-characters/  캐릭터. 1인 1파일. 코드·말투 계약의 SSOT
 src/25-relations/   관계와 호칭 예외. 일반 규칙으로 도출되는 것은 적지 않는다
-src/30-modules/     상태창·이미지·시즈널·모모톡 등 기믹
+src/30-modules/     상태창·기억 및 필요할 때 읽는 통신·매체·업무 규칙
 src/40-session/     오프닝, User Note, handoff 형식
 src/90-meta/        출처·예약 코드·조직명·마이그레이션 추적
 build/              validate.py, build.py, config.yaml
@@ -140,23 +140,23 @@ snapshot은 세션이 시작되는 순간부터 낡는다.
 
 ## 모듈 on/off
 
-`states/<캠페인>.yaml`의 `modules.active`가 활성 모듈을 정한다.
-빌드는 `<!-- if:module NAME -->` 조건 블록을 해석해,
-모듈을 끄면 그 규칙이 core 문서에서도 함께 사라지게 한다.
-규칙을 한 곳에만 두고 나머지는 참조만 하는 이유가 이것이다.
+`states/<캠페인>.yaml`의 `modules.active`는 전문을 코어에 넣어 매 턴 적용할
+모듈을 정한다. `modules.available`은 전문을 넣지 않고 짧은 호출 조건과 경로만
+코어에 싣는다. AI는 해당 기능이 실제 장면의 중심이 될 때 원본 모듈을 읽는다.
+따라서 상시 규칙은 작게 유지하면서 모모톡·SNS·게시판 같은 기능을 필요할 때만
+사용할 수 있다.
 
 주요 모듈:
 
 - `statusbar` — 매 턴 응답 끝에 시각·장소·날씨·동석을 찍는 live state 저장 장치.
-- `memory` — 긴 세션에서 초반 턴이 컨텍스트 밖으로 밀려나며 잊히는 것을 막는
-  장기 기억 요약. 응답 끝(상태창 위)에 `📖 장기 기억` 블록을 매 턴 다시 출력하고,
-  10턴마다 요약을 압축한다. 상태창이 "지금 이 순간"이라면 이 모듈은 "지금까지의 이야기"다.
-- `imagecode`, `seasonal`, `momotalk` — 이미지 코드, 시즈널 연출, 모모톡 기믹.
+- `memory` — 중요한 장면·약속·관계 변화를 외부 장기 기억 파일에만 보존한다.
+- `seasonal` — 사용자가 지정한 현재 복장·형태를 캐릭터 카드의 변형 범위에서 적용한다.
+- `momotalk` — 동석하지 않은 인물과의 모모톡 대화 형식.
+- `sns`, `community` — 공개 SNS와 익명 게시판 열람 형식.
+- `schale_work`, `kronos_news` — 샬레 업무 문서와 실제로 시청하는 크로노스 보도.
 
-현재 파일럿은 `statusbar`만 켜고 `imagecode`는 꺼 두었다.
-Claude 앱이 외부 이미지를 클릭 로드로 처리해 매 응답마다 수동 조작이 필요하기 때문이다.
-이미지 소스(`media_code`, `variants`, `code-reserved.yaml`)는 그대로 보존돼 있으므로,
-`modules.active`에 `imagecode`를 되돌려 넣고 다시 빌드하면 즉시 복구된다.
+현재 런타임은 `statusbar`, `memory`만 상시 활성화한다. 나머지는 자동 팝업이나
+무작위 퀘스트로 발동하지 않고, 장면 또는 `OOC: [모듈: 이름]` 요청에 따라 읽는다.
 
 ---
 

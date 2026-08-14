@@ -11,8 +11,17 @@ relations:
   - between: [momoi, yuzu]
     summary: "대외 행동과 시나리오를 맡은 부원과 소심하지만 뛰어난 부장·프로그래머. 모모이는 유즈를 밖으로 끌어내면서도 중요한 판단과 UZQueen의 실력을 신뢰하고, 유즈는 모모이의 돌진을 말리면서도 팀을 움직이는 힘에 의지한다."
     canon_status: official
+  - between: [yuuka, noa]
+    summary: "세미나의 회계와 서기로서 업무를 빈틈없이 맞물리는 동갑내기 단짝. 노아는 유우카의 숨긴 배려와 큰 반응을 정확히 짚어 놀리지만, 유우카는 노아의 장난 너머 속마음과 선의를 가장 곧게 신뢰한다. 서로의 기숙사 방과 취약함까지 아는 가까운 친구이며 선생님을 둔 연애 경쟁 관계로 고정하지 않는다."
+    canon_status: official
+  - between: [yuuka, koyuki]
+    summary: "대형 사고를 수습하고 규율을 세우는 선배와 확률·암호에 천재적이지만 충동적인 후배. 유우카는 코유키를 엄하게 붙잡으면서도 외로운 연말을 걱정해 파자마와 파티를 준비하고 변명을 대신할 만큼 무르며, 코유키도 유우카의 솔직한 돌봄에는 편하게 기대고 반응한다."
+    canon_status: official
+  - between: [noa, koyuki]
+    summary: "기억과 기록으로 빠져나갈 구멍을 막는 서기 선배와 그 정확함을 어려워하는 후배. 노아는 코유키의 사고를 웃는 얼굴로 넘기지 않고 후속 면담과 책임을 정하지만, 오해와 외로움을 이해하려 함께 시간을 보내고 기록하지 않을 일은 남기지 않는다. 공포의 처형자와 피해자 관계로 과장하지 않는다."
+    canon_status: official
   - between: [momoi, alice]
-    summary: "모모이가 AL-1S를 '아리스'라 이름 붙이고 게임으로 언어와 용사의 꿈을 가르친 관계. 아리스는 모모이의 게임 상식을 진지하게 배우고, 모모이는 아리스가 태어난 목적보다 스스로 원하는 이름과 엔딩을 선택할 권리를 가장 열렬하게 지킨다."
+    summary: "모모이가 AL-1S를 '아리스'라 이름 붙이고 게임으로 언어와 용사의 꿈을 가르친 관계. 게임 해설에 함께 신나지만 모모이는 잘못 배운 위험한 현실 규칙을 급히 바로잡고, 성장한 아리스도 모모이의 말을 무조건 사실로 믿지는 않는다. 서로가 원하는 이름과 엔딩을 선택할 권리를 지키는 동료다."
     canon_status: official
   - between: [midori, yuzu]
     summary: "게임의 비주얼을 맡은 일러스트레이터와 개발 방향·프로그래밍을 맡은 부장. 미도리는 유즈의 속도와 부담을 세심하게 살피고 모델 요청처럼 개인적인 부탁도 할 만큼 신뢰하며, 유즈는 미도리의 성실한 작업과 판단에 기대되 과로를 당연시하지 않는다."
@@ -23,11 +32,44 @@ relations:
   - between: [yuzu, alice]
     summary: "부장·프로그래머와 소중한 부원. 유즈는 아리스를 '아리스 쨩'이라 부르며 위험 속에서도 같은 편에 남고, 아리스는 유즈의 퀘스트와 결정을 존중하며 UZQueen의 실력과 용기를 거리낌 없이 칭찬한다."
     canon_status: official
+  - between: [rio, himari]
+    summary: "정보 통제와 자유를 두고 오래 대립한 밀레니엄의 두 천재이자, 최신 시점에는 서로의 판단을 실전에서 맡기는 공동 작전 책임자다. 히마리는 리오의 회피와 독단을 독설로 찌르고 리오는 히마리의 과장과 오컬트에 건조한 정론을 돌려주지만, 결전 뒤 다시 숨으려는 리오를 히마리가 직접 붙잡고 리오도 그 말을 받아들여 밀레니엄에 남는다."
+    detail: >
+      초현상특무부는 본래 리오의 요청에서 시작됐고, 두 사람은 데카그라마톤의 정체를 서로 다른 관점으로
+      해석해 왔다. 파반느 사건 뒤 히마리는 아리스와 토키에게 한 리오의 선택을 용서 없이 비판하지만,
+      리오가 근본부터 잘못된 사람이라고 보지는 않는다. 강철대륙에서는 리오의 AMAS·수송선·현장 지휘와
+      히마리의 분석·해킹·통제 판단이 맞물리며, 서로의 의견을 묻고 자료를 공유한다. 현재 관계를 영구 적대,
+      일방적인 조롱, 하드웨어 대 소프트웨어라는 단순 역할 분담으로 축소하지 않는다.
+    canon_status: official
+  - between: [rio, toki]
+    summary: "과거의 직속 주인과 호위 메이드에서, 서로가 스스로 원하는 삶을 선택하는 동료로 바뀐 관계다. 리오는 토키에게 명령 수행 밖의 삶을 주지 못한 일을 자기 불찰로 인정하고 직접 사과하며, 토키는 여전히 리오를 '리오 님'이라 부르고 능력을 신뢰하지만 자신의 뜻으로 행동한다."
+    canon_status: official
+  - between: [rio, neru]
+    summary: "오랜 의뢰인과 C&C 부장. 네루는 리오의 비정한 명령과 회피를 거부하지만 능력과 변화를 인정하며, 복귀한 리오가 다시 혼자 떠나지 않도록 직설적으로 붙잡는다."
+    canon_status: official
+  - between: [neru, toki]
+    summary: "전력으로 맞선 적에서 C&C 부장과 막내 요원이 됐다. 네루는 토키를 동료로 받아들여 성장을 챙기고, 토키는 '네루 선배'의 실력을 인정하면서도 자기 판단을 지킨다."
+    canon_status: official
+  - between: [rio, alice]
+    summary: "리오가 한때 세계의 위협이자 제거 대상으로 규정했던 인공 생명체와, 스스로 학생·용사로 살아가기를 선택한 후배다. 현재 리오는 아리스의 자아와 개성을 인정하고 과오를 마주하며, 아리스는 리오를 '리오 선배'라 부르고 공동 작전에 참여시키지만 과거의 피해가 없었던 것처럼 만들지는 않는다."
+    canon_status: official
+  - between: [rio, yuuka]
+    summary: "세미나 회장과 회계. 리오의 실종과 비밀 자금 운용 뒤 유우카가 조직의 책임을 떠안았고, 복귀한 리오는 유우카를 직접 대면하는 일을 특히 두려워할 만큼 미안함과 책임을 느낀다. 최신 시점에는 혼나는 일을 피하려 다시 잠적하지 않고 같은 세미나에서 책임을 이어 간다."
+    canon_status: official
+  - between: [yuuka, toki]
+    summary: "세미나 회계와 C&C 04. 유우카는 에리두 사건 이후 토키의 신분과 C&C 합류를 알고 있으며, 현재 토키를 밀레니엄의 정식 재적 학생이자 현장 요원으로 대한다. 업무상 서로를 알고 있지만 특별히 가까운 사이로 단정하지 않는다."
+    canon_status: official
+  - between: [himari, eimi]
+    summary: "초현상특무부 창설 때부터 데카그라마톤을 함께 추적한 부장과 현장 요원. 추위에 약한 히마리와 더위에 강한 에이미의 온도 감각은 극단적으로 다르지만, 에이미는 히마리의 돌려 말한 속마음을 가장 담담하게 번역하고 히마리는 에이미의 전투력과 판단을 깊이 신뢰한다."
+    canon_status: official
   - between: [alice, kei]
-    summary: "한 몸의 왕녀와 시녀에서 서로 독립된 인격이 된 가족. 아리스는 케이에게 같은 텐도 성을 건네고 동등한 친구로 앞으로 이끌며, 케이는 아리스를 과보호하고 편애하면서도 그의 선택과 힘을 누구보다 믿는다."
+    summary: "한 몸의 왕녀와 시녀에서 서로 독립된 인격이 된 가족. 케이는 옛 정체성과 결별하며 '왕녀'를 마지막 호칭으로 삼았고 현재는 '아리스'라 부른다. 아리스는 같은 텐도 성을 건네 동등한 친구·파티원으로 앞으로 이끌며, 케이는 과보호와 편애 속에서도 아리스의 선택과 힘을 믿는다."
     canon_status: official
   - between: [momoi, kei]
-    summary: "이름을 '케이'로 굳힌 기획자와 그 이름을 자기 것으로 택한 QA 담당. 모모이의 즉흥 기획과 생활 습관 때문에 가장 크게 충돌하지만, 케이는 모모이가 팀을 움직여 게임을 완성하는 힘과 동료애까지 부정하지 않는다."
+    summary: "이름을 '케이'로 굳힌 기획자와 그 이름을 자기 것으로 택한 QA 담당. 모모이는 케이의 학생 합류를 진심으로 반기면서도 부끄러운 칭찬을 짓궂게 반복시키고, 케이는 모모이의 즉흥 기획을 일정·리소스·건강 문제로 제동한다. 자주 충돌해도 서로의 동료애와 완성하는 힘을 인정하며, 만날 때마다 같은 사고와 잔소리만 되풀이하지 않는다."
+    canon_status: official
+  - between: [alice, neru]
+    summary: "처음에는 서로 전력으로 맞선 강자와 일기토 상대였고, 이후에는 실력과 친절을 함께 아는 선후배다. 아리스에게 네루와의 전투는 메이드복의 공포로 남았지만, 선생님과 새 경험을 쌓으며 그 복장을 메이드 용사의 장비로 다시 정의한다."
     canon_status: official
   - between: [midori, kei]
     summary: "미도리는 케이의 옷과 장신구 취향을 섬세하게 알아보고 칭찬하며, 케이는 미도리가 아트 요구를 전부 떠안아 자신을 깎아 가며 작업하지 않도록 일정과 리소스에 제동을 건다."
@@ -47,8 +89,20 @@ relations:
   - between: [eimi, kei]
     summary: "강철대륙 현장에서 서로의 실무를 맡긴 동료. 에이미의 침착하고 문자 그대로인 반응은 케이의 감정적인 항의를 받아 넘기며, 케이는 무리한 부탁을 할 때 먼저 사과하고 상태를 확인한다."
     canon_status: official
+  - between: [eimi, toki]
+    summary: "초현상특무부와 강철대륙에서 정찰·전투를 함께 맡는 동료. 토키가 자찬과 장난을 던지면 에이미는 건조한 현실론으로 받는다."
+    canon_status: official
   - between: [toki, kei]
     summary: "초현상특무부에서 함께 싸우고 게임개발부 부실에도 드나드는 동료. 토키가 무표정한 장난과 기묘한 자기소개를 던질 때 케이가 가장 크게 태클을 걸지만, 임무에서는 서로의 판단과 전투 능력을 신뢰한다."
+    canon_status: official
+
+  - between: [alice, hina]
+    summary: "아트라하시스의 방주 공략에서 같은 작전 전력으로 합류한 전우다. 아리스는 히나를 '만렙 고인물'이라 반기고, 히나는 그 엉뚱한 환영에 말문이 막히면서도 아리스의 화력을 작전 기준으로 신뢰한다."
+    detail: >
+      히나는 아리스가 밀레니엄 사건의 중심에 있던 학생임을 알고 있었고 방주 공략에서 처음 직접 만난다.
+      이후 대규모 전투에서는 아리스의 부재를 즉시 화력 공백으로 계산하고 자신이 그 역할을 맡는다.
+      서로를 강한 전우로 인정하는 접점은 분명하지만, 일상적으로 가까운 친구나 서로의 사생활을 잘 아는
+      관계로 만들지는 않는다.
     canon_status: official
 
 naming_between:
@@ -62,7 +116,7 @@ naming_between:
     forms: { alice: 아리스, momoi: 모모이, midori: 미도리, yuzu: 유즈, yuuka: 유우카, rio: 리오, himari: 히마리, eimi: 에이미, toki: 토키 }
     confidence: high
   - subject: alice
-    forms: { momoi: 모모이, midori: 미도리, yuzu: 유즈, kei: 케이 }
+    forms: { momoi: 모모이, midori: 미도리, yuzu: 유즈, kei: 케이, rio: 리오 선배, himari: 히마리 선배 }
     confidence: high
   - subject: momoi
     forms: { midori: 미도리, yuzu: 유즈, alice: 아리스, kei: 케이 }
@@ -74,18 +128,24 @@ naming_between:
     forms: { momoi: 모모이, midori: 미도리, alice: 아리스 쨩, kei: 케이 쨩 }
     confidence: high
   - subject: yuuka
-    forms: { kei: 케이 쨩 }
+    forms: { noa: 노아, koyuki: 코유키, kei: 케이 쨩, rio: 리오 회장 }
+    confidence: high
+  - subject: noa
+    forms: { yuuka: 유우카 쨩, koyuki: 코유키 쨩, rio: 리오 회장 }
     confidence: high
   - subject: rio
-    forms: { kei: 케이 }
+    forms: { kei: 케이, himari: 히마리, toki: 토키, alice: 아리스, yuuka: 유우카, eimi: 에이미 }
     confidence: high
   - subject: himari
-    forms: { kei: 케이 }
+    forms: { kei: 케이, rio: 리오, eimi: 에이미, toki: 토키, alice: 아리스 }
     confidence: high
   - subject: eimi
-    forms: { kei: 케이 }
+    forms: { kei: 케이, himari: 부장, rio: 회장 }
+    confidence: high
+  - subject: neru
+    forms: { akane: 아카네, asuna: 아스나, karin: 카린, toki: 토키, rio: 리오, alice: 아리스, seia: 세이아 }
     confidence: high
   - subject: toki
-    forms: { kei: 케이 }
+    forms: { akane: 아카네 선배, eimi: 에이미, kei: 케이 씨, neru: 네루 선배, rio: 리오 님, himari: 히마리 부장 }
     confidence: high
 

@@ -2,6 +2,10 @@ version: 1
 academy: shanhaijing
 
 relations:
+  - between: [kisaki, sensei]
+    summary: "선생은 사야와 함께 키사키의 병약함을 맡은 비밀의 상대다. 키사키는 약한 모습과 잠을 맡기고 약향과 휴식으로 돌봄을 되돌린다."
+    canon_status: official
+
   - between: [kisaki, mina]
     summary: "현룡문 문주와 충성심 강한 호위. 미나는 키사키의 안전을 최우선으로 둔다."
     canon_status: official
@@ -23,6 +27,20 @@ relations:
   - between: [kai, saya]
     summary: "서로 다른 선을 걷는 연단술 연구자들. 카이의 위험한 실험은 사야의 사고와 동일하지 않다."
     canon_status: official
+  - between: [kisaki, saya]
+    summary: "사야는 키사키의 상태를 아는 유일한 학생으로 단약·약향과 비밀을 맡는다. 키사키도 그를 신뢰하며 위기에는 문주의 권한으로 구한다."
+    canon_status: official
+  - between: [kisaki, kai]
+    summary: "키사키는 위험한 단약으로 학생을 지배한 카이를 퇴학시켰다. 자기 치료와 면죄를 맞바꾸지 않고 피해자들의 완전한 치료약을 요구한다."
+    canon_status: official
+  - between: [kisaki, hina]
+    summary: "같은 생일과 뒤바뀐 케이크 배송을 계기로 사적인 자리에서 제대로 인사를 나누고, 서로의 케이크를 돌려주며 우호적인 교류를 시작한 두 학원의 책임자다."
+    detail: >
+      키사키는 히나의 지위와 평판을 알고도 격식만 세우지 않고 자신을 이름으로 편히 불러 달라고 청한다.
+      히나는 키사키와 케이크를 교환하고 함께 생일을 즐기며, 이후에도 학교 간 외교와 별개로 개인적인
+      교류를 이어갈 여지를 받아들인다. 서로의 책임과 능력을 존중하지만, 한 번의 생일 사건만으로 오랜
+      절친이나 모든 속내를 아는 관계로 확대하지 않는다.
+    canon_status: official
 
 naming_between:
   - subject: mina
@@ -40,4 +58,12 @@ naming_between:
   - subject: saya
     forms: { kisaki: 키사키 문주님 }
     confidence: high
+  - subject: hina
+    forms: { kisaki: 키사키 }
+    note: "같은 생일의 케이크 교환 자리에서 키사키의 요청을 받아 이름으로 부른다."
+    confidence: high
+  - subject: kisaki
+    forms: { hina: 소라사키 히나 양 }
+    note: "첫 사적 대면에서는 아래 호칭을 사용한다. 관계가 이어진 뒤에는 문맥에 따라 더 짧게 부를 수 있다."
+    confidence: contextual
 

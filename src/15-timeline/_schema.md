@@ -360,6 +360,11 @@ modules:
   available: [statusbar, seasonal, momotalk]
 ```
 
+`active`는 모듈 전문을 런타임 코어에 병합해 매 턴 적용한다. `available`은
+동적 모듈 라우터에만 등록하며, 장면에서 해당 기능이 실제로 필요할 때
+`src/30-modules/<name>.md`를 읽는다. 활성 모듈은 반드시 `available`에도 포함한다.
+관계없는 무작위 팝업을 만들기 위한 호출은 허용하지 않는다.
+
 ### 4.1 `continuity`와 `opening_ref`
 
 `continuity.ref`는 Day 1과 다른 세계 상태—예를 들어 특정 아크 이후,
@@ -400,9 +405,8 @@ opening_ref: src/40-session/opening-after-stories-peaceful.md
 다르다. 전자는 `progress.open_gates`, 후자는 `cast.active_forms`다.
 
 rev.1의 전역 `seasonal_mode` 플래그는 삭제했다. 캐릭터마다 다른 형태를
-가질 수 있으므로 전역 하나로 표현할 수 없다.
-기존 프롬프트의 `!시즈널1`, `!시즈널2` 명령은 **여러 인물의 `active_forms`를
-한꺼번에 바꾸는 매크로**로 재정의하며, 정의는 `30-modules/seasonal.md`가 갖는다.
+가질 수 있으므로 전역 하나로 표현할 수 없다. 세션 중 사용자가 현재 형태를
+지정하면 `30-modules/seasonal.md`와 해당 런타임 카드를 읽어 장면 상태에 적용한다.
 
 `active_forms`의 값은 `base` 또는 해당 캐릭터의 `variants` 키다.
 게이트가 닫힌 변형을 지정하면 빌드가 에러를 낸다.

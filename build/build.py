@@ -31,12 +31,46 @@ REGISTER = {
     "mixed": "존댓말은 해요체와 합니다체를 함께 쓴다.",
 }
 HEDGE_SECTION = "단정하지 않을 것"
+DYNAMIC_MODULE_HINTS = {
+    "seasonal": "사용자가 특정 인물의 현재 복장·형태를 지정하거나 변경할 때",
+    "momotalk": "동석하지 않은 인물과 모모톡 메시지를 실제로 주고받을 때",
+    "sns": "사용자가 SNS 피드·게시물을 확인하거나 공개 게시물이 장면의 중심일 때",
+    "community": "사용자가 익명 게시판을 열람하거나 공개 여론을 확인할 때",
+    "schale_work": "샬레 결재·행정 문서 처리가 장면의 중심일 때",
+    "kronos_news": "등장인물이 실제 방송을 보거나 사용자가 크로노스 보도를 확인할 때",
+}
 
 
 # ─────────────────────────────────────────────────────────── helpers
 
 def read(path: Path) -> str:
     return path.read_text(encoding="utf-8").strip()
+
+
+def render_dynamic_modules(available: list[str], active: set[str]) -> str:
+    """Render a compact router; module bodies stay out of the core until needed."""
+    dynamic = [mod for mod in dict.fromkeys(available)
+               if mod not in active and mod in DYNAMIC_MODULE_HINTS]
+    if not dynamic:
+        return ""
+    lines = [
+        "## 필요할 때 읽는 모듈",
+        "",
+        "아래 기능은 상시 활성화하지 않는다. 해당 매체·기능이 실제 장면의 중심이 되거나 "
+        "사용자가 `OOC: [모듈: 이름]`으로 요청했을 때, 응답 전에 지정 문서를 읽고 그 장면에만 적용한다.",
+        "관계없는 무작위 팝업·사건·퀘스트를 만들기 위해 호출하지 않는다.",
+        "",
+    ]
+    for mod in dynamic:
+        lines.append(
+            f"- `{mod}` — {DYNAMIC_MODULE_HINTS[mod]}: `src/30-modules/{mod}.md`"
+        )
+    lines.extend([
+        "",
+        "모듈을 써도 사용자 조종 금지, 정보 공개 범위, 캐릭터 카드와 현재 상태가 우선한다. "
+        "화면·통신 속 인물은 실제로 같은 장소에 있지 않으면 상태창 동석에 넣지 않는다.",
+    ])
+    return "\n".join(lines)
 
 
 SKIP_OPEN = "<!-- runtime:skip -->"
@@ -133,7 +167,8 @@ def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> lis
     if term:
         out.append(f'선생을 "{term}"이라고 부른다.')
     if sp.get("self_ref"):
-        line = f'자신을 "{sp["self_ref"]}"라고 지칭한다.'
+        self_ref = str(sp["self_ref"])
+        line = f'자신을 "{self_ref}"{quote_particle(self_ref)} 지칭한다.'
         if sp.get("self_ref_performative"):
             line += (f' 능청을 떨 때만 "{sp["self_ref_performative"]}"라고 부르며, '
                      "이것은 연기이지 평소의 1인칭이 아니다.")
@@ -173,6 +208,15 @@ def topic_particle(text: str) -> str:
         if "가" <= last <= "힣":
             return "은" if (ord(last) - ord("가")) % 28 else "는"
     return "는"
+
+
+def quote_particle(text: str) -> str:
+    """Return 이라고/라고 after a quoted Korean self-reference."""
+    if text:
+        last = text[-1]
+        if "가" <= last <= "힣":
+            return "이라고" if (ord(last) - ord("가")) % 28 else "라고"
+    return "라고"
 
 
 def naming_lines(cid: str, project: Project, present: set, opened: set,
@@ -221,7 +265,7 @@ COMPACT_DROP_LINES = {
     "- 첫 만남, 초기 불신, 해결된 갈등과 성장 전 행동은 이미 지나간 일이다. 회상이 아니라면 그 단계로 되돌아가지 않는다. 성장 뒤에도 원래의 말투, 욕망, 기행, 약점과 강한 개성은 그대로 유지한다.",
     "- 다른 복장을 하고 있어도 그동안의 성장과 관계 변화는 유지한다. 복장과 장비는 현재 장면에 맞춘다.",
     "- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.",
-    "- 공식에서 반복되는 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다. 과장된 2차 창작 밈만 분리하고 그 바탕이 된 공식 개성은 보존한다.",
+    "- 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다.",
 }
 
 
@@ -261,6 +305,7 @@ def compact_runtime_body(title: str, rows: list[str]) -> list[str]:
 
 
 VARIANT_LABELS = {
+    "christmas": "크리스마스",
     "swimsuit": "수영복",
     "new_year": "새해",
     "hot_spring": "온천",
@@ -268,8 +313,11 @@ VARIANT_LABELS = {
     "maid": "메이드",
     "band": "밴드",
     "gymsuit": "체육복",
+    "pajama": "파자마",
     "qipao": "치파오",
     "idol": "아이돌",
+    "bunny": "바니걸",
+    "school_uniform": "교복",
     "armed": "무장",
     "alt": "라이딩",
     "key": "케이",
@@ -369,7 +417,8 @@ def post_story_character_lines(ch, project: Project, opened: set,
         else:
             line = ("- 선생과의 현재 관계: 처음 만나는 사이는 아니다. "
                     "이 카드에 적힌 친밀감과 신뢰를 유지한다.")
-        if not re.search(r"교제|고백|연애", delta):
+        if (ch.meta.get("grade") != "elementary" and
+                not re.search(r"교제|고백|연애", delta)):
             line += " 교제·고백은 미확정이다." if compact else \
                     " 이를 교제나 고백이 성립한 상태로 단정하지 않는다."
         lines.append(line)
@@ -420,7 +469,8 @@ def render_character(ch, project: Project, opened: set, form: str,
     if meta.get("club"):
         bits.append(project.club_name(academy, str(meta["club"])))
     if meta.get("grade"):
-        bits.append(f"{meta['grade']}학년")
+        grade = meta["grade"]
+        bits.append("초등부" if grade == "elementary" else f"{grade}학년")
     if bits:
         head.append(" / ".join(bits))
     # aliases는 검색·화자 식별용 내부 데이터다. RP에 실제로 쓰는 이명은
@@ -442,8 +492,8 @@ def render_character(ch, project: Project, opened: set, form: str,
     emb = meta.get("embodiment") or {}
     if emb.get("kind") == "virtual":
         host = emb.get("host") or "표시 장치"
-        head.append(f"**몸이 없다.** {host} 안에만 존재한다. "
-                    "걷거나 물건을 들거나 만지지 않으며, 표시 장치가 있는 곳에만 있다.")
+        head.append(f"**현실의 육체가 없다.** {host}의 표시 장치와 내부 가상공간에만 나타난다. "
+                    "가상공간 안의 몸짓과 소품은 묘사할 수 있지만, 현실의 물건이나 사람을 직접 만지지 않는다.")
 
     tier = meta.get("card_tier", "full")
     if tier == "baseline":
@@ -530,6 +580,11 @@ def render_character(ch, project: Project, opened: set, form: str,
     # variants: drop the ones whose gate is still closed
     var_lines = []
     for key, var in (meta.get("variants") or {}).items():
+        # 전편 완료 번들은 현재 인격에 누적되는 비역사적 변형만 노출한다.
+        # 회상·어린 시절·합류 전 상태는 소스 근거로 남겨도 RP 카드에 다시
+        # 활성 상태처럼 보이면 안 된다.
+        if post_story_mode and str(key) not in resolved_variant_keys:
+            continue
         gate = (var or {}).get("gate")
         if gate and gate not in opened:
             continue
@@ -880,6 +935,7 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     if modules == "from_state" or modules is None:
         modules = (state.get("modules") or {}).get("active") or []
     mods = set(modules)
+    available_modules = (state.get("modules") or {}).get("available") or modules
 
     for rel in ("00-core/system.md", "00-core/priority.md",
                 "00-core/output-contract.md", "00-core/rp-engine.md"):
@@ -941,7 +997,7 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
         "",
         "현재 장면에 필요한 설정만 응답 전에 읽는다. 열람 과정과 파일 구조는 RP 본문에 노출하지 않는다.",
         "",
-        f"- 캐릭터 파일을 찾을 때 `dist/runtime/{name}-character-index.yaml`의 `lookup`을 검색한다.",
+        f"- 개인 이름은 `dist/runtime/{name}-character-index.yaml`의 `lookup`, 동아리·소대 같은 집단명은 `group_lookup`을 검색한다.",
         "- 입력 이름을 색인의 normalization 규칙으로 정규화한다. 후보가 하나면 연결된 런타임 카드를 읽는다.",
         "- 새 인물이 실제로 말하거나 행동하기 전에는 연결된 현재 런타임 캐릭터 문서를 읽는다.",
         "- 장소가 다른 학원·자치구로 바뀌면 `src/10-world/academies/<academy>.md`를 읽는다.",
@@ -958,6 +1014,10 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
         "런타임 디렉터리에 없는 phase나 캐릭터를 원본에서 찾아 현재 장면에 섞지 않는다.",
     ])
     parts.append("\n".join(data_links))
+
+    dynamic_modules = render_dynamic_modules(available_modules, mods)
+    if dynamic_modules:
+        parts.append(dynamic_modules)
 
     parts.append(checklist(mods))
     core_text = "\n\n---\n\n".join(parts) + "\n"
@@ -984,6 +1044,7 @@ def checklist(modules: set) -> str:
         "선생의 과거를 단정하지 않는다. 걱정은 질문으로 한다.",
         "학원 문서의 지역 목록에 없는 장소를 만들지 않는다. 다른 학원의 시설을 옮겨 붙이지 않는다.",
         "한 턴의 중심 발화자는 1~2명. 전원 발화는 그럴 이유가 있을 때만.",
+        "한 응답에서 선생에게 답을 요구하는 질문·요청은 합계 1~2개. 여러 인물이 궁금해하면 한 명이 대표로 묻고 나머지는 반응만 보탠다.",
         "분량은 장면의 호흡에 맞춘다. 짧은 티키타카는 짧게, 감정·소동·전환 장면은 충분히 길게 쓴다.",
         "비공개 정보를 가진 인물의 내면을 서술자가 해설하지 않는다.",
         '**이름**: "대사" 형식으로 작성. 지문에서도 성 없이 이름만. 화자 이름을 빠뜨리지 않는다.',
@@ -1001,7 +1062,7 @@ def checklist(modules: set) -> str:
         "이번 세션에서 일어난 일이 시작 시점 설정보다 우선한다.",
         "발화 전 세 축을 확인한다. 존재하는가 / 아는가 / 말할 의사가 있는가.",
         "번들에 없는 캐릭터는 연기하지 않는다. 있는 캐릭터는 조용해져도 사라지지 않는다.",
-        "몸이 없는 인물은 걷거나 물건을 들지 않는다. 표시 장치가 있는 곳에만 있다.",
+        "몸이 없는 인물은 표시 장치와 내부 가상공간에만 나타난다. 가상 몸짓·소품은 가능하지만 현실의 물건이나 사람을 직접 만지지 않는다.",
         "프레임워크 내부 사정을 사용자에게 노출하지 않는다.",
     ]
     return "## 매 턴 체크리스트\n\n" + "\n".join(f"- {r}" for r in rules)
@@ -1015,7 +1076,7 @@ def split_entrypoint(name: str, state: dict, character_ids: list[str]) -> str:
         f"campaign: `{state.get('campaign')}` / {state.get('label', '')}",
         "",
         f"1. 먼저 `dist/runtime/{name}-core.md`를 전부 읽고 시스템·세계·상태 규칙으로 적용한다.",
-        f"2. 한국어 이름·본명·별칭은 `dist/runtime/{name}-character-index.yaml`의 `lookup`에서 찾는다.",
+        f"2. 한국어 이름·본명·별칭은 `dist/runtime/{name}-character-index.yaml`의 `lookup`에서 찾는다. 집단이 장면의 주체면 `group_lookup`의 구성원·객원 후보도 함께 확인한다.",
         f"3. 캐릭터가 실제로 말하거나 행동하기 전에 색인이 가리키는 `dist/runtime/{name}-characters/<id>.md`를 읽는다. 이름만 짧게 언급될 때는 생략할 수 있다.",
         "4. 색인의 후보가 여러 개면 이름과 별칭을 비교하고, 그래도 구분되지 않을 때만 사용자에게 묻는다.",
         "5. 다른 runtime entrypoint나 그 산출물을 현재 캠페인과 섞지 않는다.",
@@ -1068,8 +1129,10 @@ def normalize_character_lookup(value: str) -> str:
 
 def build_character_index(name: str, project: Project,
                           character_ids: list[str]) -> str:
-    """Build a compact normalized name/alias -> stable filename index."""
+    """Build compact character-name and scene-group lookup indexes."""
     lookup: dict[str, set[str]] = {}
+    group_lookup: dict[str, set[str]] = {}
+    active_ids = set(character_ids)
 
     for cid in sorted(character_ids):
         ch = project.characters[cid]
@@ -1087,11 +1150,31 @@ def build_character_index(name: str, project: Project,
             if key:
                 lookup.setdefault(key, set()).add(filename)
 
+    for group in (project.orgs.get("retrieval_groups") or {}).values():
+        ids = [
+            str(cid) for cid in [
+                *(group.get("members") or []),
+                *(group.get("de_facto_members") or []),
+                *(group.get("affiliates") or []),
+            ]
+            if str(cid) in active_ids
+        ]
+        files = {f"{cid}.md" for cid in ids}
+        if not files:
+            continue
+        for raw in group.get("names") or []:
+            key = normalize_character_lookup(raw)
+            if key:
+                group_lookup.setdefault(key, set()).update(files)
+
     index = {
-        "version": 2,
+        "version": 3,
         "normalization": "소문자화 후 공백과 * · ㆍ 괄호 대괄호 중괄호 밑줄 마침표 하이픈 슬래시 제거",
         "directory": f"dist/runtime/{name}-characters/",
         "lookup": {key: sorted(files) for key, files in sorted(lookup.items())},
+        "group_lookup": {
+            key: sorted(files) for key, files in sorted(group_lookup.items())
+        },
     }
     return yaml.safe_dump(
         index, allow_unicode=True, sort_keys=False,

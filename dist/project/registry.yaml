@@ -81,8 +81,6 @@ characters:
     - 아마우 아코
     - 아마우
     - 아코
-    - Ako
-    - Amau Ako
     - 아코(드레스)
     - 드레스 아코
     - 드아코
@@ -102,7 +100,6 @@ characters:
     - 텐도
     - 아리스
     - AL-1S
-    - アリス
     variants:
       maid: null
       armed: null
@@ -157,8 +154,6 @@ characters:
     - 아로나
     - 아로나 쨩
     - 아로나 선배
-    - Arona
-    - ARONA
     - 싯딤의 상자 OS
     - 싯딤의 상자 관리자
     - 메인 OS
@@ -480,7 +475,8 @@ characters:
     aliases:
     - 우라와 하나코
     - 우라와
-    variants: {}
+    variants:
+      swimsuit: null
     availability:
       default: available
   hare:
@@ -542,7 +538,13 @@ characters:
     aliases:
     - 하네카와 하스미
     - 하네카와
-    variants: {}
+    - 하스미(체육복)
+    - 체육복 하스미
+    - 하스미(수영복)
+    - 수영복 하스미
+    variants:
+      gymsuit: null
+      swimsuit: null
     availability:
       default: available
   hibiki:
@@ -595,7 +597,11 @@ characters:
     aliases:
     - 아케보시 히마리
     - 아케보시
-    variants: {}
+    - 히마리
+    - 히마리(무장)
+    - 무장 히마리
+    variants:
+      armed: null
     availability:
       default: available
   hina:
@@ -676,8 +682,6 @@ characters:
     - 타카나시 호시노
     - 타카나시
     - 호시노
-    - Hoshino
-    - Takanashi Hoshino
     - 새벽의 호루스
     variants:
       swimsuit: ZHS
@@ -696,6 +700,7 @@ characters:
     aliases:
     - 탄가 이부키
     - 탄가
+    - 이부키
     variants: {}
     availability:
       default: available
@@ -709,7 +714,8 @@ characters:
     aliases:
     - 나카마사 이치카
     - 나카마사
-    variants: {}
+    variants:
+      swimsuit: null
     availability:
       default: available
   iori:
@@ -723,8 +729,6 @@ characters:
     - 시로미 이오리
     - 시로미
     - 이오리
-    - Iori
-    - Shiromi Iori
     - 이오리(수영복)
     - 수영복 이오리
     - 수오리
@@ -742,6 +746,7 @@ characters:
     aliases:
     - 나츠메 이로하
     - 나츠메
+    - 이로하
     variants: {}
     availability:
       default: available
@@ -971,11 +976,6 @@ characters:
     aliases:
     - 쿄야마 카즈사
     - 쿄야마
-    - Kazusa
-    - Kyouyama Kazusa
-    - 카즈사(밴드)
-    - 밴드 카즈사
-    - 밴즈사
     - 카스 팔루그
     - 카스팔루그
     variants:
@@ -990,12 +990,10 @@ characters:
     academy: millennium
     club: supernatural
     aliases:
+    - 텐도 케이
+    - 케이
     - Key
     - 키
-    - 케이
-    - 텐도 케이
-    - Kei
-    - Tendo Kei
     variants:
       key: KEY
     availability:
@@ -1012,8 +1010,6 @@ characters:
     aliases:
     - 키류 키쿄
     - 키류
-    - Kiryuu Kikyou
-    - Kiryu Kikyou
     - 키쿄(수영복)
     - 수영복 키쿄
     - 수키쿄
@@ -1072,14 +1068,11 @@ characters:
     - 문주님
     - 현룡문 문주
     - 검은 군주
-    - Ryuuge Kisaki
-    - Kisaki
     - 키키
     - 키사키(수영복)
     - 수영복 키사키
     - 수키사키
     - 수키키
-    - Kisaki (Swimsuit)
     variants:
       swimsuit: CH0356
     availability:
@@ -1087,13 +1080,15 @@ characters:
   koharu:
     entity_id: koharu
     phase: null
-    media_code: koharu
-    name: 시모에 코하루
-    academy: Trinity
-    club: 보충수업부
+    media_code: KHR
+    name: 코하루
+    academy: trinity
+    club: makeup_work
     aliases:
-    - 코하루
-    variants: {}
+    - 시모에 코하루
+    - 시모에
+    variants:
+      swimsuit: null
     availability:
       default: available
   kokona:
@@ -1273,6 +1268,7 @@ characters:
     aliases:
     - 하누마 마코토
     - 하누마
+    - 마코토
     variants: {}
     availability:
       default: available
@@ -1387,8 +1383,9 @@ characters:
     club: tea_party
     aliases:
     - 미소노 미카
-    - 미카
-    variants: {}
+    - 미소노
+    variants:
+      swimsuit: null
     availability:
       default: available
   mimori:
@@ -1501,12 +1498,9 @@ characters:
     - 래빗 1
     - 래빗 원
     - RABBIT 소대장
-    - Tsukiyuki Miyako
-    - Miyako
     - 미야코(수영복)
     - 수영복 미야코
     - 수야코
-    - Miyako (Swimsuit)
     variants:
       swimsuit: CH0215
     availability:
@@ -1639,14 +1633,15 @@ characters:
   nagisa:
     entity_id: nagisa
     phase: null
-    media_code: nagisa
-    name: 키리후지 나기사
-    academy: Trinity
-    club: 티파티
+    media_code: NGS
+    name: 나기사
+    academy: trinity
+    club: tea_party
     aliases:
-    - 나기사
-    - 의심암귀
-    variants: {}
+    - 키리후지 나기사
+    - 키리후지
+    variants:
+      swimsuit: null
     availability:
       default: available
   nagomi:
@@ -1714,7 +1709,13 @@ characters:
     aliases:
     - 미카모 네루
     - 미카모
-    variants: {}
+    - 네루(바니걸)
+    - 바니걸 네루
+    - 네루(교복)
+    - 교복 네루
+    variants:
+      bunny: null
+      school_uniform: null
     availability:
       default: available
   niko:
@@ -1759,7 +1760,8 @@ characters:
     - 우시오 노아
     - 우시오
     - 노아
-    variants: {}
+    variants:
+      pajama: null
     availability:
       default: available
   nodoka:
@@ -1890,7 +1892,8 @@ characters:
     aliases:
     - 우자와 레이사
     - 우자와
-    variants: {}
+    variants:
+      magical: null
     availability:
       default: available
   rena:
@@ -1942,7 +1945,11 @@ characters:
     aliases:
     - 츠카츠키 리오
     - 츠카츠키
-    variants: {}
+    - 리오
+    - 리오(무장)
+    - 무장 리오
+    variants:
+      armed: null
     availability:
       default: available
   ritsu:
@@ -1986,12 +1993,9 @@ characters:
     - 래빗 2
     - 래빗 투
     - RABBIT 소대 포인트맨
-    - Sorai Saki
-    - Saki
     - 사키(수영복)
     - 수영복 사키
     - 수사키
-    - Saki (Swimsuit)
     variants:
       swimsuit: CH0217
     availability:
@@ -2063,15 +2067,17 @@ characters:
   seia:
     entity_id: seia
     phase: null
-    media_code: seia
-    name: 유리조노 세이아
-    academy: Trinity
-    club: 티파티
+    media_code: SEA
+    name: 세이아
+    academy: trinity
+    club: tea_party
     aliases:
-    - 세이아
-    - 예언의 대천사
-    - 스포일러 폭스
-    variants: {}
+    - 유리조노 세이아
+    - 유리조노
+    - 세이아(수영복)
+    - 수영복 세이아
+    variants:
+      swimsuit: null
     availability:
       default: available
   sena:
@@ -2084,7 +2090,12 @@ characters:
     aliases:
     - 히무로 세나
     - 히무로
-    variants: {}
+    - 세나
+    - 세나(사복)
+    - 사복 세나
+    - 사세나
+    variants:
+      casual: CH0082
     availability:
       default: available
   sensei:
@@ -2110,9 +2121,6 @@ characters:
     aliases:
     - 쿠로미 세리카
     - 쿠로미
-    - 세리카
-    - Serika
-    - Kuromi Serika
     variants:
       new_year: NSR
       swimsuit: ZSE
@@ -2129,7 +2137,13 @@ characters:
     aliases:
     - 스미 세리나
     - 스미
-    variants: {}
+    - 세리나
+    - 세리나(크리스마스)
+    - 크리스마스 세리나
+    - 산타 세리나
+    - 크리나
+    variants:
+      christmas: CH0194
     availability:
       default: available
   shigure:
@@ -2390,7 +2404,13 @@ characters:
     aliases:
     - 아스마 토키
     - 아스마
-    variants: {}
+    - 토키(바니걸)
+    - 바니걸 토키
+    - 토키(무장)
+    - 무장 토키
+    variants:
+      bunny: null
+      armed: null
     availability:
       default: gated
       gate: toki_revealed
@@ -2635,7 +2655,9 @@ characters:
     - 하야세 유우카
     - 하야세
     - 유우카
-    variants: {}
+    variants:
+      gymsuit: null
+      pajama: null
     availability:
       default: available
   yuzu:

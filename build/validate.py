@@ -830,10 +830,14 @@ def check_state(p: Project) -> list:
                         "error", where,
                         f"knowledge_overrides.facts.{fid}.{key}: 없는 주체 {sid}"))
 
-    active = set((p.state.get("modules") or {}).get("active") or [])
-    for mod in active:
+    module_state = p.state.get("modules") or {}
+    active = set(module_state.get("active") or [])
+    available = set(module_state.get("available") or [])
+    for mod in active | available:
         if not (SRC / "30-modules" / f"{mod}.md").exists():
-            issues.append(Issue("error", where, f"활성 모듈 파일이 없다: 30-modules/{mod}.md"))
+            issues.append(Issue("error", where, f"모듈 파일이 없다: 30-modules/{mod}.md"))
+    for mod in active - available:
+        issues.append(Issue("error", where, f"활성 모듈이 available에 없다: {mod}"))
     return issues
 
 

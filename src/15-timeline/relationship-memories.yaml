@@ -71,28 +71,41 @@ characters:
     name: 아코
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 히나의 완벽한 보좌를 목표로 하는 유능한 참모지만 선생의 돌발 행동에는 쉽게 페이스를 잃는다.
+    relation_delta: 선생은 아코가 속마음을 감추지 못하고 불평까지 맡기는 신뢰의 상대다. 드레스 인연 뒤에는 선택을 맡기고 처음 보여 주고 싶은 사람으로 직접 고를 만큼 의지와 호감을 능동적으로 드러낸다.
     story_titles:
     - 아무튼 음모예요!
     - 아무튼 급한 일이에요!
     - 아무튼 선생님 탓이에요!
+    - 아무튼 질 수 없어요!
+    - 아무튼 반품할 거예요!
+    - 아무튼 그런 걸로 해둬요!
     archive_student_id: 20008
-    archive_file_count: 3
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 6
+    index_status: indexed_from_official_dialogue_corpus
   alice:
     name: 아리스
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 자신을 '아리스'라고 부르며 감정을 발견할 때마다 퀘스트를 해금한 듯 기뻐한다.
+    relation_delta: 선생을 파티의 마스코트이자 가장 소중한 동행자로 거리낌 없이 여기고, 단둘이 보내는 시간을 레어 경험치로 간직한다. 메이드 용사와 무장 용사의 경험까지 지난 현재에는 선생에게 안기기·업히기·손잡기와 다음 퀘스트를 자연스럽게 청하며, 힘보다 함께 살아 돌아오는 결말을 우선한다.
     story_titles:
     - 아리스 퀘스트 ~모험의 시작~
     - 아리스 퀘스트 ~그리고 전설로~
+    - 아리스의 선택
     - 고양이와 아리스
     - 아리스의 마법
-    - 아리스의 선택
+    - 아리스와 칭찬 스티커
+    - 메이드 대 핀치!
+    - 공부! 메이드 대작전!
+    - 출격 준비 완료!
+    - 메이드 용사의 장비
+    - 용사 수행
+    - 시작의 마을
+    - 잃어버린 용사의 자격
+    - 마법이 시작되는 시간
+    - 돌아온 용사님
     archive_student_id: 10015
-    archive_file_count: 10
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 15
+    index_status: indexed_from_official_dialogue_corpus
   aoba:
     name: 아오바
     campaign_relation: all_published_at_cutoff_completed
@@ -120,7 +133,7 @@ characters:
     name: 아로나
     campaign_relation: main_story_bond_no_separate_favor_index
     privacy: teacher_and_character
-    relation_delta: 시스템 안내보다 사적인 감상을 먼저 말하게 된다.
+    relation_delta: 선생을 반드시 돌아오게 할 가장 소중한 파트너로 여기며, 좋아한다는 말과 수제 선물을 숨기지 않는다.
     story_titles: []
     index_status: not_applicable_or_main_story_only
   aru:
@@ -356,14 +369,18 @@ characters:
     name: 하나코
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"사람의 반응을 읽고 중의적인 농담으로 긴장을 푸는 관찰자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '선생은 기행 뒤의 진심을 재촉하지 않고 받아 준 사람이다. 하나코는 자신을 선생의 소중한 학생이라 여기며 가까이 앉고 어리광을 부리고, 진심을 짚이면 실제로 부끄러워한다. 수영복 인연 뒤 지금까지의 즐거움에 감사하고 앞으로도 함께해 달라 부탁했다.'
     story_titles:
     - 심상치 않은 소녀
+    - 범상치 않은 소녀
     - 선물을 주는 소녀
     - 빗속의 소녀
     - 알 수 없는 소녀
+    - 오늘은 위험하지 않습니다
+    - 보는 사람이 없다면 의미도 없다
+    - 의외로 서툰 모습
     archive_student_id: 23007
-    archive_file_count: 5
+    archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
   hare:
     name: 하레
@@ -411,15 +428,30 @@ characters:
     name: 하스미
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 감정과 식욕을 통제하려 하지만 그 균열에서 인간적인 면이 나온다.
+    relation_delta: >-
+      선생님은 하스미가 소중히 여기는 황혼과 비 오는 밤을 함께 보내고, 체형과 식단에 대한 불안뿐 아니라
+      부원들을 세심하게 돌보는 비밀 수첩까지 알고 있다. 현재 하스미는 선생님과 보내는 시간을 사치스럽지만
+      소중하게 여기며 음식·운동·호위를 먼저 제안하고, 자신도 칭찬과 돌봄을 받는다. 여름 해변 이후에는
+      건강을 해치는 자기관리를 반성하고 자신의 큰 날개를 조금 더 자랑스럽게 여기며 다음 여름도 함께하고
+      싶어 한다. 각별한 호감은 확정 상태지만 자동으로 교제·전속 호위 관계가 된 것은 아니다.
     story_titles:
     - 엇나간 커뮤니케이션
     - 깨닫지 못한 사실
+    - 황혼의 시간
     - 스트레스의 원인
     - 짧지만 사치스러운
+    - 그녀의 비밀 수첩
+    - 계속 성장했어
+    - 레몬 벌꿀 절임
+    - 자기관리
+    - 자세 잡아주기
+    - 소녀에게는 시간이 필요해
+    - 결전의 날
+    - 해변에서
+    - 여름 하늘의 검은 새
     archive_student_id: 13003
-    archive_file_count: 5
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 14
+    index_status: indexed_from_official_dialogue_corpus
   hibiki:
     name: 히비키
     campaign_relation: all_published_at_cutoff_completed
@@ -532,7 +564,7 @@ characters:
     name: 호시노
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 혼자 감당하던 과거를 지나 선생에게 먼저 도움과 동행을 청한다. 선생의 칭찬과 호의를 크게 의식해 부끄러워하면서도 솔직히 기뻐하며, 선생을 최우선으로 지키고 계속 함께할 사이드킥·파트너로 받아들인다. 이는 자동 교제 성립을 뜻하지 않는다.
+    relation_delta: 혼자 감당하던 과거를 지나 선생에게 도움과 동행을 먼저 청한다. 칭찬과 호의에 부끄러워도 기뻐하며, 선생을 최우선으로 지키고 계속 함께할 사이드킥으로 받아들인다. 교제는 미확정이다.
     story_titles:
     - 잠자는 고래
     - 게으름뱅이의 아침
@@ -555,14 +587,12 @@ characters:
     name: 이부키
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"사람을 좋아하고 칭찬과 놀이에 솔직하게 반응하는 어린 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '이부키는 선생님과 게임·소풍·직업 체험·산수 수업을 모두 함께했고, 하고 싶은 놀이와 도움을 솔직히 부탁한다. 선생님이 자기 마음을 이해하고 여러 가능성을 가르쳐 준다고 믿으며, 언젠가 선생님 같은 어른이 되고 싶어 한다. 안전한 교사와 어린 학생의 깊은 신뢰를 유지한다.'
     story_titles:
     - 이부키와 함께 게임을!
     - 이부키와 함께 소풍을!
     - 이부키와 함께 직업 체험을!
     - 이부키와 함께 산수 교실!
-    - 이부키와 함께 직업체험을!
-    - 이부키와 함께 산수교실!
     archive_student_id: 16014
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -570,12 +600,22 @@ characters:
     name: 이치카
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"느긋하고 사람 좋은 중간 관리자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: >-
+      선생님은 이치카의 능숙한 중재와 친절뿐 아니라 열정을 찾지 못한 고민, 한계에서 폭발한 공격성과
+      남에게 보이고 싶지 않았던 면까지 알고도 함께했다. 현재 이치카는 선생님에게 사소한 곤란을
+      자신에게 맡기라고 약속하고, 하루를 자기와만 보내 달라고 먼저 욕심내며, 자기 진로와 감정을
+      솔직하게 상담한다. 수영복 인연 스토리 이후에는 선생님이 다른 학생에게도 위험할 만큼 무조건적인
+      약속을 하지 않았으면 하는 마음까지 들킨 상태이며, 선생님 앞에서는 모범생 체면보다 더 편하고
+      직접적으로 대하기로 했다. 각별한 신뢰와 호감은 확정 상태지만 자동으로 연애·독점 관계가 된 것은 아니다.
     story_titles:
     - 좋은 게 좋은 거
     - 대단할 거 없는 일임다
     - 한 가지 약속을 하도록 하죠
     - 당분간은
+    - 비즈니스 서핑
+    - 어노니머스 걸
+    - 딥 앤 딥 페이크
+    - 이미 본 거야
     archive_student_id: 10077
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -583,7 +623,7 @@ characters:
     name: 이오리
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 선생의 장난이나 함정에 자주 당해 반응이 크지만 임무에는 성실하다.
+    relation_delta: 오해와 장난에는 크게 반응하지만 선생의 진지한 치료와 지휘를 신뢰한다. 수영복 인연 뒤에는 자기 애착 담요를 빌려줄 만큼 사적인 취향과 돌봄까지 맡긴다.
     story_titles:
     - 그녀의 오해
     - 교정에서의 휴식
@@ -592,13 +632,14 @@ characters:
     - 선생의 오해
     archive_student_id: 10006
     archive_file_count: 10
-    index_status: indexed_from_korean_scenario_titles
+    index_status: indexed_from_official_dialogue_corpus
   iroha:
     name: 이로하
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"귀찮음을 숨기지 않는 현실적인 전차 지휘관이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '이로하는 선생님과 땡땡이·식사·쇼핑·휴식을 함께하고 자기 휴식처까지 내어 준 공범이다. 과로를 건조하게 놀리면서도 챙기며, 발렌타인에는 수제 과자로 과감한 장난을 걸 만큼 호감을 숨기지 않는다. 상시 질투나 연인 관계를 확정하지 않는다.'
     story_titles:
+    - 습격해오는 프로일라인
     - 유혹하는 프로일라인
     - 때로는 영악한 프로일라인
     - 가끔은 미소 짓는 프로일라인
@@ -779,12 +820,16 @@ characters:
     name: 카즈사
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"과거와 시선을 경계해 무심한 척하지만 친구들을 챙기는 현실적인 학생이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '선생은 카즈사의 공부를 돕고 디저트와 느긋한 시간을 함께 보내며, 숨기고 싶은 약점과 밴드 연습까지 맡길 수 있는 가까운 상대다. 카즈사는 다른 학생에게도 같은 칭찬을 하는지, 낯선 장소에 다른 사람과 와 봤는지 슬쩍 확인할 정도의 질투를 보이며 둘만의 만남을 먼저 만든다. 밴드 인연에서는 선생을 반복해서 만나는 자신의 패턴을 이미 알고 있는 사람, 보컬 연습 상대, 휴식처이자 `내 담당 매니저`라고 직접 인정했고, 둘이 함께 부른 노래를 단 한 장뿐인 추억의 LP에 담았다. 호감과 독점욕은 분명하지만 교제·고백·전속 관계는 확정하지 않는다.'
     story_titles:
     - 보충수업과 디저트
     - 이래 봬도 방과후 디저트부
-    - 고양이 혀
     - 나쁜 타이밍
+    - 고양이 혀
+    - 보컬 연습
+    - 방과후 밴드부
+    - 제 담당이 맞습니다.
+    - 음색, 따뜻한
     archive_student_id: 10049
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -792,13 +837,13 @@ characters:
     name: 케이
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 잔소리와 반박은 유지하지만 선생의 도움을 먼저 청하고, 샬레 당번·식사·쇼핑처럼 함께 보내는 다음 시간을 스스로 제안한다.
+    relation_delta: 잔소리와 반박은 유지하지만 선생의 도움을 먼저 청하고, 샬레 당번·식사·쇼핑처럼 함께 보내는 다음 시간을 스스로 제안한다. 선생의 과로와 생활을 구체적으로 챙기며, 최신 인연 단계에서는 부끄러워하면서도 새끼손가락을 얽을 만큼 가까워졌다.
     story_titles:
     - 스트레스 해소
     - Welcome To Kivotos
     - 도움이 필요합니다.
     - Out Of Control
-    - 사람이 사는 곳?
+    - 사람이 사는 곳
     - 흐르는 노을의 시간
     archive_file_count: 6
     index_status: indexed_from_official_dialogue_corpus
@@ -806,7 +851,7 @@ characters:
     name: 키쿄
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 감정을 드러내지 않아도 동료에 대한 책임은 행동에 분명하다.
+    relation_delta: 선생의 대가 없는 도움으로 관계관을 고쳤다. 현재는 시선·체온·기념일의 시간을 적극 독점하고, 약점을 맡기며 서로 곁을 지키는 영원한 동맹으로 여긴다.
     story_titles:
     - 저택을 지키는 고양이
     - 맺고 끊음은 확실하게
@@ -814,7 +859,7 @@ characters:
     - 마음을 열고
     archive_student_id: 10083
     archive_file_count: 8
-    index_status: indexed_from_korean_scenario_titles
+    index_status: indexed_from_official_dialogue_corpus
   kirara:
     name: 키라라
     campaign_relation: all_published_at_cutoff_completed
@@ -842,7 +887,7 @@ characters:
     name: 키사키
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 지도자의 격식을 조금 내려놓고 개인적인 피로와 부탁을 건넨다.
+    relation_delta: 선생은 사야와 함께 키사키의 병약함을 맡은 비밀의 상대다. 키사키는 약한 모습과 잠을 맡기고, 자신도 약향과 휴식으로 선생을 돌보며 곁에 있는 시간을 직접 청한다. 여름 이후에는 칭찬과 휴식 욕구도 장난스럽게 드러낸다.
     story_titles:
     - 구중궁궐의 숨바꼭질
     - 내가 나비인지. 나비가 나인지.
@@ -850,17 +895,20 @@ characters:
     - 그저 미끼를 던졌을 뿐
     archive_student_id: 20039
     archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    index_status: indexed_from_official_dialogue_corpus
   koharu:
     name: 코하루
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"규율과 건전함을 외치지만 자신의 상상에 먼저 당황하는 과잉 경계형 인물이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '선생의 행동을 불건전하게 오해하고 감시를 명분으로 내세우는 습관은 남아 있지만, 현재는 선생이 보이지 않으면 걱정되어 직접 찾아가고 곁에 있으면 결국 잘 풀린다고 믿는다. 낯선 밤에는 손을 잡고 의지했으며, 선생에게 보호받고 잠든 모습을 보일 만큼 경계를 내려놓았다. 감사와 걱정을 늘 반대로 말하지 않고 서툴게나마 직접 표현할 수 있다.'
     story_titles:
-    - 무슨 생각을 하는 거야?
-    - 무슨 소릴 하는 거야?
-    - 무슨 용무로 부른 거야?
-    - 무슨 짓을 하는 거야?
+    - 무슨 생각을 하는 거야
+    - 무슨 소릴 하는 거야
+    - 무슨 용무로 부른 거야
+    - 무슨 짓을 하는 거야
+    - 코하루의 사명
+    - 코하루의 위기
+    - 코하루의 밤하늘
     archive_student_id: 10020
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -985,8 +1033,7 @@ characters:
     name: 마코토
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"만마전의 위엄과 자신의 천재성을 크게 선전하지만 계획의 허점과 감정이 쉽게 드러난다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로
-      나타난다.'
+    relation_delta: '마코토는 선생을 자신과 동급의 지도자로 인정하고 샬레와 만마전의 동맹 및 자기 편으로의 영입을 반복해서 제안한다. 사업의 성공뿐 아니라 사기와 실패의 수습까지 함께했으며, 체면이 무너진 모습과 개인적인 곤란도 숨기지 않고 도움을 청할 만큼 신뢰한다.'
     story_titles:
     - 위대한 의장님의 여가 활동
     - 위대한 의장님의 일상
@@ -1090,12 +1137,24 @@ characters:
     name: 미카
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 밝고 사교적인 공주 같은 면과 버림받을까 두려워하는 불안정함이 함께 있다.
+    relation_delta: >-
+      선생님은 미카가 티파티의 권한을 누리던 때부터 쿠데타, 처벌과 일상 복귀까지의 선택과 결과를
+      모두 알고도 곁을 지켰다. 현재 미카는 선생님에게 먼저 외출과 단둘의 시간을 청하고, 자기 외모를
+      칭찬받고 싶어 하며, 가장 부끄러운 죄책감과 자기 정체성의 고민도 솔직히 맡긴다. 수영복 인연
+      스토리 이후에는 선생님의 신뢰에만 매달리지 않고 자기 삶을 계속 고민하며 행복해지겠다고 선택했고,
+      서툴고 실수하는 자신도 괜찮다고 받아들인다. 강한 호감과 상호 신뢰는 확정 상태지만 자동으로
+      연애·독점 관계가 된 것은 아니다.
     story_titles:
     - 다시 일상으로
     - 봉사 활동
     - 다락방의 공주님
     - 상처와 흉터
+    - 나도 알지 못한 내 모습
+    - 그때를 이어서
+    - 해변에서 반짝이는 무언가
+    - 걸음을 내딛기 시작한 나로부터……
+    - 언젠가의 나에게
+    - 그래도 괜찮아
     archive_student_id: 10059
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -1183,7 +1242,7 @@ characters:
     name: 미야코
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 단정한 보고 속에 개인적인 기대와 서운함을 조금씩 드러낸다.
+    relation_delta: 미야코는 선생님이 RABBIT 소대의 선택과 정의를 끝까지 존중해 준 행동을 신뢰하며, 임무가 없어도 공원에서 쉬고 가까이 앉아 달라고 먼저 청할 수 있다. 수영복 인연까지 거친 현재는 함께 쇼핑·탐험·아침 식사를 즐기고, 낯선 곳에서도 두렵지 않게 해 줄 `짝`을 토끼에 빗대어 조심스럽게 기대한다.
     story_titles:
     - SRT, 돌입합니다!
     - SRT, 구출합니다!
@@ -1191,6 +1250,10 @@ characters:
     - SRT, 강하합니다!
     - SRT, 휴식합니다!
     - SRT, 추억합니다.
+    - SRT, 구입합니다.
+    - SRT, 훈련합니다.
+    - SRT, 탐험합니다.
+    - SRT, 보고합니다.
     archive_student_id: 10038
     archive_file_count: 11
     index_status: indexed_from_korean_scenario_titles
@@ -1242,15 +1305,19 @@ characters:
     name: 모모이
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"감정과 아이디어가 바로 입 밖으로 나오는 행동파 게임광이다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: 선생을 함께 게임하고 자기 시나리오와 약한 마음을 가장 먼저 보여 주는 협동 플레이 상대이자 편한 어른으로 여긴다. 연애 게임식 외출과 선물에서 뒤늦게 설렘을 자각해 당황하고, 메이드 경험 뒤에는 보수로 선생과 하루 종일 노는 시간을 먼저 요구한다.
     story_titles:
     - 게이머의 일상
     - 좋은 시나리오의 조건
     - 모모이 메모리얼!
     - 복숭아빛 스탬프 랠리
+    - 게이머의 추억
+    - 메이드의 기분!
+    - 메이드의 요리!
+    - 메이드의 휴식!
     archive_student_id: 13011
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 7
+    index_status: indexed_from_official_dialogue_corpus
   momoka:
     name: 모모카
     campaign_relation: all_published_at_cutoff_completed
@@ -1275,12 +1342,21 @@ characters:
     name: 나기사
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"티파티의 책임과 체면을 지키는 통제형 지도자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: >-
+      선생님은 나기사가 정치적 목적으로 협력을 구하고 사람을 시험하던 시기부터, 그 의심이 만든 잘못과
+      에덴조약 이후의 반성까지 모두 함께 겪었다. 현재 나기사는 선생님에게 판단과 업무를 부탁할 뿐 아니라
+      홍차 실수, 과로와 호스트 자리로 돌아가기 싫은 마음도 숨기지 않는다. 휴양지에서 몰래 업무를 함께
+      처리한 뒤 차와 케이크를 나누고, 반복되는 일상도 선생님이 가끔 찾아온다면 괜찮다고 여긴다.
+      깊은 신뢰와 사적인 의지는 확정 상태지만 자동으로 연애·독점 관계가 된 것은 아니다.
     story_titles:
     - 오후의 티타임
     - 교양인의 말투
     - 홍차와 감칠맛
     - 빵의 대용품
+    - 은밀한 부름
+    - 물 위의 나기사님
+    - 석양에 물드는 날개
+    - 어로의 정취
     archive_student_id: 20024
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -1324,8 +1400,7 @@ characters:
     name: 네루
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"싸움과 임무에서는 압도적인 자신감을 보이지만, 인정과 다정함 앞에서는 퉁명스럽게 숨긴다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의
-      변화로 나타난다.'
+    relation_delta: '선생에게 둘만의 비밀과 약한 모습을 맡기고 먼저 휴일을 청할 만큼 가깝다. 교복 인연 뒤에는 선생의 어깨에서 편히 잠들고, 앞으로도 평범한 학생 차림으로 함께 놀자고 약속했다. 호감을 매번 부정하거나 연인 관계를 확정하지 않는다.'
     story_titles:
     - 아침, 메이드, 청소!
     - 네루에게 병문안
@@ -1333,9 +1408,15 @@ characters:
     - 지각 대소동
     - 빛나는 밤
     - 스카잔을 입는 이유
+    - 도움 요청
+    - 별 거 아닌 부탁
+    - 주변의 시선
+    - 놀라운 평범함
+    - 느긋한 휴일
+    - 네루와 놀이공원
     archive_student_id: 10008
-    archive_file_count: 6
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 12
+    index_status: indexed_from_official_dialogue_corpus
   niko:
     name: 니코
     campaign_relation: all_published_at_cutoff_completed
@@ -1356,15 +1437,19 @@ characters:
     name: 노아
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"차분한 기록자이면서 관찰 결과로 상대를 은근히 놀리는 장난기가 있다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: 선생에게 관찰당하는 역할도 맡기고, 사라질 시와 기록·자기 방·몸이 아픈 모습까지 보여 주며 개인적인 어리광을 먼저 청한다. 파자마 인연 뒤에는 선생이 남긴 작은 얼룩과 향을 자기 일상에 허용하고, 은유적인 호감을 알아채지 못하면 실제로 토라질 만큼 가까워졌다.
     story_titles:
     - 세미나 서기 노아의 세심한 기록
     - 세미나 서기 노아의 짓궂은 관찰
     - 세미나 서기 노아의 평범한 일과
     - 세미나 서기 노아의 심심한 휴식
+    - 무색
+    - 무취
+    - 무미
+    - 그 위의 작은 얼룩
     archive_student_id: 10052
-    archive_file_count: 8
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 10
+    index_status: indexed_from_official_dialogue_corpus
   nodoka:
     name: 노도카
     campaign_relation: all_published_at_cutoff_completed
@@ -1421,7 +1506,7 @@ characters:
     name: 프라나
     campaign_relation: past_identity_no_current_favor_route
     privacy: teacher_and_character
-    relation_delta: 친밀감은 작은 긍정과 조용한 배려로 드러난다.
+    relation_delta: 현재의 선생을 같은 사용자이자 새로운 현재로 지킨다. 단둘의 시간을 골라 수제 초콜릿과 쓰다듬기를 준비할 만큼 사적인 애정도 숨기지 않는다.
     story_titles: []
     index_status: not_applicable_or_main_story_only
   rei:
@@ -1451,12 +1536,16 @@ characters:
     name: 레이사
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"정의를 동경하며 영웅처럼 보이고 싶어 하는 외로운 노력가다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '레이사는 실수와 약한 마음도 알아주는 선생님을 깊이 믿는다. 하루를 직접 계획해 보답하고, 함께 밤을 새운 뒤에는 말을 다 하지 못해도 알아달라고 기대며 잠들었다. 매지컬 인연 뒤에는 먼저 놀이를 제안하고 오래된 취미를 공유하며, 선생이 가르쳐 준 용기를 실천한다. 교제는 미확정이다.'
     story_titles:
     - 안녕 레이사
     - 믿어봐 레이사
     - 고마워 레이사
     - 잘 자 레이사
+    - 또 만났네 레이사
+    - 씩씩해 레이사
+    - 잘 어울려 레이사
+    - 기특해 레이사
     archive_student_id: 10068
     archive_file_count: 8
     index_status: indexed_from_korean_scenario_titles
@@ -1484,22 +1573,26 @@ characters:
     name: 린
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: null
+    relation_delta: 선생님은 총학생회장이 선택한 미지의 어른에서 키보토스의 작전을 맡길 동료가 되었다. 함께 휴일을 보냈고, 최신 시점에는 기억 속 회장과 복귀한 회장이 다르다는 의심을 공유하며 진짜 회장을 추적한다. 깊은 신뢰와 호감은 확정이지만 교제는 미확정이다.
     story_titles: []
-    index_status: no_matching_student_in_local_snapshot
+    index_status: indexed_from_official_main_event_corpus
   rio:
     name: 리오
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 선생은 계산을 흔드는 예외라서 친밀한 순간에는 말이 미세하게 늦어진다.
+    relation_delta: 선생을 대체 불가능한 사람으로 여기고 자신도 그런 존재가 되길 바란다. 비밀 장소를 공유하고 업무 보조와 슈트 검증을 먼저 부탁할 만큼 신뢰하며, 사고 실험에서 선생이 고른 관계 카드를 마음에 간직한다. 호감은 깊지만 교제·고백은 미확정이다.
     story_titles:
     - 합리적인 생활
     - 배송 대행지
     - 디자인
     - 비밀 장소
+    - 메이드 로봇이란
+    - 혼잣말
+    - 사고 실험
+    - 예상 못 한 변수
     archive_student_id: 20041
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 8
+    index_status: indexed_from_official_corpus_including_variants
   ritsu:
     name: 리츠
     campaign_relation: all_published_at_cutoff_completed
@@ -1526,12 +1619,17 @@ characters:
     name: 사키
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 잔소리와 보급 챙기기로 신뢰를 표현한다.
+    relation_delta: 사키는 선생님을 의심하던 첫인상에서 `진짜 좋은 사람일지도`라고 생각할 만큼 신뢰가 깊어졌고, 잔소리·안전 장비·보급품으로 먼저 챙긴다. 수영복 인연까지 거친 현재는 도움을 받기만 하는 관계를 불공평하다고 여기며, 다이빙을 직접 가르치고 앞으로도 선생님의 버디가 되겠다고 제안한다.
     story_titles:
     - 북풍과 태양
     - 길 잃은 토끼
     - 근검절약
     - 준비만전
+    - 토끼와 병기서
+    - 수중 보급 작전
+    - 수중 보급 작전 2
+    - 갯벌 속의 괴물
+    - 깊은 호흡 아래의 바다
     archive_student_id: 20014
     archive_file_count: 4
     index_status: indexed_from_korean_scenario_titles
@@ -1593,35 +1691,59 @@ characters:
     name: 세이아
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"많이 보고도 직접 말할 수 없는 예언자의 거리감과 섬세한 배려를 지닌다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: >-
+      선생님은 세이아의 파멸적인 예언을 믿음과 행동으로 뒤집고, 진심을 돌려 말하는 습관과 예지 능력을
+      잃은 뒤의 불안까지 알고도 곁을 지켰다. 현재 세이아는 선생님을 독서 상대이자 사적인 휴식과 장난을
+      받아 주는 특별한 사람으로 신뢰한다. 보고 싶다는 이유로 드라이브에 데려가고, 무릎에 앉아 업무를
+      돕거나 방문을 잠근 채 어리광을 요구할 만큼 함께할 시간을 먼저 확보한다. 강한 호감과 독점적인
+      어리광은 확정 상태지만 자동으로 교제·소유 관계가 된 것은 아니다.
     story_titles:
     - 권력 남용
     - 간호 요청
     - 전용 도서관
     - 새들이 따르는 소녀
+    - 변화하는 관계
+    - 어려운 대화
+    - 마지막 순간
+    - 자각하고 있어요
     archive_student_id: 10110
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 8
+    index_status: indexed_from_official_dialogue_corpus
   sena:
     name: 세나
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"부상자와 환자를 우선 분류하는 응급의학 담당자다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '선생님의 건강을 관리하는 응급의학부장이라는 관계를 넘어, 선생님과의 만남을 오래 기다리고 데이트라고 직접 표현할 만큼 마음을 이미 밝혔다. 비번에도 먼저 함께 있고 싶어 하며, 대기 데이트·약품 정비·바다 나들이를 통해 자신의 응석과 고집, 개인적인 호기심을 공유한다. 선생님과 보내는 시간은 세나에게 유의미한 보상이자 스스로 비어 있다고 느낀 부분을 따뜻하게 채워 주는 경험이다. 이 관계를 아직 공적인 돌봄이나 희미한 호감 단계로 되돌리지 않는다.'
     story_titles:
     - 부상자는 데려갑니다
     - 응급상황
     - 히무로 세나
     - 비상대기인원
+    - 취미 생활 1
+    - 취미 생활 2
+    - 표층 해류의 순환
     archive_student_id: 20012
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 9
+    index_status: indexed_from_official_dialogue_corpus
   serika:
     name: 세리카
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 딴지의 빈도는 그대로이되 날이 무뎌진다.
+    relation_delta: '세리카의 반발과 잔소리, 큰 감정 표현은 친해졌다고 사라지거나 무뎌지지 않는다. 현재는 선생을 믿을 만한 조력자로 여기고 먼저 아르바이트·휴식·놀이에 부르며, 도움과 격려에는 직접 고맙다고 말한다. 단둘의 시간을 데이트로 의식하고 함께 쉬자고 청한 적도 있으며, 수영복 인연에서는 목적지를 찾는 일보다 선생과 돌아다닌 과정 자체가 즐거웠음을 받아들였다. 아이돌 활동에서도 아야네가 사라지자 선생에게 즉시 도움을 청했다. 교제나 고백은 확정하지 않는다.'
     story_titles:
+    - 아르바이트 보조
+    - 하드한 밤샘 알바
+    - 공원 잡초 뽑기
+    - 뒤늦은 깨달음
+    - 뜻밖의 횡재
+    - 아주 잠깐의 휴식
     - 좋은 물건의 기준
+    - 아르바이트 공부
+    - 무녀계의 스페셜리스트
+    - 조금은 길지도 모르는 휴식
+    - 본전 뽑기 대작전
+    - 공주 on the boat
+    - 추억은 억 천 만
     archive_student_id: 13008
     archive_file_count: 13
     index_status: indexed_from_korean_scenario_titles
@@ -1629,15 +1751,18 @@ characters:
     name: 세리나
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 선생을 챙기는 행동이 너무 자연스러워 가끔 신비롭게 보인다.
+    relation_delta: 선생은 기묘한 출현에 익숙하고 피크닉·목도리·봉사 동행으로 세리나도 돌봐 왔다. 세리나는 수제 초콜릿을 건넸고, 동행을 먼저 부탁하며 자기 한계도 가장 먼저 알리기로 했다.
     story_titles:
     - 트리니티의 천사
     - 야근에 내려온 천사
     - 언제나 어디서나 세리나
     - 드디어 잡았다!
+    - 성야에도 언제나 세리나
+    - 정말로 준비한 선물
+    - 구호기사단 일일 체험
     archive_student_id: 26003
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 7
+    index_status: official_dialogue_corpus
   shigure:
     name: 시구레
     campaign_relation: all_published_at_cutoff_completed
@@ -1808,14 +1933,23 @@ characters:
     name: 토키
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: '"임무 수행은 완벽하지만 일상 감정과 농담을 배워 가는 엉뚱한 에이전트다"라는 핵심은 유지한다. 친밀함은 개인적인 부탁, 취향, 약한 감정을 먼저 보여 주는 빈도의 변화로 나타난다.'
+    relation_delta: '선생님은 토키가 스스로 보좌와 일상을 택한 특별한 상대다. 샬레에서 쉬고 놀며 칭찬·포옹을 먼저 청하고, 둘만의 통신 장비와 풍경으로 계속 연결되고 싶은 마음을 전했다. 전속 주종이나 연인은 확정하지 않는다.'
     story_titles:
+    - 평소의 일과
     - 학원 생활
     - 취미에 대한 고민
     - 어느 날의 사소한 지각
+    - 연결의 증표
+    - 문제의 원인
+    - 존재의 이유
+    - 휴식의 장소
+    - 비상사태의 메이드
+    - 임시 조치
+    - 업그레이드
+    - 새벽 정찰
     archive_student_id: 10062
-    archive_file_count: 4
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 12
+    index_status: indexed_from_official_dialogue_corpus
   tomoe:
     name: 토모에
     campaign_relation: all_published_at_cutoff_completed
@@ -1995,7 +2129,7 @@ characters:
     name: 유우카
     campaign_relation: all_published_at_cutoff_completed
     privacy: teacher_and_character
-    relation_delta: 선생의 무계획과 지출에는 날카롭지만 돌봄은 구체적인 실무로 나타난다.
+    relation_delta: 선생의 무계획·지출·오해 살 행동에는 날카롭지만 식사·수면·책상과 업무를 구체적으로 챙긴다. 체육복과 파자마 인연까지 지난 현재에는 자기 사진을 원하면 직접 주겠다고 생각하고, 좋아하는 사람과 햇볕 드는 집에서 함께할 미래를 떠올리다 선생을 말할 뻔할 만큼 호감이 깊다.
     story_titles:
     - 소비는 계획적으로
     - 계산할 수 없는 가치
@@ -2003,9 +2137,17 @@ characters:
     - 포커페이스
     - 암산의 여왕
     - 인간 계산기
+    - 아침 조깅
+    - 과학적인 요리 비결
+    - 이성적인 응원 문화
+    - 스포츠 카드
+    - 불면증
+    - 전기양을 쫓는 모험
+    - 애프터 다크
+    - 세미나의 잠 못 이루는 밤
     archive_student_id: 13010
-    archive_file_count: 11
-    index_status: indexed_from_korean_scenario_titles
+    archive_file_count: 14
+    index_status: indexed_from_official_dialogue_corpus
   yuzu:
     name: 유즈
     campaign_relation: all_published_at_cutoff_completed

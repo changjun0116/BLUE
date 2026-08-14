@@ -88,6 +88,7 @@ knowledge_overrides:
     - hoshino_night_patrol
     - nonomi_nephthys_heir
     - toki_exists
+    - toki_rio_secret_attendant_past
     - eridu_exists
     - gematria_exists
     - colour_exists
@@ -97,6 +98,8 @@ knowledge_overrides:
       add_include: [teacher]
     nonomi_nephthys_heir:
       add_include: [teacher, hoshino, shiroko, serika, ayane]
+    toki_exists:
+      add_include: [teacher, arona, plana]
     colour_exists:
       add_include: [teacher, arona, plana, hoshino, shiroko, serika, nonomi, ayane]
     shiroko_terror_identity:

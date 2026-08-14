@@ -424,6 +424,7 @@ knowledge_overrides:
     - nonomi_nephthys_heir
     - shiroko_bank_thoughts
     - toki_exists
+    - toki_rio_secret_attendant_past
     - eridu_exists
     - gematria_exists
     - colour_exists
@@ -434,6 +435,8 @@ knowledge_overrides:
     nonomi_nephthys_heir:
       add_include: [teacher, hoshino, shiroko, serika, ayane]
     toki_exists:
+      add_include: [teacher, arona, plana]
+    toki_rio_secret_attendant_past:
       add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, teacher]
     eridu_exists:
       add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, himari, eimi, teacher]

@@ -428,6 +428,7 @@ knowledge_overrides:
     - nonomi_nephthys_heir
     - shiroko_bank_thoughts
     - toki_exists
+    - toki_rio_secret_attendant_past
     - eridu_exists
     - gematria_exists
     - colour_exists
@@ -438,6 +439,8 @@ knowledge_overrides:
     nonomi_nephthys_heir:
       add_include: [teacher, hoshino, shiroko, serika, ayane]
     toki_exists:
+      add_include: [teacher, arona, plana]
+    toki_rio_secret_attendant_past:
       add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, teacher]
     eridu_exists:
       add_include: [yuuka, noa, koyuki, neru, asuna, karin, akane, alice, momoi, midori, yuzu, himari, eimi, teacher]
@@ -455,4 +458,4 @@ knowledge_overrides:
 modules:
   # 일상 RP의 본문과 정사 인물 반응을 우선한다. 돌발 UI·자동 퀘스트 모듈은 사용하지 않는다.
   active: [statusbar, memory]
-  available: [statusbar, seasonal, momotalk, memory, sns, community, schale_work, assistant, bond_rank, kronos_news]
+  available: [statusbar, memory, seasonal, momotalk, sns, community, schale_work, kronos_news]

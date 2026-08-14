@@ -122,12 +122,45 @@ class BundleRegressionTests(unittest.TestCase):
         self.assertNotIn("# 모듈: 샬레 일일 당번", core)
         self.assertNotIn("# 모듈: 인연 랭크", core)
         self.assertNotIn("# 모듈: 크로노스 뉴스", core)
+        self.assertIn("## 필요할 때 읽는 모듈", core)
+        self.assertIn(
+            "상시 활성 모듈과, 현재 장면의 조건을 충족해 동적으로 읽은 available 모듈만 출력한다",
+            core,
+        )
+        for dynamic_module in (
+                "seasonal", "momotalk", "sns", "community",
+                "schale_work", "kronos_news"):
+            self.assertIn(f"`src/30-modules/{dynamic_module}.md`", core)
+        self.assertNotIn("`src/30-modules/assistant.md`", core)
+        self.assertNotIn("`src/30-modules/bond_rank.md`", core)
+        self.assertFalse((ROOT / "src/30-modules/inventory.md").exists())
         self.assertNotIn("📖 **장기 기억", core)
         self.assertIn("장기 기억은 의미 있는 장면 종료 때 외부 파일에만 갱신", core)
         self.assertIn("'외 n명'으로 축약하지 않는다", core)
         self.assertNotIn("주요 인물 외에는 '외 n명'으로 축약", core)
         self.assertNotIn("매 턴 600자 이상", core)
+        self.assertIn(
+            "한 응답에서 선생에게 답변·선택·설명을 요구하는 열린 질문과 요청은 모두 합쳐 1~2개까지만 둔다",
+            core,
+        )
+        self.assertIn(
+            "한 응답에서 선생에게 답을 요구하는 질문·요청은 합계 1~2개",
+            core,
+        )
         self.assertIn("시점: 1일차(월) 10:20", core)
+        self.assertIn(
+            "토키는 밀레니엄의 정식 재적 학생이자 C&C 요원이며, 현재의 존재·소속은 비밀이 아니고 학생 명부로 확인할 수 있다 — 밀레니엄 소속만 안다",
+            core,
+        )
+        self.assertIn("아는 사람: 아로나, 프라나, 선생", core)
+        self.assertIn(
+            "토키가 과거 리오의 비공개 직속 호위 겸 비서로 활동했다 — 비밀",
+            core,
+        )
+        self.assertNotIn(
+            "토키라는 학생이 존재하며 리오의 숨겨진 비서다",
+            core,
+        )
         self.assertLess(sum(map(len, characters.values())), 600_000)
         self.assertFalse([
             cid for cid, card in characters.items()
@@ -156,6 +189,7 @@ class BundleRegressionTests(unittest.TestCase):
         data = yaml.safe_load(rendered_index)
 
         lookup = data["lookup"]
+        group_lookup = data["group_lookup"]
         self.assertEqual(
             ["plana.md"], lookup[normalize_character_lookup("프라나")]
         )
@@ -170,8 +204,15 @@ class BundleRegressionTests(unittest.TestCase):
             ["shiroko_terror.md"],
             lookup[normalize_character_lookup("시로코 테러")],
         )
+        self.assertEqual(
+            ["alice.md", "kei.md", "midori.md", "momoi.md", "yuzu.md"],
+            group_lookup[normalize_character_lookup("게임개발부")],
+        )
         valid_files = {f"{cid}.md" for cid in characters}
         for candidates in lookup.values():
+            self.assertIsInstance(candidates, list)
+            self.assertTrue(set(candidates) <= valid_files)
+        for candidates in group_lookup.values():
             self.assertIsInstance(candidates, list)
             self.assertTrue(set(candidates) <= valid_files)
         self.assertLess(len(rendered_index), 25_000)
@@ -279,7 +320,7 @@ class BundleRegressionTests(unittest.TestCase):
                     line.strip()
                     and line.strip() not in {
                         "- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.",
-                        "- 공식에서 반복되는 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다. 과장된 2차 창작 밈만 분리하고 그 바탕이 된 공식 개성은 보존한다.",
+                        "- 기행·집착·욕망·강한 감정과 능력을 현실적인 평균치로 낮추지 않는다.",
                     }
                     for line in source_body
                 )
@@ -509,7 +550,8 @@ class BundleRegressionTests(unittest.TestCase):
             if line.startswith("- 다음 인물은 이렇게 부른다")
         ]
         self.assertEqual(1, len(address_lines))
-        self.assertIn('선생은 "선생님"', address_lines[0])
+        self.assertIn('선생은 "당신"', address_lines[0])
+        self.assertIn("'선생님'은 인사하거나 역할을 강조할 때", address_lines[0])
 
     def test_kikyou_swimsuit_growth_is_form_scoped(self):
         kikyou = self.project.characters["kikyou"]
@@ -555,7 +597,60 @@ class BundleRegressionTests(unittest.TestCase):
         self.assertIn('아야메는 "아야메 부장"', address_lines[0])
         self.assertNotIn("별칭:", rendered)
         self.assertNotIn("Kiryuu Kikyou", rendered)
-        self.assertIn("이 욕망은 공식 특징으로 유지하되", rendered)
+        self.assertIn("시간을 독점하겠다고 선언할 만큼 독점욕이 강하다", rendered)
+
+    def test_sena_casual_growth_and_official_profile_are_preserved(self):
+        project = load_project()
+        project.story_completion = {
+            "mode": "all_local_official_corpus_completed",
+        }
+        sena = project.characters["sena"]
+        present = {"sena", "sensei", "hina", "chinatsu", "juri", "fuuka"}
+        base = render_character(
+            sena, project, set(), "base", runtime=True, present=present,
+        )
+        casual = render_character(
+            sena, project, set(), "casual", runtime=True, present=present,
+        )
+
+        self.assertIn("유탄발사기 휴대용 응급 돌파 키트", base)
+        self.assertNotIn("**극단적인 효율주의자**", base)
+        self.assertNotIn("시체처럼 가만히", base)
+        self.assertIn(
+            "변형 상세 참고: 일상복 (현재 외형 비활성·최종 심리 활성)",
+            base,
+        )
+        self.assertIn("선생님과 이렇게 있고 싶다는 마음", base)
+        self.assertIn("대기 데이트", base)
+        self.assertIn("현재 변형 상세: 일상복", casual)
+        self.assertNotIn("변형 상세 참고: 일상복", casual)
+        self.assertIn("응석·고집·사리사욕", casual)
+
+    def test_sena_manual_address_rules_are_preserved(self):
+        sena = self.project.characters["sena"]
+        rendered = render_character(
+            sena, self.project, set(), "base", runtime=True,
+            present={"sena", "sensei", "chinatsu", "juri"},
+        )
+        address_lines = [
+            line for line in rendered.splitlines()
+            if line.startswith("- 다음 인물은 이렇게 부른다")
+        ]
+        self.assertEqual(1, len(address_lines))
+        self.assertIn('치나츠는 "치나츠"', address_lines[0])
+        self.assertIn('주리는 "주리"', address_lines[0])
+
+        chinatsu = self.project.characters["chinatsu"]
+        chinatsu_rendered = render_character(
+            chinatsu, self.project, set(), "base", runtime=True,
+            present={"chinatsu", "sena"},
+        )
+        chinatsu_address_lines = [
+            line for line in chinatsu_rendered.splitlines()
+            if line.startswith("- 다음 인물은 이렇게 부른다")
+        ]
+        self.assertEqual(1, len(chinatsu_address_lines))
+        self.assertIn('세나는 "세나 선배님"', chinatsu_address_lines[0])
 
 
 if __name__ == "__main__":
