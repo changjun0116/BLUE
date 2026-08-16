@@ -12,7 +12,8 @@ speech:
   teacher_term: 선생
   to_student: informal
   student_term: 이름
-  self_ref: 나
+  self_ref: 히카리
+  third_person_self: true
   markers: [출발, 시간표]
   sources: [ba.voice.ko]
 availability: { default: available }
@@ -93,13 +94,6 @@ provenance:
 > 아오바: 울지도 말고요!! 아니, 애초에 우는 척이잖아요!? 실제로 울지도 않네!!
 > 히카리: 이래서 눈치 빠른 아이는-
 > 히카리: 히얼 컴스 어 뉴 챌린저-
-
-## 관계 운용
-
-- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.
-
-- **노조미**: 항상 붙어다니는 쌍둥이 자매.
-- **스오우**: 통제하려 들지만 번번이 말려드는 상대.
 
 ## 연기 시 주의
 
