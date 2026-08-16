@@ -7,6 +7,7 @@ characters:
     name: 아이리
     academy: trinity
     club: after_school_sweets
+    club_secondary: null
     aliases:
     - 쿠리무라 아이리
     - 쿠리무라
@@ -26,6 +27,7 @@ characters:
     name: 아카네
     academy: millennium
     club: candc
+    club_secondary: null
     aliases:
     - 무로카사 아카네
     - 무로카사
@@ -36,9 +38,10 @@ characters:
     entity_id: akari
     phase: null
     media_code: ''
-    name: 와니부치 아카리
+    name: 아카리
     academy: gehenna
-    club: null
+    club: gourmet
+    club_secondary: null
     aliases:
     - 아카리
     - Akari
@@ -53,6 +56,7 @@ characters:
     name: 아케미
     academy: independent
     club: seven_prisoners
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -64,6 +68,7 @@ characters:
     name: 아키라
     academy: wildhunt
     club: dorm_supervision
+    club_secondary: null
     aliases:
     - 자애의 괴도
     - 자애의 괴도 가면
@@ -76,7 +81,8 @@ characters:
     media_code: AKO
     name: 아코
     academy: gehenna
-    club: prefect_team
+    club: prefect
+    club_secondary: null
     aliases:
     - 아마우 아코
     - 아마우
@@ -95,6 +101,7 @@ characters:
     name: 아리스
     academy: millennium
     club: game_development
+    club_secondary: null
     aliases:
     - 텐도 아리스
     - 텐도
@@ -113,6 +120,7 @@ characters:
     name: 아오바
     academy: highlander
     club: freight
+    club_secondary: null
     aliases:
     - 우츠미 아오바
     - 우츠미
@@ -126,6 +134,7 @@ characters:
     name: 아오이
     academy: gsc
     club: finance
+    club_secondary: null
     aliases:
     - 오키 아오이
     - 재무실장
@@ -139,6 +148,7 @@ characters:
     name: 아라타
     academy: hyakkiyako
     club: chima_ichiza
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -150,6 +160,7 @@ characters:
     name: 아로나
     academy: shale
     club: null
+    club_secondary: null
     aliases:
     - 아로나
     - 아로나 쨩
@@ -167,6 +178,7 @@ characters:
     name: 아루
     academy: gehenna
     club: problem_solver_68
+    club_secondary: null
     aliases:
     - 리쿠하치마 아루
     - 리쿠하치마
@@ -187,6 +199,7 @@ characters:
     name: 아스나
     academy: millennium
     club: candc
+    club_secondary: null
     aliases:
     - 이치노세 아스나
     - 이치노세
@@ -200,6 +213,7 @@ characters:
     name: 아츠코
     academy: arius
     club: squad
+    club_secondary: null
     aliases:
     - 하카리 아츠코
     - 공주
@@ -217,6 +231,7 @@ characters:
     name: 아야메
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases:
     - 나나카도 아야메
     - 나나카도
@@ -231,6 +246,7 @@ characters:
     name: 아야네
     academy: abydos
     club: countermeasure
+    club_secondary: null
     aliases:
     - 오쿠소라 아야네
     - 오쿠소라
@@ -248,6 +264,7 @@ characters:
     name: 아유무
     academy: gsc
     club: supervision
+    club_secondary: null
     aliases:
     - 이와비츠 아유무
     - 조정실
@@ -261,6 +278,7 @@ characters:
     name: 아자미
     academy: hyakkiyako
     club: flower_bird_wind_moon
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -272,6 +290,7 @@ characters:
     name: 아즈사
     academy: trinity
     club: makeup_work
+    club_secondary: null
     aliases:
     - 시라스 아즈사
     - 시라스
@@ -285,6 +304,7 @@ characters:
     name: 체리노
     academy: redwinter
     club: office
+    club_secondary: null
     aliases:
     - 렌카와 체리노
     - 렌카와
@@ -304,6 +324,7 @@ characters:
     name: 치아키
     academy: gehenna
     club: pandemonium
+    club_secondary: null
     aliases:
     - 모토미야 치아키
     - 모토미야
@@ -317,6 +338,7 @@ characters:
     name: 치히로
     academy: millennium
     club: veritas
+    club_secondary: null
     aliases:
     - 카가미 치히로
     - 카가미
@@ -334,7 +356,8 @@ characters:
     media_code: CHINATSU
     name: 치나츠
     academy: gehenna
-    club: prefect_team
+    club: prefect
+    club_secondary: null
     aliases:
     - 히노미야 치나츠
     - 히노미야
@@ -355,6 +378,7 @@ characters:
     name: 치세
     academy: hyakkiyako
     club: yin_yang
+    club_secondary: null
     aliases:
     - 와라쿠 치세
     - 와라쿠
@@ -368,6 +392,7 @@ characters:
     name: 에이미
     academy: millennium
     club: supernatural
+    club_secondary: null
     aliases:
     - 이즈미모토 에이미
     - 이즈미모토
@@ -381,6 +406,7 @@ characters:
     name: 에리
     academy: wildhunt
     club: occult
+    club_secondary: null
     aliases:
     - 시라오 에리
     - 시라오
@@ -394,6 +420,7 @@ characters:
     name: 에리카
     academy: gehenna
     club: sparkle
+    club_secondary: null
     aliases:
     - 하타미 에리카
     - 하타미
@@ -407,6 +434,7 @@ characters:
     name: 후부키
     academy: valkyrie
     club: public_safety
+    club_secondary: null
     aliases:
     - 네무가키 후부키
     - 네무가키
@@ -422,6 +450,7 @@ characters:
     name: 후우카
     academy: gehenna
     club: school_lunch
+    club_secondary: null
     aliases:
     - 아이키요 후우카
     - 아이키요
@@ -435,6 +464,7 @@ characters:
     name: 후유
     academy: wildhunt
     club: special_trade
+    club_secondary: null
     aliases:
     - 와카사 후유
     - 와카사
@@ -448,6 +478,7 @@ characters:
     name: 하이네
     academy: gsc
     club: null
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -459,6 +490,7 @@ characters:
     name: 하나에
     academy: trinity
     club: remedial_knights
+    club_secondary: null
     aliases:
     - 아사가오 하나에
     - 아사가오
@@ -472,6 +504,7 @@ characters:
     name: 하나코
     academy: trinity
     club: makeup_work
+    club_secondary: null
     aliases:
     - 우라와 하나코
     - 우라와
@@ -486,6 +519,7 @@ characters:
     name: 하레
     academy: millennium
     club: veritas
+    club_secondary: null
     aliases:
     - 오마가리 하레
     - 오마가리
@@ -502,6 +536,7 @@ characters:
     name: 하루카
     academy: gehenna
     club: problem_solver_68
+    club_secondary: null
     aliases:
     - 이구사 하루카
     - 이구사
@@ -522,6 +557,7 @@ characters:
     name: 하루나
     academy: gehenna
     club: gourmet
+    club_secondary: null
     aliases:
     - 쿠로다테 하루나
     - 하루나
@@ -535,6 +571,7 @@ characters:
     name: 하스미
     academy: trinity
     club: justice
+    club_secondary: null
     aliases:
     - 하네카와 하스미
     - 하네카와
@@ -554,6 +591,7 @@ characters:
     name: 히비키
     academy: millennium
     club: engineering
+    club_secondary: null
     aliases:
     - 네코즈카 히비키
     - 네코즈카
@@ -564,9 +602,10 @@ characters:
     entity_id: hifumi
     phase: null
     media_code: hifumi
-    name: 아지타니 히후미
-    academy: Trinity
-    club: 보충수업부
+    name: 히후미
+    academy: trinity
+    club: makeup_work
+    club_secondary: null
     aliases:
     - 히후미
     - 파우스트
@@ -581,6 +620,7 @@ characters:
     name: 히카리
     academy: highlander
     club: ccc
+    club_secondary: null
     aliases:
     - 타치바나 히카리
     - 히카리
@@ -594,6 +634,7 @@ characters:
     name: 히마리
     academy: millennium
     club: supernatural
+    club_secondary: null
     aliases:
     - 아케보시 히마리
     - 아케보시
@@ -610,7 +651,8 @@ characters:
     media_code: HNA
     name: 히나
     academy: gehenna
-    club: prefect_team
+    club: prefect
+    club_secondary: null
     aliases:
     - 소라사키 히나
     - 소라사키
@@ -635,6 +677,7 @@ characters:
     name: 히나타
     academy: trinity
     club: sisterhood
+    club_secondary: null
     aliases:
     - 와카바 히나타
     - 와카바
@@ -650,6 +693,7 @@ characters:
     name: 히로미
     academy: wildhunt
     club: dorm_supervision
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -661,6 +705,7 @@ characters:
     name: 히요리
     academy: arius
     club: squad
+    club_secondary: null
     aliases:
     - 츠치나가 히요리
     - 츠치나가
@@ -678,6 +723,7 @@ characters:
     name: 호시노
     academy: abydos
     club: countermeasure
+    club_secondary: null
     aliases:
     - 타카나시 호시노
     - 타카나시
@@ -697,6 +743,7 @@ characters:
     name: 이부키
     academy: gehenna
     club: pandemonium
+    club_secondary: null
     aliases:
     - 탄가 이부키
     - 탄가
@@ -711,6 +758,7 @@ characters:
     name: 이치카
     academy: trinity
     club: justice
+    club_secondary: null
     aliases:
     - 나카마사 이치카
     - 나카마사
@@ -724,7 +772,8 @@ characters:
     media_code: IORI
     name: 이오리
     academy: gehenna
-    club: prefect_team
+    club: prefect
+    club_secondary: null
     aliases:
     - 시로미 이오리
     - 시로미
@@ -743,6 +792,7 @@ characters:
     name: 이로하
     academy: gehenna
     club: pandemonium
+    club_secondary: null
     aliases:
     - 나츠메 이로하
     - 나츠메
@@ -757,6 +807,7 @@ characters:
     name: 이즈미
     academy: gehenna
     club: gourmet
+    club_secondary: null
     aliases:
     - 시시도우 이즈미
     - 시시도우
@@ -772,6 +823,7 @@ characters:
     name: 이즈나
     academy: hyakkiyako
     club: ninjutsu
+    club_secondary: null
     aliases:
     - 쿠다 이즈나
     - 쿠다
@@ -785,6 +837,7 @@ characters:
     name: 준코
     academy: gehenna
     club: gourmet
+    club_secondary: null
     aliases:
     - 아카시 준코
     - 아카시
@@ -800,6 +853,7 @@ characters:
     name: 주리
     academy: gehenna
     club: school_lunch
+    club_secondary: null
     aliases:
     - 우시마키 주리
     - 우시마키
@@ -813,6 +867,7 @@ characters:
     name: 카에데
     academy: hyakkiyako
     club: discipline
+    club_secondary: null
     aliases:
     - 이사미 카에데
     - 이사미
@@ -826,6 +881,7 @@ characters:
     name: 카구야
     academy: shanhaijing
     club: peking_opera
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -837,6 +893,7 @@ characters:
     name: 카호
     academy: hyakkiyako
     club: yin_yang
+    club_secondary: null
     aliases:
     - 쿠와카미 카호
     - 쿠와카미
@@ -850,6 +907,7 @@ characters:
     name: 카이
     academy: shanhaijing
     club: eastern_alchemy
+    club_secondary: null
     aliases:
     - 신타니 카이
     - 약자
@@ -863,6 +921,7 @@ characters:
     name: 카나에
     academy: shanhaijing
     club: black_dragon
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -874,6 +933,7 @@ characters:
     name: 칸나
     academy: valkyrie
     club: public_peace
+    club_secondary: null
     aliases:
     - 오가타 칸나
     - 오가타
@@ -901,6 +961,7 @@ characters:
     name: 카노에
     academy: wildhunt
     club: occult
+    club_secondary: null
     aliases:
     - 이타가키 카노에
     - 이타가키
@@ -914,6 +975,7 @@ characters:
     name: 카린
     academy: millennium
     club: candc
+    club_secondary: null
     aliases:
     - 카쿠다테 카린
     - 카쿠다테
@@ -927,6 +989,7 @@ characters:
     name: 카스미
     academy: gehenna
     club: hot_springs
+    club_secondary: null
     aliases:
     - 키누가와 카스미
     - 키누가와
@@ -940,6 +1003,7 @@ characters:
     name: 카야
     academy: gsc
     club: defense
+    club_secondary: null
     aliases:
     - 시라누이 카야
     - 방위실장
@@ -953,6 +1017,7 @@ characters:
     name: 카요코
     academy: gehenna
     club: problem_solver_68
+    club_secondary: null
     aliases:
     - 오니카타 카요코
     - 오니카타
@@ -973,6 +1038,7 @@ characters:
     name: 카즈사
     academy: trinity
     club: after_school_sweets
+    club_secondary: null
     aliases:
     - 쿄야마 카즈사
     - 쿄야마
@@ -989,6 +1055,7 @@ characters:
     name: 케이
     academy: millennium
     club: supernatural
+    club_secondary: null
     aliases:
     - 텐도 케이
     - 케이
@@ -1007,6 +1074,7 @@ characters:
     name: 키쿄
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases:
     - 키류 키쿄
     - 키류
@@ -1024,6 +1092,7 @@ characters:
     name: 키라라
     academy: gehenna
     club: sparkle
+    club_secondary: null
     aliases:
     - 요자쿠라 키라라
     - 요자쿠라
@@ -1037,6 +1106,7 @@ characters:
     name: 키리노
     academy: valkyrie
     club: public_safety
+    club_secondary: null
     aliases:
     - 나카츠카사 키리노
     - 나카츠카사
@@ -1060,6 +1130,7 @@ characters:
     name: 키사키
     academy: shanhaijing
     club: black_dragon
+    club_secondary: null
     aliases:
     - 류우게 키사키
     - 류우게
@@ -1084,6 +1155,7 @@ characters:
     name: 코하루
     academy: trinity
     club: makeup_work
+    club_secondary: justice
     aliases:
     - 시모에 코하루
     - 시모에
@@ -1098,6 +1170,7 @@ characters:
     name: 코코나
     academy: shanhaijing
     club: plum_blossom
+    club_secondary: null
     aliases:
     - 스노하라 코코나
     - 코코나 교관
@@ -1111,6 +1184,7 @@ characters:
     name: 코쿠리코
     academy: hyakkiyako
     club: flower_bird_wind_moon
+    club_secondary: null
     aliases:
     - 화조풍월부 부장
     variants: {}
@@ -1123,6 +1197,7 @@ characters:
     name: 코노카
     academy: valkyrie
     club: public_peace
+    club_secondary: null
     aliases:
     - 시마 코노카
     - 시마
@@ -1142,6 +1217,7 @@ characters:
     name: 코타마
     academy: millennium
     club: veritas
+    club_secondary: null
     aliases:
     - 오토세 코타마
     - 코타마
@@ -1158,6 +1234,7 @@ characters:
     name: 코토리
     academy: millennium
     club: engineering
+    club_secondary: null
     aliases:
     - 토요미 코토리
     - 토요미
@@ -1171,6 +1248,7 @@ characters:
     name: 코유키
     academy: millennium
     club: seminar
+    club_secondary: null
     aliases:
     - 쿠로사키 코유키
     - 쿠로사키
@@ -1184,6 +1262,7 @@ characters:
     name: 쿠루미
     academy: srt
     club: fox
+    club_secondary: null
     aliases:
     - 타카쿠라 쿠루미
     - 쿠루미
@@ -1201,6 +1280,7 @@ characters:
     name: 쿠즈노하
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -1213,6 +1293,7 @@ characters:
     name: 라브
     academy: trinity
     club: null
+    club_secondary: null
     aliases:
     - 코마카제 라브
     - 헬멧단 간부
@@ -1226,6 +1307,7 @@ characters:
     name: 마이
     academy: chronos
     club: news
+    club_secondary: null
     aliases:
     - 카자마키 마이
     - 키보토스 월간
@@ -1239,6 +1321,7 @@ characters:
     name: 마이아
     academy: arius
     club: nicomedia
+    club_secondary: null
     aliases:
     - 타치기 마이아
     - 타치기
@@ -1252,6 +1335,7 @@ characters:
     name: 마키
     academy: millennium
     club: veritas
+    club_secondary: null
     aliases:
     - 코누리 마키
     - 코누리
@@ -1265,6 +1349,7 @@ characters:
     name: 마코토
     academy: gehenna
     club: pandemonium
+    club_secondary: null
     aliases:
     - 하누마 마코토
     - 하누마
@@ -1279,6 +1364,7 @@ characters:
     name: 마리
     academy: trinity
     club: sisterhood
+    club_secondary: null
     aliases:
     - 이오치 마리
     - 마리
@@ -1295,6 +1381,7 @@ characters:
     name: 마리나
     academy: redwinter
     club: office
+    club_secondary: null
     aliases:
     - 이케쿠라 마리나
     - 이케쿠라
@@ -1314,6 +1401,7 @@ characters:
     name: 마시로
     academy: trinity
     club: justice
+    club_secondary: null
     aliases:
     - 시즈야마 마시로
     - 시즈야마
@@ -1327,6 +1415,7 @@ characters:
     name: 메구
     academy: gehenna
     club: hot_springs
+    club_secondary: null
     aliases:
     - 시모쿠라 메구
     - 시모쿠라
@@ -1340,6 +1429,7 @@ characters:
     name: 메루
     academy: redwinter
     club: knowledge_liberation
+    club_secondary: null
     aliases:
     - 히메키 메루
     - 히메키
@@ -1353,6 +1443,7 @@ characters:
     name: 미치루
     academy: hyakkiyako
     club: ninjutsu
+    club_secondary: null
     aliases:
     - 치도리 미치루
     - 치도리
@@ -1366,6 +1457,7 @@ characters:
     name: 미도리
     academy: millennium
     club: game_development
+    club_secondary: null
     aliases:
     - 사이바 미도리
     - 사이바
@@ -1381,6 +1473,7 @@ characters:
     name: 미카
     academy: trinity
     club: tea_party
+    club_secondary: null
     aliases:
     - 미소노 미카
     - 미소노
@@ -1395,6 +1488,7 @@ characters:
     name: 미모리
     academy: hyakkiyako
     club: discipline
+    club_secondary: null
     aliases:
     - 미즈하 미모리
     - 미즈하
@@ -1408,6 +1502,7 @@ characters:
     name: 미나
     academy: shanhaijing
     club: black_dragon
+    club_secondary: null
     aliases:
     - 코노에 미나
     - 미나 부장
@@ -1421,6 +1516,7 @@ characters:
     name: 미네
     academy: trinity
     club: remedial_knights
+    club_secondary: null
     aliases:
     - 아오모리 미네
     - 아오모리
@@ -1434,6 +1530,7 @@ characters:
     name: 미노리
     academy: redwinter
     club: labor
+    club_secondary: null
     aliases:
     - 야스모리 미노리
     - 야스모리
@@ -1451,6 +1548,7 @@ characters:
     name: 미라이
     academy: millennium
     club: pseudoscience
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -1462,6 +1560,7 @@ characters:
     name: 미사키
     academy: arius
     club: squad
+    club_secondary: null
     aliases:
     - 이마시노 미사키
     - 이마시노
@@ -1479,6 +1578,7 @@ characters:
     name: 미스즈
     academy: valkyrie
     club: corrections
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -1490,6 +1590,7 @@ characters:
     name: 미야코
     academy: srt
     club: rabbit
+    club_secondary: null
     aliases:
     - 츠키유키 미야코
     - 츠키유키
@@ -1512,6 +1613,7 @@ characters:
     name: 미요
     academy: wildhunt
     club: special_trade
+    club_secondary: null
     aliases:
     - 사쿠라이 미요
     - 사쿠라이
@@ -1525,6 +1627,7 @@ characters:
     name: 미유
     academy: srt
     club: rabbit
+    club_secondary: null
     aliases:
     - 카스미자와 미유
     - 카스미자와
@@ -1550,6 +1653,7 @@ characters:
     name: 모에
     academy: srt
     club: rabbit
+    club_secondary: null
     aliases:
     - 카제쿠라 모에
     - 카제쿠라
@@ -1576,6 +1680,7 @@ characters:
     name: 모미지
     academy: redwinter
     club: knowledge_liberation
+    club_secondary: null
     aliases:
     - 아키이즈미 모미지
     - 아키이즈미
@@ -1589,6 +1694,7 @@ characters:
     name: 모모이
     academy: millennium
     club: game_development
+    club_secondary: null
     aliases:
     - 사이바 모모이
     - 사이바
@@ -1604,6 +1710,7 @@ characters:
     name: 모모카
     academy: gsc
     club: transportation
+    club_secondary: null
     aliases:
     - 유라키 모모카
     - 교통실장
@@ -1617,6 +1724,7 @@ characters:
     name: 무츠키
     academy: gehenna
     club: problem_solver_68
+    club_secondary: null
     aliases:
     - 아사기 무츠키
     - 아사기
@@ -1637,6 +1745,7 @@ characters:
     name: 나기사
     academy: trinity
     club: tea_party
+    club_secondary: null
     aliases:
     - 키리후지 나기사
     - 키리후지
@@ -1651,6 +1760,7 @@ characters:
     name: 나고미
     academy: independent
     club: fledglings
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -1662,6 +1772,7 @@ characters:
     name: 나구사
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases:
     - 고료 나구사
     - 고료
@@ -1676,6 +1787,7 @@ characters:
     name: 나츠
     academy: trinity
     club: after_school_sweets
+    club_secondary: null
     aliases:
     - 유토리 나츠
     - 유토리
@@ -1695,6 +1807,7 @@ characters:
     name: 나츠키
     academy: hyakkiyako
     club: rickshaw
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -1706,6 +1819,7 @@ characters:
     name: 네루
     academy: millennium
     club: candc
+    club_secondary: null
     aliases:
     - 미카모 네루
     - 미카모
@@ -1725,6 +1839,7 @@ characters:
     name: 니코
     academy: srt
     club: fox
+    club_secondary: null
     aliases:
     - 요시노 니코
     - 니코
@@ -1743,6 +1858,7 @@ characters:
     name: 니야
     academy: hyakkiyako
     club: yin_yang
+    club_secondary: null
     aliases:
     - 아마치 니야
     - 아마치
@@ -1756,6 +1872,7 @@ characters:
     name: 노아
     academy: millennium
     club: seminar
+    club_secondary: null
     aliases:
     - 우시오 노아
     - 우시오
@@ -1771,6 +1888,7 @@ characters:
     name: 노도카
     academy: redwinter
     club: special_class_227
+    club_secondary: null
     aliases:
     - 아마미 노도카
     - 아마미
@@ -1788,6 +1906,7 @@ characters:
     name: 노노미
     academy: abydos
     club: countermeasure
+    club_secondary: null
     aliases:
     - 이자요이 노노미
     - 이자요이
@@ -1805,6 +1924,7 @@ characters:
     name: 노조미
     academy: highlander
     club: ccc
+    club_secondary: null
     aliases:
     - 타치바나 노조미
     - 노조미
@@ -1818,6 +1938,7 @@ characters:
     name: 오토기
     academy: srt
     club: fox
+    club_secondary: null
     aliases:
     - 텐진야마 오토기
     - 오토기
@@ -1835,6 +1956,7 @@ characters:
     name: 피나
     academy: hyakkiyako
     club: festival_operations
+    club_secondary: null
     aliases:
     - 아사히나 피나
     - 아사히나
@@ -1848,6 +1970,7 @@ characters:
     name: 프라나
     academy: shale
     club: null
+    club_secondary: null
     aliases:
     - A.R.O.N.A
     variants:
@@ -1863,6 +1986,7 @@ characters:
     name: 레이
     academy: millennium
     club: training
+    club_secondary: null
     aliases:
     - 노마사 레이
     - 노마사
@@ -1876,6 +2000,7 @@ characters:
     name: 레이죠
     academy: shanhaijing
     club: black_tortoise
+    club_secondary: null
     aliases:
     - 카야마 레이죠
     - 카야마 매니저
@@ -1889,6 +2014,7 @@ characters:
     name: 레이사
     academy: trinity
     club: vigilante
+    club_secondary: null
     aliases:
     - 우자와 레이사
     - 우자와
@@ -1903,6 +2029,7 @@ characters:
     name: 레나
     academy: wildhunt
     club: occult
+    club_secondary: null
     aliases:
     - 키누이 레나
     - 키누이
@@ -1916,6 +2043,7 @@ characters:
     name: 렌게
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases:
     - 후와 렌게
     - 후와
@@ -1929,6 +2057,7 @@ characters:
     name: 린
     academy: gsc
     club: chief_officer
+    club_secondary: null
     aliases:
     - 나나가미 린
     - 수석행정관
@@ -1942,6 +2071,7 @@ characters:
     name: 리오
     academy: millennium
     club: seminar
+    club_secondary: null
     aliases:
     - 츠카츠키 리오
     - 츠카츠키
@@ -1959,6 +2089,7 @@ characters:
     name: 리츠
     academy: wildhunt
     club: special_trade
+    club_secondary: null
     aliases:
     - 우스바 리츠
     - 우스바
@@ -1972,6 +2103,7 @@ characters:
     name: 루미
     academy: shanhaijing
     club: black_tortoise
+    club_secondary: null
     aliases:
     - 아케시로 루미
     - 루미 회장
@@ -1985,6 +2117,7 @@ characters:
     name: 사키
     academy: srt
     club: rabbit
+    club_secondary: null
     aliases:
     - 소라이 사키
     - 소라이
@@ -2007,6 +2140,7 @@ characters:
     name: 사쿠라코
     academy: trinity
     club: sisterhood
+    club_secondary: null
     aliases:
     - 우타즈미 사쿠라코
     - 우타즈미
@@ -2022,6 +2156,7 @@ characters:
     name: 사오리
     academy: arius
     club: squad
+    club_secondary: null
     aliases:
     - 조마에 사오리
     - 조마에
@@ -2040,6 +2175,7 @@ characters:
     name: 사츠키
     academy: gehenna
     club: pandemonium
+    club_secondary: null
     aliases:
     - 쿄고쿠 사츠키
     - 쿄고쿠
@@ -2053,6 +2189,7 @@ characters:
     name: 사야
     academy: shanhaijing
     club: alchemy
+    club_secondary: null
     aliases:
     - 야쿠시 사야
     - 야쿠시
@@ -2071,6 +2208,7 @@ characters:
     name: 세이아
     academy: trinity
     club: tea_party
+    club_secondary: null
     aliases:
     - 유리조노 세이아
     - 유리조노
@@ -2087,6 +2225,7 @@ characters:
     name: 세나
     academy: gehenna
     club: emergency_medicine
+    club_secondary: null
     aliases:
     - 히무로 세나
     - 히무로
@@ -2105,6 +2244,7 @@ characters:
     name: 선생
     academy: shale
     club: null
+    club_secondary: null
     aliases:
     - 선생님
     - Sensei
@@ -2118,6 +2258,7 @@ characters:
     name: 세리카
     academy: abydos
     club: countermeasure
+    club_secondary: null
     aliases:
     - 쿠로미 세리카
     - 쿠로미
@@ -2134,6 +2275,7 @@ characters:
     name: 세리나
     academy: trinity
     club: remedial_knights
+    club_secondary: null
     aliases:
     - 스미 세리나
     - 스미
@@ -2153,6 +2295,7 @@ characters:
     name: 시구레
     academy: redwinter
     club: special_class_227
+    club_secondary: null
     aliases:
     - 마요이 시구레
     - 마요이
@@ -2170,9 +2313,10 @@ characters:
     name: 시미코
     academy: trinity
     club: library
+    club_secondary: null
     aliases:
-    - 엔도 시미코
-    - 엔도
+    - 엔도우 시미코
+    - 엔도우
     variants: {}
     availability:
       default: available
@@ -2183,6 +2327,7 @@ characters:
     name: 시논
     academy: chronos
     club: news
+    club_secondary: null
     aliases:
     - 카와루 시논
     - 아이돌 리포터
@@ -2196,6 +2341,7 @@ characters:
     name: 시로코
     academy: abydos
     club: countermeasure
+    club_secondary: null
     aliases:
     - 스나오오카미 시로코
     - 스나오오카미
@@ -2215,6 +2361,7 @@ characters:
     name: 시로코*테러
     academy: abydos
     club: student_council
+    club_secondary: null
     aliases:
     - 시로코*테러
     - 쿠로코
@@ -2233,6 +2380,7 @@ characters:
     name: 스나오오카미 시로코 (테러)
     academy: chroma
     club: null
+    club_secondary: null
     aliases:
     - 쿠로코
     - 시로코*테러
@@ -2250,6 +2398,7 @@ characters:
     name: 시즈코
     academy: hyakkiyako
     club: festival_operations
+    club_secondary: null
     aliases:
     - 카와와 시즈코
     - 카와와
@@ -2263,6 +2412,7 @@ characters:
     name: 슌
     academy: shanhaijing
     club: plum_blossom
+    club_secondary: null
     aliases:
     - 스노하라 슌
     - 슌 교관
@@ -2278,6 +2428,7 @@ characters:
     name: 슈로
     academy: hyakkiyako
     club: flower_bird_wind_moon
+    club_secondary: null
     aliases:
     - 야부키 슈로
     variants: {}
@@ -2290,6 +2441,7 @@ characters:
     name: 히죽히죽 교수
     academy: independent
     club: seven_prisoners
+    club_secondary: null
     aliases:
     - 니야니야 교수
     - 웃는 교수
@@ -2303,6 +2455,7 @@ characters:
     name: 소라
     academy: shale
     club: null
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2314,6 +2467,7 @@ characters:
     name: 스바루
     academy: arius
     club: nicomedia
+    club_secondary: null
     aliases:
     - 카케하시 스바루
     - 카케하시
@@ -2327,6 +2481,7 @@ characters:
     name: 스이코
     academy: independent
     club: fledglings
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2338,6 +2493,7 @@ characters:
     name: 스미레
     academy: millennium
     club: training
+    club_secondary: null
     aliases:
     - 오토하나 스미레
     - 오토하나
@@ -2351,6 +2507,7 @@ characters:
     name: 스모모
     academy: gsc
     club: null
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2362,6 +2519,7 @@ characters:
     name: 스오우
     academy: highlander
     club: supervision
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2373,6 +2531,7 @@ characters:
     name: 스즈미
     academy: trinity
     club: vigilante
+    club_secondary: null
     aliases:
     - 모리즈키 스즈미
     - 모리즈키
@@ -2388,6 +2547,7 @@ characters:
     name: 타카네
     academy: redwinter
     club: publishing
+    club_secondary: null
     aliases:
     - 미요시 타카네
     - 미요시
@@ -2401,6 +2561,7 @@ characters:
     name: 토키
     academy: millennium
     club: candc
+    club_secondary: null
     aliases:
     - 아스마 토키
     - 아스마
@@ -2421,6 +2582,7 @@ characters:
     name: 토모에
     academy: redwinter
     club: office
+    club_secondary: null
     aliases:
     - 사시로 토모에
     - 사시로
@@ -2440,6 +2602,7 @@ characters:
     name: 츠바키
     academy: hyakkiyako
     club: discipline
+    club_secondary: null
     aliases:
     - 카스가 츠바키
     - 카스가
@@ -2453,6 +2616,7 @@ characters:
     name: 츠바사
     academy: millennium
     club: pseudoscience
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2464,6 +2628,7 @@ characters:
     name: 츠쿠요
     academy: hyakkiyako
     club: ninjutsu
+    club_secondary: null
     aliases:
     - 오노 츠쿠요
     - 오노
@@ -2477,6 +2642,7 @@ characters:
     name: 츠무기
     academy: wildhunt
     club: occult
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2488,6 +2654,7 @@ characters:
     name: 츠루기
     academy: trinity
     club: justice
+    club_secondary: null
     aliases:
     - 켄자키 츠루기
     - 켄자키
@@ -2501,6 +2668,7 @@ characters:
     name: 우이
     academy: trinity
     club: library
+    club_secondary: null
     aliases:
     - 코제키 우이
     - 코제키
@@ -2514,6 +2682,7 @@ characters:
     name: 우미카
     academy: hyakkiyako
     club: festival_operations
+    club_secondary: null
     aliases:
     - 사토하마 우미카
     - 사토하마
@@ -2527,6 +2696,7 @@ characters:
     name: 우타하
     academy: millennium
     club: engineering
+    club_secondary: null
     aliases:
     - 시라이시 우타하
     - 시라이시
@@ -2540,6 +2710,7 @@ characters:
     name: 와카모
     academy: hyakkiyako
     club: null
+    club_secondary: null
     aliases:
     - 코사카 와카모
     - 코사카
@@ -2563,6 +2734,7 @@ characters:
     name: 야쿠모
     academy: redwinter
     club: publishing
+    club_secondary: null
     aliases:
     - 아라마키 야쿠모
     - 아라마키
@@ -2576,6 +2748,7 @@ characters:
     name: 요시미
     academy: trinity
     club: after_school_sweets
+    club_secondary: null
     aliases:
     - 이바라기 요시미
     - 이바라기
@@ -2595,6 +2768,7 @@ characters:
     name: 요우코
     academy: independent
     club: fledglings
+    club_secondary: null
     aliases: []
     variants: {}
     availability:
@@ -2606,6 +2780,7 @@ characters:
     name: 유카리
     academy: hyakkiyako
     club: hyakkaryouran
+    club_secondary: null
     aliases:
     - 카데노코지 유카리
     - 카데노코지
@@ -2619,6 +2794,7 @@ characters:
     name: 유키노
     academy: srt
     club: fox
+    club_secondary: null
     aliases:
     - 시치도 유키노
     - 유키노
@@ -2636,6 +2812,7 @@ characters:
     name: 유메
     academy: abydos
     club: student_council
+    club_secondary: null
     aliases:
     - 쿠치나시 유메
     - 유메
@@ -2651,6 +2828,7 @@ characters:
     name: 유우카
     academy: millennium
     club: seminar
+    club_secondary: null
     aliases:
     - 하야세 유우카
     - 하야세
@@ -2667,6 +2845,7 @@ characters:
     name: 유즈
     academy: millennium
     club: game_development
+    club_secondary: null
     aliases:
     - 하나오카 유즈
     - 하나오카
