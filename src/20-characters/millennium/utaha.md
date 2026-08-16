@@ -18,9 +18,7 @@ speech:
   self_ref: 나
   markers:
   - 기술
-  - 낭만
   - 발명
-  - 목도해
   sources:
   - ba.voice.ko
 image_situations:

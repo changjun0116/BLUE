@@ -17,10 +17,9 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 이해했다
   - 문제없어
   - 작전
-  - ~라고 판단해
+  - 후욱
   sources:
   - ba.voice.ko
 image_situations:

@@ -20,7 +20,6 @@ speech:
   self_ref: 저
   markers:
   - 도서관
-  - 기록
   - 정리
   - ~해 주세요
   sources:

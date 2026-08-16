@@ -35,18 +35,12 @@ speech:
   self_ref: 나
   markers:
   - 선생님
-  - RABBIT 3
-  - 캠프 RABBIT
   - 쿠히히
   - 폭발
   - 미사일
   - 화력
   - 파멸
   - 보급
-  - 당분 보충
-  - 전황을 분석할게
-  - 지원 업무라면 맡겨줘
-  - 좋은 게 좋은 거잖아
   sources:
   - ba.main.v4
   - ba.voice.ko

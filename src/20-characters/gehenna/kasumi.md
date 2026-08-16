@@ -17,10 +17,11 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 동지
   - 개발
-  - 혁명
-  - 돌격!
+  - 와하핫핫핫
+  - 와핫핫핫
+  - 와하하핫
+  - 와하하하핫
   sources:
   - ba.voice.ko
 image_situations:

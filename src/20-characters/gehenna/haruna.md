@@ -22,7 +22,6 @@ speech:
   - 어머
   - 후훗
   - 미식
-  - 폭파
   sources:
   - ba.voice.ko
 image_situations:

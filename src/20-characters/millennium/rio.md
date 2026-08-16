@@ -29,7 +29,6 @@ speech:
   - 비합리적
   - 가능성
   - 변수
-  - 이해할 수 없어
   sources:
   - ba.voice.ko
   - ba.relationship

@@ -19,8 +19,8 @@ speech:
   markers:
   - 흐음
   - 완료
-  - 조금 더
-  - 괜찮아
+  - 자폭
+  - 힘내라
   sources:
   - ba.voice.ko
 image_situations:

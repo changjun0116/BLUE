@@ -19,8 +19,6 @@ speech:
   self_ref: 저
   markers:
   - 정의
-  - 명중
-  - 확인했습니다
   - ~하겠습니다
   sources:
   - ba.voice.ko

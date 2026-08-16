@@ -18,9 +18,7 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 힘내세요!
   - 괜찮아요!
-  - 치료할게요
   - 에헤헤
   sources:
   - ba.voice.ko

@@ -18,9 +18,9 @@ speech:
   self_ref: 나
   markers:
   - 음…
-  - 바람
   - 별
   - ~같아
+  - 갸웃
   sources:
   - ba.voice.ko
 image_situations:

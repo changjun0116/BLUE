@@ -21,8 +21,7 @@ speech:
   markers:
   - 의리!
   - 협객
-  - 수련
-  - ~인 것입니다!
+  - 네엡
   sources:
   - ba.voice.ko
 image_situations:

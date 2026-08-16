@@ -19,7 +19,6 @@ speech:
   self_ref: 나
   markers:
   - 왜?!
-  - 내 몫
   - 진짜
   - ~잖아!
   sources:

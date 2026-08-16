@@ -17,9 +17,6 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 눈을 봐
-  - 그렇지?
-  - 천천히
   - 후후
   sources:
   - ba.voice.ko

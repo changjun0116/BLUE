@@ -17,10 +17,8 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 타깃
-  - 포착
-  - 맡겨라
-  - 문제없다
+  - 좋겠군
+  - 이해했다
   sources:
   - ba.voice.ko
 image_situations:

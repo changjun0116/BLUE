@@ -19,7 +19,6 @@ speech:
   markers:
   - 청춘!
   - 스승님!
-  - 돌격!
   - 전력을 다해!
   sources:
   - ba.voice.ko

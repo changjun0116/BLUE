@@ -19,9 +19,6 @@ speech:
   self_ref: 저
   markers:
   - 후후
-  - 정갈하게
-  - 도와드릴게요
-  - ~어떠세요?
   sources:
   - ba.voice.ko
 image_situations:

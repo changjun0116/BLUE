@@ -20,7 +20,6 @@ speech:
   self_ref: 저
   markers:
   - 트레이닝
-  - 정진
   - 근육
   - ~하죠
   sources:

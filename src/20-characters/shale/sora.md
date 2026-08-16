@@ -16,9 +16,7 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 저, 저기
   - 네
-  - 괜찮으신가요?
   - 아…
   sources:
   - ba.voice.ko

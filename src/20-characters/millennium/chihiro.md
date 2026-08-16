@@ -23,9 +23,6 @@ speech:
   self_ref: 나
   markers:
   - 응
-  - 보안
-  - 취약점
-  - ~하는 게 좋아
   sources:
   - ba.voice.ko
 image_situations:

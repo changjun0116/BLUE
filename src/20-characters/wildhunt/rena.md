@@ -14,9 +14,9 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 기록해 둘게요
   - 조용히
   - 샤아아악!
+  - 샤아악
   sources: [ba.voice.ko]
 availability: { default: available }
 card_tier: baseline

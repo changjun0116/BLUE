@@ -35,7 +35,7 @@ speech:
   - 피스, 피스
   - 브이
   - 뿅
-  - 칭찬해 주십시오
+  - 예스
   sources:
   - ba.voice.ko
   - ba.relationship

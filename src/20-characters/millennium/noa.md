@@ -26,8 +26,6 @@ speech:
   markers:
   - 기록
   - 후후
-  - 합리
-  - 이성
   sources:
   - ba.voice.ko
 image_situations:

@@ -17,10 +17,7 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 괜찮네
-  - 둘러볼까
   - 어때?
-  - 그렇구나
   sources:
   - ba.voice.ko
 image_situations:

@@ -17,10 +17,7 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 뜨거워!
-  - 부숴도 돼?
   - 좋아!
-  - 맡겨!
   sources:
   - ba.voice.ko
 image_situations:

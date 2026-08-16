@@ -26,12 +26,8 @@ speech:
   - FOX 1
   - 확인
   - 현 시간부로
-  - 각 소대원, 보고
-  - 작전을 개시한다
   - 책임
   - 판단
-  - 시민의 안전
-  - 이견은
   sources:
   - ba.main.v4
   - ba.main.ex_lore

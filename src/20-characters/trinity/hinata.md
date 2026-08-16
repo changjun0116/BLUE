@@ -20,9 +20,6 @@ speech:
   self_ref: 저
   markers:
   - 죄송해요
-  - 저, 제가
-  - 괜찮으세요?
-  - 열심히 할게요
   sources:
   - ba.voice.ko
 weapon: 권총

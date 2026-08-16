@@ -17,9 +17,6 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 됐어
-  - 내가 할게
-  - 걱정하지 마
   - …그래
   sources:
   - ba.voice.ko

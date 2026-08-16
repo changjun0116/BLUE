@@ -18,10 +18,7 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 좋은 질문이에요!
-  - 설명드리죠
   - 즉
-  - 원리는
   sources:
   - ba.voice.ko
 image_situations:

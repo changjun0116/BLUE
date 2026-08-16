@@ -15,7 +15,6 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 모두들
   - 경전
   - 계시록
   sources: [ba.main.v6, ba.voice.ko]

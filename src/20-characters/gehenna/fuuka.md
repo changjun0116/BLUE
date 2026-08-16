@@ -20,8 +20,6 @@ speech:
   markers:
   - 하아
   - 식사
-  - 정리부터
-  - 무리하지 마세요
   sources:
   - ba.voice.ko
 image_situations:

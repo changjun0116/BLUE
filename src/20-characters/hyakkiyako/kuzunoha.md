@@ -16,9 +16,6 @@ speech:
   self_ref: 나
   markers:
   - 그대
-  - 인연
-  - 때가 되면
-  - ~일 터
   sources:
   - ba.voice.ko
 image_situations:

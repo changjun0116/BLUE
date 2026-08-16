@@ -38,10 +38,8 @@ speech:
   - 응
   - 아니
   - 귀찮아
-  - 해야 할 일이야
   - 괜찮아
   - 선생님
-  - 전력을 다할게
   sources:
   - ba.voice.ko
   - ba.relationship

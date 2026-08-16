@@ -21,7 +21,7 @@ speech:
   - 저기…
   - 책
   - 죄송해요
-  - 괜찮다면…
+  - 흐흐
   sources:
   - ba.voice.ko
 image_situations:

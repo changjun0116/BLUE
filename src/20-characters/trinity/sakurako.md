@@ -23,7 +23,6 @@ speech:
   - 부디
   - 기도
   - 시스터후드
-  - ~해도 될까요
   sources:
   - ba.voice.ko
 weapon: 소총

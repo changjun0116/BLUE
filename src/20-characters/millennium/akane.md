@@ -21,8 +21,8 @@ speech:
   markers:
   - 어머
   - 봉사
-  - 우아하게
   - ~랍니다
+  - 뿅뿅
   sources:
   - ba.voice.ko
 image_situations:

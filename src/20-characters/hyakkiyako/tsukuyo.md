@@ -20,8 +20,9 @@ speech:
   markers:
   - 저, 저기…
   - 죄송합니다아……
-  - 커다래서
   - 이런 저라도
+  - 흐우우
+  - 인법
   sources:
   - ba.voice.ko
 image_situations:

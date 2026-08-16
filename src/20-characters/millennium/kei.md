@@ -25,15 +25,7 @@ speech:
   - 선생님
   - 아리스
   - 정말이지
-  - 실례네요
-  - 알겠어요, 알겠다고요
-  - 왜요. 뭐요. 왜요.
-  - 뭐요. 왜요. 뭐요.
-  - 그런 뜻이 아니라
-  - 케이 쨩 아니라니까요
-  - 놀리는 건가요?!
-  - 사실적시 명예훼손으로 고소할 거예요!
-  - 저는 여기에 있어요
+  - 왕녀여
   sources: [ba.voice.ko, ba.relationship, ba.main.final, ba.main.ex_decagrammaton, ba.event]
 weapon: "레일건 '루미너스 노바'"
 availability:

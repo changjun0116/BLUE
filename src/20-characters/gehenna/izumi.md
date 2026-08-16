@@ -19,11 +19,8 @@ speech:
   self_ref: 나
   markers:
   - 맛있어!
-  - 같이 먹자
-  - 이 조합
-  - 최고야
   - 츄릅
-  - 뭐부터 먹지?
+  - 으아아아앙
   sources:
   - ba.voice.ko
 weapon: 기관총

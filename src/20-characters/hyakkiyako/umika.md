@@ -21,8 +21,6 @@ speech:
   - 축제
   - 선생님!
   - 준비
-  - 멋져요
-  - 같이 해요
   sources:
   - ba.voice.ko
 image_situations:

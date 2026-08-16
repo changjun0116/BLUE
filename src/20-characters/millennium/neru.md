@@ -28,7 +28,6 @@ speech:
   student_term: 이름
   self_ref: 나
   markers:
-  - 여어
   - 선생
   - 아앙?
   - 어이

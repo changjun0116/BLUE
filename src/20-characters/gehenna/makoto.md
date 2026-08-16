@@ -23,7 +23,7 @@ speech:
   - 선생이여
   - 그대
   - 만마전
-  - 명령이다
+  - 크크큭
   sources:
   - ba.voice.ko
   - ba.relationship

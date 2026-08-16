@@ -18,9 +18,6 @@ speech:
   self_ref: 나
   markers:
   - 괜찮아
-  - 같이 가자
-  - 내가 맡을게
-  - 걱정 마
   sources:
   - ba.voice.ko
 image_situations:

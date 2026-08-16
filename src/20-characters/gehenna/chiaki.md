@@ -18,11 +18,8 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 대박!
   - 선생님!
-  - 진짜요?
   - 특종
-  - 빨리요!
   sources:
   - ba.voice.ko
 image_situations:

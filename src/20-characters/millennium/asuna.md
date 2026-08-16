@@ -19,10 +19,8 @@ speech:
   third_person_self: true
   markers:
   - 주인님~
-  - 후훗
-  - 같이 가자!
-  - 재미있어
   - 아스나
+  - 안전핀
   sources:
   - ba.voice.ko
 image_situations:

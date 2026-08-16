@@ -25,10 +25,9 @@ speech:
   - 응
   - 음
   - 우와
-  - 와-오
   - 아하하
-  - ~라구
   - ☆
+  - 나기
   sources:
   - ba.voice.ko
   - ba.relationship

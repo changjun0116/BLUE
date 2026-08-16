@@ -34,10 +34,7 @@ speech:
   - 그렇군요
   - 알겠습니다
   - 정확히
-  - 보다 정확한 표현
-  - 상태 확인
   - 이송
-  - 시체…… 실례. 부상자
   sources:
   - ba.voice.ko
   - ba.relationship

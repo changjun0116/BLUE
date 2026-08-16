@@ -18,8 +18,6 @@ speech:
   self_ref: 나
   markers:
   - 완전
-  - 대박
-  - 귀엽다
   - 진짜?
   sources:
   - ba.voice.ko

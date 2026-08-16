@@ -20,9 +20,6 @@ speech:
   self_ref: 저
   markers:
   - 구호
-  - 구조
-  - 맡겨 주십시오
-  - 환자를 위해
   sources:
   - ba.voice.ko
 image_situations:

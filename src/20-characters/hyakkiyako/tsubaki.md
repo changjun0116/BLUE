@@ -18,9 +18,11 @@ speech:
   self_ref: 나
   markers:
   - 후아암
-  - 잠깐 잘까
   - 꿈
   - 괜찮아
+  - 쿠울
+  - 쿠우울
+  - 우음
   sources:
   - ba.voice.ko
 image_situations:

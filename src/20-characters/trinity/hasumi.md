@@ -30,8 +30,6 @@ speech:
   student_term: 이름
   self_ref: 저
   markers:
-  - 확인했습니다
-  - 삼가 주세요
   - ~하겠습니다
   - 후후
   sources:

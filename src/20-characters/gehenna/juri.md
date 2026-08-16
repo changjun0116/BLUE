@@ -18,9 +18,7 @@ speech:
   register: haeyo
   self_ref: 저
   markers:
-  - 어떠세요?
   - 이번에는
-  - 괜찮을 거예요
   - 요리
   sources:
   - ba.voice.ko

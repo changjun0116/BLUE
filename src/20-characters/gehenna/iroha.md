@@ -20,10 +20,10 @@ speech:
   self_ref: 저
   markers:
   - 하아
-  - 귀찮네요
-  - 어쩔 수 없죠
   - 과연
   - 선배
+  - 네네
+  - 귀찮아
   sources:
   - ba.voice.ko
   - ba.relationship

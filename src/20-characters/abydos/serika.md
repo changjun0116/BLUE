@@ -34,7 +34,6 @@ speech:
   - 정말이지
   - ~거든?!
   - ~잖아!
-  - 왜 히죽히죽 웃는 거야!!
   sources: [ba.voice.ko, ba.relationship, ba.main.v1, ba.group, ba.event]
 weapon: 돌격소총 (신시어리티 / 지정사수 개조형 베레타 AR70/223)
 availability:

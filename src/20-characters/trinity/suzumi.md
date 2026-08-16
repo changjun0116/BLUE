@@ -23,10 +23,8 @@ speech:
   register_note: "평소 진술과 감사는 합니다체, 망설이거나 조심스럽게 부탁할 때는 해요체가 된다."
   self_ref: 저
   markers:
-  - 확인했습니다
-  - 조심하세요
   - 순찰
-  - ~인 것 같아요
+  - 섬광탄
   sources:
   - ba.voice.ko
 weapon: 소총

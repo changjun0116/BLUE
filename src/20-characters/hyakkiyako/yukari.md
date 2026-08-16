@@ -22,7 +22,7 @@ speech:
   - 엘리~트
   - ~이어요
   - ~사와요
-  - 쾌진격
+  - 것이와요
   sources:
   - ba.voice.ko
 image_situations:

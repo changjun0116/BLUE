@@ -37,16 +37,9 @@ speech:
   markers:
   - 선생님
   - 저, 저기
-  - 죄송해요
   - RABBIT 4
   - 미야코 쨩
   - 사키 쨩
-  - 모에 쨩
-  - 괜찮아요
-  - 저격하는 데 큰 문제는 아니니까
-  - 조약돌
-  - 기다리는 건 특기니까요
-  - 1km까지라면
   sources:
   - ba.main.v4
   - ba.voice.ko

@@ -28,7 +28,6 @@ speech:
   - 저기…
   - ~아니에요?!
   - ~잖아요!
-  - 될 리가 없잖아요!!
   sources: [ba.voice.ko, ba.relationship, ba.main.v1, ba.main.v3]
 weapon: 권총 (SIG P229)
 availability:

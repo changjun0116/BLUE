@@ -20,8 +20,6 @@ speech:
   markers:
   - 니하하하!
   - 혹시
-  - 진짜요?
-  - 결과가 좋으면
   sources:
   - ba.voice.ko
 image_situations:

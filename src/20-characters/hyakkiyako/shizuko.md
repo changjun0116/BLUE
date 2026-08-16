@@ -21,7 +21,7 @@ speech:
   - 어서 오세요!
   - 축제
   - 서비스
-  - 어떠세요?
+  - 냥냥
   sources:
   - ba.voice.ko
 image_situations:

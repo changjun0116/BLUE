@@ -19,8 +19,6 @@ speech:
   markers:
   - 후후
   - 어때?
-  - 그려볼까
-  - 색감
   - 선생님!
   sources:
   - ba.voice.ko

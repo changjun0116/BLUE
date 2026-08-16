@@ -32,7 +32,7 @@ speech:
   - 영수증
   - ~라고요
   - 선~생~님~!
-  - 불건전해요!
+  - 반성
   sources:
   - ba.voice.ko
 image_situations:

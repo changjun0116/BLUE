@@ -25,13 +25,9 @@ speech:
   - 동지
   - 용역부
   - 투쟁
-  - 파업
   - 시위
-  - 안전 제일
-  - 노동자의 권리
   - 사무국
   - 푸딩
-  - 비계
   sources:
   - ba.event
   - ba.voice.ko

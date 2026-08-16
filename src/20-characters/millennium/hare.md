@@ -21,10 +21,7 @@ speech:
   self_ref: 나
   markers:
   - 으음
-  - 흐음
-  - 연구
   - 에너지 드링크
-  - ~일까
   sources:
   - ba.voice.ko
 image_situations:

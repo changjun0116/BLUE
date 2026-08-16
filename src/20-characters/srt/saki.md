@@ -32,16 +32,10 @@ speech:
   markers:
   - 선생님
   - RABBIT 2
-  - 감도 양호
-  - 규정상
   - 교범
-  - 작전 개시
-  - 준비 완료
-  - 안 되는 건 안 돼
   - 포인트맨
   - 정비
   - 보급
-  - 결과로 증명하겠어
   sources:
   - ba.main.v4
   - ba.voice.ko

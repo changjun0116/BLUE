@@ -26,12 +26,8 @@ speech:
   self_ref: 나
   markers:
   - 아니
-  - 결론부터 말하자면
-  - 단도직입적으로 말하자면
-  - 그건 아니야
   - 흥
   - 후후
-  - 각오하도록 해
   - 당신
   sources:
   - ba.voice.ko

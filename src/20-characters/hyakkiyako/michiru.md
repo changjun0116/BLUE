@@ -19,9 +19,10 @@ speech:
   markers:
   - 도-모
   - 선생 공
-  - 닌닌!
   - 인법
-  - 문제없어!
+  - 우냐악
+  - 우냐앗
+  - 닌자란
   sources:
   - ba.voice.ko
 image_situations:

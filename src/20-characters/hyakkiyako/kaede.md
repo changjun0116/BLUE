@@ -18,9 +18,7 @@ speech:
   self_ref: 나
   markers:
   - 선생님!
-  - 내가 할게!
   - 수행
-  - 부적
   - 봐 봐!
   sources:
   - ba.voice.ko

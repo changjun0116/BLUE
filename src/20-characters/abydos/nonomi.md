@@ -25,9 +25,7 @@ speech:
   - 응.
   - 응응~
   - 어라~
-  - 후훗☆
   - 자아~
-  - 혼날 시간이에요~
   sources: [ba.voice.ko, ba.relationship, ba.main.v1]
 weapon: 기관총 (M134 미니건 / 미니 No.5)
 availability:

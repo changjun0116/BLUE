@@ -20,7 +20,6 @@ speech:
   - 응
   - 완료
   - 효율
-  - 어째서일까
   sources:
   - ba.voice.ko
 image_situations:

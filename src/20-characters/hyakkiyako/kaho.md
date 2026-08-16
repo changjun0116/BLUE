@@ -18,8 +18,6 @@ speech:
   register: hapsyo
   self_ref: 저
   markers:
-  - 치세 님
-  - 훌륭합니다
   - 백화요란
   - ~하겠습니다
   sources:

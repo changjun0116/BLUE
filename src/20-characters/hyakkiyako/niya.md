@@ -19,9 +19,9 @@ speech:
   self_ref: 저
   markers:
   - 냐핫
-  - 어떻게 하실래요?
-  - 재미있겠네요
-  - ~일지도요
+  - 냐하하
+  - 냐하핫
+  - 설마요
   sources:
   - ba.voice.ko
 image_situations:

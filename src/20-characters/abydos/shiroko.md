@@ -32,9 +32,6 @@ speech:
   - 으음…
   - 아아…
   - 선생님
-  - 은행을 털자.
-  - 200km
-  - 포메이션 B
   sources: [ba.voice.ko, ba.relationship, ba.main.v1]
 weapon: 소총 (SIG SG556 / WHITE FANG 465)
 availability:
