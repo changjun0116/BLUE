@@ -1747,7 +1747,12 @@ class SpeechContractTests(unittest.TestCase):
         분명하므로 남는다.
         """
         for cid in ("hasumi", "himari", "hifumi", "noa", "nonomi", "hiyori",
-                    "momiji", "takane", "tomoe", "mashiro", "mine", "rin"):
+                    "momiji", "takane", "tomoe", "mashiro", "mine", "rin",
+                    # 아래 넷은 동아리 스토리가 결정적이었다. 캐릭터 단위 집계로는
+                    # 혼잣말이 반말로 잡혀 애매했지만, 부원끼리 말하는 장면에서는
+                    # 급양부 주리 19:0, 인법연구부 이즈나 16:0,
+                    # 세미나·C&C 아카네 19:0, 트레이닝부 레이 38:1 이다.
+                    "juri", "izuna", "akane", "rei"):
             with self.subTest(cid):
                 self.assertEqual("formal", self.speech(cid).get("to_student"))
         for cid in ("niko", "ayane", "kanna", "yukino", "airi", "kokona"):
