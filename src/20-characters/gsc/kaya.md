@@ -10,7 +10,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "공식 협상에서는 합니다체, 자신감이 흔들리거나 사적으로 맞설 때는 해요체가 섞인다."

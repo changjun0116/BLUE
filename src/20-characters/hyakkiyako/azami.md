@@ -10,7 +10,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "코쿠리코에게 보고하고 복명할 때는 합니다체, 자기 생각을 펼칠 때는 해요체다."

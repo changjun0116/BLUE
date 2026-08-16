@@ -18,7 +18,7 @@ speech:
   register_note: 평소에는 해요체, 보고와 공식 설명에는 합니다체를 섞는다. 화가 나도 대체로 존댓말의 문장 구조를 유지한다.
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers:

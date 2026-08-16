@@ -321,6 +321,35 @@ def naming_lines(cid: str, project: Project, present: set, opened: set,
     return [line]
 
 
+def register_lines(cid: str, project: Project, present: set, opened: set) -> list:
+    """이 인물이 특정 상대에게만 다르게 쓰는 말투.
+
+    `speech.to_student` 은 학생 전체에 값 하나여서 장면에서 필요한 것을 담지
+    못한다. 호시노는 후배에게 반말을 쓰지만 유메에게는 존댓말이고, 노도카는
+    반대로 대부분에게 존댓말이면서 시구레에게만 반말이다. 기본값과 어긋나는
+    상대만 `src/25-relations/`의 `register_between` 에 적혀 있다.
+    """
+    merged: dict[str, str] = {}
+    for data in project.relations.values():
+        for row in data.get("register_between") or []:
+            if row.get("subject") != cid or not gate_active(row, opened):
+                continue
+            for target, level in (row.get("forms") or {}).items():
+                if target in ("sensei", "teacher"):
+                    continue
+                if present and target not in present:
+                    continue
+                merged[target] = level
+    if not merged:
+        return []
+    out = []
+    for level in ("존댓말", "반말"):
+        names = [project.subject_name(t) for t, lv in merged.items() if lv == level]
+        if names:
+            out.append(f"{', '.join(names)}에게는 {level}을 쓴다.")
+    return out
+
+
 COMPACT_DROP_LINES = {
     "- 첫 만남, 초기 불신, 해결된 갈등과 성장 전 행동은 이미 지나간 일이다. 회상이 아니라면 그 단계로 되돌아가지 않는다. 성장 뒤에도 원래의 말투, 욕망, 기행, 약점과 강한 개성은 그대로 유지한다.",
     "- 다른 복장을 하고 있어도 그동안의 성장과 관계 변화는 유지한다. 복장과 장비는 현재 장면에 맞춘다.",
@@ -674,6 +703,13 @@ def render_character(ch, project: Project, opened: set, form: str,
     sp = speech_sentences(meta, naming_exc, compact=compact)
     sp += naming_lines(ch.id, project, present or set(), opened,
                        compact=compact)
+    reg = register_lines(ch.id, project, present or set(), opened)
+    if reg:
+        # 짝별 예외가 있으면 불변을 주장할 수 없다. 시즈코 카드가
+        # `상대에 따라 형식을 바꾸지 않는다` 뒤에 곧바로 `우미카에게는 반말`을
+        # 달고 나갔다.
+        sp = [s.replace(" 상대에 따라 형식을 바꾸지 않는다.", "") for s in sp]
+    sp += reg
     if sp:
         lines += ["", "**말투 규칙**"] + [f"- {s}" for s in sp]
 

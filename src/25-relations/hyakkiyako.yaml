@@ -237,3 +237,15 @@ naming_between:
     note: "백화요란 동료에게는 아래 호칭을 일관되게 쓴다."
     confidence: high
 
+# 짝별 말투 예외 (생성물).
+# 공식 대사에서 상대를 특정할 수 있는 줄만 세었다. 카드의 speech 기본값과
+# 다른 상대만 적는다. 괄호는 존댓말:반말 줄 수.
+register_between:
+  - subject: shizuko
+    forms: {chise: 반말, umika: 반말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). chise 1:4; umika 0:6"
+    confidence: high
+  - subject: azami
+    forms: {shuro: 반말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). shuro 0:5"
+    confidence: high

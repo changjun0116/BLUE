@@ -362,3 +362,12 @@ naming_between:
     forms: { mine: 미네 선배, serina: 세리나 선배 }
     note: "구호기사단의 상급생을 선배로 부른다."
     confidence: high
+
+# 짝별 말투 예외 (생성물).
+# 공식 대사에서 상대를 특정할 수 있는 줄만 세었다. 카드의 speech 기본값과
+# 다른 상대만 적는다. 괄호는 존댓말:반말 줄 수.
+register_between:
+  - subject: koharu
+    forms: {ichika: 존댓말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). ichika 5:2"
+    confidence: high

@@ -10,10 +10,10 @@ academy: hyakkiyako
 club: festival_operations
 grade: 2
 speech:
-  form: informal
+  form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: haeyo
   self_ref: 나

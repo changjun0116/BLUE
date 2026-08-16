@@ -31,7 +31,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: hapsyo
   register_note: 공식 보고와 수사 장면에서는 합니다체가 강하고, 사적인 휴식이나 당황한 순간에는 해요체와 짧은 혼잣말이 섞인다. 선생님을 공적 협력자로 대하되 신뢰가 깊어지면 피로와 약한 기대를 드러낸다.

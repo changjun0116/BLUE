@@ -140,3 +140,12 @@ naming_between:
   - subject: otogi
     forms: { yukino: 유키노, niko: 니코, kurumi: 쿠루미, miyu: 미유 }
     confidence: high
+
+# 짝별 말투 예외 (생성물).
+# 공식 대사에서 상대를 특정할 수 있는 줄만 세었다. 카드의 speech 기본값과
+# 다른 상대만 적는다. 괄호는 존댓말:반말 줄 수.
+register_between:
+  - subject: yukino
+    forms: {miyako: 반말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). miyako 0:7"
+    confidence: high

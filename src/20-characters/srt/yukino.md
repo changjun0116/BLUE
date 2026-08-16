@@ -16,7 +16,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름 또는 호출 부호
   register: hapsyo
   register_note: 선생님과 공식 석상에서는 합니다체를 중심으로 해요체를 섞고, FOX 소대원과 후배에게는 낮고 단정한 반말을 쓴다. 작전 중에는 FOX 1~4 호출 부호와 명령형 보고체를 우선하며, 감정이 흔들릴수록 오히려 논리와 책임이라는 단어로 자신을 다잡는다.

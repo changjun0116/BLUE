@@ -1723,6 +1723,12 @@ class SpeechContractTests(unittest.TestCase):
         같은 일이 조용히 반복되지 않도록, 선언한 예외는 반드시 문장이 되고
         예외가 없을 때만 불변을 주장하도록 못박는다.
         """
+        pair_exceptions = set()
+        for data in self.project.relations.values():
+            for row in data.get("register_between") or []:
+                if row.get("subject"):
+                    pair_exceptions.add(row["subject"])
+
         for cid, card in self.characters.items():
             sp = self.speech(cid)
             form = sp.get("form")
@@ -1736,8 +1742,34 @@ class SpeechContractTests(unittest.TestCase):
                     self.assertNotIn("상대에 따라 형식을 바꾸지 않는다", card)
                     for audience in exceptions:
                         self.assertIn(f"{audience}에게는", card)
+                elif cid in pair_exceptions:
+                    # 짝별 예외가 있으면 불변을 주장할 수 없다. 시즈코 카드가
+                    # `형식을 바꾸지 않는다` 뒤에 `우미카에게는 반말`을 달았다.
+                    self.assertNotIn("상대에 따라 형식을 바꾸지 않는다", card)
                 else:
                     self.assertIn("상대에 따라 형식을 바꾸지 않는다", card)
+
+    def test_pair_register_exceptions_reach_the_card(self):
+        """`register_between` 은 학생 전체에 값 하나인 to_student 로는 못 적는다.
+
+        호시노는 후배에게 반말이면서 유메에게만 존댓말이고, 노도카는 반대로
+        대부분에게 존댓말이면서 시구레에게만 반말이다. 상대를 특정할 수 있는
+        공식 대사만 세어 관계 SSOT에 적었으므로, 카드까지 실제로 닿는지 본다.
+        """
+        seen = 0
+        for data in self.project.relations.values():
+            for row in data.get("register_between") or []:
+                cid = row.get("subject")
+                card = self.characters.get(cid)
+                if not card:
+                    continue
+                for target, level in (row.get("forms") or {}).items():
+                    name = self.project.subject_name(target)
+                    with self.subTest(cid=cid, target=target):
+                        self.assertIn(name, card)
+                        self.assertIn(f"에게는 {level}을 쓴다", card)
+                    seen += 1
+        self.assertGreaterEqual(seen, 8)
 
     def test_students_who_never_drop_into_반말_are_not_marked_informal(self):
         """또래 반말이 코퍼스에 없는데 `to_student: informal` 이던 카드들.
@@ -1752,10 +1784,17 @@ class SpeechContractTests(unittest.TestCase):
                     # 혼잣말이 반말로 잡혀 애매했지만, 부원끼리 말하는 장면에서는
                     # 급양부 주리 19:0, 인법연구부 이즈나 16:0,
                     # 세미나·C&C 아카네 19:0, 트레이닝부 레이 38:1 이다.
-                    "juri", "izuna", "akane", "rei"):
+                    "juri", "izuna", "akane", "rei",
+                    # 아래는 짝별 측정이 결정적이었다. 상대를 특정해서 세어 보니
+                    # 측정된 모든 상대에게 존댓말이고, 남은 반말은 혼잣말이나
+                    # 감탄이었다. 아야네 64:0, 칸나 22:6(코노카만 반말),
+                    # 유키노 17:7(미야코만 반말), 니야 91:0, 카야 65:0.
+                    "ayane", "kanna", "yukino", "niya", "kaya", "subaru",
+                    "miyo", "sora", "kaguya", "mai", "nodoka", "shizuko",
+                    "azami"):
             with self.subTest(cid):
                 self.assertEqual("formal", self.speech(cid).get("to_student"))
-        for cid in ("niko", "ayane", "kanna", "yukino", "airi", "kokona"):
+        for cid in ("niko", "airi", "kokona"):
             with self.subTest(cid):
                 self.assertEqual("informal", self.speech(cid).get("to_student"))
                 self.assertIn("학생에게는 반말", self.characters[cid])
