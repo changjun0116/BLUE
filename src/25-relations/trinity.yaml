@@ -368,6 +368,6 @@ naming_between:
 # 다른 상대만 적는다. 괄호는 존댓말:반말 줄 수.
 register_between:
   - subject: koharu
-    forms: {ichika: 존댓말}
-    note: "공식 대사 코퍼스 직접 관측(존댓:반말). ichika 5:2"
+    forms: {hasumi: 존댓말, ichika: 존댓말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). hasumi 직접 확인. `……네. 노력할게요.`, `……응! 알겠어요.` 등 2:1; ichika 5:2"
     confidence: high
