@@ -1,0 +1,199 @@
+# 등장 우선도 — 사용자가 이 캠페인에서 각 인물을 얼마나 자주 띄우는가.
+#
+# 이것은 인물의 공식 설정이 아니라 세션 운영 취향이다. 그래서 캐릭터
+# 카드가 아니라 여기 한곳에 둔다. 목록을 바꿔도 카드 diff 가 생기지 않는다.
+#
+# 이 값은 등장 빈도와 작업 우선순위만 나타낸다. 서사적 역할, 카드 렌더링,
+# 주역이 될 수 있는지 여부를 제한하지 않는다. C·D 인물도 사용자가 장면에
+# 세우면 그 장면의 주역이다. 카드 완성도는 별개 축인 `card_tier` 가 맡는다.
+
+version: 1
+scope: all-cast-after-stories-free
+meaning:
+  A: 자주 등장한다
+  B: 종종 등장한다
+  C: 대개 간접 언급이고 가끔 등장한다
+  D: 등장 확률이 매우 낮다
+priorities:
+  A:
+  - airi
+  - ako
+  - alice
+  - arona
+  - aru
+  - atsuko
+  - azusa
+  - chise
+  - hanako
+  - haruka
+  - hasumi
+  - hifumi
+  - hina
+  - hoshino
+  - hiyori
+  - ichika
+  - iori
+  - izuna
+  - kanna
+  - kayoko
+  - kazusa
+  - kei
+  - kikyou
+  - kisaki
+  - koharu
+  - mari
+  - mashiro
+  - midori
+  - mika
+  - miyako
+  - miyu
+  - misaki
+  - moe
+  - momoi
+  - mutsuki
+  - nagisa
+  - natsu
+  - neru
+  - noa
+  - nodoka
+  - nonomi
+  - plana
+  - rio
+  - saki
+  - saori
+  - seia
+  - sena
+  - sensei
+  - serina
+  - serika
+  - shiroko
+  - shiroko_terror
+  - shizuko
+  - sora
+  - toki
+  - tsurugi
+  - wakamo
+  - yoshimi
+  - yuuka
+  - yuzu
+  B:
+  - akari
+  - asuna
+  - cherino
+  - chihiro
+  - hare
+  - haruna
+  - hibiki
+  - himari
+  - ibuki
+  - iroha
+  - izumi
+  - junko
+  - karin
+  - kasumi
+  - kotama
+  - kotori
+  - koyuki
+  - maki
+  - makoto
+  - rin
+  - sakurako
+  - ui
+  - utaha
+  C:
+  - akane
+  - akemi
+  - akira
+  - aoba
+  - aoi
+  - arata
+  - ayame
+  - ayane
+  - ayumu
+  - azami
+  - chiaki
+  - chinatsu
+  - eimi
+  - eri
+  - erika
+  - fubuki
+  - fuuka
+  - fuyu
+  - haine
+  - hanae
+  - hikari
+  - hinata
+  - hiromi
+  - juri
+  - kaede
+  - kaguya
+  - kaho
+  - kai
+  - kanae
+  - kanoe
+  - kaya
+  - kirara
+  - kirino
+  - kokona
+  - kokuriko
+  - konoka
+  - kurumi
+  - kuzunoha
+  - love
+  - mai
+  - maia
+  - marina
+  - megu
+  - meru
+  - michiru
+  - mimori
+  - mina
+  - mine
+  - minori
+  - mirai
+  - misuzu
+  - miyo
+  - momiji
+  - momoka
+  - nagomi
+  - nagusa
+  - natsuki
+  - niko
+  - niya
+  - nozomi
+  - otogi
+  - pina
+  - rei
+  - reijo
+  - reisa
+  - rena
+  - renge
+  - ritsu
+  - rumi
+  - satsuki
+  - saya
+  - shigure
+  - shimiko
+  - shinon
+  - shun
+  - shuro
+  - subaru
+  - suiko
+  - sumire
+  - sumomo
+  - suou
+  - suzumi
+  - takane
+  - tomoe
+  - tsubaki
+  - tsubasa
+  - tsukuyo
+  - tsumugi
+  - umika
+  - yakumo
+  - youko
+  - yukari
+  - yukino
+  - yume
+  D:
+  - smiling_professor
