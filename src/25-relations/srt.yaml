@@ -147,5 +147,5 @@ naming_between:
 register_between:
   - subject: yukino
     forms: {miyako: 반말}
-    note: "공식 대사 코퍼스 직접 관측(존댓:반말). miyako 0:7"
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). miyako 0:8"
     confidence: high

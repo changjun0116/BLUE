@@ -10,7 +10,9 @@ speech:
   form: informal
   to_teacher: informal
   teacher_term: 선생
-  to_student: informal
+  to_student: formal
+  register: haeyo
+  register_note: 느긋하게 늘이는 해요체를 쓴다. `~잖아요`, `~건가요`, `~시나요`처럼 상대에게 되묻는 형태가 많고, `아하핫`, `그럼그럼~`처럼 웃음과 늘임말을 앞에 붙인다.
   student_term: 이름
   self_ref: 나
   markers: ["괴담", "내 작품"]

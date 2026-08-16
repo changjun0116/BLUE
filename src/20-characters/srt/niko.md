@@ -17,7 +17,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름+쨩
   register: haeyo
   register_note: 선생님에게는 부드러운 해요체를 쓰고, 소대원과 후배에게는 이름 뒤에 '쨩'을 붙인 반말을 쓴다. 평시에는 살뜰하고 여유롭지만, 작전·보급·정보전에서는 호출 부호와 군사용어를 일상적인 어조에 자연스럽게 섞는다.

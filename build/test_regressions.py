@@ -1791,13 +1791,26 @@ class SpeechContractTests(unittest.TestCase):
                     # 유키노 17:7(미야코만 반말), 니야 91:0, 카야 65:0.
                     "ayane", "kanna", "yukino", "niya", "kaya", "subaru",
                     "miyo", "sora", "kaguya", "mai", "nodoka", "shizuko",
-                    "azami"):
+                    "azami",
+                    # Favor 를 빼고 다시 재니 이 넷도 상대를 특정한 대사가
+                    # 전부 존댓말이었다. 니코 존댓상대 7명 대 반말 0명,
+                    # 슈로 4대0, 우이 2대0, 코코나는 슌에게만 반말이다.
+                    "niko", "shuro", "ui", "kokona"):
             with self.subTest(cid):
                 self.assertEqual("formal", self.speech(cid).get("to_student"))
-        for cid in ("niko", "airi", "kokona"):
+        # 츠루기는 한 번 formal 로 잘못 뒤집었다가 되돌렸다. 코퍼스 636줄 중
+        # 344줄이 호감도라 선생 대상 대사가 학생 상대로 집계된 탓이다.
+        # 부원에게는 `진정해.`, `……물러나, 마시로.`, `교대할까?` 로 반말이다.
+        for cid in ("airi", "tsurugi"):
             with self.subTest(cid):
-                self.assertEqual("informal", self.speech(cid).get("to_student"))
-                self.assertIn("학생에게는 반말", self.characters[cid])
+                sp = self.speech(cid)
+                self.assertEqual("informal", sp.get("to_student"))
+                # `학생에게는` 절은 form 과 갈릴 때만 찍힌다. 츠루기는 form
+                # 자체가 informal 이라 `평소 반말을 쓰고, 선생에게는 존댓말`로 끝난다.
+                if sp.get("form") != "informal":
+                    self.assertIn("학생에게는 반말", self.characters[cid])
+                else:
+                    self.assertIn("평소 반말을 쓰고", self.characters[cid])
 
     def test_no_card_prints_an_untranslated_speech_enum(self):
         for cid, card in self.characters.items():

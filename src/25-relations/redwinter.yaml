@@ -48,3 +48,7 @@ register_between:
     forms: {shigure: 반말}
     note: "공식 대사 코퍼스 직접 관측(존댓:반말). shigure 6:11"
     confidence: high
+  - subject: marina
+    forms: {nodoka: 반말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). nodoka 0:5"
+    confidence: high

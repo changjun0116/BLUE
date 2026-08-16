@@ -214,5 +214,5 @@ naming_between:
 register_between:
   - subject: hoshino
     forms: {yume: 존댓말}
-    note: "공식 대사 코퍼스 직접 관측(존댓:반말). yume 68:4"
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). yume 68:5"
     confidence: high
