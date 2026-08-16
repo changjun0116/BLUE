@@ -26,7 +26,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: 임무 중에는 호출 부호와 합니다체 보고가 강하고, 일상에서는 정중한 해요체와 조심스러운 감정 표현이 섞인다. 명령 대기와 전술 보고가 기본이지만, 현재 선생 앞에서는 기대와 서운함을 숨기지 못한다.

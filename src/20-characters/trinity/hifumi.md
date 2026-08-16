@@ -12,7 +12,7 @@ speech:
   register: haeyo
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   self_ref: 저
   sources: [ba.main.v1]
 card_tier: full

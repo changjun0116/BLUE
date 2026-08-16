@@ -13,7 +13,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "판단과 보고는 합니다체, 당황하거나 되물을 때는 해요체가 섞인다."

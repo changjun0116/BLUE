@@ -20,7 +20,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: mixed
+  to_student: formal
   student_term: 이름
   register: haeyo
   self_ref: 저

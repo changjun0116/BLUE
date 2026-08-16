@@ -172,12 +172,15 @@ def check_characters(p: Project) -> list:
         # English enum on a Korean card — `polite을 쓴다` — while the model gets
         # no actual register instruction.
         speech = ch.meta.get("speech") or {}
-        for field in ("form", "to_teacher"):
+        for field in ("form", "to_teacher", "to_student"):
             value = speech.get(field)
-            if value and value not in ("formal", "informal"):
+            allowed = ("formal", "informal", "mixed")
+            if field != "to_student":
+                allowed = ("formal", "informal")
+            if value and value not in allowed:
                 issues.append(Issue(
                     "error", where,
-                    f"speech.{field} 는 formal/informal 만 쓴다: {value!r}"))
+                    f"speech.{field} 는 {'/'.join(allowed)} 만 쓴다: {value!r}"))
         register = speech.get("register")
         if register and register not in ("haeyo", "hapsyo", "mixed"):
             issues.append(Issue(
@@ -314,7 +317,7 @@ def check_characters(p: Project) -> list:
         # speech register: 존댓말은 해요체/합쇼체를 반드시 지정한다.
         # 비워 두면 모델이 합쇼체를 기본으로 택해 원작보다 딱딱해진다.
         sp = ch.meta.get("speech") or {}
-        forms = {sp.get("form"), sp.get("to_teacher")} - {None}
+        forms = {sp.get("form"), sp.get("to_teacher"), sp.get("to_student")} - {None}
         if "formal" in forms and sp.get("register") not in ("haeyo", "hapsyo", "mixed"):
             issues.append(Issue("error", where,
                                 "speech.form 이 formal 인데 register 가 없다 (haeyo | hapsyo | mixed)"))

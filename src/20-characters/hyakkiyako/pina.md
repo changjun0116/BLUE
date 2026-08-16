@@ -13,7 +13,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: hapsyo
   self_ref: 피나

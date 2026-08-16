@@ -11,7 +11,7 @@ speech:
   to_teacher: formal
   register: haeyo
   teacher_term: 선생
-  to_student: informal
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers: ["한판", "시시하네"]

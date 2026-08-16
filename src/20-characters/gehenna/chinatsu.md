@@ -26,7 +26,7 @@ speech:
   register: mixed
   register_note: "맞이하고 격식 있게 설명할 때는 합니다체, 앞말을 정정하거나 강조할 때는 해요체로 바뀐다."
   teacher_term: 선생님
-  to_student: mixed
+  to_student: formal
   student_term: 이름 또는 직책
   self_ref: 저
   markers:

@@ -24,7 +24,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: mixed
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: 임무 보고와 일상 모두 차분한 합니다체가 기본이다. 가까운 사이에서도 존댓말을 유지하되 감정이 풀리면 해요체와 어린 투정이 섞인다.

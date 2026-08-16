@@ -22,7 +22,7 @@ speech:
   register: mixed
   register_note: "긴장해서 복명하거나 사죄할 때는 합니다체, 들뜨거나 맞장구칠 때는 해요체다."
   teacher_term: 선생님
-  to_student: mixed
+  to_student: formal
   student_term: 이름+직책 또는 이름+님
   self_ref: 저
   markers: [죄송합니다, 저 같은 것, 네, 넷, 아루 님, 상납품, 명령만 내려주세요, 에헤헤]

@@ -10,7 +10,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "공식 보고와 지시에는 합니다체를 쓰고, 조용한 안부나 배려에는 해요체가 섞인다."

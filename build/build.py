@@ -22,7 +22,7 @@ from common import (DIST, HEDGED, ROOT, RUNTIME_EXCLUDED, SRC, BuildError,
                     Project, character_available, load_project, load_yaml, open_gates,
                     resolve_character_ids, split_tag)
 
-SPEECH_FORM = {"informal": "반말", "formal": "존댓말"}
+SPEECH_FORM = {"informal": "반말", "formal": "존댓말", "mixed": "존댓말과 반말"}
 REGISTER = {
     "haeyo": ("존댓말은 해요체를 쓴다. ~해요, ~예요, ~인데요, ~죠 형태의 어미를 쓴다.",
               " ~합니다, ~입니다 같은 격식체는 쓰지 않는다."),
@@ -195,9 +195,17 @@ def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> lis
     out = []
     form = SPEECH_FORM.get(sp.get("form"), sp.get("form"))
     to_teacher = SPEECH_FORM.get(sp.get("to_teacher"), sp.get("to_teacher"))
+    to_student = SPEECH_FORM.get(sp.get("to_student"), sp.get("to_student"))
     if form:
+        # `to_student` 는 오래 렌더링되지 않던 필드다. 그동안 학생에게 반말을
+        # 쓴다고 적힌 카드까지 "상대에 따라 형식을 바꾸지 않는다"를 달고 나갔다.
+        exceptions = []
         if to_teacher and to_teacher != form:
-            out.append(f"평소 {form}을 쓰고, 선생에게는 {to_teacher}을 쓴다.")
+            exceptions.append(f"선생에게는 {to_teacher}")
+        if to_student and to_student != form:
+            exceptions.append(f"학생에게는 {to_student}")
+        if exceptions:
+            out.append(f"평소 {form}을 쓰고, " + ", ".join(exceptions) + "을 쓴다.")
         else:
             out.append(f"{form}을 쓴다. 상대에 따라 형식을 바꾸지 않는다.")
     reg = REGISTER.get(sp.get("register"))

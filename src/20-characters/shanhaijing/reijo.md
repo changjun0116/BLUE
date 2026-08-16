@@ -10,7 +10,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "하십시오체와 해요체를 섞어서 사용한다."

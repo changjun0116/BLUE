@@ -18,7 +18,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "정중하고 품격 있는 하십시오체와 해요체를 기본으로 사용한다. 유능한 행정가이자 정치가다운 여유롭고 부드러운 어조를 유지하며, 체리노 회장의 위엄을 세우거나 선전·선동 문구를 읊을 때는 웅변조의 힘 있는 연설 어조가 섞인다. 선생님 앞에서는 은근한 장난기와 다정한 여유를 보인다."

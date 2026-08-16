@@ -27,7 +27,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: 공식 보고와 출동 선언에서는 합니다체가 강하고, 선생님과 일상 대화하거나 실수 뒤에 당황할 때는 부드러운 해요체가 섞인다. 기본은 밝고 성실한 존댓말이며, 경찰관 흉내가 아니라 실제 생활안전국 학생으로서 책임감을 담는다.

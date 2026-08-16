@@ -1715,6 +1715,46 @@ class SpeechContractTests(unittest.TestCase):
                 with self.subTest(cid=cid, ending=ending):
                     self.assertNotIn(ending, card)
 
+    def test_every_declared_speech_exception_reaches_the_card(self):
+        """`to_student` 는 카드에 적혀 있으면서 빌드가 읽지 않던 필드였다.
+
+        그동안 학생에게 반말을 쓴다고 선언한 80장이 정반대 문장인
+        `상대에 따라 형식을 바꾸지 않는다` 를 달고 나갔다. 필드를 되살린 뒤에도
+        같은 일이 조용히 반복되지 않도록, 선언한 예외는 반드시 문장이 되고
+        예외가 없을 때만 불변을 주장하도록 못박는다.
+        """
+        for cid, card in self.characters.items():
+            sp = self.speech(cid)
+            form = sp.get("form")
+            if not form:
+                continue
+            with self.subTest(cid):
+                exceptions = [audience for audience, key
+                              in (("선생", "to_teacher"), ("학생", "to_student"))
+                              if sp.get(key) and sp[key] != form]
+                if exceptions:
+                    self.assertNotIn("상대에 따라 형식을 바꾸지 않는다", card)
+                    for audience in exceptions:
+                        self.assertIn(f"{audience}에게는", card)
+                else:
+                    self.assertIn("상대에 따라 형식을 바꾸지 않는다", card)
+
+    def test_students_who_never_drop_into_반말_are_not_marked_informal(self):
+        """또래 반말이 코퍼스에 없는데 `to_student: informal` 이던 카드들.
+
+        하스미는 선생 대사를 뺀 519줄이 전부 존댓말이고, 히마리는 961줄 중
+        검증된 반말이 둘뿐이다. 반대로 니코·아야네는 같은 기준에서 또래 반말이
+        분명하므로 남는다.
+        """
+        for cid in ("hasumi", "himari", "hifumi", "noa", "nonomi", "hiyori",
+                    "momiji", "takane", "tomoe", "mashiro", "mine", "rin"):
+            with self.subTest(cid):
+                self.assertEqual("formal", self.speech(cid).get("to_student"))
+        for cid in ("niko", "ayane", "kanna", "yukino", "airi", "kokona"):
+            with self.subTest(cid):
+                self.assertEqual("informal", self.speech(cid).get("to_student"))
+                self.assertIn("학생에게는 반말", self.characters[cid])
+
     def test_no_card_prints_an_untranslated_speech_enum(self):
         for cid, card in self.characters.items():
             for enum in ("formal", "informal", "polite",

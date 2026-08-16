@@ -17,7 +17,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: "평소 진술과 감사는 합니다체, 망설이거나 조심스럽게 부탁할 때는 해요체가 된다."

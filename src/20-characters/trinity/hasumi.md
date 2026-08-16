@@ -26,7 +26,7 @@ speech:
   register_note: "보고·지시·결의에서는 단정한 합니다체, 사적인 일상과 감정에서는 부드러운 해요체가 강하다. 당황해도 존댓말을 유지하며 짧게 말을 더듬는다."
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers:

@@ -22,7 +22,7 @@ speech:
   register_note: 기능 설명과 임무 안내에는 또렷한 합니다체가 섞이고, 일상 대화와 감정 표현은 밝은 해요체가 기본이다. 선생님을 부를 때는 TTS처럼 또박또박 이름을 붙이거나, 급하면 "선생님!"을 먼저 외친다.
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers:

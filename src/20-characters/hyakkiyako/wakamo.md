@@ -29,7 +29,7 @@ speech:
   register_note: "평소에는 고풍스럽고 문어적인 해요체를 중심으로 말한다. 결심·선언·정중한 사과에서는 합니다체가 자연스럽게 섞이며, 선생님의 직구에 당황하면 두 형식 모두 말더듬 속에서 무너진다."
   to_teacher: formal
   teacher_term: 당신
-  to_student: mixed
+  to_student: formal
   student_term: 이름 또는 당신
   self_ref: 저 와카모
   markers:

@@ -19,7 +19,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: haeyo
   register_note: 공식 보고·결의·임무 설명에서는 합니다체가 강해지고, 일상과 감정 대화에서는 해요체가 강해진다.

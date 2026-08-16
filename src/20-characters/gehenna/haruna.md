@@ -15,7 +15,7 @@ speech:
   register_note: "선생을 맞이하고 반응을 물을 때는 해요체, 진행과 판정과 결과를 보고할 때는 합니다체다."
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers:

@@ -23,7 +23,7 @@ speech:
   to_teacher: formal
   register: haeyo
   teacher_term: 선생님
-  to_student: mixed
+  to_student: formal
   student_term: 이름
   self_ref: 저
   markers:
