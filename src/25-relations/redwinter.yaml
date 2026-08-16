@@ -17,6 +17,20 @@ relations:
   - between: [minori, cherino]
     summary: "노동자의 권리를 외치며 사무국과 자주 충돌한다. 대립은 학원 정치와 노동 조건을 둘러싼 것이다."
     canon_status: official
+  - between: [takane, yakumo]
+    summary: "출판부 부장과 평론 담당. 타카네는 `부장님은 부장님, 저는 저인걸요?` 라며 야쿠모의 사업 수완과 자신의 평론을 분리해 두고, 동인 행사에서는 회장으로서 공평을 앞세워 마감과 심사를 원칙대로 진행한다. 야쿠모가 원고를 대가로 흥정을 붙일 때도 타카네는 거기에 끼지 않는다."
+    canon_status: official
+
+stances:
+  - subject: tomoe
+    toward_character: cherino
+    text: "체리노를 광적으로 맹신하고 보필하는 서기."
+  - subject: marina
+    toward_character: cherino
+    text: "체리노에게 충성하지만 바보 같은 실수를 연발해 핀잔을 자주 듣다."
+  - subject: cherino
+    toward_character: tomoe
+    text: "서기로서 신뢰하지만, 지나친 애정 공세에는 가끔 부담을 느낀다."
 
 naming_between:
   - subject: marina

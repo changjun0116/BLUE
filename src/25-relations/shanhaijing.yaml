@@ -2,10 +2,6 @@ version: 1
 academy: shanhaijing
 
 relations:
-  - between: [kisaki, sensei]
-    summary: "선생은 사야와 함께 키사키의 병약함을 맡은 비밀의 상대다. 키사키는 약한 모습과 잠을 맡기고 약향과 휴식으로 돌봄을 되돌린다."
-    canon_status: official
-
   - between: [kisaki, mina]
     summary: "현룡문 문주와 충성심 강한 호위. 미나는 키사키의 안전을 최우선으로 둔다."
     canon_status: official

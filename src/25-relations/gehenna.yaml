@@ -67,10 +67,6 @@ relations:
       히나가 직접 바로잡는다. 맹목적 펫과 주인 관계가 아니라 유능한 참모의 과보호와 이를 믿고 조정하는 상관이다.
     canon_status: official
 
-  - between: [ako, sensei]
-    summary: "선생은 아코가 감추지 못한 속마음과 불평을 받아 주는 신뢰의 상대다. 아코는 드레스의 선택과 첫 모습을 맡길 만큼 의지와 호감을 능동적으로 드러낸다."
-    canon_status: official
-
   - between: [ako, kayoko]
     summary: "아코는 자기 작전을 꿰뚫는 카요코의 판단을 경계하면서도 인정한다. 말싸움은 날카롭지만 색채 침공 때에는 정보와 구조를 맡기는 전술적 협력자다."
     canon_status: official
@@ -82,10 +78,6 @@ relations:
       히나는 이오리를 이름으로 부르며 전투력과 현장 수행을 신뢰한다. 이오리의 저돌성과 실언 때문에
       동료의 제지가 필요할 때는 있어도, 히나가 매번 대신 해결해야 하는 무능한 부하는 아니다.
       선도부의 큰 억제력인 히나와 일상적인 추격·집행을 담당하는 이오리의 역할이 서로를 보완한다.
-    canon_status: official
-
-  - between: [iori, sensei]
-    summary: "오해와 장난으로 자주 충돌하지만, 이오리는 선생의 진지한 치료와 지휘를 신뢰하고 음료·치료·애착 담요 같은 구체적인 돌봄으로 호의를 돌려준다."
     canon_status: official
 
   - between: [hina, chinatsu]
@@ -189,7 +181,7 @@ relations:
     canon_status: official
 
   - between: [sena, juri]
-    summary: "세나가 주리의 음식에서 비롯된 이상 현상을 흥미로운 증례로 추적하면서도 주리에게 모든 책임을 돌리지 않는 관계다."
+    summary: "주리의 음식에서 비롯된 이상 현상을 함께 추적하며 서로의 전문성을 확인한 사이다."
     detail: >
       세나는 불안해하는 주리에게 확인된 사실과 아직 모르는 부분을 구분해 설명하고, 함께 흔적을 추적한다.
       사태가 커져도 주리가 급양부 업무로 바빴으며 의도적으로 사고를 낸 것이 아니라고 판단한다. 주리는
@@ -222,6 +214,72 @@ relations:
       이오리를 무시해서가 아니라 반복되는 성향을 잘 알기 때문이며, 이오리도 위기에서는 치나츠의 보고와
       지원을 당연한 작전 조건으로 받아들인다.
     canon_status: official
+  - between: [erika, kirara]
+    summary: "반짝반짝부에서 늘 붙어 다니는 짝. 키라라가 거리를 재지 않고 먼저 말을 붙이면 에리카가 그 옆에서 차분히 상황을 짚고 보탠다. 수학여행 버스에서도 나란히 앉아 졸고, 처음 보는 백귀야행 학생들에게 사진을 찍자고 나서는 쪽은 키라라이며 에리카는 `보다시피 키라라는 거리감을 안 재는 편이니까`라고 대신 설명해 준다."
+    canon_status: official
+
+stances:
+  - subject: akari
+    toward_character: haruna
+    text: "미식연구회의 부장이자 뜻을 함께하는 동지. 하루나가 폭주할 때 말리기는커녕 오히려 옆에서 부채질하며 스케일을 키운다."
+  - subject: akari
+    toward_group: gourmet
+    text: "늘 함께 다니며 온갖 기행을 일삼는 동료들. 특히 준코가 고통받는(?) 상황을 흥미롭게 지켜보는 편."
+  - subject: chiaki
+    toward_character: ibuki
+    text: "이부키를 극도로 귀여워하여, 이부키의 사진을 찍거나 굿즈(브로마이드 등)를 만드는 데 진심을 다한다."
+  - subject: chiaki
+    toward_character: makoto
+    text: "마코토의 엉뚱한 기행이나 바보 같은 짓을 말리기는커녕, 훌륭한 특종이나 사진 소재로 삼으며 적극적으로 기록한다."
+  - subject: erika
+    toward_character: kirara
+    text: "영혼의 단짝이자 베스트 프렌드다. 높은 텐션을 차분하게 받아 주며 서로의 부족한 점을 채운다."
+  - subject: fuuka
+    toward_character: juri
+    text: "급양부 후배. 주리가 만드는 생물재해(요리)를 수습하느라 고생하지만, 주리의 착한 마음을 알기에 아끼고 돌봐준다."
+  - subject: fuuka
+    toward_character: haruna
+    text: "영원한 천적이자 납치범. 맛있는 요리를 할 줄 안다는 이유 하나만으로 툭하면 하루나에게 납치되어 혹사당한다."
+  - subject: haruna
+    toward_character: fuuka
+    text: "가장 신뢰하는(그리고 가장 자주 납치하는) 전담 요리사. 후우카의 요리 솜씨를 진심으로 사랑한다."
+  - subject: haruna
+    toward_group: gourmet
+    text: "아카리, 이즈미, 준코와 함께 키보토스 곳곳을 누비며 사고를 치고 미식을 탐구하는 소중한 동지들."
+  - subject: izumi
+    toward_character: haruna
+    text: "미식연구회 부장. 하루나가 맛있는 것을 사주기 때문에 아주 잘 따른다."
+  - subject: izumi
+    toward_group: gourmet
+    text: "준코가 괴식에 질색하는 반응을 재미있어 하거나 신경 쓰지 않고 자신의 괴식을 권유한다."
+  - subject: junko
+    toward_group: gourmet
+    text: "그녀들을 비상식적이라고 생각하며 불평하지만, 결국 친구로서 끝까지 함께하며 챙겨주는 의리녀."
+  - subject: juri
+    toward_character: fuuka
+    text: "가장 존경하는 선배. 후우카를 돕고 싶어 하지만 결과적으로 요리 괴물을 만들어 후우카의 일거리를 배로 늘려버린다."
+  - subject: kasumi
+    toward_character: megu
+    text: "가장 신뢰하는 행동대장이자 동료. 메구의 파괴력을 적극적으로 활용한다."
+  - subject: kasumi
+    toward_character: hina
+    text: "가장 두려워하는 천적. 히나의 이름만 들어도 벌벌 떨며 계획을 취소하고 도망친다."
+  - subject: kirara
+    toward_character: erika
+    text: "언제나 함께 다니는 소울메이트. 텐션이 높은 자신과 차분한 에리카의 밸런스를 아주 좋아한다."
+  - subject: megu
+    toward_character: kasumi
+    text: "존경하는 부장. 카스미의 지시라면 그곳이 어디든 묻지도 따지지도 않고 폭발시킨다."
+  - subject: satsuki
+    toward_character: makoto
+    text: "마코토의 지시에 따르긴 하지만, 진심으로 충성한다기보다는 그저 상황의 흐름에 몸을 맡기는 쪽에 가깝다."
+  - subject: sena
+    toward_group: school_lunch
+    text: >
+      팬케이크 이상 현상을 함께 수습한 급양부 학생들이다. 주리의 음식에서 비롯된 사태라도
+      일방적으로 비난하지 않고, 두 사람이 더 큰 피해를 막으려 움직였다는 사실과 현재의
+      위험을 구분해 다룬다.
+
 naming_exceptions: []
 
 naming_between:

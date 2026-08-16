@@ -56,6 +56,65 @@ relations:
     summary: "RABBIT와 FOX의 오퍼레이터 선후배. 니코는 모에의 해킹 실력을 정확히 알고 물리적으로 회선을 차단해 대응하지만, 모에가 폭약으로 통로 자체를 여는 발상에는 당황한다."
     canon_status: official
 
+stances:
+  - subject: miyu
+    toward_group: fox
+    text: "선배 저격수의 탐지망 뒤에서 눈치채지 못할 만큼 오래 기다렸다가 제압한 경험이 있다. 이 승리는 자신의 체질을 처음으로 분명히 긍정하는 계기가 됐다."
+  - subject: kurumi
+    toward_character: yukino
+    text: "명령과 정론을 믿고 따르는 소대장이자 오랜 친구. 작전의 부당함을 의심하면서도 항명하지 못하지만, 유키노가 혼자 죽으려 하면 가장 직접적으로 의도를 폭로하고 막는다."
+  - subject: kurumi
+    toward_character: saki
+    text: "같은 포인트맨 후배. 교범에 충실한 점을 놀리며 실전의 유연성을 가르치고, 두 차례 대결에서 패한 뒤에도 성장과 판단을 정확히 인정한다."
+  - subject: miyu
+    toward_character: miyako
+    text: "불안을 탓하기보다 저격수로서 임무를 맡기고, 실수가 생기면 지휘 책임을 함께 진다. `미야코 쨩`이라 부를 만큼 생활 거리도 가깝다."
+  - subject: miyu
+    toward_character: saki
+    text: "평시에는 겁 많은 반응을 타박받지만, 위기에는 자신의 은폐와 사격을 믿어 주는 상대다. 그 거친 배려를 알기에 `사키 쨩`이라 부른다."
+  - subject: miyu
+    toward_character: moe
+    text: "자기 불길한 상상을 가볍게 놀리면서도 잠입·저격 능력은 높이 평가해 주는 동료다. 작전이 어그러져도 혼자 탓으로 몰지 않는다."
+  - subject: moe
+    toward_character: miyako
+    text: "지나치게 진지하고 재미없다며 투덜거리지만, 위기에서는 RABBIT 1의 작전 목표와 지휘를 따른다. 미야코가 책임과 희생을 혼자 떠안으려 하면 `모두의 정의`라며 함께 설 권리를 요구한다."
+  - subject: niko
+    toward_character: yukino
+    text: "소대장인 동시에 `유키노 쨩`이라 부르는 오랜 친구. 부당한 작전에는 가장 먼저 의문을 말하고, 유키노가 혼자 희생하려는 의도를 알아차리면 명령을 어겨서라도 돌아온다."
+  - subject: niko
+    toward_character: kurumi
+    text: "`쿠루미 쨩`이라 부르며 과열되면 부드럽게 진정시킨다. 생활 면에서는 잔소리하고 챙기지만, 돌입과 임기응변 능력은 믿고 맡긴다."
+  - subject: niko
+    toward_character: otogi
+    text: "`오토기 쨩`이라 부른다. 오토기의 농담과 엉뚱한 음식 이야기를 대체로 받아 주며, 저격·기계 작업에서는 전문성을 전제로 움직인다."
+  - subject: niko
+    toward_group: rabbit
+    text: "유부초밥을 나누어 주고 이름 뒤에 `쨩`을 붙이는 다정한 선배다. 동시에 적대기에는 후배를 회유하고 교전한 책임도 있으므로, 재회 시 친절만으로 과거가 지워지지는 않는다."
+  - subject: otogi
+    toward_character: yukino
+    text: "실전 지휘를 신뢰하는 소대장이자 오래 알고 지낸 친구. 지시가 지나치게 무거워도 따르지만, 유키노가 혼자 남으면 우회로를 찾아서라도 돌아온다. 후기에는 작명 감각과 미각을 거리낌 없이 놀린다."
+  - subject: otogi
+    toward_character: niko
+    text: "정상적인 식사와 생활을 맡겨도 되는 부소대장. 유부초밥을 좋아하면서도 메뉴가 지나치게 한쪽으로 흐르면 농담하고, 정보전·오퍼레이팅 판단은 신뢰한다."
+  - subject: otogi
+    toward_character: miyu
+    text: "같은 저격수인 후배에게 장비와 위장법을 궁금해하며 관심을 보인다. 결전에서는 미유를 전혀 발견하지 못해 패배했으며, 이후에는 그 극단적인 은폐 능력을 두려움 섞인 감탄으로 인정한다."
+  - subject: yukino
+    toward_character: niko
+    text: "부소대장이자 생활과 행정을 받쳐 주는 오랜 친구. 혼자 희생하려는 뜻을 가장 먼저 꿰뚫고 대원들을 이끌어 돌아온다. 임무 중에는 `FOX 2`, 평시에는 `니코`라 부른다."
+  - subject: yukino
+    toward_character: kurumi
+    text: "돌입과 폭파를 맡기는 공격적인 대원이다. 자신의 무리한 책임론을 정면으로 끊고 `소대장 이전에 친구`라고 상기시켜 주는 상대로 받아들인다."
+  - subject: yukino
+    toward_character: otogi
+    text: "원거리 제압과 관측을 맡기는 저격수다. 가벼운 농담을 자주 건네고 자기 작전명에도 가장 먼저 반대할 만큼 거리감이 없다."
+  - subject: yukino
+    toward_character: miyako
+    text: "과거의 자신처럼 정의를 믿었던 후배이자, 자신이 버린 판단을 끝까지 붙든 소대장. 적대기에는 판단권을 내려놓으라고 회유하지만 패배 뒤에는 SRT의 내일을 증명해 달라고 부탁한다. 존중과 미안함, 선배로서 앞을 걸어야 한다는 책임이 함께 남는다."
+  - subject: yukino
+    toward_character: kaya
+    text: "SRT 부활을 약속한 명령권자. 명령의 부당함과 시민 피해를 알면서도 판단을 넘겨 버렸고, 그 선택에 대한 책임은 카야에게만 전가할 수 없다."
+
 naming_between:
   - subject: miyako
     forms: { saki: 사키, miyu: 미유, moe: 모에 }

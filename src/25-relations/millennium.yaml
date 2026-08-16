@@ -104,6 +104,154 @@ relations:
       서로를 강한 전우로 인정하는 접점은 분명하지만, 일상적으로 가까운 친구나 서로의 사생활을 잘 아는
       관계로 만들지는 않는다.
     canon_status: official
+  - between: [akane, neru]
+    summary: "C&C의 부장과 부원으로 오래 호흡을 맞춰 온, 친자매처럼 스스럼없는 사이다."
+    canon_status: official
+  - between: [utaha, kotori]
+    summary: "코토리가 아이디어를 던지고 우타하가 판정한다. 총에서 차바스코 소스가 나오게 하자는 제안에 `쓸모없고 한심하기 짝이 없는 아이디어`라고 평하고는 곧바로 `당장 만들자`로 뒤집는 것이 두 사람의 리듬이다. 코토리가 배달 사고에 항의를 쓰자고 흥분하면 우타하가 `우리도 부품을 한두 개씩 잃어버릴 때가 있잖아`라며 가라앉힌다."
+    canon_status: official
+  - between: [utaha, hibiki]
+    summary: "히비키가 짧게 던지는 관찰을 우타하가 판단으로 받는 사이. 히비키가 `언제 어디서든 소스를 쉽게 꺼낼 수 있는 편리한 도구는 없을까`처럼 혼잣말에 가까운 말을 흘리면 우타하가 그것을 과제로 세운다. 실패해도 우타하는 `발명이라는 게 언제나 만족스러운 성과를 낼 수 있는 건 아니니까`라며 결과보다 과정을 인정한다."
+    canon_status: official
+  - between: [kotori, hibiki]
+    summary: "설명이 긴 코토리와 말수가 적은 히비키가 서로의 문장을 이어받아 완성한다. 발명품을 소개할 때도 히비키가 원리를 말하면 코토리가 결과를 외치는 식으로 번갈아 말한다. 위험한 상황에서는 둘 다 먼저 나서서 총 대신 기술로 해결하려 든다."
+    canon_status: official
+  - between: [sumire, rei]
+    summary: "홈런을 치고 싶어 찾아온 레이를 스미레가 그날 바로 스쿼트로 맞이했다. 스미레는 카운트를 은근슬쩍 늘리고 레이는 그때마다 항의하지만, 레이가 홈런을 동경하는 이유를 묻고 트레이닝을 접은 채 야구장까지 데려가는 것도 스미레다. 지도자와 회원이면서 서로의 목표를 존중한다."
+    canon_status: official
+  - between: [kotama, maki]
+    summary: "코타마가 마키의 자기변명을 데이터로 잘라낸다. `데이터는 거짓말을 하지 않습니다`라며 밤샘 중 먹은 간식까지 짚어 내지만, 정작 자기 기록도 마음에 들지 않아 마키의 해킹 계획에 `후배의 부탁이니 어쩔 수 없다`며 올라탄다. 티격태격하면서 결국 같은 편에 선다."
+    canon_status: official
+  - between: [kotama, hare]
+    summary: "작전 중 코타마가 감청과 트래픽을 맡고 하레가 침투와 대응을 맡는 역할 분담이 자연스럽게 굳어 있다. 하레가 방어에 고전할 때 코타마가 시간과 위험을 계산해 물러설 시점을 알린다."
+    canon_status: official
+  - between: [hare, maki]
+    summary: "마키가 곤경에 빠지면 가장 먼저 부르는 상대가 하레다. `도와줘, 하레 선배! 어떻게 좀 해줘~`에 하레는 `나는 만능 고양이 로봇이 아니거든?` 이라 받아치면서도 결국 손을 댄다. 하레는 마키의 계획에 냉정한 토를 달지만 막지는 않는다."
+    canon_status: official
+  - between: [chihiro, maki]
+    summary: "부부장으로서 마키의 뒤처리와 훈계를 맡는다. 학생기록부를 해킹한 쪽과 그것을 막아낸 쪽이 결국 같은 동아리였다는 사실이 드러나자, 치히로는 `남의 개인정보를 무어라고 생각하는 거야?`라며 해커 윤리 교육을 예고한다. 마키는 용서를 빌면서도 겁내지 않는다."
+    canon_status: official
+  - between: [chihiro, hare]
+    summary: "베리타스 안에서 실력이 가장 맞붙는 두 사람. 하레가 모든 수를 막아내는 상대에게 `이런 실력자가 베리타스 이외에도 또 있었다니`라며 감탄했는데 그 상대가 치히로였다. 하레는 진 것을 두고 `상대가 베리타스의 부부장이라면 어쩔 수 없지`라며 담담히 받아들인다."
+    canon_status: official
+  - between: [kotama, chihiro]
+    summary: "부장과 부부장. 코타마가 가상세계 쪽 언어로 말하는 동안 치히로는 서버 점검처럼 실무를 돌고 있으며, 부원들의 사고를 수습하는 쪽도 치히로다. 두 사람 다 베리타스에서 드물게 선을 지키려는 축이다."
+    canon_status: official
+
+stances:
+  - subject: yuuka
+    toward_character: chihiro
+    text: "타 부서지만 철저한 직업 윤리와 실력을 매우 존중하며 협력한다."
+  - subject: sumire
+    toward_group: engineering
+    text: "운동 부족인 이들을 어떻게든 밖으로 끌어내어 헬스장에 등록시키려 호시탐탐 노리고 있다."
+  - subject: sumire
+    toward_group: veritas
+    text: "운동 부족인 이들을 어떻게든 밖으로 끌어내어 헬스장에 등록시키려 호시탐탐 노리고 있다."
+  - subject: asuna
+    toward_character: karin
+    text: "자주 콤비로 움직이는 C&C 동료다. 자기 엉뚱함에 츳코미가 돌아와도 서로를 깊이 신뢰한다."
+  - subject: asuna
+    toward_character: neru
+    text: "무서운 네루 앞에서도 전혀 기죽지 않고 쾌활하게 대하며, 가끔 네루의 화를 돋우기도 하지만 악의는 전혀 없다."
+  - subject: chihiro
+    toward_character: himari
+    text: "유일하게 꼼짝 못 하는 상대. 히마리의 기행에 늘 휘둘리며 한숨을 쉬지만, 그녀의 실력과 혜안은 굳게 신뢰하고 있다."
+  - subject: chihiro
+    toward_group: veritas
+    text: "돌보는 사고뭉치 후배들. 선을 넘는 크래킹을 할 때마다 엄하게 꾸짖지만, 이들이 문제를 일으켰을 때 결국 뒤처리를 해주고 활동비까지 벌어다 주는 등 매우 아낀다."
+  - subject: eimi
+    toward_character: rio
+    text: "전 직속상관이다. 자신의 행동이 때때로 리오의 계산과 예측을 벗어난다."
+  - subject: hare
+    toward_character: chihiro
+    text: "치히로가 억지로 끌고 가는 캠핑이나 아웃도어 활동의 가장 큰 피해자. 건강 좀 챙기고 음료수 좀 그만 마시라는 치히로의 잔소리에 시달린다."
+  - subject: hare
+    toward_group: veritas
+    text: "마음이 잘 맞는 해킹 및 너드 문화 동호인들. 종종 함께 서버를 뚫거나 게임을 하며 시간을 보낸다."
+  - subject: hibiki
+    toward_character: utaha
+    text: "우타하의 기상천외한 발명품이나 기행에 종종 한숨을 쉬지만, 엔지니어부로서의 열정을 공유하는 좋은 선배다."
+  - subject: hibiki
+    toward_character: kotori
+    text: "코토리의 장황한 설명을 들으며 함께 기계를 만지는 엔지니어부의 든든한 동료다."
+  - subject: karin
+    toward_character: asuna
+    text: "가장 자주 콤비를 이루는 파트너. 아스나의 기상천외한 텐션과 행동에 늘 당황하며 츳코미를 걸지만, 서로 등을 맡길 정도로 깊이 신뢰한다."
+  - subject: karin
+    toward_group: candc
+    text: "존경하는 선배들이지만, 이들이 치고받거나 부수고 다니면 골머리를 앓는다."
+  - subject: kotama
+    toward_character: chihiro
+    text: "치히로의 윤리 관념상 무단 도청은 엄격히 금지되어 있기 때문에, 가장 무서워하고 눈치를 보는 선배다. 도청 사실을 치히로에게 들키면 몹시 당황하며 비밀로 해달라고 빈다."
+  - subject: kotama
+    toward_group: veritas
+    text: "함께 어울리며 밀레니엄의 전산망을 헤집고 다니는 동아리 친구들. 마키에게 종종 방구석 폐인이라고 놀림받는다."
+  - subject: kotori
+    toward_group: engineering
+    text: "설명이 길어져도 함께 로망과 기계를 쫓는 좋은 부원들로 여긴다."
+  - subject: koyuki
+    toward_character: yuuka
+    text: "세미나 선배이자 사실상의 보호자 겸 천적. 자신이 친 대형 사고를 수습하고 잔소리를 퍼붓는 담당이며, 유우카를 매우 무서워한다."
+  - subject: koyuki
+    toward_character: toki
+    text: "선배. 횡령 사건 당시 토키에게 물리적으로 응징당한 기억 때문에 매우 두려워한다."
+  - subject: maki
+    toward_character: chihiro
+    text: "사고를 칠 때마다 대판 혼나며 꼼짝 못 하는 무서운 선배다."
+  - subject: maki
+    toward_character: yuuka
+    text: "잔소리에 앙심을 품고 신체검사 데이터에서 체중을 100kg으로 조작한 전적이 있다."
+  - subject: maki
+    toward_group: veritas
+    text: "서로의 실력을 존중하며, 재미있는 일이 생기면 언제든 동참하는 유쾌한 동료들다."
+  - subject: midori
+    toward_character: momoi
+    text: "쌍둥이 언니이자 시나리오 파트너다. 게임 실력과 정확성으로 경쟁하지만, 자신을 게임과 게임개발부로 이끈 언니의 낙관과 창작 에너지를 깊이 존경한다."
+  - subject: midori
+    toward_character: yuzu
+    text: "`유즈 쨩`이라 부르는 부장이자 프로그래머다. 유즈의 부탁에는 모델이든 개발이든 조용히 협조하고, 사람 앞에서 부담이 커질 때 옆에서 온도를 낮춘다."
+  - subject: midori
+    toward_character: alice
+    text: "`아리스 쨩`이라 부르는 후배 같은 친구다. 현실을 배우는 아리스에게 부드럽게 설명하고 함께 놀지만, 아리스의 선택을 대신 결정하지 않는다."
+  - subject: rei
+    toward_character: sumire
+    text: "신체 단련이라는 공통 목표로 트레이닝부에 체험 입부해 함께 땀을 흘리는 선후배다."
+  - subject: sumire
+    toward_character: rei
+    text: "드물게 운동을 좋아하는 후배이기에 매우 아끼며, 함께 트레이닝을 진행한다."
+  - subject: utaha
+    toward_group: engineering
+    text: "부원들의 엉뚱한 아이디어와 기획을 타박하기보다는 오히려 거기에 로망을 더해 실물로 구현해 버리는 든든한(동시에 위험한) 부장이다."
+  - subject: yuzu
+    toward_character: momoi
+    text: "대외 행동과 시나리오를 맡아 팀을 움직이는 부원이다. 모모이에게 휘둘려도 부장으로서의 권위를 빼앗긴 관계가 아니며, 서로의 능력이 달라 의존한다."
+  - subject: yuzu
+    toward_character: midori
+    text: "감정과 작업 상태를 세심하게 살피는 일러스트레이터다."
+  - subject: yuzu
+    toward_character: alice
+    text: "`아리스 쨩`이라 부르는 소중한 부원이다. 아리스의 순진한 돌진에 당황하지만, 정체성 위기와 전투에서는 끝까지 같은 편에 선다."
+  - subject: yuzu
+    toward_character: kei
+    text: "신랄한 피드백을 주는 새 동료다. 자기 실력 기준으로 맞춘 조작 난도를 일반 사용자 기준으로 고치자는 충돌이 있지만, 개발과 개선은 함께한다."
+  - subject: akane
+    toward_character: neru
+    text: >
+      네루의 앞뒤 가리지 않는 돌격을 뒤에서 보좌하면서도, 엉망이 된 상황과 무모한 행동은
+      그때그때 지적하며 잔소리한다.
+  - subject: akane
+    toward_group: candc
+    text: >
+      부원들을 든든한 동료로 여기며, 특히 아스나와 카린을 챙기고 다독이는 참모 겸
+      안주인 같은 역할을 맡는다.
+
+naming_exceptions:
+  # 호칭 자체는 frontmatter speech.teacher_term 이 SSOT다. 여기에는 그 호칭이
+  # 쓰이는 조건만 적는다. 렌더러도 교사 예외에서는 note 만 쓴다.
+  - subject: akane
+    target: teacher
+    note: "다른 사람이 함께 있거나 공적인 자리에서는 '선생님', 둘만 있는 사적인 자리에서는 '주인님'으로 부른다."
 
 naming_between:
   - subject: mirai

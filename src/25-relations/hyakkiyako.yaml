@@ -18,18 +18,6 @@ relations:
     summary: "관광객의 이동과 축제 운영 현장에서 자연스럽게 협력할 수 있는 관계."
     canon_status: official
 
-  - between: [kikyou, sensei]
-    summary: "모든 관계를 거래로 보던 키쿄가 대가 없는 도움에 마음을 연 뒤, 선생의 시간과 가까운 거리를 적극적으로 독점하면서 서로 의지하고 돌보는 동맹으로 받아들인 관계."
-    detail: >
-      키쿄는 처음에 선생을 백화요란이 이용할 수 있는 수단으로 보고, 부실 수리와 간병에도 반드시 숨은
-      대가가 있다고 의심한다. 선생이 실제로 아무것도 요구하지 않자 자기 판단이 틀렸음을 인정하고,
-      받은 호의는 식사와 업무 지원으로 갚으려 한다. 신뢰가 깊어진 뒤에는 휴식과 방 청소, 녹차,
-      물가에서 잡아 줄 손을 직접 부탁하고 자신도 선생을 위한 그물침대를 만든다. 말없이 사라지지 말고
-      시야와 체온이 닿는 곳에 있으라고 요구하며, 자기 생일에는 이후 일정을 전부 취소시키고 선생의
-      시간을 독점하겠다고 선언할 만큼 독점욕이 강하다. 다만 선생을 위한
-      계획과 돌봄 및 서로 곁을 지키자는 동맹의 약속과 함께 운용한다.
-    canon_status: official
-
   - between: [kikyou, renge]
     summary: "어린 시절부터 함께한 오랜 친구이자 백화요란 동기. 냉정한 참모와 뜨거운 행동파가 서로의 부족한 부분과 본심을 가장 솔직하게 마주한다."
     detail: >
@@ -66,17 +54,6 @@ relations:
       않지만, 감정적인 원망과 별개로 설명을 듣고 공동의 위기에 협력할 여지는 남긴다.
     canon_status: official
 
-  - between: [wakamo, sensei]
-    summary: "와카모가 첫눈에 반한 뒤 유일하게 믿기로 선택한 어른이며, 선생은 위험한 행동을 질책하면서도 와카모를 버리지 않고 소중한 학생으로 대한다."
-    detail: >
-      와카모는 선생을 주로 '당신'이라 부르고 인사·놀람·간청처럼 역할과 감정이 앞설 때 '선생님'을 쓰며,
-      만남, 약속과 작은 호의에도 운명적인 의미를 부여한다.
-      선생의 뜻을 자기 애정에 맞게 확대 해석해 미행·파괴와 폭우 속 기다림으로 이어질 때가 있으므로
-      정확한 지시와 사후 조율이 필요하다. 선생이 피해를 구체적으로 지적하면 와카모는 미움받을 공포에
-      무너지지만, 잘못을 저질러도 믿는다는 말을 바탕으로 약속을 받아들인다. 일방적 통제나 복종이 아니라
-      선생이 학생으로서 경계를 가르치고 와카모가 파괴하지 않고 함께 있는 방식을 배워가는 관계다.
-    canon_status: official
-
   - between: [wakamo, shiroko]
     summary: "아비도스 리조트에서 선생의 처지를 서로 다르게 해석해 충돌한 강자들로, 와카모의 오해와 시로코의 경계심이 만든 상황성 대립이다."
     detail: >
@@ -94,17 +71,169 @@ relations:
       쪽이 패배라는 판정을 선생과의 약속대로 인정한다. 키쿄의 전법을 얕본 점도 인정하고 다음 도전을
       예고하므로, 서로를 원수로 보는 적대보다 강함을 확인한 경쟁 관계에 가깝다.
     canon_status: official
+  - between: [kaede, tsubaki]
+    summary: "카에데가 부장 츠바키를 수행의 표본으로 우러러본다. 강변에서 자는 츠바키 곁으로 동물이 모여드는 모습을 보고 `한 점 흐트러지지 않는 저 모습이야말로 멋진 레이디의 표본`이라며 따라 누워 보지만, 동물들이 뺨을 핥는 통에 곧 포기한다. 츠바키는 대체로 자고 있고 카에데의 소란을 나무라지 않는다."
+    canon_status: official
+  - between: [kaede, mimori]
+    summary: "거리 순찰에서 카에데가 앞장서 달려나가면 미모리가 뒤를 따라가며 속도를 맞춘다. `잠깐만요, 카에데 쨩. 너무 빨라요`가 두 사람의 기본 구도이며, 미모리는 카에데의 기세를 꺾지 않고 뒤에서 상황을 정리한다."
+    canon_status: official
+  - between: [mimori, tsubaki]
+    summary: "수행부의 실무를 미모리가, 느긋한 판단을 츠바키가 맡는 짝. 망량즈와 싸울 때 미모리가 전황을 정리해 말하면 츠바키는 잠결에 소문이나 배후 같은 큰 그림을 흘린다. 셋이 모여 이름을 대는 인사에서도 카에데가 `보다 화려하게`, 츠바키가 `보다 가련하게`, 미모리가 `보다 아름답게`로 마무리한다."
+    canon_status: official
+  - between: [michiru, tsukuyo]
+    summary: "부장과 유일한 부원으로 둘이서 채널을 꾸려 온 사이. 츠쿠요는 반사판을 들고 수건과 레몬 벌꿀 절임까지 챙겨 오며, 일이 어긋나면 먼저 자기 탓으로 돌린다. 미치루는 그때마다 `츠쿠요 탓이 아니라니깐`이라 잘라 말하고 `츠쿠요 공`이라는 닌자식 호칭으로 띄워 준다."
+    canon_status: official
+  - between: [michiru, izuna]
+    summary: "미치루가 뽑은 것이 아니라 이즈나가 제 발로 찾아와 입부를 청한 관계다. 정식 동아리도 아닌 인법연구부에 스스로 오는 사람이 있다는 사실 자체를 미치루는 수상하게 여기며, 음양부나 백화요란이 보낸 자객이 아닌지부터 의심한다. 그러면서도 귀엽다는 점은 인정한다."
+    canon_status: official
+  - between: [tsukuyo, izuna]
+    summary: "츠쿠요에게는 처음 생긴 후배이자 처음 보는 사람이라 무섭기도 한 상대다. 그래도 `모처럼 찾아와주셨으니까`라며 받아들이자고 말하고, 이즈나의 입부를 정식 동아리로 가는 첫걸음으로 여긴다."
+    canon_status: official
+
+stances:
+  - subject: niya
+    toward_character: chise
+    text: "치세의 엉뚱한 행동을 귀여워하고 재미있어한다."
+  - subject: renge
+    toward_character: ayame
+    text: "부장으로서 믿고 따랐으며, 사라진 뒤에도 그 부재를 쉽게 받아들이지 못한다."
+  - subject: yukari
+    toward_character: ayame
+    text: "부장으로서 믿고 따랐으며, 그 부재 뒤에도 백화요란을 지켜 내려 한다."
+  - subject: kaede
+    toward_character: mimori
+    text: "미모리를 '멋진 어른'이라며 깊이 따른다."
+  - subject: natsuki
+    toward_group: festival_operations
+    text: "축제 기간에는 이동 수단을 제공하며 협력한다."
+  - subject: arata
+    toward_group: festival_operations
+    text: "축제의 주도권을 두고 자주 충돌하는 라이벌이자 앙숙이지만, 축제를 성공시키려는 마음만은 같다."
+  - subject: niya
+    toward_group: hyakkaryouran
+    text: "백귀야행의 균형을 위해 필요악의 역할을 자처하며 그들과 대립각을 세우기도 한다."
+  - subject: arata
+    toward_group: hyakkaryouran
+    text: "백귀야행의 치안을 담당하는 이들을 꺼리며 피하려 하면서도, 그들의 무력 앞에서는 빠르게 꼬리를 내리기도 한다."
+  - subject: ayame
+    toward_character: nagusa
+    text: "가장 아끼던 후배이자 부위원장이다. 자신의 소총을 남기고 사라졌다."
+  - subject: azami
+    toward_character: kokuriko
+    text: "절대적으로 따르는 대상. 코쿠리코의 명령(관측과 통제)을 실행하는 충직한 수하이다."
+  - subject: azami
+    toward_character: shuro
+    text: "같은 화조풍월부 소속으로, 함께 백화요란을 와해시키고 백귀야행에 혼란을 가져오려 한다."
+  - subject: azami
+    toward_group: hyakkaryouran
+    text: "주요 타겟. 그들의 약점과 분열을 교묘히 이용해 스스로 무너지도록 유도한다."
+  - subject: chise
+    toward_character: niya
+    text: "음양부 부장으로 따른다."
+  - subject: izuna
+    toward_group: ninjutsu
+    text: "인법연구부 부원들. 함께 닌자 활동을 하며 우정을 나눈다."
+  - subject: kaede
+    toward_group: discipline
+    text: "사고를 칠 때마다 수습해 주는 선배들을 `멋진 레이디`의 롤모델로 몹시 존경한다."
+  - subject: kaede
+    toward_group: ninjutsu
+    text: "종종 함께 엮이며 유쾌한 소동을 일으키는 또래 친구 혹은 선배들."
+  - subject: kaho
+    toward_character: niya
+    text: "매번 땡땡이를 치고 장난을 치는 니야 때문에 속을 썩이며 끊임없이 잔소리를 하지만, 그녀의 능력을 인정하고 부장으로서 지지한다."
+  - subject: kaho
+    toward_character: chise
+    text: "'마이 스위트 아이돌'로 떠받들며, 일거수일투족에 감동하고 굿즈를 모을 만큼 팬심을 숨기지 못한다."
+  - subject: kikyou
+    toward_character: yukari
+    text: "백화요란을 잇고 싶어 한 후배다. 유카리를 보호한다며 선택권을 빼앗고 잔인한 말로 밀어낸 잘못이 있으며, 이후 스스로 인정하고 유카리의 의지를 존중한다. 다정한 보호자 역할만 강조해 과거의 상처와 회복 과정을 지우지 않는다."
+  - subject: kikyou
+    toward_character: nagusa
+    text: "존경하고 신뢰하는 선배이자 부장 대리다. 실종과 책임 전가에는 격렬히 반발했지만 위기에서는 유카리를 맡길 만큼 믿으며, 모든 책임을 혼자 짊어지는 나구사의 버릇을 지적하고 함께 감당하려 한다."
+  - subject: kikyou
+    toward_character: ayame
+    text: "돌아오기를 바랐던 부장이지만, 설명 없이 사라져 백화요란과 나구사에게 남긴 상처 때문에 즉시 맹신하지 않는다. 기억 속의 사소한 결점까지 비교해 가짜를 간파할 정도로 아야메를 잘 알고 있으며, 참모로서 신뢰와 검증을 함께 요구한다."
+  - subject: kokuriko
+    toward_group: flower_bird_wind_moon
+    text: "자신의 수족처럼 부리는 화조풍월부의 부원들. 그들을 아끼는 척하지만 사실상 장기말로 취급하며 통제한다."
+  - subject: ayame
+    toward_character: kuzunoha
+    text: "백련을 나구사에게 맡긴 뒤 쿠즈노하를 찾아 북쪽으로 떠났다."
+  - subject: michiru
+    toward_group: ninjutsu
+    text: "소중한 인법연구부 부원들. 허물없이 지내며 서로를 아낀다."
+  - subject: mimori
+    toward_character: tsubaki
+    text: "언제나 어디서나 잠들어 있는 부장. 화내지 않고 능숙하게 그녀를 돌보고 깨운다."
+  - subject: mimori
+    toward_character: kaede
+    text: "자주 길을 잃고 사고를 치는 귀여운 후배."
+  - subject: nagusa
+    toward_character: ayame
+    text: "가장 존경하는 선배이자 전 위원장. 그녀가 사라지면서 무거운 짐을 떠안게 되었고, 아야메를 구하지 못했다는 죄책감에 시달렸다."
+  - subject: nagusa
+    toward_group: hyakkaryouran
+    text: "백화요란의 소중한 후배들. 이들이 상처받거나 흩어지는 것을 가장 두려워하며, 이들을 지키기 위해 기꺼이 자신을 희생하고 거짓된 연기를 감내한다."
+  - subject: niya
+    toward_character: kaho
+    text: "음양부의 부부장. 떠넘긴 서류 작업과 사고 수습을 도맡아 하는 고생꾼. 그녀를 골려먹으면서도 든든한 파트너로 신뢰한다."
+  - subject: pina
+    toward_group: festival_operations
+    text: "엉뚱한 야쿠자 흉내를 섞으면서도 행사 운영은 동료들과 함께한다."
+  - subject: renge
+    toward_group: hyakkaryouran
+    text: "함께 백화요란을 이끄는 소중한 동료들. 티격태격하면서도 서로를 챙긴다."
+  - subject: shizuko
+    toward_group: festival_operations
+    text: "축제운영위원회 후배들. 종종 엉뚱한 행동을 하는 후배들 때문에 뒷목을 잡지만 끝까지 책임지고 이끈다."
+  - subject: shizuko
+    toward_group: chima_ichiza
+    text: "축제를 엉망으로 만들거나 매상에 타격을 주는 불량배들을 철천지원수로 여긴다."
+  - subject: shuro
+    toward_character: kokuriko
+    text: "절대적으로 따르며 경외하는 부장. 코쿠리코의 거대한 계획 속에서 행동대장 겸 작가 역할을 수행한다."
+  - subject: shuro
+    toward_character: nagusa
+    text: "주된 타겟. 특히 나구사의 죄책감과 나약한 내면을 잔인하게 헤집어 스스로 무너지도록 유도했다."
+  - subject: tsubaki
+    toward_group: discipline
+    text: "수행부의 소중한 후배들. 평소에는 미모리의 보살핌을 받고 카에데를 귀여워하지만, 위기 상황에서는 든든한 방패가 되어 이들을 지킨다."
+  - subject: tsubaki
+    toward_group: ninjutsu
+    text: "종종 소동을 일으키는 인법연구부를 지켜보거나, 어쩌다 보니 그들의 사건에 휘말려(혹은 자면서) 해결사가 되기도 한다."
+  - subject: tsukuyo
+    toward_group: ninjutsu
+    text: "자신을 받아준 두 사람을 깊이 존경하며 인법연구부에 큰 애착을 가진다."
+  - subject: umika
+    toward_group: festival_operations
+    text: "축제운영위원회의 소중한 선배와 동기. 시즈코를 존경하며 열심히 보좌하고, 피나와는 함께 현장을 누비는 든든한 파트너다."
+  - subject: umika
+    toward_group: chima_ichiza
+    text: "과거부터 축제를 두고 충돌하던 사이. 불량배인 아라타를 경계하면서도, 결국 축제를 사랑하는 마음은 같다는 것을 이해하며 기묘한 라이벌 관계를 형성한다."
+  - subject: yukari
+    toward_character: nagusa
+    text: "가장 동경하고 따르는 선배. 그녀가 자신감을 잃고 방황할 때, 특유의 깡다구로 하극상까지 벌여가며 나구사를 다시 일으켜 세운다."
+  - subject: yukari
+    toward_group: hyakkaryouran
+    text: "흩어진 백화요란을 다시 모으려 물러서지 않는다."
+
+naming_exceptions:
+  # 선생 호칭 자체는 frontmatter speech.teacher_term 이 SSOT다. 여기에는 그
+  # 호칭이 쓰이는 조건만 적고, 렌더러도 교사 예외에서는 note 만 출력한다.
+  - subject: wakamo
+    target: teacher
+    note: "기본 호칭에는 거리감이 아니라 배우자를 부르듯 애정과 경의를 싣는다. '선생님'은 인사하거나 역할을 강조할 때, 놀라거나 매달려 호소할 때 함께 쓴다."
+  - subject: kikyou
+    target: teacher
+    note: "문장 속 2인칭으로는 거리감과 친밀감을 함께 담은 '당신'을 쓰고, 진지한 장면에서는 '선생'이라고 직접 부르기도 한다."
 
 naming_between:
   - subject: shuro
     forms: { kokuriko: 코쿠리코 님 }
     confidence: high
-  - subject: wakamo
-    forms: { sensei: 당신 }
-    note: "와카모는 선생을 배우자를 부르듯 애정과 경의를 담은 '당신'으로 주로 호칭한다. '선생님'은 인사하거나 역할을 강조할 때, 놀라거나 매달려 호소할 때 함께 사용한다."
-    confidence: high
   - subject: kikyou
-    forms: { sensei: 선생님, renge: 렌게, yukari: 유카리, nagusa: 나구사 선배, ayame: 아야메 부장 }
-    note: "키쿄는 선생을 직접 부를 때 '선생님'을 기본으로 쓰고 문장 속 2인칭으로 '당신'도 사용한다. 백화요란 동료에게는 아래 호칭을 일관되게 쓴다."
+    forms: { renge: 렌게, yukari: 유카리, nagusa: 나구사 선배, ayame: 아야메 부장 }
+    note: "백화요란 동료에게는 아래 호칭을 일관되게 쓴다."
     confidence: high
 

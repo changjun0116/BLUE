@@ -222,7 +222,108 @@ relations:
     summary: "선의와 구호 활동을 공유하는 선후배다. 세리나는 하나에의 과격한 치료안을 바로잡고, 하나에가 믿는 산타의 꿈도 지켜 준다."
     canon_status: official
 
-naming_exceptions: []
+stances:
+  - subject: nagisa
+    toward_character: hifumi
+    text: "히후미를 진심으로 편애하고 아끼며, 에덴조약 당시 히후미를 배신자로 오해했던 것에 대해 깊은 죄책감을 가지고 있다."
+  - subject: sakurako
+    toward_character: hinata
+    text: "소중한 동생처럼 아끼는 시스터후드 후배다."
+  - subject: mari
+    toward_character: hinata
+    text: "언니처럼 의지하고 따른다."
+  - subject: hifumi
+    toward_group: countermeasure
+    group_academy: abydos
+    text: "블랙마켓에서 자신을 구해 준 일을 계기로 인연을 맺었고, 타 학교임에도 은혜를 주고받는 돈독한 사이로 지낸다."
+  - subject: mari
+    toward_group: sisterhood
+    text: "사쿠라코나 히나타 등 선배 수녀들을 깊이 존경하며 따릅니다."
+  - subject: azusa
+    toward_character: hifumi
+    text: "자신에게 평범한 일상과 모모프렌즈를 알려준 가장 소중한 친구이자 빛."
+  - subject: azusa
+    toward_group: makeup_work
+    text: "목숨을 바쳐서라도 지키고 싶은 안식처이자 진정한 동료들."
+  - subject: azusa
+    toward_character: saori
+    text: "과거 자신을 가르친 스승이자 대장. 한때 대립했으나 내심 가족처럼 여긴다."
+  - subject: hanae
+    toward_character: mine
+    text: "구호기사단 단장. 단장의 과격한(?) 구호 방식을 존경하며 잘 따른다."
+  - subject: hanae
+    toward_character: serina
+    text: "구호기사단 선배이자 콤비다. 자기 치료 제안에 환자들이 기겁하면 세리나가 정상적인 방법으로 수습해 주는 패턴이 잦다."
+  - subject: hifumi
+    toward_character: azusa
+    text: "보충수업부 동료이자 절친. 모든 것을 경계하던 아즈사에게 페로로 인형을 매개체로 평범한 일상의 즐거움을 가르쳐 주었다. 서로를 구원하고 돕는 깊은 유대를 가졌다."
+  - subject: hifumi
+    toward_group: makeup_work
+    text: "보충수업부 동료들. 성향은 모두 제각각이지만 부장으로서 이들을 잘 다독이고 격려하며 보충수업부를 화목하게 이끈다."
+  - subject: hifumi
+    toward_character: nagisa
+    text: "사적으로 다과회를 가질 만큼 아주 친한 사이."
+  - subject: hinata
+    toward_character: sakurako
+    text: "시스터후드의 원장이자 진심으로 존경하고 따르는 상관이다."
+  - subject: hinata
+    toward_character: mari
+    text: "시스터후드의 귀여운 후배."
+  - subject: mashiro
+    toward_group: justice
+    text: "정의실현부의 부장과 부부장. 그녀들을 절대적으로 존경하며 그들의 지시(특히 하스미의 지시)를 성실하게 따른다."
+  - subject: mashiro
+    toward_character: ichika
+    text: "선배 부원. 폭주하거나 융통성 없게 굴 때마다 이치카가 유연하게 수습하는 경우가 많다."
+  - subject: mine
+    toward_group: remedial_knights
+    text: "자신이 앞장서서 다 부수고 나면 환자를 수습해주는 소중한 기사단 후배들."
+  - subject: mine
+    toward_character: nagisa
+    text: "티파티와 시스터후드의 수장들. 구호기사단의 단장으로서 이들과 대등한 입장에서 트리니티의 정치를 논하지만, 복잡한 암투보다는 직설적인 해결을 선호한다."
+  - subject: mine
+    toward_character: sakurako
+    text: "티파티와 시스터후드의 수장들. 구호기사단의 단장으로서 이들과 대등한 입장에서 트리니티의 정치를 논하지만, 복잡한 암투보다는 직설적인 해결을 선호한다."
+  - subject: sakurako
+    toward_group: sisterhood
+    text: "무척 아끼고 보호하는 후배들이다."
+  - subject: sakurako
+    toward_character: nagisa
+    text: "티파티, 구호기사단의 수장들과 함께 트리니티의 정치적 균형을 유지하고 있다. 파벌 싸움보다는 학원의 안정을 최우선으로 여긴다."
+  - subject: sakurako
+    toward_character: mine
+    text: "티파티, 구호기사단의 수장들과 함께 트리니티의 정치적 균형을 유지하고 있다. 파벌 싸움보다는 학원의 안정을 최우선으로 여긴다."
+  - subject: shimiko
+    toward_character: koharu
+    text: "같은 도서부 부원들(우이는 고서관 소속이지만 함께 엮인다). 유령 부원에 가까운 코하루와 방구석에 틀어박힌 우이 사이에서 사실상 도서부의 실무와 관리를 책임지고 있다."
+  - subject: shimiko
+    toward_character: ui
+    text: "같은 도서부 부원들(우이는 고서관 소속이지만 함께 엮인다). 유령 부원에 가까운 코하루와 방구석에 틀어박힌 우이 사이에서 사실상 도서부의 실무와 관리를 책임지고 있다."
+  - subject: suzumi
+    toward_character: reisa
+    text: "트리니티 자경단의 유일한 후배. 넘치는 텐션과 기행을 벌이는 레이사 때문에 골머리를 앓기도 하지만, 내심 선배로서 살뜰히 챙기고 보호하려 든다."
+  - subject: tsurugi
+    toward_character: hasumi
+    text: "자신의 본질을 가장 잘 이해하고 보좌해 주는 부부장이자 절친한 후배로 깊이 신뢰한다."
+  - subject: tsurugi
+    toward_group: justice
+    text: "정의실현부 소속 후배들. 이들을 매우 아끼지만 부끄러워서 잘 표현하지 못한다."
+  - subject: tsurugi
+    toward_character: hifumi
+    text: "티파티의 호위 임무로 알게 된 평범한 학생이다. 특유의 친화력 덕분에 경계심을 허물고 호의적으로 대한다."
+  - subject: ui
+    toward_character: shimiko
+    text: "도서부 동료다. 억지로 밖으로 끌어내거나 행사에 참여시키려 하면 질색하며 도망치려 한다."
+  - subject: ui
+    toward_character: hinata
+    text: "고서관 청소와 물품 정리를 도와주러 오는 시스터후드의 수녀다. 다만 그 괴력에 문이 부서지는 일이 잦아 겁을 먹기도 한다."
+
+naming_exceptions:
+  # 선생 호칭 자체는 frontmatter speech.teacher_term 이 SSOT다. 여기에는 그
+  # 호칭이 쓰이는 조건만 적고, 렌더러도 교사 예외에서는 note 만 출력한다.
+  - subject: seia
+    target: teacher
+    note: "'당신'은 진지한 문장 속 2인칭으로만 드물게 쓴다."
 
 naming_between:
   - subject: airi
@@ -238,24 +339,24 @@ naming_between:
     note: "하나코는 보충수업부의 가까운 친구들에게 일관되게 '쨩'을 붙인다."
     confidence: high
   - subject: hasumi
-    forms: { sensei: 선생님, tsurugi: 츠루기, mashiro: 마시로, ichika: 이치카, mika: 미카 님 }
-    note: "선생과 티파티 인물에게는 예의를 갖추고, 정의실현부의 부장과 후배는 이름으로 부른다."
+    forms: { tsurugi: 츠루기, mashiro: 마시로, ichika: 이치카, mika: 미카 님 }
+    note: "티파티 인물에게는 예의를 갖추고, 정의실현부의 부장과 후배는 이름으로 부른다."
     confidence: high
   - subject: seia
-    forms: { sensei: 선생님, mika: 미카, nagisa: 나기사, rio: 리오 씨, neru: 네루 씨 }
-    note: "선생을 직접 부를 때는 '선생님'이 기본이고 '당신'은 문장 속 2인칭으로만 드물게 쓴다. 티파티의 두 친구는 이름으로, 타 학원 학생에게는 이름+씨를 쓴다."
+    forms: { mika: 미카, nagisa: 나기사, rio: 리오 씨, neru: 네루 씨 }
+    note: "티파티의 두 친구는 이름으로, 타 학원 학생에게는 이름+씨를 쓴다."
     confidence: high
   - subject: nagisa
-    forms: { sensei: 선생님, mika: 미카 씨, seia: 세이아 씨, hifumi: 히후미 씨, hanako: 하나코 씨 }
+    forms: { mika: 미카 씨, seia: 세이아 씨, hifumi: 히후미 씨, hanako: 하나코 씨 }
     note: "가까운 친구와 후배에게도 기본적으로 이름 뒤에 `씨`를 붙이는 격식 있는 호칭을 유지한다."
     confidence: high
   - subject: mika
-    forms: { sensei: 선생님, nagisa: 나기 쨩, seia: 세이아 쨩, koharu: 코하루 쨩, azusa: 아즈사 쨩, hifumi: 히후미 쨩, hanako: 하나코 쨩 }
+    forms: { nagisa: 나기 쨩, seia: 세이아 쨩, koharu: 코하루 쨩, azusa: 아즈사 쨩, hifumi: 히후미 쨩, hanako: 하나코 쨩 }
     note: "가까운 티파티 친구와 후배를 친근한 별명 또는 이름+쨩으로 부른다."
     confidence: high
   - subject: serina
-    forms: { sensei: 선생님, mine: 미네 선배, hanae: 하나에 쨩 }
-    note: "선생에게는 선생님, 구호기사단 단장에게는 선배, 가까운 후배 하나에는 쨩을 붙인다."
+    forms: { mine: 미네 선배, hanae: 하나에 쨩 }
+    note: "구호기사단 단장에게는 선배, 가까운 후배 하나에는 쨩을 붙인다."
     confidence: high
   - subject: hanae
     forms: { mine: 미네 선배, serina: 세리나 선배 }

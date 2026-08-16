@@ -18,6 +18,20 @@ relations:
     summary: "감리실과 중앙운행관리실 사이의 권한 차이를 개인적 친분으로 덮지 않는다."
     canon_status: official
 
+stances:
+  - subject: hikari
+    toward_character: nozomi
+    text: "항상 붙어다니는 쌍둥이 자매."
+  - subject: hikari
+    toward_character: suou
+    text: "통제하려 들지만 번번이 말려드는 상대."
+  - subject: nozomi
+    toward_character: hikari
+    text: "찰떡궁합의 쌍둥이 자매."
+  - subject: suou
+    toward_group: ccc
+    text: "하이랜더의 쌍둥이. 이들을 적당히 구슬리며 상황을 주도한다."
+
 naming_between:
   - subject: hikari
     forms: { nozomi: 노조미 }

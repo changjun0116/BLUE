@@ -12,7 +12,7 @@ relations:
     summary: "사오리가 방향을 잡고 히요리가 불안을 쏟아 내지만, 위기에는 서로를 버리지 않는다."
     canon_status: official
   - between: [atsuko, misaki]
-    summary: "아츠코의 조용한 관심이 미사키의 냉소를 억지로 고치지 않고 곁을 지킨다."
+    summary: "스쿼드를 함께 지나온 가족 같은 사이로, 서로를 억지로 바꾸려 들지 않고 곁에 머문다."
     canon_status: official
   - between: [maia, saori]
     summary: "니코메디아의 생활 문화와 스쿼드의 생존 경험이 만나는 관계. 서로를 같은 역할로 취급하지 않는다."
@@ -26,7 +26,49 @@ relations:
       스쿼드를 끝없이 처벌해야 할 적으로 대하지 않는다.
     canon_status: official
 
+stances:
+  - subject: hiyori
+    toward_group: squad
+    text: "의지하고 따르는 든든한 언니들."
+  - subject: hiyori
+    toward_character: atsuko
+    text: "공주로서 지켜야 할 대상이자, 함께 있으면 힐링이 되는 소중한 동료다."
+  - subject: misaki
+    toward_character: saori
+    text: "존경하는 리더. 사오리가 떠안았던 무거운 짐을 이해하며, 사오리가 떠난 빈자리를 채우려 애쓴다."
+  - subject: misaki
+    toward_character: hiyori
+    text: "툭하면 징징대는 히요리를 귀찮아하면서도 결국 돌봐주는 보호자 같은 관계다."
+  - subject: misaki
+    toward_character: atsuko
+    text: "아츠코를 지키는 것을 자신의 중요한 책무로 여긴다."
+  - subject: saori
+    toward_group: squad
+    text: "자신의 목숨을 버려서라도 지켜내야 할 소중한 가족다."
+  - subject: saori
+    toward_character: azusa
+    text: "과거 자신이 직접 혹독하게 훈련시켰던 제자. 아즈사를 암살자로 키운 것과 그녀에게 총을 쏜 것에 대해 깊은 부채감을 안고 있다."
+  - subject: atsuko
+    toward_character: saori
+    text: >
+      자신을 위해 모든 것을 희생하려 했던 사오리에게 깊은 애정과 고마움을 느끼며,
+      이제는 자신이 사오리를 지탱해 주려 한다. 자아를 찾아 떠난 사오리의 걸음을
+      방해하지 않으려 멀리서 지켜보면서도 소식을 놓지 않는다.
+  - subject: atsuko
+    toward_character: misaki
+    text: "소중한 가족으로 여기며, 우울해하는 미사키의 냉소를 고치려 들지 않고 곁에서 묵묵히 다독인다."
+  - subject: atsuko
+    toward_character: hiyori
+    text: "소중한 가족으로 여기며, 우는 히요리를 다그치지 않고 곁에서 묵묵히 다독인다."
+  - subject: atsuko
+    toward_character: azusa
+    text: "자신에게 웃는 법을 가르쳐 준 소중한 동료로 여긴다."
+
 naming_between:
   - subject: hiyori
     forms: { saori: 사오리 씨, atsuko: 아츠코 씨, misaki: 미사키 씨 }
+    confidence: high
+  - subject: atsuko
+    forms: { saori: 삿 쨩 }
+    note: "아츠코는 사오리를 '삿 쨩'이라는 애칭으로 부른다."
     confidence: high

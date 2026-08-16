@@ -158,6 +158,14 @@ relations:
     canon_status: official
 
 # 호칭 예외. naming-rules.md의 일반 규칙을 덮어쓴다.
+stances:
+  - subject: shiroko_terror
+    toward_group: countermeasure
+    text: "대책위원회 구성원들을 잃어버린 과거의 복제가 아니라 현재 새로 관계를 맺어 가는 사람들로 대한다."
+  - subject: shiroko_terror
+    toward_character: shiroko
+    text: "라이딩 승부에서 12전 4승 7패 1무로 뒤진 뒤, 장비 차이를 들며 새 자전거가 완성되면 재대결하겠다고 벼른다. 경쟁은 적대가 아니라 일상으로 돌아왔다는 증거다."
+
 naming_exceptions:
   - subject: hoshino
     target: teacher
