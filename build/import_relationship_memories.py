@@ -61,6 +61,48 @@ def story_titles(favor_dirs: list[Path]) -> tuple[list[str], int]:
     return titles, len({path.name for path in files})
 
 
+# Characters whose favour-story index cannot be built the normal way. This says
+# how the index was derived, not whether a relationship exists — a character
+# with real favour stories does not belong here even if their bond also appears
+# in the main story.
+SPECIAL_CAMPAIGN_RELATION = {
+    "arona": "main_story_bond_no_separate_favor_index",
+    "plana": "past_identity_no_current_favor_route",
+    "yume": "not_applicable_deceased",
+}
+
+# Anything hand-written that the archive snapshot cannot reproduce has to
+# survive a re-import, or refreshing the index silently reverts curation.
+OFFICIAL_INDEX_PREFIX = "indexed_from_official_"
+INDEX_FIELDS = ("story_titles", "official_corpus_file_count", "index_status")
+
+
+def merge_curated_memory(generated: dict, curated: dict) -> dict:
+    """Fold hand-curated fields back over a freshly generated entry.
+
+    `teacher_relation` is written from the official dialogue and is kept
+    unconditionally. `relation_delta` is its pre-migration form: kept while an
+    entry has not been migrated, and dropped once `teacher_relation` supersedes
+    it so the same fact never sits in two fields. Entries indexed from the
+    official corpus also keep their story titles and index status, which are
+    richer than what the archive snapshot alone produces.
+    """
+    merged = dict(generated)
+    curated = curated or {}
+
+    if curated.get("teacher_relation"):
+        merged["teacher_relation"] = curated["teacher_relation"]
+        merged.pop("relation_delta", None)
+    elif curated.get("relation_delta"):
+        merged["relation_delta"] = curated["relation_delta"]
+
+    if str(curated.get("index_status") or "").startswith(OFFICIAL_INDEX_PREFIX):
+        for key in INDEX_FIELDS:
+            if curated.get(key) not in (None, [], ""):
+                merged[key] = curated[key]
+    return merged
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--archive", type=Path, default=DEFAULT_ARCHIVE)
@@ -80,13 +122,7 @@ def main() -> int:
     project = load_project()
     existing = load_yaml(OUT) if OUT.exists() else {}
     existing_characters = existing.get("characters") or {}
-    special_relation = {
-        "arona": "main_story_bond_no_separate_favor_index",
-        "plana": "main_story_bond_no_separate_favor_index",
-        "plana": "past_identity_no_current_favor_route",
-        "shiroko_terror": "main_story_bond_no_separate_favor_index",
-        "yume": "not_applicable_deceased",
-    }
+    special_relation = SPECIAL_CAMPAIGN_RELATION
     result: dict[str, dict] = {}
     matched = indexed = 0
     for cid, ch in sorted(project.characters.items()):
@@ -119,14 +155,7 @@ def main() -> int:
                 indexed += 1
         else:
             item["index_status"] = "no_matching_student_in_local_snapshot"
-        curated = existing_characters.get(cid) or {}
-        if str(curated.get("index_status") or "").startswith(
-                "indexed_from_official_corpus"):
-            for key in ("story_titles", "official_corpus_file_count",
-                        "index_status", "relation_delta"):
-                if curated.get(key) not in (None, [], ""):
-                    item[key] = curated[key]
-        result[cid] = item
+        result[cid] = merge_curated_memory(item, existing_characters.get(cid) or {})
 
     payload = {
         "version": 1,
