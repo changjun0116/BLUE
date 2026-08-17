@@ -1812,6 +1812,22 @@ class SpeechContractTests(unittest.TestCase):
                 else:
                     self.assertIn("평소 반말을 쓰고", self.characters[cid])
 
+    def test_the_sensei_card_gives_the_model_nothing_to_speak_with(self):
+        """선생의 대사는 사용자가 쓴다. 카드에 표본이 있으면 모델이 사칭한다.
+
+        `## 말투` 절이 있으면 모델은 채울 자리가 있다고 읽고, 인용된 선생 대사는
+        그대로 말투 표본이 된다. 실제로 `이 위치에서라면 이오리의 다리가 더 잘
+        보이거든`, `반드시 그게 지금일 필요는 없잖아?` 가 카드에 있었다.
+        학생이 선생에 대해 하는 말은 학생의 대사이므로 남긴다.
+        """
+        card = self.characters["sensei"]
+        self.assertNotIn("**말투**", card)
+        self.assertNotIn("말투 규칙", card)
+        self.assertNotIn("말버릇", card)
+        source = (ROOT / "src/20-characters/shale/sensei.md").read_text(encoding="utf-8")
+        self.assertNotIn("## 말투", source)
+        self.assertNotIn("speech:", source)
+
     def test_no_card_prints_an_untranslated_speech_enum(self):
         for cid, card in self.characters.items():
             for enum in ("formal", "informal", "polite",
