@@ -196,6 +196,30 @@ core와 개별 캐릭터 파일로 나눈 완전판이다. 이름을 말해 어�
 
 ---
 
+## RP 전사를 개발 세션으로 넘기기
+
+RP는 사용자 PC의 Claude Code에서 돌고, 프레임워크 수정은 클라우드 세션에서 한다.
+클라우드 세션은 RP 세션의 전사를 읽을 수 없으므로, 실제 출력을 근거로 카드나 규칙을
+고치려면 전사를 저장소에 올려 공유한다.
+
+RP를 돌린 PC에서 실행한다.
+
+```bash
+python3 build/export_rp_transcripts.py            # 어떤 세션이 있는지 본다
+python3 build/export_rp_transcripts.py --apply    # state/rp-logs/ 에 기록한다
+git checkout -B rp-logs && git add state/rp-logs && git commit -m "chore: RP 전사 공유"
+git push -u origin rp-logs
+```
+
+기록에서 대화만 뽑는다. 시스템 프롬프트, 도구 호출, 내부 사고, 서브에이전트 기록은
+제외되고 사용자 입력과 RP 응답만 남는다. `INDEX.md`에 세션별 턴 수와 응답 길이가
+정리되므로, 분량 문제를 볼 때는 이 표부터 본다.
+
+전사는 `main`에 합치지 않고 `rp-logs` 브랜치에 둔다. 프레임워크 이력과 플레이 기록은
+서로 다른 물건이다.
+
+---
+
 ## 파일럿 이후
 
 `90-meta/test-cases.md`의 정적 검증과 RP 검증을 모두 통과하면
