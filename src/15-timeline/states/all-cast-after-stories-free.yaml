@@ -436,6 +436,8 @@ knowledge_overrides:
     - colour_exists
     - shiroko_terror_identity
     - aru_debt_secret
+    - kisaki_kiki_disguise
+    - shun_shuering_identity
   facts:
     yume_death:
       add_include: [teacher, hina]

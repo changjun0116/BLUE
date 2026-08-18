@@ -141,6 +141,24 @@ facts:
       migrated_from: { file: legacy.main, section: "[암약세력]" }
       canon_sources: []
 
+  kisaki_kiki_disguise:
+    label: "키사키가 매화원 원생 `키키`로 변장해 산해경을 암행한다"
+    visibility: { level: restricted }
+    exceptions:
+      include: [kisaki, rumi, shun]
+    canon_status: official
+    provenance:
+      canon_sources: [ba.relationship, ba.event]
+
+  shun_shuering_identity:
+    label: "매화원 원생 `슈에링`이 어려진 슌 본인이다"
+    visibility: { level: restricted }
+    exceptions:
+      include: [shun, saya, kisaki]
+    canon_status: official
+    provenance:
+      canon_sources: [ba.event]
+
   students_are_divine:
     label: "학생들의 정체가 과거 신앙의 존재 또는 그 화신이다"
     visibility: { level: restricted }
