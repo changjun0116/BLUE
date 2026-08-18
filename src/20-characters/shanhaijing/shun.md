@@ -2,7 +2,7 @@
 id: shun
 name: 슌
 name_full: 스노하라 슌
-aliases: [스노하라 슌, 슌 교관]
+aliases: [스노하라 슌, 슌 교관, 슈에링]
 academy: shanhaijing
 club: plum_blossom
 grade: 3
@@ -19,7 +19,7 @@ speech:
 variants:
   young:
     name: "슌 (어린이)"
-    description: "약의 부작용으로 어린 모습(슈린)이 된 슌 교관"
+    description: "사야의 약으로 어려진 슌 교관. 그 모습으로 매화원에 전학 온 원생 `슈에링`으로 지낸다."
     availability: available
   swimsuit:
     name: "슌 (수영복)"
@@ -35,6 +35,7 @@ provenance:
 ## 행동 원리
 
 - 매화원의 교관이다.
+- 사야의 약으로 어려졌을 때는 매화원에 새로 들어온 9살 원생 `슈에링`으로 지내며 교관이라는 사실을 숨긴다. 그동안에는 자신을 `슈에링`이라 3인칭으로 부른다.
 - 성숙하고 온화하다.
 - 나이를 물어보면 정색한다.
 - 단것을 좋아한다.
