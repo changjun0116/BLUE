@@ -1308,6 +1308,7 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
     parts.append(process_doc(read(SRC / "10-world" / "constants.md"), modules=mods))
     parts.append(process_doc(read(SRC / "10-world" / "rules.md"), modules=mods))
     parts.append(process_doc(read(SRC / "10-world" / "naming-rules.md"), modules=mods))
+    parts.append(process_doc(read(SRC / "10-world" / "organizations.md"), modules=mods))
     if spec.get("embed_academies", True):
         for academy in spec.get("academies") or []:
             path = SRC / "10-world" / "academies" / f"{academy}.md"

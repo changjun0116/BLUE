@@ -2240,6 +2240,70 @@ class CorpusAttributionTests(unittest.TestCase):
                 return True
         return False
 
+class CanonicalNameTests(unittest.TestCase):
+    """`고유 명칭` 절이 학원 문서와 코퍼스에서 떠내려가지 않게 잡는다.
+
+    RP 중에 게헨나 선도부가 `풍기위원회`로 나온 적이 있다. 이것은 없는 것을
+    지어낸 것이 아니라 다른 언어판의 실제 이름을 자신 있게 떠올린 것이라,
+    `모르는 것을 채워 넣지 않는다` 계열의 금지가 전부 비껴간다. 방아쇠가
+    당겨지려면 모델이 스스로 의심해야 하는데 이 경우에는 의심하지 않는다.
+
+    그래서 정답을 항상 로드되는 자리에 두는 쪽으로 갔다. 표가 학원 문서와
+    어긋나거나, 피해야 할 표기로 적어 둔 말이 실은 공식이었다면 그 자리는
+    정답이 아니라 오답을 심는 자리가 된다. 두 방향을 모두 확인한다.
+    """
+
+    DOC = ROOT / "src" / "10-world" / "organizations.md"
+    ACADEMIES = ROOT / "src" / "10-world" / "academies"
+    CORPUS = ROOT / "corpus" / "official_dialogue"
+
+    @classmethod
+    def setUpClass(cls):
+        cls.text = cls.DOC.read_text(encoding="utf-8")
+        cls.titles = {}
+        for path in sorted(cls.ACADEMIES.glob("*.md")):
+            head = path.read_text(encoding="utf-8").splitlines()[0]
+            cls.titles[head.lstrip("# ").split("(")[0].strip()] = path
+
+    def rows(self):
+        """`- **학원명**: 조직 · 조직` 줄을 (학원 문서, 학원명, 조직명) 으로 편다."""
+        for line in self.text.splitlines():
+            m = re.match(r"^- \*\*(.+?)\*\*:\s*(.+)$", line)
+            if not m:
+                continue
+            academy, names = m.group(1).strip(), m.group(2)
+            path = self.titles.get(academy)
+            self.assertIsNotNone(path, f"학원 문서를 못 찾음: {academy}")
+            for name in (n.strip() for n in names.split("·")):
+                yield path, academy, name
+
+    def test_every_listed_organisation_exists_in_its_academy_document(self):
+        missing = []
+        for path, academy, name in self.rows():
+            if name not in path.read_text(encoding="utf-8"):
+                missing.append(f"{academy}/{name}")
+        self.assertEqual(missing, [], f"학원 문서에 없는 이름: {missing}")
+
+    def test_names_to_avoid_never_appear_in_the_official_corpus(self):
+        avoid = [a.strip() for a in
+                 re.findall(r"^\| ([^|]+?) \| ", self.text, re.M)]
+        avoid = [a for a in avoid if a != "쓰지 않는다"]
+        self.assertGreaterEqual(len(avoid), 5)
+        blob = "\n".join(
+            f.read_text(encoding="utf-8", errors="replace")
+            for f in self.CORPUS.rglob("*.txt"))
+        wrong = [a for a in avoid if a in blob]
+        self.assertEqual(
+            wrong, [], f"공식 대사에 실제로 나오는데 금지어로 적혀 있다: {wrong}")
+
+    def test_the_section_does_not_replace_reading_the_academy_document(self):
+        """이름만 담았다는 사실을 절 자체가 밝혀야 한다.
+
+        조직 목록이 core 에 생기면 학원 문서를 이미 읽은 셈이라고 넘겨짚기
+        쉽다. 지역·시설은 여전히 core 에 없으므로 그 착각이 그대로 손실이다.
+        """
+        self.assertIn("이름을 안다는 이유로 학원 문서 열람을 건너뛰지 않는다",
+                      self.text)
 
 if __name__ == "__main__":
     unittest.main()
