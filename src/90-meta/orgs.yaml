@@ -18,7 +18,7 @@ academies:
   odyssey:     { name: 오디세이아 해양학원, short: 오디세이아 }
   wildhunt:    { name: 와일드헌트 예술학원, short: 와일드헌트 }
   chronos:     { name: 크로노스 학원, short: 크로노스 }
-  gsc:         { name: 연방학생회, short: 총학생회 }
+  gsc:         { name: 총학생회, short: 총학생회 }
   independent: { name: 키보토스 독립 학생, short: 독립 학생 }
   shale:       { name: 연방수사동아리 샬레, short: 샬레 }
   chroma:      { name: 색채, short: 색채 }
