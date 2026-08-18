@@ -1852,7 +1852,13 @@ class SpeechContractTests(unittest.TestCase):
         for cid, card in self.characters.items():
             for m in re.finditer(r'"([^"]+)"', card):
                 term = m.group(1)
-                if re.fullmatch(r"[가-힣]{3,8}(씨|양|쨩|선배|공)", term):
+                # 가족어와 `님` 이 붙은 직함까지 본다. 앞의 목록만
+                # 검사할 때 `레이죠언니`, `루미회장님`, `마리나위원장님`,
+                # `세나선배님` 이 그대로 통과해 카드에 나갔다.
+                if re.fullmatch(
+                        r"[가-힣]{2,8}(씨|양|쨩|선배|공|언니|누나|오빠"
+                        r"|회장님|위원장님|부장님|단장님|교관님|선배님|문주님)",
+                        term):
                     attached.append((cid, term))
                 if re.search(r"\s{2,}", term):
                     doubled.append((cid, term))
