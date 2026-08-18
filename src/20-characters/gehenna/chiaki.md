@@ -13,16 +13,13 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: haeyo
   self_ref: 저
   markers:
-  - 대박!
   - 선생님!
-  - 진짜요?
   - 특종
-  - 빨리요!
   sources:
   - ba.voice.ko
 image_situations:
@@ -106,14 +103,6 @@ card_tier: full
 > 치아키: 이건 반드시 기록해야만 한다고 저, 모토미야 치아키! 만마전의 서기로서 책임감이 불을 뿜기 시작……!
 > 치아키: 자자! 마코토 선배도! 이부키도 치-즈!
 > 이부키: 치~즈~
-
-## 관계 운용
-
-- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.
-
-- **탄가 이부키**: 이부키를 극도로 귀여워하여, 이부키의 사진을 찍거나 굿즈(브로마이드 등)를 만드는 데 진심을 다한다.
-- **하누마 마코토**: 마코토의 엉뚱한 기행이나 바보 같은 짓을 말리기는커녕, 훌륭한 특종이나 사진 소재로 삼으며 적극적으로 기록한다.
-- **선생님**: 가장 훌륭한 인터뷰 대상이자 특종의 원천으로 여기며, 늘 특종을 노리고 친근하게 다가간다.
 
 ## 연기 시 주의
 

@@ -1,0 +1,115 @@
+# 인게임 프로필 참조표
+#
+# 키와 취미는 인게임 프로필 항목이라 corpus/official_dialogue/ 로는 확인도
+# 반박도 되지 않는다. 그 코퍼스는 인물이 말한 것만 담기 때문이다. 그래서
+# 나무위키 문서에서 옮겨 적되, 근거의 성격이 다르다는 것을 남겨 둔다.
+#
+# 카드에는 수치를 쓰지 않는다. src/20-characters/_schema.md 와 CLAUDE.md 5항이
+# 외형에 대략적인 체격만 간결하게 쓰도록 정하고 있고, RP 에서 실제로 쓰이는
+# 것도 `152cm` 가 아니라 `또래보다 작다` 쪽이다. 수치는 카드끼리 어긋났을 때
+# 판정하는 용도로만 둔다 - 츠쿠요의 키가 170 과 180 으로 충돌했을 때 어느
+# 쪽도 코퍼스에 없어서 판정이 불가능했던 일이 있었다.
+#
+# 게임개발부는 전원이 또래보다 작다. 모모이 143, 미도리 143, 유즈 150,
+# 아리스 152, 케이 152 로 다섯 명 모두 중앙값 아래이고, 위아래로 가장
+# 작은 축인 143 이 둘이나 있다. 부 전체의 체구가 캐릭터성인 셈이라, 카드의
+# 외형에 `작고` 가 빠지면 그 집단 인상이 무너진다. 실제로 아리스만 빠져
+# 있어서 채워 넣었다.
+
+version: 1
+source: ref.fanwiki           # 나무위키 인물 문서의 프로필 표
+collected: 2026-08-16       # 2차 수집(21명 추가)도 같은 날이다.
+note: 생일은 RP 에서 쓰지 않기로 하여 옮기지 않았다.
+
+# 확인된 키의 중앙값은 157cm 다(86명 기준, 142~179). 카드의 `작고`/`키가 크고` 표현이 이 값을
+# 기준으로 실제 수치와 어긋나지 않는지 확인할 때 쓴다.
+median_height_cm: 157
+
+characters:
+  airi:       { height_cm: 160, hobbies: [디저트 가게 탐색, 티파티] }
+  akari:      { height_cm: 167, hobbies: [많이 먹기] }
+  ako:        { height_cm: 165, hobbies: [히나] }
+  alice:      { height_cm: 152, hobbies: ["게임 (RPG)"] }
+  aru:        { height_cm: 160, hobbies: [경영 공부] }
+  asuna:      { height_cm: 167, hobbies: [습격] }
+  atsuko:     { height_cm: 158, hobbies: [꽃 손질] }
+  ayane:      { height_cm: 153, hobbies: [가계부 쓰기, 골동품 수집] }
+  azusa:      { height_cm: 149, hobbies: [] }
+  chihiro:    { height_cm: 160, hobbies: ["전자제품 쇼핑"] }
+  chinatsu:   { height_cm: 159, hobbies: [철학서적 읽기] }
+  chise:      { height_cm: 159, hobbies: [하이쿠 짓기] }
+  eimi:       { height_cm: 167, hobbies: ["멍 때리기", "음악 듣기"] }
+  fuuka:      { height_cm: 159, hobbies: [요리하기, "도시락 싸기"] }
+  hanae:      { height_cm: 150, hobbies: [춤추기, 치어리딩] }
+  hanako:     { height_cm: 161, hobbies: [산책] }
+  hare:       { height_cm: 153, hobbies: [게임, "영화 감상"] }
+  haruka:     { height_cm: 157, hobbies: [잡초 가꾸기] }
+  haruna:     { height_cm: 163, hobbies: [맛집 탐방, 미식 리스트 작성] }
+  hasumi:     { height_cm: 179, hobbies: [독서, "사람 관찰"] }
+  hibiki:     { height_cm: 154, hobbies: [쇼핑, 코스프레] }
+  hifumi:     { height_cm: 158, hobbies: [페로로 굿즈 수집, 쇼핑, 이야기 들어주기] }
+  himari:     { height_cm: 162, hobbies: ["오늘의 운세 보기", "오컬트 전반"] }
+  hina:       { height_cm: 142, hobbies: [수면, 휴식] }
+  hinata:     { height_cm: 166, hobbies: [기도, 정리정돈] }
+  hiyori:     { height_cm: 155, hobbies: [잡지 수집] }
+  hoshino:    { height_cm: 145, hobbies: [낮잠, 빈둥대기] }
+  ichika:     { height_cm: 163, hobbies: ["남 돕기", "이것저것 도전해 보는 중"] }
+  iori:       { height_cm: 157, hobbies: [순찰, 매도하기] }
+  izumi:      { height_cm: 161, hobbies: ["괴식 만들기", "괴식 먹기"] }
+  izuna:      { height_cm: 155, hobbies: [두루마리 인법 공부, 주군 호위 하기] }
+  junko:      { height_cm: 149, hobbies: [맛집 탐방] }
+  juri:       { height_cm: 170, hobbies: ["요리 연구"] }
+  kaho:       { height_cm: 173, hobbies: ["백귀야행 문화 홍보", "백귀야행 굿즈 수집"] }
+  kanna:      { height_cm: 166, hobbies: [독서, "영화 감상 (추리물)"] }
+  kasumi:     { height_cm: 148, hobbies: [폭파, 온천개발] }
+  kayoko:     { height_cm: 157, hobbies: [음악 CD 수집] }
+  kazusa:     { height_cm: 155, hobbies: ["「평범하게」 디저트 먹기"] }
+  kei:        { height_cm: 152, hobbies: [아리스 돌보기, 꾸미기, "게임(부정 중)"] }
+  kikyou:     { height_cm: 160, hobbies: [실뜨기, 병법서 읽기, 햇볕 쬐기] }
+  kisaki:     { height_cm: 142, hobbies: [다도, 밀행] }
+  koharu:     { height_cm: 148, hobbies: [망상, 공상, 야한 잡지 수집] }
+  kotama:     { height_cm: 158, hobbies: [무선 통신, 도청] }
+  kotori:     { height_cm: 151, hobbies: [수다] }
+  koyuki:     { height_cm: 149, hobbies: [운 시험하기, 탈출] }
+  kurumi:     { height_cm: 151, hobbies: ["스티커 수집", 청소] }
+  maki:       { height_cm: 149, hobbies: [그래피티, 게임] }
+  makoto:     { height_cm: 169, hobbies: [계략, 음모 꾸미기, 이부키 랑 놀아주기] }
+  mari:       { height_cm: 151, hobbies: [기도, 사색] }
+  mashiro:    { height_cm: 155, hobbies: [높은 곳 올라가기, 관찰일기 쓰기] }
+  midori:     { height_cm: 143, hobbies: [그림 그리기] }
+  mika:       { height_cm: 157, hobbies: ["수다 떨기", "액세서리 수집"] }
+  mine:       { height_cm: 168, hobbies: ["의료용품 수집"] }
+  misaki:     { height_cm: 163, hobbies: [혼자 지내는 것] }
+  miyako:     { height_cm: 156, hobbies: ["동물 비디오 감상"] }
+  miyu:       { height_cm: 149, hobbies: [망상, 현실도피, "조약돌 모으기"] }
+  moe:        { height_cm: 163, hobbies: [불꽃놀이] }
+  momoi:      { height_cm: 143, hobbies: [게임] }
+  mutsuki:    { height_cm: 144, hobbies: [폭탄 수집] }
+  nagisa:     { height_cm: 160, hobbies: ["찻잎 수집", "과자 만들기", "정원 손질"] }
+  natsu:      { height_cm: 152, hobbies: [로맨틱한 것, 사색] }
+  niko:       { height_cm: 160, hobbies: [요리] }
+  niya:       { height_cm: 166, hobbies: ["후배들 귀여워해 주기", "음모 꾸미기"] }
+  noa:        { height_cm: 161, hobbies: [독서, 암송] }
+  nodoka:     { height_cm: 147, hobbies: [천체 관찰, 관음] }
+  nonomi:     { height_cm: 160, hobbies: [쇼핑] }
+  otogi:      { height_cm: 150, hobbies: ["퍼즐 풀이", 공상] }
+  rin:        { height_cm: null, hobbies: [] }
+  saki:       { height_cm: 161, hobbies: ["총기 정비", 채집] }
+  sakurako:   { height_cm: 160, hobbies: [기도] }
+  saori:      { height_cm: 167, hobbies: [] }
+  seia:       { height_cm: 149, hobbies: ["수수께끼 풀기", 독서] }
+  sena:       { height_cm: 155, hobbies: [대기, 약품 정비] }
+  serika:     { height_cm: 153, hobbies: [저금, 아르바이트] }
+  serina:     { height_cm: 156, hobbies: ["환자 간호", 봉사활동] }
+  shigure:    { height_cm: 156, hobbies: ["음료 제조"] }
+  shimiko:    { height_cm: 157, hobbies: [독서, "책갈피 만들기"] }
+  shiroko:    { height_cm: 156, hobbies: [조깅, 체력 단련, 사이클 라이딩] }
+  shizuko:    { height_cm: 153, hobbies: [귀여운 접객, 아이돌 펀치] }
+  tsurugi:    { height_cm: 162, hobbies: [영화 보기, 연애소설 읽기] }
+  ui:         { height_cm: 165, hobbies: [독서, 책 관리, 고서 연구] }
+  utaha:      { height_cm: 162, hobbies: [발명, 수리] }
+  wakamo:     { height_cm: 161, hobbies: [파괴, 약탈] }
+  yoshimi:    { height_cm: 146, hobbies: [이벤트 참가, 한정판 디저트 수집] }
+  yukino:     { height_cm: 167, hobbies: [] }
+  yuuka:      { height_cm: 156, hobbies: [계산] }
+  yuzu:       { height_cm: 150, hobbies: [게임 제작] }

@@ -2,10 +2,6 @@ version: 1
 academy: shanhaijing
 
 relations:
-  - between: [kisaki, sensei]
-    summary: "선생은 사야와 함께 키사키의 병약함을 맡은 비밀의 상대다. 키사키는 약한 모습과 잠을 맡기고 약향과 휴식으로 돌봄을 되돌린다."
-    canon_status: official
-
   - between: [kisaki, mina]
     summary: "현룡문 문주와 충성심 강한 호위. 미나는 키사키의 안전을 최우선으로 둔다."
     canon_status: official
@@ -67,3 +63,15 @@ naming_between:
     note: "첫 사적 대면에서는 아래 호칭을 사용한다. 관계가 이어진 뒤에는 문맥에 따라 더 짧게 부를 수 있다."
     confidence: contextual
 
+# 짝별 말투 예외 (생성물).
+# 공식 대사에서 상대를 특정할 수 있는 줄만 세었다. 카드의 speech 기본값과
+# 다른 상대만 적는다. 괄호는 존댓말:반말 줄 수.
+register_between:
+  - subject: kai
+    forms: {yukari: 존댓말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). yukari 5:0"
+    confidence: high
+  - subject: kokona
+    forms: {shun: 반말}
+    note: "공식 대사 코퍼스 직접 관측(존댓:반말). shun 0:5"
+    confidence: high

@@ -517,7 +517,7 @@ def normalize_card(
         "낮추지 않는다. 과장된 2차 창작 밈만 분리하고 그 바탕이 된 공식 개성은 보존한다."
     )
     no_sample = (
-        "- 현재 공식 대사 코퍼스에 이 인물의 발화 표본이 없다. frontmatter의 말버릇과 "
+        "- 이 인물이 실제로 말하는 공식 장면이 아직 확인되지 않았다. 말버릇과 "
         "본문 설명은 잠정값으로 다루고, 근거 없는 고정 대사나 새로운 기행을 만들어 내지 않는다."
     )
     caution = [line for line in caution if line not in {preservation, no_sample}]

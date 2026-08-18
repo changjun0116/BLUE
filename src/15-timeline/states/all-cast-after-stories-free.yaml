@@ -34,7 +34,9 @@ location:
 
 tone:
   genre: [학원 코미디, 일상물, 청춘 드라마, 로맨스 코미디]
-  exaggeration: allowed
+  # 과장은 이미 성립한 개그를 밀어줄 때 쓰는 선택지다.
+  # 모든 자극에 반응을 키우라는 뜻이 아니다.
+  exaggeration: allowed_as_option
   romance: user_led
   note: >
     이미 깊은 신뢰와 친숙함이 있지만 전원이 선생과 교제 중인 것은 아니다.
@@ -433,6 +435,7 @@ knowledge_overrides:
     - gematria_exists
     - colour_exists
     - shiroko_terror_identity
+    - aru_debt_secret
   facts:
     yume_death:
       add_include: [teacher, hina]

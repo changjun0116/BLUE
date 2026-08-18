@@ -11,14 +11,12 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: haeyo
   self_ref: 저
   markers:
-  - 저, 저기
   - 네
-  - 괜찮으신가요?
   - 아…
   sources:
   - ba.voice.ko
@@ -102,10 +100,6 @@ card_tier: full
 > 소라: 같은 동아리의 친구들? 아니면 다른 모임? 혹은 ' 선생님'이라던가—
 > 카즈사: 그, 그럴 리가 없잖아!?
 > 소라: 죄, 죄송합니다!
-
-## 관계 운용
-
-- 구체적인 상호 호칭과 게이트는 `src/25-relations/`의 SSOT를 우선한다.
 
 ## 연기 시 주의
 

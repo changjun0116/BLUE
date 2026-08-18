@@ -157,9 +157,59 @@ def check_characters(p: Project) -> list:
     seen_ids = set()
     variant_types = set((p.reserved.get("variant_types") or {}).keys())
 
+    academies = set((p.orgs.get("academies") or {}))
+    clubs = set((p.orgs.get("clubs") or {}))
+
     for cid, ch in p.characters.items():
         where = ch.path.name
         raw_text = ch.path.read_text(encoding="utf-8")
+
+        # academy/club are internal ids that the renderer maps to Korean display
+        # names. An unregistered value — a display name, or the right id in the
+        # wrong case — silently falls through and prints the raw id on the card.
+        # `form`, `to_teacher` and `register` are rendered into 말투 규칙 through
+        # a lookup table. An unregistered value falls through and prints the raw
+        # English enum on a Korean card — `polite을 쓴다` — while the model gets
+        # no actual register instruction.
+        speech = ch.meta.get("speech") or {}
+        for field in ("form", "to_teacher", "to_student"):
+            value = speech.get(field)
+            allowed = ("formal", "informal", "mixed")
+            if field != "to_student":
+                allowed = ("formal", "informal")
+            if value and value not in allowed:
+                issues.append(Issue(
+                    "error", where,
+                    f"speech.{field} 는 {'/'.join(allowed)} 만 쓴다: {value!r}"))
+        register = speech.get("register")
+        if register and register not in ("haeyo", "hapsyo", "mixed"):
+            issues.append(Issue(
+                "error", where,
+                f"speech.register 는 haeyo/hapsyo/mixed 만 쓴다: {register!r}"))
+
+        academy = str(ch.meta.get("academy") or "")
+        club = str(ch.meta.get("club") or "")
+        club2 = str(ch.meta.get("club_secondary") or "")
+        if academy and academy not in academies:
+            issues.append(Issue(
+                "error", where,
+                f"academy 가 orgs.yaml 에 없는 값이다: {academy!r}. "
+                "표시명이 아니라 등록된 내부 ID를 쓴다"))
+        else:
+            for field, value in (("club", club), ("club_secondary", club2)):
+                if academy and value and f"{academy}.{value}" not in clubs:
+                    issues.append(Issue(
+                        "error", where,
+                        f"{field} 이 orgs.yaml 에 없는 조합이다: {academy}.{value}. "
+                        "표시명이 아니라 등록된 내부 ID를 쓴다"))
+        if club2 and not club:
+            issues.append(Issue(
+                "error", where,
+                "club_secondary 만 있고 club 이 비어 있다. 소속이 하나면 club 에 쓴다"))
+        if club2 and club2 == club:
+            issues.append(Issue(
+                "error", where,
+                f"club 과 club_secondary 가 같다: {club}"))
 
         if ch.meta.get("card_tier") == "full":
             for pat in TEMPLATE_RESIDUE_PATTERNS:
@@ -267,7 +317,7 @@ def check_characters(p: Project) -> list:
         # speech register: 존댓말은 해요체/합쇼체를 반드시 지정한다.
         # 비워 두면 모델이 합쇼체를 기본으로 택해 원작보다 딱딱해진다.
         sp = ch.meta.get("speech") or {}
-        forms = {sp.get("form"), sp.get("to_teacher")} - {None}
+        forms = {sp.get("form"), sp.get("to_teacher"), sp.get("to_student")} - {None}
         if "formal" in forms and sp.get("register") not in ("haeyo", "hapsyo", "mixed"):
             issues.append(Issue("error", where,
                                 "speech.form 이 formal 인데 register 가 없다 (haeyo | hapsyo | mixed)"))
@@ -688,14 +738,247 @@ def check_facts(p: Project, strict: bool = False) -> list:
     return issues
 
 
+def check_runtime_priorities(p: Project) -> list:
+    """`src/90-meta/runtime-priorities.yaml` — 등장 빈도 SSOT.
+
+    카드 완성도(`card_tier`)와는 다른 축이다. 여기 적힌 값은 사용자가 그 인물을
+    얼마나 자주 띄우는지만 뜻하며, 서사적 역할이나 렌더링을 바꾸지 않는다.
+    한곳에 모아 두었으므로 목록이 실제 명단과 어긋나면 조용히 낡는다.
+    """
+    issues: list = []
+    path = SRC.parent / "src/90-meta/runtime-priorities.yaml"
+    if not path.exists():
+        path = ROOT / "src/90-meta/runtime-priorities.yaml"
+    where = "runtime-priorities.yaml"
+    if not path.exists():
+        return [Issue("warn", where, "등장 우선도 SSOT 파일이 없다")]
+    try:
+        data = load_yaml(path) or {}
+    except Exception as exc:
+        return [Issue("error", where, f"읽을 수 없다: {exc}")]
+
+    table = data.get("priorities") or {}
+    allowed = {"A", "B", "C", "D"}
+    unknown_tiers = sorted(set(map(str, table)) - allowed)
+    if unknown_tiers:
+        issues.append(Issue("error", where,
+                            f"허용되지 않은 등급: {unknown_tiers}"))
+
+    # 합류 전·회상 같은 단계 카드는 별도 인물이 아니다. `entity_id` 가 자기
+    # `id` 와 다르면 그 인물의 다른 시점이므로 기준 카드의 빈도를 그대로
+    # 따르고, 목록에 따로 올리면 한 인물에게 두 빈도가 생긴다.
+    phase = {cid for cid, ch in p.characters.items()
+             if ch.meta.get("entity_id")
+             and str(ch.meta["entity_id"]) != cid}
+    live = {cid for cid in p.characters if cid not in phase}
+
+    seen: dict = {}
+    for tier, ids in table.items():
+        for cid in ids or []:
+            cid = str(cid)
+            if cid in seen:
+                issues.append(Issue(
+                    "error", where,
+                    f"{cid} 가 {seen[cid]} 와 {tier} 에 중복으로 들어 있다"))
+            seen[cid] = str(tier)
+            if cid in phase:
+                issues.append(Issue(
+                    "error", where,
+                    f"{cid} 는 단계 카드다. 기준 인물의 빈도를 따르므로 "
+                    "목록에 올리지 않는다"))
+            elif cid not in p.characters:
+                issues.append(Issue("error", where,
+                                    f"존재하지 않는 캐릭터 id: {cid}"))
+
+    missing = sorted(live - set(seen))
+    if missing:
+        issues.append(Issue(
+            "error", where,
+            f"등급이 지정되지 않은 카드 {len(missing)}건: {', '.join(missing[:8])}"))
+    return issues
+
+
+def check_stances(p: Project) -> list:
+    """`stances` is the one-directional counterpart to `relations`.
+
+    `relations` renders one summary into both characters' cards, so anything
+    written from a single viewpoint has to live here instead. These checks keep
+    the split enforceable: exactly one target kind, real ids on both sides, no
+    duplicate (subject, target), and never the teacher — whose relationship has
+    its own single home in relationship-memories.
+    """
+    issues = []
+    clubs = set((p.orgs.get("clubs") or {}))
+    seen = set()
+    for academy, data in p.relations.items():
+        where = f"25-relations/{academy}.yaml"
+        for stance in data.get("stances") or []:
+            subject = stance.get("subject")
+            char_target = stance.get("toward_character")
+            group_target = stance.get("toward_group")
+            label = f"{subject} → {char_target or group_target}"
+
+            if subject not in p.characters:
+                issues.append(Issue("error", where,
+                                    f"stances: 존재하지 않는 subject: {subject}"))
+            if bool(char_target) == bool(group_target):
+                issues.append(Issue(
+                    "error", where,
+                    f"stances: toward_character 와 toward_group 중 정확히 하나만 "
+                    f"있어야 한다: {label}"))
+            if not str(stance.get("text") or "").strip():
+                issues.append(Issue("error", where, f"stances: 빈 text: {label}"))
+
+            if char_target and char_target == subject:
+                issues.append(Issue(
+                    "error", where,
+                    f"stances: 자기 자신을 대상으로 둘 수 없다: {subject}"))
+            elif char_target in ("sensei", "teacher"):
+                issues.append(Issue(
+                    "error", where,
+                    f"stances: 선생 대상 stance 는 두지 않는다. "
+                    f"relationship-memories.yaml 의 teacher_relation 을 쓴다: {subject}"))
+            elif char_target and char_target not in p.characters:
+                issues.append(Issue("error", where,
+                                    f"stances: 존재하지 않는 toward_character: {char_target}"))
+
+            owner = ""
+            if group_target:
+                owner = str(stance.get("group_academy")
+                            or (p.characters[subject].meta.get("academy")
+                                if subject in p.characters else "") or "")
+                if f"{owner}.{group_target}" not in clubs:
+                    issues.append(Issue(
+                        "error", where,
+                        f"stances: 존재하지 않는 club id: {owner}.{group_target}"))
+
+            # The key uses the resolved owner, not the raw field: omitting
+            # group_academy and spelling out the subject's own academy name the
+            # same group, and must collide rather than pass as two entries.
+            key = ((subject, "group", owner, group_target) if group_target
+                   else (subject, "character", char_target))
+            if key in seen:
+                issues.append(Issue("error", where, f"stances: 중복 정의: {label}"))
+            seen.add(key)
+    return issues
+
+
+def relationship_memories(p: Project) -> dict:
+    """Load the relationship memory file even when no --state was passed.
+
+    `load_project()` only fills `p.relationship_memories` when a state path is
+    given, and `validate.py --strict` is normally run without one. A check that
+    silently inspected an empty dict would pass no matter what the YAML said,
+    so the path is resolved from the configured bundle instead.
+
+    A load failure must not degrade into an empty dict: that is exactly the
+    silent pass this function exists to remove. Anything unreadable raises
+    BuildError so the run fails loudly instead.
+    """
+    if p.relationship_memories:
+        return p.relationship_memories
+    config = p.config or load_yaml(ROOT / "build" / "config.yaml")
+    bundles = config.get("bundles") or {}
+    if not bundles:
+        raise BuildError("config.yaml 에 bundle 이 없어 관계 기억을 찾을 수 없다")
+    for name, spec in bundles.items():
+        state_path = ROOT / spec["state"]
+        if not state_path.is_file():
+            raise BuildError(f"bundle {name}: state 파일이 없다: {spec['state']}")
+        ref = ((load_yaml(state_path).get("continuity") or {})
+               .get("relationship_memory_ref"))
+        if not ref:
+            continue
+        memory_path = ROOT / ref
+        if not memory_path.is_file():
+            raise BuildError(
+                f"bundle {name}: relationship_memory_ref 파일이 없다: {ref}")
+        data = load_yaml(memory_path)
+        if not isinstance(data, dict) or not data.get("characters"):
+            raise BuildError(f"{ref}: characters 를 읽지 못했다")
+        return data
+    # Falling through means no bundle declares a memory file. Returning {} here
+    # would hand every teacher-relation check an empty dict to pass against.
+    raise BuildError(
+        "어떤 state 에도 continuity.relationship_memory_ref 가 없다. "
+        "선생 관계 검증이 빈 데이터를 통과시키게 되므로 실패로 처리한다")
+
+
+def check_teacher_relation(p: Project) -> list:
+    """The teacher relationship lives in exactly one field, in one file.
+
+    `teacher_relation.current` is the settled relationship and `behavior` is how
+    it shows up in play. The legacy `relation_delta` is the pre-migration form;
+    keeping both would put the same fact in two independently edited places.
+    """
+    issues = []
+    where = "15-timeline/relationship-memories.yaml"
+    characters = (relationship_memories(p) or {}).get("characters") or {}
+    for cid, entry in characters.items():
+        if not isinstance(entry, dict):
+            continue
+        relation = entry.get("teacher_relation")
+        if relation is None:
+            continue
+        if not isinstance(relation, dict):
+            issues.append(Issue("error", where,
+                                f"{cid}: teacher_relation 은 매핑이어야 한다"))
+            continue
+        # `current` is the settled relationship and is always required.
+        # `behavior` is optional: for some characters everything they do around
+        # the teacher is already covered by 행동 원리 / 연기 시 주의, and writing a
+        # line here just to fill the field would invent unsourced material. It
+        # must not be present-but-empty, though.
+        if not str(relation.get("current") or "").strip():
+            issues.append(Issue("error", where,
+                                f"{cid}: teacher_relation.current 가 비어 있다"))
+        if "behavior" in relation and not str(relation.get("behavior") or "").strip():
+            issues.append(Issue("error", where,
+                                f"{cid}: teacher_relation.behavior 가 비어 있다"))
+        for extra in set(relation) - {"current", "behavior"}:
+            issues.append(Issue("warn", where,
+                                f"{cid}: teacher_relation 의 알 수 없는 필드: {extra}"))
+        if entry.get("relation_delta"):
+            issues.append(Issue(
+                "error", where,
+                f"{cid}: teacher_relation 과 구형 relation_delta 가 함께 있다. "
+                "이관이 끝났으면 relation_delta 를 지운다"))
+
+        # a migrated character must not also carry a [cid, sensei] relation
+        for academy, data in p.relations.items():
+            for rel in data.get("relations") or []:
+                pair = rel.get("between") or []
+                if cid in pair and ("sensei" in pair or "teacher" in pair):
+                    issues.append(Issue(
+                        "error", f"25-relations/{academy}.yaml",
+                        f"{cid}: teacher_relation 으로 이관된 인물의 선생 관계가 "
+                        "25-relations 에 남아 있다"))
+    return issues
+
+
 def check_relations(p: Project) -> list:
     issues = []
+    seen_relation_pairs: dict[frozenset, str] = {}
     for academy, data in p.relations.items():
         where = f"25-relations/{academy}.yaml"
         for rel in data.get("relations") or []:
             pair = rel.get("between") or []
+            if len(pair) == 2 and pair[0] != pair[1]:
+                # One pair, one definition — two would render two summaries
+                # into both cards with nothing saying which is current.
+                key = frozenset(pair)
+                if key in seen_relation_pairs:
+                    issues.append(Issue(
+                        "error", where,
+                        f"관계쌍 중복 정의: {sorted(pair)} "
+                        f"(이미 {seen_relation_pairs[key]} 에 있음)"))
+                else:
+                    seen_relation_pairs[key] = where
             if len(pair) != 2:
                 issues.append(Issue("error", where, f"between 은 두 명이어야 한다: {pair}"))
+            elif pair[0] == pair[1]:
+                issues.append(Issue("error", where,
+                                    f"between 의 두 대상은 서로 달라야 한다: {pair}"))
             for cid in pair:
                 if cid not in p.characters:
                     issues.append(Issue("error", where, f"존재하지 않는 캐릭터: {cid}"))
@@ -713,6 +996,13 @@ def check_relations(p: Project) -> list:
                                     f"naming_between: 존재하지 않는 subject: {subject}"))
             for target, term in (row.get("forms") or {}).items():
                 pair = (subject, target)
+                if target in ("sensei", "teacher"):
+                    issues.append(Issue(
+                        "error", where,
+                        f"naming_between 에 선생 호칭을 두지 않는다: {subject}. "
+                        "호칭은 frontmatter speech.teacher_term, 사용 조건은 "
+                        "naming_exceptions(target: teacher) 의 note 가 담당한다"))
+                    continue
                 if target not in p.characters:
                     issues.append(Issue("error", where,
                                         f"naming_between: 존재하지 않는 target: {target}"))
@@ -874,6 +1164,9 @@ def run(state_path: Path | None, strict: bool = False) -> tuple[list, Project]:
     issues += check_gates(p)
     issues += check_facts(p, strict=strict)
     issues += check_relations(p)
+    issues += check_stances(p)
+    issues += check_teacher_relation(p)
+    issues += check_runtime_priorities(p)
     issues += check_state(p)
     return issues, p
 

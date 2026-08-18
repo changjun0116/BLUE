@@ -23,12 +23,23 @@ def normalized(text: str) -> str:
 
 
 def dialogue_text(path: Path) -> str:
+    """Every spoken line in the file, in order, with the markers stripped.
+
+    Two formats appear. Most files label the speaker (`키쿄: …`). Eighteen
+    monologue-style episodes instead prefix the character's lines with `―` and
+    leave the teacher's in quotes, and they wrap one sentence over several
+    lines. Reading only the labelled format made real anchors look invented:
+    키쿄's `전력을 다해 응석을 부릴 테니, 각오하도록 해……. 후후.` is in the
+    file, split across two dashed lines.
+    """
     bodies: list[str] = []
     for raw in path.read_text(encoding="utf-8").splitlines():
         line = TAG_RE.sub("", raw).strip()
         match = SPEAKER_RE.match(line)
         if match:
             bodies.append(line[match.end():])
+        elif line[:1] in ("―", "—"):
+            bodies.append(line[1:].strip())
     return normalized(" ".join(bodies))
 
 

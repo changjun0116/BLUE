@@ -4,7 +4,7 @@ Claude Project와 ChatGPT Project에서 같은 실행 번들로 구동하는
 블루 아카이브 자유 RP 프레임워크.
 소스를 구조화해 관리하고, 빌드가 실행용 번들을 조립한다.
 
-현재 상태: **179개 네이티브 캐릭터·서사 단계 카드 / Day 1 / 아비도스 후기 / 전 캐릭터 후기 완전판 구축**
+현재 상태: **공식 스토리 완료 후 자유 RP용 단일 전체 캐릭터 번들 운영**
 
 ---
 
@@ -17,27 +17,23 @@ python3 -m pip install -r requirements.txt
 ```
 
 ```bash
-python3 build/validate.py --state src/15-timeline/states/abydos-day1.yaml
-python3 build/validate.py --state src/15-timeline/states/abydos-after-stories-peaceful.yaml
-python3 build/validate.py --state src/15-timeline/states/all-cast-after-stories-peaceful.yaml
-python3 build/build.py
+python build/validate.py --strict
+python build/build.py --bundle all-cast-after-stories-free
+python build/test_regressions.py
 ```
 
 RP용 AI에 BLUE 폴더 전체 읽기 권한을 주고, 원하는 시작점의 entrypoint
 **하나만** 활성 runtime으로 지정한다.
 
-- `dist/runtime/abydos-day1.md` — 선생 부임 1일차
-- `dist/runtime/abydos-after-stories-peaceful.md` — 아비도스 중심의 평화로운 후기
-- `dist/runtime/all-cast-after-stories-peaceful.md` — 현재 프로젝트의 네이티브 캐릭터 전원을
-  참조할 수 있는 메인·인연 스토리 완료 후기 완전판 entrypoint
+- `dist/runtime/all-cast-after-stories-free.md` — 공식 코퍼스의 메인·인연·이벤트·그룹·미니
+  스토리를 모두 겪은 현재 상태에서 전체 캐릭터를 참조하는 유일한 entrypoint
 
 분리 번들의 entrypoint는 같은 이름의 `-core.md`와 `-characters/` 디렉터리를
 가리킨다. AI는 core를 먼저 전부 읽고, 장면에 필요한 캐릭터 카드를 직접 찾는다.
 `src/20-characters/`의 원본은 세부 배경 참조용이며, 현재 `-characters/`에 빠진
 카드나 서사 단계는 해당 runtime에서 비활성으로 취급한다.
-실행 지침에는 루트의 `PROJECT_INSTRUCTIONS.md` 내용을 사용한다. 같은 대화에서
-두 runtime entrypoint를 동시에 활성화하지 않는다. 시작 시점과 게이트가 충돌해
-모델이 두 상태를 섞을 수 있다.
+RP 실행 지침에는 루트의 `PROJECT_INSTRUCTIONS.md`를 사용한다. 프로젝트 검토·개발을
+Claude와 진행할 때는 `CLAUDE.md`와 `CLAUDE_HANDOFF.md`를 먼저 읽힌다.
 
 `dist/project/`는 개발·검토용이며 runtime으로 활성화하지 않는다.
 AI가 폴더를 읽을 수 있어도 `FULL.md`를 상시 프롬프트처럼 읽히면 컨텍스트가
@@ -160,20 +156,20 @@ snapshot은 세션이 시작되는 순간부터 낡는다.
 
 ---
 
-## 평화로운 후기 캠페인
+## 스토리 완료 후 자유 캠페인
 
-`abydos-after-stories-peaceful`은 2026-07-30까지 공개된 스토리를 기준으로
-삼는 프로젝트 고유의 스냅샷이다. 라이브 서비스가 영구 완결되었다고 가정하지
-않으며, 새 공식 스토리가 나오면 기준일과 상태를 검토해 새로 빌드한다.
+`all-cast-after-stories-free`는 `corpus/official_dialogue`의 현재 자료와 앞으로
+추가될 공식 문서 전편을 완료한 상태를 나타내는 프로젝트 고유의 스냅샷이다.
+라이브 서비스가 영구 완결되었다고 가정하지 않으며, 새 공식 자료를 추가하면
+캐릭터의 정사 현재 상태와 관계 기억을 검토해 다시 빌드한다.
 
 이 캠페인에서 인연 스토리 완료는 깊은 신뢰와 친숙함을 뜻한다.
 전 학생과 자동으로 연애 중인 상태가 아니며, 비밀도 전 학생에게 자동 공유되지 않는다.
 학년과 나이는 부유하는 현재로 유지해 졸업과 진급을 임의로 만들지 않는다.
 
-아비도스 후기 번들은 아비도스 인물과 아로나·프라나만 싣는 가벼운 실행판이다.
-`all-cast-after-stories-peaceful`은 전체 카드와 확인된 인연 스토리 제목 색인을
-core와 개별 캐릭터 파일로 나눈 완전판이다. 이름을 말해 어느 인물이든 바로 장면에
-연결할 수 있지만, 필요한 카드만 읽어 상시 컨텍스트가 불필요하게 커지지 않게 한다.
+이 번들은 전체 카드와 관계 상태를 core와 개별 캐릭터 파일로 나눈다. 이름이나
+집단명을 말하면 색인을 통해 필요한 카드만 읽으므로, 전체 캐릭터 정보를 상시
+컨텍스트에 넣지 않고도 장면에 연결할 수 있다.
 
 캐릭터 수록 범위는 `src/90-meta/roster-scope.yaml`이 정한다. 하츠네 미쿠,
 미사카 미코토, 쇼쿠호 미사키, 사텐 루이코를 포함한 외부 IP 콜라보 캐릭터는

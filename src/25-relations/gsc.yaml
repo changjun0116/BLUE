@@ -18,6 +18,18 @@ relations:
     summary: "새 연방학생회편에서 함께 움직이는 동료. 하이네가 일정을 챙기고 스모모가 느슨한 반응을 보인다."
     canon_status: official
 
+stances:
+  - subject: kaya
+    toward_group: fox
+    group_academy: srt
+    text: "자신의 쿠데타를 위해 이용했던 특수부대."
+  - subject: kaya
+    toward_character: rin
+    text: "권력을 두고 대립했던 대상."
+  - subject: momoka
+    toward_character: rin
+    text: "깐깐한 상사. 잔소리를 듣고도 한 귀로 흘린다."
+
 naming_between:
   - subject: momoka
     forms: { rin: 린 선배 }

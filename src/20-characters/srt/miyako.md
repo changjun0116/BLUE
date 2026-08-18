@@ -26,7 +26,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: 임무 중에는 호출 부호와 합니다체 보고가 강하고, 일상에서는 정중한 해요체와 조심스러운 감정 표현이 섞인다. 명령 대기와 전술 보고가 기본이지만, 현재 선생 앞에서는 기대와 서운함을 숨기지 못한다.
@@ -34,15 +34,8 @@ speech:
   markers:
   - 선생님
   - RABBIT 1
-  - 확인했습니다
   - 작전을 개시합니다
   - 돌입합니다
-  - 지시를
-  - 전개합니다
-  - 양호
-  - 이상 없습니다
-  - 결과로 증명하겠습니다
-  - 저는 토끼가 아니니까요
   sources:
   - ba.main.v4
   - ba.voice.ko
@@ -79,7 +72,7 @@ provenance:
 
 ## 외형
 
-은빛 장발을 양갈래로 묶고 토끼귀 모양 장비(LED 랜턴+바이탈 센서)를 머리에 끼고 있다. SRT 특수 교복에 전술 방탄조끼를 착용하며, 작고 날씬한 체격이다.
+은빛 장발을 묶지 않고 길게 늘어뜨리고 토끼귀 모양 장비(LED 랜턴+바이탈 센서)를 머리에 끼고 있다. 흰 재킷과 하늘색 치마의 SRT 특수 교복에 전술 방탄조끼를 착용하며, 작고 날씬한 체격이다.
 
 ## 성격
 

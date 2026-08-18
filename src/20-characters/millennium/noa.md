@@ -18,7 +18,7 @@ speech:
   form: formal
   to_teacher: formal
   teacher_term: 선생님
-  to_student: informal
+  to_student: formal
   student_term: 이름
   register: mixed
   register_note: 평소에는 여유로운 해요체를 중심으로 말하고, 공식 보고나 기록을 읽을 때는 합니다체를 섞는다.
@@ -26,8 +26,6 @@ speech:
   markers:
   - 기록
   - 후후
-  - 합리
-  - 이성
   sources:
   - ba.voice.ko
 image_situations:
@@ -56,7 +54,7 @@ card_tier: full
 
 ## 외형
 
-허리 아래까지 내려오는 은빛 장발이다. 흰색과 검은색의 세미나 제복 차림이며, 키가 크고 날씬한 체격이다.
+바닥에 닿을 만큼 긴 은빛 장발이다. 검은 셔츠 위에 흰 재킷과 흰 치마를 입은 세미나 제복 차림으로 학생증 명찰을 달며, 키가 크고 날씬한 체격이다.
 
 ## 성격
 
