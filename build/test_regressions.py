@@ -1828,6 +1828,31 @@ class SpeechContractTests(unittest.TestCase):
         self.assertNotIn("## 말투", source)
         self.assertNotIn("speech:", source)
 
+    def test_address_forms_space_the_honorific_but_keep_titles(self):
+        """생성표가 관측 호칭을 공백 없이 정규화해 카드에 붙어 나왔다.
+
+        `아즈사씨`, `키리노양`, `히나부장` 처럼 찍혔는데, 공식 대사는 이름 뒤
+        접미어를 예외 없이 띄운다 — 쨩 1689:9, 씨 724:3, 선배 700:0, 님 306:11.
+        생성표는 재생성되므로 데이터가 아니라 렌더링에서 띄운다.
+
+        다만 접미어로 끝난다고 무조건 쪼개면 직함이 깨진다. `선도부장` 은
+        선도부의 장이지 이름 + `부장` 이 아니다. 그래서 접미어를 뗀 앞부분이
+        그 인물의 이름일 때만 띄우고, 이미 띄어 둔 것은 건드리지 않는다.
+        """
+        import re
+        attached, doubled = [], []
+        for cid, card in self.characters.items():
+            for m in re.finditer(r'"([^"]+)"', card):
+                term = m.group(1)
+                if re.fullmatch(r"[가-힣]{3,8}(씨|양|쨩|선배|공)", term):
+                    attached.append((cid, term))
+                if re.search(r"\s{2,}", term):
+                    doubled.append((cid, term))
+        self.assertEqual([], attached, "호칭 접미어가 이름에 붙어 있다")
+        self.assertEqual([], doubled, "이미 띄어 둔 호칭을 또 띄웠다")
+        # 성과 이름을 함께 쓴 호칭도 접미어만 떨어져야 한다.
+        self.assertIn('"아지타니 히후미 씨"', self.characters["hasumi"])
+
     def test_no_card_prints_an_untranslated_speech_enum(self):
         for cid, card in self.characters.items():
             for enum in ("formal", "informal", "polite",

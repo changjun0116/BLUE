@@ -271,6 +271,31 @@ def quote_particle(text: str) -> str:
     return "라고"
 
 
+ADDRESS_SUFFIX = ("선생님", "선배", "부장", "회장", "단장", "교관",
+                  "씨", "님", "양", "쨩", "공", "군")
+
+
+def space_address(term: str, target_names: set) -> str:
+    """이름과 호칭 접미어 사이를 띄운다.
+
+    접미어로 끝난다고 무조건 쪼개면 직함 합성어가 깨진다. `선도부장` 은
+    이름 + `부장` 이 아니라 선도부의 장이고, `부부장`, `학생회장` 도 같다.
+    그래서 접미어를 뗀 앞부분이 실제로 그 인물의 이름일 때만 띄운다.
+    """
+    if not term:
+        return term
+    for suf in ADDRESS_SUFFIX:
+        if not term.endswith(suf) or len(term) <= len(suf):
+            continue
+        stem = term[: -len(suf)]
+        if stem.endswith(" "):
+            return term                 # 이미 띄어 놓았다
+        if stem not in target_names:
+            continue                    # 직함 합성어다
+        return f"{stem} {suf}"
+    return term
+
+
 def naming_lines(cid: str, project: Project, present: set, opened: set,
                  compact: bool = False) -> list:
     """이 인물이 다른 인물을 부르는 방식. 학년 규칙으로 도출되는 것은 제외한다."""
@@ -307,7 +332,18 @@ def naming_lines(cid: str, project: Project, present: set, opened: set,
     body_parts = []
     for target, (term, _note, _generated) in merged.items():
         target_name = project.subject_name(target)
-        body_parts.append(f'{target_name}{topic_particle(target_name)} "{term}"')
+        target_meta = (project.characters.get(target).meta
+                       if project.characters.get(target) else {})
+        names = {target_meta.get("name"), target_meta.get("name_full"), target_name}
+        for alias in target_meta.get("aliases") or []:
+            names.add(alias)
+            names.update(alias.split())
+        for whole in list(names):
+            if whole:
+                names.update(whole.split())
+        names.discard(None)
+        body_parts.append(
+            f'{target_name}{topic_particle(target_name)} "{space_address(term, names)}"')
     body = ", ".join(body_parts)
     line = f"다음 인물은 이렇게 부른다 — {body}."
     notes = []
