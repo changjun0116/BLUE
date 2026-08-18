@@ -15,7 +15,7 @@ speech:
   register: mixed
   register_note: "하십시오체와 해요체를 섞어서 사용한다."
   self_ref: 저
-  markers: [수련, 무도의 정신]
+  markers: [수련]
   sources: [ba.voice.ko]
 availability: { default: available }
 card_tier: full

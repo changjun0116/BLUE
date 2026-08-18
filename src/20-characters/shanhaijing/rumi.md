@@ -13,7 +13,7 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
-  markers: [하하, 배고픈 사람]
+  markers: [하하]
   sources: [ba.voice.ko]
 availability: { default: available }
 card_tier: full
