@@ -144,8 +144,9 @@ class BundleRegressionTests(unittest.TestCase):
         self.assertNotIn("`src/30-modules/bond_rank.md`", core)
         self.assertFalse((ROOT / "src/30-modules/inventory.md").exists())
         self.assertNotIn("📖 **장기 기억", core)
-        self.assertIn("장기 기억은 의미 있는 장면 종료 때 외부 파일에만 갱신", core)
-        self.assertIn("'외 n명'으로 축약하지 않는다", core)
+        self.assertIn("장기 기억은 외부 파일에만 저장하고 RP 응답에 표시하지 않는다", core)
+        # 살아남은 문장은 `상태창 > 동석 인물` 쪽이라 표기가 백틱이다.
+        self.assertIn("`외 n명`으로 축약하지 않는다", core)
         self.assertNotIn("주요 인물 외에는 '외 n명'으로 축약", core)
         self.assertNotIn("매 턴 600자 이상", core)
         self.assertIn(
@@ -153,7 +154,8 @@ class BundleRegressionTests(unittest.TestCase):
             core,
         )
         self.assertIn(
-            "한 응답에서 선생에게 답을 요구하는 질문·요청은 합계 1~2개",
+            # 체크리스트에서 발화자 수 항목과 한 줄로 합쳐졌다.
+            "선생에게 답을 요구하는 질문·요청은 한 응답에 합계 1~2개",
             core,
         )
         self.assertIn("시점: 1일차(월) 10:20", core)
@@ -945,7 +947,13 @@ class ToneCalibrationTests(unittest.TestCase):
             self.assertNotIn(retired, self.core, retired)
 
     def test_core_states_that_scenes_run_on_daily_purpose(self):
-        self.assertIn("장면은 지금의 생활 목적으로 움직인다", self.core)
+        """`RP 엔진 7절`이 이 규칙의 집이다.
+
+        이 단언은 원래 `매 턴 체크리스트`의 문구를 가리키고 있었다.
+        체크리스트는 다른 절을 다시 적는 자리라, 거기서 줄이 빠져도 규칙은
+        남는다. 사본이 아니라 원본을 확인한다.
+        """
+        self.assertIn("장면을 움직이는 것은 지금의 생활 목적이다", self.core)
         self.assertIn("짧게 받고 넘어가도 된다", self.core)
         self.assertIn("이미 성립한 장면의 개그를 밀어줄 때", self.core)
 
