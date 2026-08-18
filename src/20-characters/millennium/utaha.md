@@ -23,6 +23,8 @@ speech:
   - 목도해
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 275회 · 단문 40% · 감탄 13% · 되묻기 17%
 image_situations:
 - 1
 - 2

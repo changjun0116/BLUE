@@ -16,6 +16,8 @@ speech:
   self_ref: 나
   markers: ["전통", "경극부"]
   sources: [ba.event]
+banter:
+  evidence: 반응 턴 115회 · 단문 36% · 감탄 38% · 되묻기 21%
 availability: { default: available }
 card_tier: full
 canon_status: official

@@ -17,13 +17,18 @@ speech:
   student_term: 이름
   self_ref: 나
   register_note: 기본 시로코와 닮은 짧은 반말이지만 침묵과 망설임이 더 길다. 생활이 회복될수록 담담한 엉뚱함과 호기심이 다시 드러난다.
+  habit:
+  - 응
+  habit_note: 공식 대사 485줄 중 38줄(8%)
   markers:
-  - 응.
   - 으음…
   - 으응…
   - 그치만…
   - 선생님
   sources: [ba.main.final, ba.main.v1, ba.relationship]
+banter:
+  style: 단문
+  evidence: 반응 턴 88회 · 단문 59% · 감탄 3% · 되묻기 9%
 weapon: 돌격소총·권총 (BLACK FANG 465)
 availability:
   default: gated

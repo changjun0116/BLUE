@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: [기사로 정리하면, 확인 부탁드려요]
   sources: [ba.voice.ko]
+banter:
+  style: 추궁
+  evidence: 반응 턴 246회 · 단문 35% · 감탄 25% · 되묻기 41%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

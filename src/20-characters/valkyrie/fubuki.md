@@ -16,6 +16,8 @@ speech:
   self_ref: 나
   markers: ["선생", "도넛", "귀찮아...", "~란 말이지", "~인 걸로", "하암"]
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v4]
+banter:
+  evidence: 반응 턴 286회 · 단문 40% · 감탄 18% · 되묻기 27%
 weapon: 저격소총
 variants:
   swimsuit:

@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: [하드보일드, 훗]
   sources: [ba.voice.ko]
+banter:
+  style: 추궁
+  evidence: 반응 턴 194회 · 단문 47% · 감탄 39% · 되묻기 37%
 availability: { default: available }
 card_tier: full
 canon_status: official

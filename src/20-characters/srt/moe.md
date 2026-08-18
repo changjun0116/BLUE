@@ -52,6 +52,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 추궁
+  evidence: 반응 턴 363회 · 단문 23% · 감탄 19% · 되묻기 39%
 weapon: "기관권총 RABBIT 224식 권총 (Tuma MTE 224 VA) + RABBIT 소대 건쉽"
 availability:
   default: available

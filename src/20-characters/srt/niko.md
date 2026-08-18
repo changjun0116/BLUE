@@ -39,6 +39,9 @@ speech:
   - ba.relationship
   - ba.ingame.profile
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 295회 · 단문 40% · 감탄 9% · 되묻기 25%
 weapon: "산탄총 FOX 870식 산탄총 (레밍턴 M870 MCS)"
 availability:
   default: available

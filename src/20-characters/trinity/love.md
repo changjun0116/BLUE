@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: [헬멧단, 웃기지 마]
   sources: [ba.voice.ko]
+banter:
+  style: 소리
+  evidence: 반응 턴 142회 · 단문 51% · 감탄 50% · 되묻기 45%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

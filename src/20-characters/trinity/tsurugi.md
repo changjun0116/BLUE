@@ -24,6 +24,8 @@ speech:
   - 크하하!
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 126회 · 단문 91% · 감탄 26% · 되묻기 21%
 image_situations:
 - 1
 - 2

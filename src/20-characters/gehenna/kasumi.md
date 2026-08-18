@@ -23,6 +23,9 @@ speech:
   - 돌격!
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 166회 · 단문 42% · 감탄 38% · 되묻기 37%
 image_situations:
 - 1
 - 2

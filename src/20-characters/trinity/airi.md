@@ -40,6 +40,9 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  style: 능청
+  evidence: 반응 턴 204회 · 단문 51% · 감탄 31% · 되묻기 34%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 기관단총
 availability:

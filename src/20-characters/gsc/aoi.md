@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: ["공은 공이고 사는 사", "시간 낭비할 것 없이"]
   sources: [ba.main.final]
+banter:
+  style: 정색
+  evidence: 반응 턴 45회 · 단문 31% · 감탄 9% · 되묻기 24%
 availability: { default: available }
 card_tier: full
 canon_status: official

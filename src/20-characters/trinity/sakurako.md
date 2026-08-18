@@ -26,6 +26,8 @@ speech:
   - ~해도 될까요
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 186회 · 단문 40% · 감탄 23% · 되묻기 31%
 weapon: 소총
 availability:
   default: available

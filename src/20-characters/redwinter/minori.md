@@ -39,6 +39,8 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  evidence: 반응 턴 83회 · 단문 34% · 감탄 31% · 되묻기 25%
 weapon: "돌격소총 강철의 횃불 (AKM 계열). 현장과 투쟁의 길을 밝히는 유용하고 튼튼한 돌격소총으로, 시위 현장이나 발파 현장에서 휴대한다."
 availability: { default: available }
 card_tier: full

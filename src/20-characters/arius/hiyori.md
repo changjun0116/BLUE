@@ -21,6 +21,10 @@ speech:
   self_ref: 저
   register: haeyo
   register_note: 선생님 앞에서는 소심하고 당황하며 울먹이는 해요체 존댓말(~예요, ~네요, ~지요, ~에요)을 사용한다. 나쁜 가능성을 연달아 상상하며 자학하지만 결코 미워할 수 없는 넉살과 울보 같은 의외성이 특징이다.
+  habit:
+    - 헤
+    - 네
+  habit_note: 공식 대사 873줄 중 30줄(3%), 74줄(8%)
   markers:
     - 선생님
     - 헤헤
@@ -29,6 +33,8 @@ speech:
     - 역시 저는
     - 으앙
   sources: [ba.voice.ko, ba.official.video, ba.main.v3, ba.main.final, ba.main.v6, ba.event]
+banter:
+  evidence: 반응 턴 413회 · 단문 52% · 감탄 31% · 되묻기 29%
 weapon: "대물 저격총 (아이덴티티 / 데넬 NTW-20 20mm 대물 저격포)"
 availability:
   default: available

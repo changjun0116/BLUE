@@ -20,6 +20,9 @@ speech:
   self_ref: 나
   markers: [엣-헴!, 응!, 뭐야!, 가자!, 망겜, 용서 못 해!, 퀘스트, 클리어, 우아아앙!]
   sources: [ba.voice.ko, ba.relationship, ba.main.v2, ba.event]
+banter:
+  style: 소리
+  evidence: 반응 턴 943회 · 단문 49% · 감탄 57% · 되묻기 35%
 image_situations: [1]
 weapon: "돌격소총 유니크・아이디어 (HK33A2 계열)"
 availability:

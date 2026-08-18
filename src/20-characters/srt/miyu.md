@@ -52,6 +52,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 정색
+  evidence: 반응 턴 302회 · 단문 37% · 감탄 12% · 되묻기 20%
 weapon: "저격소총 RABBIT 39식 소총 (모신-나강 M39 카빈)"
 availability:
   default: available

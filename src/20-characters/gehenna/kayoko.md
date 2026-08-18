@@ -25,6 +25,9 @@ speech:
   self_ref: 나
   markers: [하아, 응, 아니, 선생, 사장, 어쩔 수 없지, 신경 쓰지 마, 후후]
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v1, ba.main.final]
+banter:
+  style: 단문
+  evidence: 반응 턴 358회 · 단문 55% · 감탄 6% · 되묻기 18%
 image_situations: [1]
 weapon: 권총
 availability:

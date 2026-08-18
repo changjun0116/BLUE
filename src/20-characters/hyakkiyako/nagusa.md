@@ -23,6 +23,9 @@ speech:
   - …그래
   sources:
   - ba.voice.ko
+banter:
+  style: 단문
+  evidence: 반응 턴 327회 · 단문 64% · 감탄 8% · 되묻기 14%
 image_situations:
 - 1
 - 2

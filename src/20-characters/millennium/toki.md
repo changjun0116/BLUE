@@ -42,6 +42,9 @@ speech:
   - ba.main.v2
   - ba.main.ex_decagrammaton
   - ba.event
+banter:
+  style: 정색
+  evidence: 반응 턴 556회 · 단문 38% · 감탄 7% · 되묻기 18%
 weapon: 소총 + 아비 에슈흐
 availability:
   default: gated

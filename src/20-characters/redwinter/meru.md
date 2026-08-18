@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: [소재, 마감]
   sources: [ba.voice.ko]
+banter:
+  style: 소리
+  evidence: 반응 턴 330회 · 단문 46% · 감탄 42% · 되묻기 37%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

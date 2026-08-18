@@ -28,6 +28,8 @@ speech:
   - ~하는 게 좋아
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 331회 · 단문 34% · 감탄 13% · 되묻기 31%
 image_situations:
 - 1
 - 2

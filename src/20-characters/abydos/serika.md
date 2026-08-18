@@ -27,6 +27,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 뭐
+  habit_note: 공식 대사 1837줄 중 104줄(6%)
   markers:
   - 뭐야?!
   - 하아…
@@ -36,6 +39,9 @@ speech:
   - ~잖아!
   - 왜 히죽히죽 웃는 거야!!
   sources: [ba.voice.ko, ba.relationship, ba.main.v1, ba.group, ba.event]
+banter:
+  style: 소리
+  evidence: 반응 턴 901회 · 단문 46% · 감탄 48% · 되묻기 48%
 weapon: 돌격소총 (신시어리티 / 지정사수 개조형 베레타 AR70/223)
 availability:
   default: available

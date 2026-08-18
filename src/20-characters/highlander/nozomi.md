@@ -14,7 +14,13 @@ speech:
   student_term: 이름
   self_ref: 나
   markers: [정시 운행, 확인했어]
+  habit:
+  - 파햐햐
+  habit_note: 공식 대사 437줄 중 35줄(8%)
   sources: [ba.voice.ko]
+banter:
+  style: 능청
+  evidence: 반응 턴 175회 · 단문 45% · 감탄 44% · 되묻기 46%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

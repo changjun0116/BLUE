@@ -17,6 +17,9 @@ speech:
   student_term: 이름
   register: hapsyo
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 696줄 중 47줄(7%)
   markers:
   - 치세 님
   - 훌륭합니다
@@ -24,6 +27,8 @@ speech:
   - ~하겠습니다
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 174회 · 단문 44% · 감탄 24% · 되묻기 18%
 image_situations:
 - 1
 - 2

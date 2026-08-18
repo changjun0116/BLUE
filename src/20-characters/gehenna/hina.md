@@ -47,6 +47,9 @@ speech:
   - ba.relationship
   - ba.main.v3
   - ba.event
+banter:
+  style: 단문
+  evidence: 반응 턴 328회 · 단문 61% · 감탄 6% · 되묻기 26%
 weapon: "기관총 종막의 디스트로이어"
 availability:
   default: available

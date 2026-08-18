@@ -17,6 +17,8 @@ speech:
   self_ref: 저
   markers: ["기록", "조건이 달라요"]
   sources: [ba.event]
+banter:
+  evidence: 반응 턴 150회 · 단문 35% · 감탄 17% · 되묻기 22%
 availability: { default: available }
 card_tier: full
 canon_status: official

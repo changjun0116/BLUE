@@ -28,6 +28,8 @@ speech:
   - ~인 것 같아요
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 191회 · 단문 58% · 감탄 19% · 되묻기 18%
 weapon: 소총
 canon_status: unverified
 card_tier: full

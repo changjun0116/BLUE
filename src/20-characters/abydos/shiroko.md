@@ -26,8 +26,10 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 1486줄 중 165줄(11%)
   markers:
-  - 응.
   - 음.
   - 으음…
   - 아아…
@@ -36,6 +38,9 @@ speech:
   - 200km
   - 포메이션 B
   sources: [ba.voice.ko, ba.relationship, ba.main.v1]
+banter:
+  style: 단문
+  evidence: 반응 턴 760회 · 단문 69% · 감탄 7% · 되묻기 16%
 weapon: 소총 (SIG SG556 / WHITE FANG 465)
 availability:
   default: available

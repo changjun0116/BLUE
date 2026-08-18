@@ -16,13 +16,18 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
-  markers:
+  habit:
   - 응
+  habit_note: 공식 대사 1447줄 중 103줄(7%)
+  markers:
   - 완료
   - 효율
   - 어째서일까
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 614회 · 단문 46% · 감탄 4% · 되묻기 36%
 image_situations:
 - 1
 - 2

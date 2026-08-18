@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: ["가설", "검증"]
   sources: [ba.event]
+banter:
+  style: 소리
+  evidence: 반응 턴 65회 · 단문 54% · 감탄 51% · 되묻기 42%
 availability: { default: available }
 card_tier: full
 canon_status: official

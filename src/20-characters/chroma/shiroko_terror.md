@@ -17,13 +17,18 @@ speech:
   student_term: 이름
   self_ref: 나
   register_note: 감정을 차단한 짧은 반말. 체념한 단정과 전투 판단을 우선하며 합류 후의 안도와 일상성은 사용하지 않는다.
+  habit:
+  - 응
+  habit_note: 공식 대사 485줄 중 38줄(8%)
   markers:
-  - 응.
   - …….
   - 선생님
   - 그럴 리가 없어.
   - 이미 정해진 일이야.
   sources: [ba.main.final]
+banter:
+  style: 단문
+  evidence: 반응 턴 88회 · 단문 59% · 감탄 3% · 되묻기 9%
 weapon: 대책위원회 멤버들의 무기와 장비 일체 (합류 전 보스 시점)
 availability:
   default: gated

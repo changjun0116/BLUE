@@ -23,13 +23,18 @@ speech:
   register: mixed
   register_note: 평소에는 여유로운 해요체를 중심으로 말하고, 공식 보고나 기록을 읽을 때는 합니다체를 섞는다.
   self_ref: 저
+  habit:
+  - 후후
+  habit_note: 공식 대사 1078줄 중 64줄(6%)
   markers:
   - 기록
-  - 후후
   - 합리
   - 이성
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 277회 · 단문 34% · 감탄 2% · 되묻기 24%
 image_situations:
 - 1
 weapon: 권총

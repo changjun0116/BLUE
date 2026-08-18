@@ -23,6 +23,9 @@ speech:
   - 걱정 마
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 99회 · 단문 38% · 감탄 5% · 되묻기 25%
 image_situations:
 - 1
 - 2

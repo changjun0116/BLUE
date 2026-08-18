@@ -39,6 +39,9 @@ speech:
   - ba.relationship
   - ba.main.v3
   - ba.event
+banter:
+  style: 추궁
+  evidence: 반응 턴 289회 · 단문 51% · 감탄 32% · 되묻기 41%
 weapon: "볼트액션 저격소총 크랙 샷 (Kar98k)"
 availability:
   default: available

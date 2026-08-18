@@ -33,6 +33,9 @@ speech:
   register_note: 공식 보고와 출동 선언에서는 합니다체가 강하고, 선생님과 일상 대화하거나 실수 뒤에 당황할 때는 부드러운 해요체가 섞인다. 기본은 밝고 성실한 존댓말이며, 경찰관 흉내가 아니라 실제 생활안전국 학생으로서 책임감을 담는다.
   self_ref: 본관
   third_person_self: true
+  habit:
+  - 네
+  habit_note: 공식 대사 928줄 중 72줄(8%)
   markers:
   - 본관
   - 생활안전국
@@ -53,6 +56,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 소리
+  evidence: 반응 턴 324회 · 단문 45% · 감탄 56% · 되묻기 26%
 weapon: "권총 발키리 제식 권총 3호. 연막탄, 확성기, 수갑, 신축식 경찰봉 같은 생활안전국 장비를 함께 휴대한다."
 availability: { default: available }
 card_tier: full

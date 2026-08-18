@@ -17,6 +17,9 @@ speech:
   self_ref: 저
   markers: ["그렇군요", "~계십니까", "~하시겠지요"]
   sources: [ba.main.prologue, ba.main.v4, ba.main.final, ba.main.part2.v0]
+banter:
+  style: 정색
+  evidence: 반응 턴 320회 · 단문 53% · 감탄 9% · 되묻기 12%
 availability: { default: available }
 card_tier: full
 canon_status: official

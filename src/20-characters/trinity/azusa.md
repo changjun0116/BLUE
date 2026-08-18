@@ -23,6 +23,9 @@ speech:
   - ~라고 판단해
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 508회 · 단문 52% · 감탄 6% · 되묻기 15%
 image_situations:
 - 1
 - 2

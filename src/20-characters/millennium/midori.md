@@ -21,6 +21,8 @@ speech:
   self_ref: 저
   markers: [으음, 선생님., 괜찮아요., 아직 끝나지 않았어요., 언니!, 에헤헤]
   sources: [ba.voice.ko, ba.relationship, ba.main.v2, ba.event]
+banter:
+  evidence: 반응 턴 858회 · 단문 55% · 감탄 35% · 되묻기 36%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: "저격소총 프레시・인스피레이션 (H&K G3SG/1 계열)"
 availability:

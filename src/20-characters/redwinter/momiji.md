@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: [이 책은, 읽어 보실래요]
   sources: [ba.voice.ko]
+banter:
+  style: 추궁
+  evidence: 반응 턴 182회 · 단문 38% · 감탄 36% · 되묻기 40%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

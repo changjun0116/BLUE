@@ -42,6 +42,9 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  style: 정색
+  evidence: 반응 턴 132회 · 단문 34% · 감탄 1% · 되묻기 11%
 image_situations:
 - 1
 - 2

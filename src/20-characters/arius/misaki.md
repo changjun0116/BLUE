@@ -27,6 +27,9 @@ speech:
     - 바니바니
     - 상관없어
   sources: [ba.voice.ko, ba.official.video, ba.main.v3, ba.main.final, ba.main.v6, ba.event]
+banter:
+  style: 정색
+  evidence: 반응 턴 455회 · 단문 50% · 감탄 8% · 되묻기 20%
 weapon: "로켓 런처 (세인트 프레데터 / FIM-92 스팅어 개조형 + 루거 LCR)"
 availability:
   default: available

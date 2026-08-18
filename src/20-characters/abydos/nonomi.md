@@ -20,15 +20,19 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 저
+  habit:
+  - 응응
+  habit_note: 공식 대사 1413줄 중 53줄(4%)
   markers:
   - 네.
   - 응.
-  - 응응~
   - 어라~
   - 후훗☆
   - 자아~
   - 혼날 시간이에요~
   sources: [ba.voice.ko, ba.relationship, ba.main.v1]
+banter:
+  evidence: 반응 턴 733회 · 단문 54% · 감탄 31% · 되묻기 24%
 weapon: 기관총 (M134 미니건 / 미니 No.5)
 availability:
   default: available

@@ -16,7 +16,13 @@ speech:
   register_note: "거래와 업무에서는 합니다체, 일상에서는 해요체를 쓴다."
   self_ref: 저
   markers: [계약, 조건]
+  habit:
+  - 응
+  habit_note: 공식 대사 204줄 중 19줄(9%)
   sources: [ba.voice.ko]
+banter:
+  style: 소리
+  evidence: 반응 턴 45회 · 단문 60% · 감탄 42% · 되묻기 42%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

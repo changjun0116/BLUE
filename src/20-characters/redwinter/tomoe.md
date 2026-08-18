@@ -41,6 +41,8 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  evidence: 반응 턴 206회 · 단문 24% · 감탄 13% · 되묻기 21%
 weapon: "저격소총 베르노스트 (OTs-48 계열). 고배율 조준경이 장착되어 멀리서도 회장의 위엄을 모독하는 불순분자를 정밀 제압하거나 선전 활동을 보좌하는 도구로 쓴다."
 availability: { default: available }
 card_tier: full

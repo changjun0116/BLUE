@@ -16,7 +16,12 @@ speech:
   register_note: "평소에는 해요체가 중심이고 공식 인사·결의에는 합니다체가 강해진다."
   self_ref: 저
   markers: ["저, 저기", "그, 그러니까"]
+  habit:
+  - 그
+  habit_note: 공식 대사 269줄 중 19줄(7%)
   sources: [ba.main.v4, ba.main.final]
+banter:
+  evidence: 반응 턴 160회 · 단문 54% · 감탄 29% · 되묻기 23%
 availability: { default: available }
 card_tier: full
 canon_status: official

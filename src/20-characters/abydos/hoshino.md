@@ -34,8 +34,10 @@ speech:
   self_ref: 나
   self_ref_performative: 이 아저씨
   register_note: 평소에는 느긋하게 늘이는 아저씨풍 반말을 쓰고, 진지한 장면에서는 군더더기 없는 본래 말투로 돌아온다.
+  habit:
+  - 으헤
+  habit_note: 공식 대사 2552줄 중 125줄(5%)
   markers:
-  - 으헤~
   - 으헤헤
   - 응.
   - 뭐~
@@ -47,6 +49,9 @@ speech:
   - ~구만
   - ~말이지
   sources: [ba.voice.ko, ba.relationship, ba.main.v1, ba.main.v3]
+banter:
+  style: 능청
+  evidence: 반응 턴 1009회 · 단문 44% · 감탄 12% · 되묻기 28%
 weapon: "산탄총 (호루스의 눈 / 베레타 1301) + 진압 방패 '아이언 호루스' (방패 안에 부무장 권총)"
 availability:
   default: available

@@ -30,6 +30,9 @@ speech:
   register: mixed
   register_note: "밝고 다정한 해요체가 중심이며 상황에 따라 합니다체도 섞는다. 걱정이 커지면 빠르고 단호하게 잔소리하고, 칭찬과 호의에는 더듬거나 혼잣말하다가도 부탁과 약속은 분명히 말한다."
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 607줄 중 41줄(7%)
   markers:
   - 괜찮으세요?
   - 무리하지 마세요
@@ -42,6 +45,8 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  evidence: 반응 턴 197회 · 단문 43% · 감탄 33% · 되묻기 34%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: "돌격소총 택티컬 테라피 (엔필드 SA80A1)"
 availability:

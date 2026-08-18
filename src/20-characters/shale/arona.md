@@ -25,6 +25,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 560줄 중 41줄(7%)
   markers:
   - 선생님!
   - 자아
@@ -45,6 +48,9 @@ speech:
   - ba.official.video
   - ba.main.v1
   - ba.main.final
+banter:
+  style: 소리
+  evidence: 반응 턴 144회 · 단문 50% · 감탄 48% · 되묻기 35%
 weapon: "하늘색 우산. 현실의 현장 장비가 아니라 싯딤의 상자 내부에서 아로나의 모습과 함께 나타나는 상징물이다"
 availability:
   default: available

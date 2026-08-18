@@ -37,6 +37,8 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  evidence: 반응 턴 307회 · 단문 52% · 감탄 16% · 되묻기 24%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 경기관총 (고양이의 보은)
 availability:

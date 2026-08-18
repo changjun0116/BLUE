@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: ["명령", "관찰했어요"]
   sources: [ba.main.v5]
+banter:
+  style: 능청
+  evidence: 반응 턴 81회 · 단문 32% · 감탄 10% · 되묻기 17%
 availability: { default: available }
 card_tier: full
 canon_status: official

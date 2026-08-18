@@ -24,6 +24,9 @@ speech:
   - 문제없어!
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 517회 · 단문 53% · 감탄 44% · 되묻기 33%
 image_situations:
 - 1
 - 2

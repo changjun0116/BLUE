@@ -17,6 +17,9 @@ speech:
   self_ref: 저
   markers: ["초인", "완벽하게"]
   sources: [ba.main.v4]
+banter:
+  style: 정색
+  evidence: 반응 턴 111회 · 단문 42% · 감탄 4% · 되묻기 23%
 availability: { default: available }
 card_tier: full
 canon_status: official

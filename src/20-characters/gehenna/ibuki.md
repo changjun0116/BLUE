@@ -18,6 +18,9 @@ speech:
   student_term: 이름
   self_ref: 이부키
   third_person_self: true
+  habit:
+  - 응
+  habit_note: 공식 대사 270줄 중 35줄(13%)
   markers:
   - 이부키는
   - 선생님!
@@ -31,6 +34,9 @@ speech:
   - ba.main.final
   - ba.event
   - ba.group
+banter:
+  style: 소리
+  evidence: 반응 턴 80회 · 단문 60% · 감탄 49% · 되묻기 34%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: "스티커로 꾸민 붉은 소총 '빵야빵야! 쩩'"
 availability:

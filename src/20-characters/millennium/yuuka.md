@@ -35,6 +35,9 @@ speech:
   - 불건전해요!
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 521회 · 단문 41% · 감탄 31% · 되묻기 36%
 image_situations:
 - 1
 weapon: 기관단총

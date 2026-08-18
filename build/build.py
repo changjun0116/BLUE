@@ -148,6 +148,24 @@ def process_doc(text: str, runtime: bool = True, modules: set | None = None) -> 
 strip_doc_comments = process_doc
 
 
+BANTER_STYLES = ("능청", "소리", "단문", "추궁", "정색")
+
+
+def banter_sentences(meta: dict) -> list:
+    """Render how this character answers back, so scenes stop sounding alike.
+
+    라벨의 뜻은 코어의 `받아치는 방식`에 한 번만 적는다. 카드 163장에 같은 설명을
+    반복하면 런타임 번들만 두꺼워진다.
+    """
+    banter = meta.get("banter") or {}
+    evidence = banter.get("evidence")
+    if not evidence:
+        return []
+    style = banter.get("style")
+    head = style if style in BANTER_STYLES else "평균형"
+    return [f"받아치는 방식: {head} ({evidence})"]
+
+
 def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> list:
     sp = meta.get("speech") or {}
     name = meta.get("name", "")
@@ -180,6 +198,13 @@ def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> lis
             note = exc.get("note")
             if note:
                 out.append(note)
+    habit = sp.get("habit") or []
+    if habit:
+        habit_text = ", ".join(f'"{h}"' for h in habit) + euro_particle(str(habit[-1]))
+        note = sp.get("habit_note")
+        measured = f" ({note})" if note else ""
+        out.append(f"말문 여는 습관(자주): {habit_text} 문장을 연다."
+                   f" 아껴 쓰는 표지가 아니다.{measured}")
     markers = sp.get("markers") or []
     if markers:
         marker_text = ", ".join(f'"{m}"' for m in markers)
@@ -189,6 +214,7 @@ def speech_sentences(meta: dict, naming_exc: list, compact: bool = False) -> lis
             out.append("말버릇 " + marker_text +
                        " 를 **가끔** 쓴다. 말버릇은 인물을 식별하는 표지이지 "
                        "매 문장에 붙이는 접미사가 아니다. 매 발화에 넣으면 패러디가 된다.")
+    out.extend(banter_sentences(meta))
     if meta.get("weapon"):
         out.append(f"무기는 {meta['weapon']}.")
     return out
@@ -208,6 +234,17 @@ def topic_particle(text: str) -> str:
         if "가" <= last <= "힣":
             return "은" if (ord(last) - ord("가")) % 28 else "는"
     return "는"
+
+
+def euro_particle(text: str) -> str:
+    """Return 으로/로 after a Korean word, following its final consonant."""
+    if text:
+        last = text.rstrip("\"'”’.…!?~ ")[-1:] or text[-1]
+        if "가" <= last <= "힣":
+            coda = (ord(last) - ord("가")) % 28
+            # ㄹ 받침(코드 8)은 '로'를 붙인다.
+            return "로" if coda in (0, 8) else "으로"
+    return "로"
 
 
 def quote_particle(text: str) -> str:

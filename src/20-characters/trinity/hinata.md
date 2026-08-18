@@ -18,6 +18,9 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 저
+  habit:
+  - 그
+  habit_note: 공식 대사 956줄 중 56줄(6%)
   markers:
   - 죄송해요
   - 저, 제가
@@ -25,6 +28,9 @@ speech:
   - 열심히 할게요
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 174회 · 단문 47% · 감탄 29% · 되묻기 44%
 weapon: 권총
 availability:
   default: available

@@ -16,6 +16,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 921줄 중 48줄(5%)
   markers:
   - 선생님!
   - 내가 할게!
@@ -24,6 +27,9 @@ speech:
   - 봐 봐!
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 212회 · 단문 39% · 감탄 76% · 되묻기 34%
 image_situations:
 - 1
 - 2

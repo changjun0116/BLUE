@@ -23,6 +23,9 @@ speech:
   - 전력을 다해!
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 378회 · 단문 49% · 감탄 36% · 되묻기 38%
 image_situations:
 - 1
 - 2

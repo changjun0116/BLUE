@@ -31,6 +31,8 @@ speech:
   - ~바랄게요
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 142회 · 단문 54% · 감탄 30% · 되묻기 28%
 weapon: 권총
 canon_status: unverified
 card_tier: full

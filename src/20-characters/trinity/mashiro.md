@@ -24,6 +24,8 @@ speech:
   - ~하겠습니다
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 198회 · 단문 41% · 감탄 22% · 되묻기 25%
 image_situations:
 - 1
 - 2

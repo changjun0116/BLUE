@@ -16,11 +16,14 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 자아
+  - 후후
+  habit_note: 공식 대사 362줄 중 20줄(6%), 23줄(6%)
   markers:
   - 눈을 봐
   - 그렇지?
   - 천천히
-  - 후후
   sources:
   - ba.voice.ko
 image_situations:

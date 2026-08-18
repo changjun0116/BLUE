@@ -21,8 +21,10 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 1908줄 중 161줄(8%)
   markers:
-  - 네.
   - 아…
   - 아하하…
   - 저기…
@@ -30,6 +32,8 @@ speech:
   - ~잖아요!
   - 될 리가 없잖아요!!
   sources: [ba.voice.ko, ba.relationship, ba.main.v1, ba.main.v3]
+banter:
+  evidence: 반응 턴 917회 · 단문 50% · 감탄 33% · 되묻기 22%
 weapon: 권총 (SIG P229)
 availability:
   default: available

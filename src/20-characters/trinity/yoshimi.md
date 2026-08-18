@@ -38,6 +38,9 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  style: 추궁
+  evidence: 반응 턴 287회 · 단문 46% · 감탄 32% · 되묻기 43%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 돌격소총
 availability:

@@ -37,6 +37,8 @@ speech:
   - ba.main.final
   - ba.main.ex_decagrammaton
   - ba.event
+banter:
+  evidence: 반응 턴 830회 · 단문 49% · 감탄 14% · 되묻기 25%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 권총
 availability:

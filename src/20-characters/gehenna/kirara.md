@@ -16,6 +16,10 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 아하핫
+  - 응
+  habit_note: 공식 대사 568줄 중 20줄(4%), 51줄(9%)
   markers:
   - 완전
   - 대박
@@ -23,6 +27,9 @@ speech:
   - 진짜?
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 217회 · 단문 42% · 감탄 60% · 되묻기 43%
 image_situations:
 - 1
 - 2

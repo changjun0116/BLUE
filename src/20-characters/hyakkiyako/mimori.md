@@ -24,6 +24,9 @@ speech:
   - ~어떠세요?
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 188회 · 단문 46% · 감탄 23% · 되묻기 28%
 image_situations:
 - 1
 - 2

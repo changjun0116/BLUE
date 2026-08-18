@@ -15,6 +15,8 @@ speech:
   self_ref: 나
   markers: ["재밌는 물건", "가져갈래?"]
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 141회 · 단문 61% · 감탄 20% · 되묻기 27%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

@@ -17,6 +17,9 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 764줄 중 68줄(9%)
   markers:
   - 어떠세요?
   - 이번에는
@@ -24,6 +27,9 @@ speech:
   - 요리
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 144회 · 단문 57% · 감탄 50% · 되묻기 30%
 image_situations:
 - 1
 - 2

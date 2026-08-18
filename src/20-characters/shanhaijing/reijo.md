@@ -17,6 +17,8 @@ speech:
   self_ref: 저
   markers: [수련, 무도의 정신]
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 176회 · 단문 34% · 감탄 22% · 되묻기 27%
 availability: { default: available }
 card_tier: full
 canon_status: official

@@ -35,6 +35,9 @@ speech:
   sources:
   - ba.main.v4
   - ba.main.ex_lore
+banter:
+  style: 정색
+  evidence: 반응 턴 215회 · 단문 41% · 감탄 1% · 되묻기 14%
 weapon: "돌격소총 HK416D 10.4RS"
 availability:
   default: available

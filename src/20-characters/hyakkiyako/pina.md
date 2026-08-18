@@ -24,6 +24,9 @@ speech:
   - ~인 것입니다!
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 177회 · 단문 39% · 감탄 85% · 되묻기 19%
 image_situations:
 - 1
 - 2

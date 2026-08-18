@@ -24,6 +24,9 @@ speech:
   register: mixed
   register_note: 선생님과 상급자에게는 친근한 슴다체와 해요체를 섞고, 동급·후배·적대자에게는 느슨한 반말과 거친 현장어가 튀어나온다. 모든 어미를 억지로 슴다체로 바꾸지 말고, 농담과 넉살, 갑작스러운 표준어, 진짜로 당황한 짧은 비명을 함께 쓴다.
   self_ref: 저
+  habit:
+  - 아
+  habit_note: 공식 대사 717줄 중 42줄(6%)
   markers:
   - 수고하심다
   - 안녕하심까
@@ -48,6 +51,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 추궁
+  evidence: 반응 턴 216회 · 단문 52% · 감탄 20% · 되묻기 38%
 weapon: "샷건 연장 (레밍턴 M-870 MCS 풀사이즈 계열). 자재, 공구, 럭키 아이템, 부적을 넣은 큰 가방을 방패처럼 쓰거나 그대로 휘두른다."
 availability: { default: available }
 card_tier: full

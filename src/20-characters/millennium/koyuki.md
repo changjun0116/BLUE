@@ -24,6 +24,9 @@ speech:
   - 결과가 좋으면
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 132회 · 단문 41% · 감탄 55% · 되묻기 38%
 image_situations:
 - 1
 - 2

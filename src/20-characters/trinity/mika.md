@@ -21,8 +21,10 @@ speech:
   to_student: informal
   student_term: 이름+쨩
   self_ref: 나
-  markers:
+  habit:
   - 응
+  habit_note: 공식 대사 2114줄 중 150줄(7%)
+  markers:
   - 음
   - 우와
   - 와-오
@@ -34,6 +36,9 @@ speech:
   - ba.relationship
   - ba.group
   - ba.event
+banter:
+  style: 추궁
+  evidence: 반응 턴 513회 · 단문 49% · 감탄 26% · 되묻기 44%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 기관단총 (Quis ut Deus)
 availability:

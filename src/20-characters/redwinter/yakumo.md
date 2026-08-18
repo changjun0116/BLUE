@@ -16,6 +16,8 @@ speech:
   self_ref: 저
   markers: [판매량, 좋은 기획이에요]
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 211회 · 단문 18% · 감탄 14% · 되묻기 32%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

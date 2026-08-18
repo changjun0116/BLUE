@@ -17,6 +17,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 저
+  habit:
+  - 후후후
+  habit_note: 공식 대사 1097줄 중 49줄(4%)
   markers:
   - 어머
   - 후훗
@@ -24,6 +27,9 @@ speech:
   - 폭파
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 268회 · 단문 33% · 감탄 8% · 되묻기 18%
 image_situations:
 - 1
 - 2

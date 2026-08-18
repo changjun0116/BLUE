@@ -17,6 +17,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 797줄 중 67줄(8%)
   markers:
   - 맛있어!
   - 같이 먹자
@@ -24,6 +27,9 @@ speech:
   - 최고야
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 164회 · 단문 46% · 감탄 73% · 되묻기 35%
 weapon: 기관총
 availability:
   default: available

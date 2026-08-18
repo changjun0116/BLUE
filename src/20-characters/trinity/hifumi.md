@@ -13,6 +13,8 @@ provenance:
   migrated_from: null
   canon_sources: []
   reference_sources: [ref.fanwiki]
+banter:
+  evidence: 반응 턴 654회 · 단문 50% · 감탄 31% · 되묻기 33%
 ---
 
 ## 행동 원리

@@ -25,6 +25,8 @@ speech:
   - ~하죠
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 157회 · 단문 30% · 감탄 17% · 되묻기 22%
 image_situations:
 - 1
 - 2

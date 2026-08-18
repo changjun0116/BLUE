@@ -24,7 +24,13 @@ speech:
   student_term: 이름+쨩
   self_ref: 나
   markers: [쿠후후, 아하핫, 짜잔, 어라, 재미있겠다, 놀자, 선생님, 아루 쨩]
+  habit:
+  - 쿠후후
+  habit_note: 공식 대사 1079줄 중 36줄(3%)
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v1]
+banter:
+  style: 능청
+  evidence: 반응 턴 356회 · 단문 45% · 감탄 28% · 되묻기 48%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 기관총
 availability:

@@ -26,7 +26,14 @@ speech:
   self_ref: 아리스
   third_person_self: true
   markers: [아리스는, 용사, 퀘스트, 파티, 경험치, 뽜밤뽜밤!, 끄앙!]
+  habit:
+  - 아리스는
+  - 네
+  habit_note: 공식 대사 2406줄 중 81줄(3%), 164줄(7%)
   sources: [ba.voice.ko, ba.relationship, ba.main.v2, ba.main.final, ba.main.ex_decagrammaton, ba.event]
+banter:
+  style: 소리
+  evidence: 반응 턴 849회 · 단문 51% · 감탄 43% · 되묻기 26%
 image_situations: [1]
 weapon: "레일건 빛의 검: 슈퍼노바"
 availability:

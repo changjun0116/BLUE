@@ -9,6 +9,9 @@ provenance:
   migrated_from: null
   canon_sources: []
   reference_sources: [ref.fanwiki]
+banter:
+  style: 능청
+  evidence: 반응 턴 159회 · 단문 42% · 감탄 6% · 되묻기 20%
 ---
 
 ## 외형

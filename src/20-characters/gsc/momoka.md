@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: ["(와작)", "그럼 잘 부탁해~"]
   sources: [ba.main.v4, ba.main.final]
+banter:
+  style: 추궁
+  evidence: 반응 턴 174회 · 단문 44% · 감탄 22% · 되묻기 36%
 availability: { default: available }
 card_tier: full
 canon_status: official

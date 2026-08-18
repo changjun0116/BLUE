@@ -34,6 +34,9 @@ speech:
   - ba.relationship
   - ba.group
   - ba.event
+banter:
+  style: 정색
+  evidence: 반응 턴 417회 · 단문 47% · 감탄 10% · 되묻기 23%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 권총 (로열 블렌드)
 availability:

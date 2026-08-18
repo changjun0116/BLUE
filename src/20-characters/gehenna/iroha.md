@@ -30,6 +30,9 @@ speech:
   - ba.main.final
   - ba.event
   - ba.group
+banter:
+  style: 정색
+  evidence: 반응 턴 214회 · 단문 44% · 감탄 8% · 되묻기 22%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 권총
 availability:

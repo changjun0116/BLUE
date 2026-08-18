@@ -16,6 +16,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 703줄 중 50줄(7%)
   markers:
   - 주인님~
   - 후훗
@@ -24,6 +27,9 @@ speech:
   - 아스나
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 105회 · 단문 64% · 감탄 61% · 되묻기 36%
 image_situations:
 - 1
 - 2

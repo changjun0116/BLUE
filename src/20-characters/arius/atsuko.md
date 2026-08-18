@@ -19,6 +19,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+    - 응
+  habit_note: 공식 대사 1187줄 중 120줄(10%)
   markers:
     - 선생님
     - 삿 쨩
@@ -27,6 +30,9 @@ speech:
     - 꽃
     - 배움
   sources: [ba.voice.ko, ba.official.video, ba.main.v3, ba.main.final, ba.main.v6, ba.event]
+banter:
+  style: 단문
+  evidence: 반응 턴 420회 · 단문 56% · 감탄 4% · 되묻기 24%
 weapon: "기관단총 (스콜피우스 / CZ 스콜피온 EVO 3 + 액슨 X26 테이저)"
 availability:
   default: available

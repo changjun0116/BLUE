@@ -38,6 +38,9 @@ speech:
   - ba.relationship
   - ba.event
   - ba.main.v5
+banter:
+  style: 정색
+  evidence: 반응 턴 386회 · 단문 52% · 감탄 11% · 되묻기 23%
 image_situations:
 - 1
 - 2

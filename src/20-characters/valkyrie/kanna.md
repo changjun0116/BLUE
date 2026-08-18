@@ -56,6 +56,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 단문
+  evidence: 반응 턴 214회 · 단문 57% · 감탄 10% · 되묻기 16%
 weapon: "권총 발키리 제식 권총 17호 (글록 17 Gen.4)"
 availability:
   default: available

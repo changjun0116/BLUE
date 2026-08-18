@@ -28,6 +28,9 @@ speech:
   - ~습니까
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 231회 · 단문 22% · 감탄 10% · 되묻기 8%
 image_situations:
 - 1
 - 2

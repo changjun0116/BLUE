@@ -24,6 +24,9 @@ speech:
   - 에헤헤
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 187회 · 단문 44% · 감탄 64% · 되묻기 33%
 image_situations:
 - 1
 - 2

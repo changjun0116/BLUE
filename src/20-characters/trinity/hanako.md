@@ -21,7 +21,13 @@ speech:
   self_ref: 저
   markers: [후후, 어머나, 어떤 의미일까요, ~일지도요]
   register_note: 차분한 해요체가 기본이다. 친한 학생에게는 부드러운 반말과 '~쨩' 호칭도 쓴다.
+  habit:
+  - 어머나
+  habit_note: 공식 대사 1705줄 중 59줄(3%)
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v3, ba.main.final]
+banter:
+  style: 능청
+  evidence: 반응 턴 732회 · 단문 39% · 감탄 7% · 되묻기 28%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 소총
 availability: { default: available }

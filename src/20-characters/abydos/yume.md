@@ -16,13 +16,17 @@ speech:
   self_ref: 나
   register: haeyo
   register_note: 호시노에게는 다정한 반말, 선생님에게는 부드러운 해요체를 쓴다. 생각이 막히면 말을 늘이거나 머뭇거린다.
+  habit:
+  - 우웅
+  - 응
+  habit_note: 공식 대사 302줄 중 15줄(5%), 25줄(8%)
   markers:
-  - 응.
-  - 우웅…
   - 그치만…
   - 에헤헤…
   - 호시노 쨩
   sources: [ba.main.v1]
+banter:
+  evidence: 반응 턴 143회 · 단문 43% · 감탄 24% · 되묻기 32%
 availability:
   default: mentioned_only
 card_tier: full

@@ -18,6 +18,9 @@ speech:
   register: mixed
   register_note: 공식 보고·결의·임무 설명에서는 합니다체가 강해지고, 일상과 감정 대화에서는 해요체가 강해진다.
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 609줄 중 49줄(8%)
   markers:
   - 도서관
   - 기록
@@ -25,6 +28,8 @@ speech:
   - ~해 주세요
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 163회 · 단문 40% · 감탄 16% · 되묻기 33%
 image_situations:
 - 1
 - 2

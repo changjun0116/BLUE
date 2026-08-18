@@ -24,7 +24,14 @@ speech:
   student_term: 이름+직책 또는 이름+님
   self_ref: 저
   markers: [죄송합니다, 저 같은 것, 네, 넷, 아루 님, 상납품, 명령만 내려주세요, 에헤헤]
+  habit:
+  - 아
+  - 그
+  habit_note: 공식 대사 956줄 중 86줄(9%), 76줄(8%)
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v1, ba.mini]
+banter:
+  style: 소리
+  evidence: 반응 턴 214회 · 단문 55% · 감탄 48% · 되묻기 23%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 산탄총
 availability:

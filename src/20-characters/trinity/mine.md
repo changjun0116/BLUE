@@ -24,6 +24,8 @@ speech:
   - 환자를 위해
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 295회 · 단문 43% · 감탄 23% · 되묻기 21%
 image_situations:
 - 1
 - 2

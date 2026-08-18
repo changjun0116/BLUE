@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: ["현장에 나와 있습니다", "채널 고정 부탁드립니다"]
   sources: [ba.main.v3, ba.main.v4]
+banter:
+  style: 소리
+  evidence: 반응 턴 63회 · 단문 21% · 감탄 62% · 되묻기 19%
 availability: { default: available }
 card_tier: full
 canon_status: official

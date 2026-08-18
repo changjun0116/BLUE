@@ -17,6 +17,9 @@ speech:
   self_ref: 저
   markers: ["이야기", "두려움"]
   sources: [ba.main.v5]
+banter:
+  style: 정색
+  evidence: 반응 턴 43회 · 단문 40% · 감탄 0% · 되묻기 14%
 availability: { default: available }
 card_tier: full
 canon_status: official

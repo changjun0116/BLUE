@@ -25,6 +25,9 @@ speech:
   self_ref: 나
   markers: [후후후, 사장, 리더, 하드보일드, 무법자, 일일일악, 동업자, 경영 고문, 아아앗]
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v1]
+banter:
+  style: 능청
+  evidence: 반응 턴 408회 · 단문 51% · 감탄 43% · 되묻기 31%
 image_situations: [1]
 weapon: 저격소총
 availability:

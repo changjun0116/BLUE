@@ -41,6 +41,9 @@ speech:
   - ba.main.v2
   - ba.main.final
   - ba.event
+banter:
+  style: 추궁
+  evidence: 반응 턴 379회 · 단문 57% · 감탄 30% · 되묻기 37%
 weapon: 기관단총 2정 트윈 드래곤
 availability:
   default: available

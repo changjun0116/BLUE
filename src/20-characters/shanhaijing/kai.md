@@ -15,6 +15,8 @@ speech:
   self_ref: 나
   markers: ["화학 반응", "쿡쿡"]
   sources: [ba.event]
+banter:
+  evidence: 반응 턴 274회 · 단문 30% · 감탄 15% · 되묻기 28%
 availability: { default: available }
 card_tier: full
 canon_status: official

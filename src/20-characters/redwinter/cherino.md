@@ -30,6 +30,9 @@ speech:
     - 마리나!
     - 푸딩
   sources: [ba.voice.ko, ba.official.video, ba.main.v1, ba.main.v4, ba.main.final, ba.event]
+banter:
+  style: 소리
+  evidence: 반응 턴 375회 · 단문 32% · 감탄 45% · 되묻기 35%
 weapon: "권총 (치스트카 / 나강 M1895)"
 availability:
   default: available

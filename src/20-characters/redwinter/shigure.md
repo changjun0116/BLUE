@@ -35,6 +35,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 능청
+  evidence: 반응 턴 85회 · 단문 31% · 감탄 7% · 되묻기 26%
 weapon: "유탄발사기 스프링 펀치 (RG-6 계열). 6연발 다연발 유탄발사기로, 유탄 사격뿐만 아니라 불을 붙이거나 야생 곰을 쫓아낼 때 휴대한다."
 availability: { default: available }
 card_tier: full

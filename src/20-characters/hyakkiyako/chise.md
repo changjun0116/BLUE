@@ -16,6 +16,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 695줄 중 82줄(12%)
   markers:
   - 음…
   - 바람
@@ -23,6 +26,9 @@ speech:
   - ~같아
   sources:
   - ba.voice.ko
+banter:
+  style: 단문
+  evidence: 반응 턴 134회 · 단문 86% · 감탄 2% · 되묻기 18%
 image_situations:
 - 1
 - 2

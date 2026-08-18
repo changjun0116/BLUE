@@ -15,13 +15,17 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 저
+  habit:
+  - 아
+  - 네
+  habit_note: 공식 대사 223줄 중 18줄(8%), 20줄(9%)
   markers:
   - 저, 저기
-  - 네
   - 괜찮으신가요?
-  - 아…
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 60회 · 단문 35% · 감탄 25% · 되묻기 33%
 image_situations:
 - 1
 - 2

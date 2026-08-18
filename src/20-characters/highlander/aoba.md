@@ -15,7 +15,12 @@ speech:
   register: haeyo
   self_ref: 저
   markers: [화물표, 인계 확인]
+  habit:
+  - 그
+  habit_note: 공식 대사 529줄 중 42줄(8%)
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 144회 · 단문 40% · 감탄 26% · 되묻기 20%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

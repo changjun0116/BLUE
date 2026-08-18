@@ -17,6 +17,9 @@ speech:
   self_ref: 저
   markers: ["감리실", "운행 권한"]
   sources: [ba.event]
+banter:
+  style: 정색
+  evidence: 반응 턴 73회 · 단문 41% · 감탄 6% · 되묻기 22%
 availability: { default: available }
 card_tier: full
 canon_status: official

@@ -1,0 +1,1700 @@
+version: 1
+_note: '코퍼스에서 측정한 값만 담는다. build/import_banter_style.py 가 생성한다.
+
+  habit 은 발화 시작어의 빈도와 코퍼스 평균 대비 편중도,
+
+  banter 는 다른 학생의 말 바로 뒤에 오는 반응 턴의 표면 통계다.
+
+  '
+thresholds:
+  min_lines: 80
+  min_reactions: 40
+  habit_min_count: 15
+  habit_min_share: 0.05
+  habit_min_lift: 2.5
+habit:
+  akane:
+  - opener: 후훗
+    count: 46
+    lines: 1123
+    share: 0.041
+    lift: 25.0
+  ako:
+  - opener: 네
+    count: 80
+    lines: 1177
+    share: 0.068
+    lift: 2.54
+  alice:
+  - opener: 아리스는
+    count: 81
+    lines: 2406
+    share: 0.0337
+    lift: 57.86
+  - opener: 네
+    count: 164
+    lines: 2406
+    share: 0.0682
+    lift: 2.55
+  aoba:
+  - opener: 그
+    count: 42
+    lines: 529
+    share: 0.0794
+    lift: 3.63
+  arona:
+  - opener: 네
+    count: 41
+    lines: 560
+    share: 0.0732
+    lift: 2.73
+  asuna:
+  - opener: 응
+    count: 50
+    lines: 703
+    share: 0.0711
+    lift: 4.57
+  atsuko:
+  - opener: 응
+    count: 120
+    lines: 1187
+    share: 0.1011
+    lift: 6.5
+  ayane:
+  - opener: 네
+    count: 161
+    lines: 1908
+    share: 0.0844
+    lift: 3.15
+  ayumu:
+  - opener: 그
+    count: 19
+    lines: 269
+    share: 0.0706
+    lift: 3.23
+  chise:
+  - opener: 응
+    count: 82
+    lines: 695
+    share: 0.118
+    lift: 7.59
+  eimi:
+  - opener: 응
+    count: 103
+    lines: 1447
+    share: 0.0712
+    lift: 4.58
+  eri:
+  - opener: 뉴후후
+    count: 31
+    lines: 543
+    share: 0.0571
+    lift: 275.39
+  hanako:
+  - opener: 어머나
+    count: 59
+    lines: 1705
+    share: 0.0346
+    lift: 19.09
+  haruka:
+  - opener: 아
+    count: 86
+    lines: 956
+    share: 0.09
+    lift: 3.88
+  - opener: 그
+    count: 76
+    lines: 956
+    share: 0.0795
+    lift: 3.63
+  haruna:
+  - opener: 후후후
+    count: 49
+    lines: 1097
+    share: 0.0447
+    lift: 30.36
+  hifumi:
+  - opener: 아
+    count: 134
+    lines: 1506
+    share: 0.089
+    lift: 3.84
+  - opener: 네
+    count: 138
+    lines: 1506
+    share: 0.0916
+    lift: 3.42
+  hinata:
+  - opener: 그
+    count: 56
+    lines: 956
+    share: 0.0586
+    lift: 2.68
+  hiyori:
+  - opener: 헤
+    count: 30
+    lines: 873
+    share: 0.0344
+    lift: 128.47
+  - opener: 네
+    count: 74
+    lines: 873
+    share: 0.0848
+    lift: 3.16
+  hoshino:
+  - opener: 으헤
+    count: 125
+    lines: 2552
+    share: 0.049
+    lift: 57.22
+  ibuki:
+  - opener: 응
+    count: 35
+    lines: 270
+    share: 0.1296
+    lift: 8.33
+  izumi:
+  - opener: 응
+    count: 67
+    lines: 797
+    share: 0.0841
+    lift: 5.4
+  izuna:
+  - opener: 네
+    count: 101
+    lines: 1322
+    share: 0.0764
+    lift: 2.85
+  juri:
+  - opener: 네
+    count: 68
+    lines: 764
+    share: 0.089
+    lift: 3.32
+  kaede:
+  - opener: 응
+    count: 48
+    lines: 921
+    share: 0.0521
+    lift: 3.35
+  kaho:
+  - opener: 네
+    count: 47
+    lines: 696
+    share: 0.0675
+    lift: 2.52
+  kanoe:
+  - opener: 히히
+    count: 41
+    lines: 360
+    share: 0.1139
+    lift: 327.51
+  kirara:
+  - opener: 아하핫
+    count: 20
+    lines: 568
+    share: 0.0352
+    lift: 75.22
+  - opener: 응
+    count: 51
+    lines: 568
+    share: 0.0898
+    lift: 5.77
+  kirino:
+  - opener: 네
+    count: 72
+    lines: 928
+    share: 0.0776
+    lift: 2.9
+  konoka:
+  - opener: 아
+    count: 42
+    lines: 717
+    share: 0.0586
+    lift: 2.53
+  maia:
+  - opener: 네
+    count: 25
+    lines: 363
+    share: 0.0689
+    lift: 2.57
+  makoto:
+  - opener: 크크큭
+    count: 32
+    lines: 948
+    share: 0.0338
+    lift: 152.96
+  megu:
+  - opener: 응
+    count: 41
+    lines: 505
+    share: 0.0812
+    lift: 5.22
+  mika:
+  - opener: 응
+    count: 150
+    lines: 2114
+    share: 0.071
+    lift: 4.56
+  miyo:
+  - opener: 예
+    count: 19
+    lines: 615
+    share: 0.0309
+    lift: 19.09
+  mutsuki:
+  - opener: 쿠후후
+    count: 36
+    lines: 1079
+    share: 0.0334
+    lift: 127.93
+  noa:
+  - opener: 후후
+    count: 64
+    lines: 1078
+    share: 0.0594
+    lift: 8.06
+  nonomi:
+  - opener: 응응
+    count: 53
+    lines: 1413
+    share: 0.0375
+    lift: 56.09
+  nozomi:
+  - opener: 파햐햐
+    count: 35
+    lines: 437
+    share: 0.0801
+    lift: 342.19
+  ritsu:
+  - opener: 응
+    count: 19
+    lines: 204
+    share: 0.0931
+    lift: 5.99
+  rumi:
+  - opener: 하하하
+    count: 19
+    lines: 610
+    share: 0.0311
+    lift: 70.57
+  satsuki:
+  - opener: 자아
+    count: 20
+    lines: 362
+    share: 0.0552
+    lift: 32.15
+  - opener: 후후
+    count: 23
+    lines: 362
+    share: 0.0635
+    lift: 8.63
+  serika:
+  - opener: 뭐
+    count: 104
+    lines: 1837
+    share: 0.0566
+    lift: 6.06
+  serina:
+  - opener: 네
+    count: 41
+    lines: 607
+    share: 0.0675
+    lift: 2.52
+  shimiko:
+  - opener: 네
+    count: 49
+    lines: 609
+    share: 0.0805
+    lift: 3.0
+  shiroko:
+  - opener: 응
+    count: 165
+    lines: 1486
+    share: 0.111
+    lift: 7.14
+  shiroko_terror:
+  - opener: 응
+    count: 38
+    lines: 485
+    share: 0.0784
+    lift: 5.04
+  sora:
+  - opener: 아
+    count: 18
+    lines: 223
+    share: 0.0807
+    lift: 3.48
+  - opener: 네
+    count: 20
+    lines: 223
+    share: 0.0897
+    lift: 3.35
+  tsubaki:
+  - opener: 후아암
+    count: 15
+    lines: 450
+    share: 0.0333
+    lift: 262.34
+  - opener: 응
+    count: 31
+    lines: 450
+    share: 0.0689
+    lift: 4.43
+  tsukuyo:
+  - opener: 저
+    count: 66
+    lines: 1127
+    share: 0.0586
+    lift: 9.95
+  - opener: 그
+    count: 80
+    lines: 1127
+    share: 0.071
+    lift: 3.24
+  tsumugi:
+  - opener: 후후
+    count: 28
+    lines: 318
+    share: 0.0881
+    lift: 11.96
+  umika:
+  - opener: 네
+    count: 63
+    lines: 792
+    share: 0.0795
+    lift: 2.97
+  wakamo:
+  - opener: 아아
+    count: 44
+    lines: 891
+    share: 0.0494
+    lift: 17.58
+  yukari:
+  - opener: 네
+    count: 99
+    lines: 1257
+    share: 0.0788
+    lift: 2.94
+  yume:
+  - opener: 우웅
+    count: 15
+    lines: 302
+    share: 0.0497
+    lift: 212.21
+  - opener: 응
+    count: 25
+    lines: 302
+    share: 0.0828
+    lift: 5.32
+  yuzu:
+  - opener: 그
+    count: 77
+    lines: 1158
+    share: 0.0665
+    lift: 3.04
+banter:
+  airi:
+    turns: 204
+    avg_len: 21.8
+    short: 0.51
+    exclaim: 0.309
+    question: 0.343
+    laugh: 0.064
+    style: 능청
+  akane:
+    turns: 237
+    avg_len: 24.4
+    short: 0.456
+    exclaim: 0.097
+    question: 0.274
+    laugh: 0.097
+    style: 능청
+  akari:
+    turns: 159
+    avg_len: 26.5
+    short: 0.415
+    exclaim: 0.057
+    question: 0.201
+    laugh: 0.057
+    style: 능청
+  akira:
+    turns: 101
+    avg_len: 20.0
+    short: 0.564
+    exclaim: 0.04
+    question: 0.267
+    laugh: 0.119
+    style: 능청
+  ako:
+    turns: 437
+    avg_len: 28.8
+    short: 0.396
+    exclaim: 0.343
+    question: 0.318
+    laugh: 0.011
+    style: null
+  alice:
+    turns: 849
+    avg_len: 22.6
+    short: 0.512
+    exclaim: 0.432
+    question: 0.256
+    laugh: 0.001
+    style: 소리
+  aoba:
+    turns: 144
+    avg_len: 24.1
+    short: 0.396
+    exclaim: 0.264
+    question: 0.201
+    laugh: 0.0
+    style: null
+  aoi:
+    turns: 45
+    avg_len: 30.0
+    short: 0.311
+    exclaim: 0.089
+    question: 0.244
+    laugh: 0.0
+    style: 정색
+  arata:
+    turns: 50
+    avg_len: 21.1
+    short: 0.6
+    exclaim: 0.62
+    question: 0.32
+    laugh: 0.02
+    style: 소리
+  arona:
+    turns: 144
+    avg_len: 24.6
+    short: 0.5
+    exclaim: 0.479
+    question: 0.347
+    laugh: 0.049
+    style: 소리
+  aru:
+    turns: 408
+    avg_len: 23.3
+    short: 0.51
+    exclaim: 0.431
+    question: 0.309
+    laugh: 0.059
+    style: 능청
+  asuna:
+    turns: 105
+    avg_len: 19.0
+    short: 0.638
+    exclaim: 0.61
+    question: 0.362
+    laugh: 0.086
+    style: 능청
+  atsuko:
+    turns: 420
+    avg_len: 21.1
+    short: 0.56
+    exclaim: 0.04
+    question: 0.24
+    laugh: 0.04
+    style: 단문
+  ayame:
+    turns: 99
+    avg_len: 26.7
+    short: 0.384
+    exclaim: 0.051
+    question: 0.253
+    laugh: 0.02
+    style: 정색
+  ayane:
+    turns: 917
+    avg_len: 24.4
+    short: 0.496
+    exclaim: 0.33
+    question: 0.215
+    laugh: 0.026
+    style: null
+  ayumu:
+    turns: 160
+    avg_len: 23.3
+    short: 0.544
+    exclaim: 0.294
+    question: 0.231
+    laugh: 0.006
+    style: null
+  azami:
+    turns: 81
+    avg_len: 32.2
+    short: 0.321
+    exclaim: 0.099
+    question: 0.173
+    laugh: 0.074
+    style: 능청
+  azusa:
+    turns: 508
+    avg_len: 23.7
+    short: 0.518
+    exclaim: 0.065
+    question: 0.15
+    laugh: 0.0
+    style: 정색
+  cherino:
+    turns: 375
+    avg_len: 30.8
+    short: 0.315
+    exclaim: 0.451
+    question: 0.352
+    laugh: 0.021
+    style: 소리
+  chihiro:
+    turns: 331
+    avg_len: 29.3
+    short: 0.338
+    exclaim: 0.133
+    question: 0.308
+    laugh: 0.009
+    style: null
+  chinatsu:
+    turns: 236
+    avg_len: 25.3
+    short: 0.483
+    exclaim: 0.097
+    question: 0.199
+    laugh: 0.0
+    style: 정색
+  chise:
+    turns: 134
+    avg_len: 12.0
+    short: 0.858
+    exclaim: 0.015
+    question: 0.179
+    laugh: 0.0
+    style: 단문
+  eimi:
+    turns: 614
+    avg_len: 24.8
+    short: 0.458
+    exclaim: 0.044
+    question: 0.355
+    laugh: 0.0
+    style: 정색
+  eri:
+    turns: 109
+    avg_len: 24.9
+    short: 0.385
+    exclaim: 0.45
+    question: 0.257
+    laugh: 0.156
+    style: 능청
+  erika:
+    turns: 226
+    avg_len: 24.3
+    short: 0.442
+    exclaim: 0.031
+    question: 0.403
+    laugh: 0.022
+    style: 추궁
+  fubuki:
+    turns: 286
+    avg_len: 27.4
+    short: 0.395
+    exclaim: 0.178
+    question: 0.273
+    laugh: 0.007
+    style: null
+  fuuka:
+    turns: 239
+    avg_len: 22.0
+    short: 0.481
+    exclaim: 0.331
+    question: 0.41
+    laugh: 0.0
+    style: 추궁
+  fuyu:
+    turns: 141
+    avg_len: 18.6
+    short: 0.61
+    exclaim: 0.199
+    question: 0.27
+    laugh: 0.043
+    style: null
+  hanae:
+    turns: 187
+    avg_len: 25.8
+    short: 0.444
+    exclaim: 0.642
+    question: 0.326
+    laugh: 0.011
+    style: 소리
+  hanako:
+    turns: 732
+    avg_len: 29.1
+    short: 0.387
+    exclaim: 0.068
+    question: 0.276
+    laugh: 0.059
+    style: 능청
+  hare:
+    turns: 278
+    avg_len: 27.9
+    short: 0.378
+    exclaim: 0.076
+    question: 0.209
+    laugh: 0.0
+    style: 정색
+  haruka:
+    turns: 214
+    avg_len: 21.1
+    short: 0.551
+    exclaim: 0.481
+    question: 0.234
+    laugh: 0.023
+    style: 소리
+  haruna:
+    turns: 268
+    avg_len: 29.8
+    short: 0.332
+    exclaim: 0.082
+    question: 0.175
+    laugh: 0.153
+    style: 능청
+  hasumi:
+    turns: 404
+    avg_len: 25.8
+    short: 0.465
+    exclaim: 0.153
+    question: 0.233
+    laugh: 0.022
+    style: null
+  hibiki:
+    turns: 187
+    avg_len: 27.0
+    short: 0.412
+    exclaim: 0.08
+    question: 0.112
+    laugh: 0.0
+    style: 정색
+  hifumi:
+    turns: 654
+    avg_len: 24.5
+    short: 0.5
+    exclaim: 0.306
+    question: 0.327
+    laugh: 0.023
+    style: null
+  hikari:
+    turns: 169
+    avg_len: 14.0
+    short: 0.787
+    exclaim: 0.006
+    question: 0.231
+    laugh: 0.0
+    style: 단문
+  himari:
+    turns: 1012
+    avg_len: 31.9
+    short: 0.326
+    exclaim: 0.127
+    question: 0.307
+    laugh: 0.027
+    style: null
+  hina:
+    turns: 328
+    avg_len: 21.3
+    short: 0.607
+    exclaim: 0.055
+    question: 0.262
+    laugh: 0.003
+    style: 단문
+  hinata:
+    turns: 174
+    avg_len: 23.4
+    short: 0.466
+    exclaim: 0.293
+    question: 0.443
+    laugh: 0.04
+    style: 추궁
+  hiyori:
+    turns: 413
+    avg_len: 24.7
+    short: 0.521
+    exclaim: 0.308
+    question: 0.286
+    laugh: 0.012
+    style: null
+  hoshino:
+    turns: 1009
+    avg_len: 26.2
+    short: 0.437
+    exclaim: 0.116
+    question: 0.283
+    laugh: 0.067
+    style: 능청
+  ibuki:
+    turns: 80
+    avg_len: 19.1
+    short: 0.6
+    exclaim: 0.487
+    question: 0.338
+    laugh: 0.025
+    style: 소리
+  ichika:
+    turns: 464
+    avg_len: 20.4
+    short: 0.593
+    exclaim: 0.172
+    question: 0.306
+    laugh: 0.056
+    style: 능청
+  iori:
+    turns: 289
+    avg_len: 21.9
+    short: 0.512
+    exclaim: 0.325
+    question: 0.408
+    laugh: 0.0
+    style: 추궁
+  iroha:
+    turns: 214
+    avg_len: 25.8
+    short: 0.435
+    exclaim: 0.084
+    question: 0.224
+    laugh: 0.0
+    style: 정색
+  izumi:
+    turns: 164
+    avg_len: 23.5
+    short: 0.463
+    exclaim: 0.726
+    question: 0.348
+    laugh: 0.018
+    style: 소리
+  izuna:
+    turns: 385
+    avg_len: 21.8
+    short: 0.519
+    exclaim: 0.761
+    question: 0.218
+    laugh: 0.003
+    style: 소리
+  junko:
+    turns: 192
+    avg_len: 24.3
+    short: 0.396
+    exclaim: 0.458
+    question: 0.354
+    laugh: 0.005
+    style: 소리
+  juri:
+    turns: 144
+    avg_len: 20.2
+    short: 0.569
+    exclaim: 0.5
+    question: 0.299
+    laugh: 0.007
+    style: 소리
+  kaede:
+    turns: 212
+    avg_len: 28.1
+    short: 0.387
+    exclaim: 0.759
+    question: 0.335
+    laugh: 0.019
+    style: 소리
+  kaguya:
+    turns: 115
+    avg_len: 31.7
+    short: 0.365
+    exclaim: 0.383
+    question: 0.209
+    laugh: 0.009
+    style: null
+  kaho:
+    turns: 174
+    avg_len: 27.2
+    short: 0.443
+    exclaim: 0.236
+    question: 0.178
+    laugh: 0.0
+    style: null
+  kai:
+    turns: 274
+    avg_len: 32.0
+    short: 0.303
+    exclaim: 0.15
+    question: 0.281
+    laugh: 0.033
+    style: null
+  kanna:
+    turns: 214
+    avg_len: 23.2
+    short: 0.57
+    exclaim: 0.103
+    question: 0.164
+    laugh: 0.009
+    style: 단문
+  kanoe:
+    turns: 99
+    avg_len: 20.8
+    short: 0.495
+    exclaim: 0.01
+    question: 0.141
+    laugh: 0.182
+    style: 능청
+  karin:
+    turns: 181
+    avg_len: 20.9
+    short: 0.558
+    exclaim: 0.122
+    question: 0.204
+    laugh: 0.0
+    style: 단문
+  kasumi:
+    turns: 166
+    avg_len: 26.0
+    short: 0.416
+    exclaim: 0.38
+    question: 0.373
+    laugh: 0.036
+    style: 추궁
+  kaya:
+    turns: 111
+    avg_len: 27.8
+    short: 0.423
+    exclaim: 0.045
+    question: 0.234
+    laugh: 0.009
+    style: 정색
+  kayoko:
+    turns: 358
+    avg_len: 20.9
+    short: 0.55
+    exclaim: 0.064
+    question: 0.182
+    laugh: 0.0
+    style: 단문
+  kazusa:
+    turns: 307
+    avg_len: 22.1
+    short: 0.521
+    exclaim: 0.163
+    question: 0.241
+    laugh: 0.0
+    style: null
+  kei:
+    turns: 610
+    avg_len: 28.0
+    short: 0.392
+    exclaim: 0.223
+    question: 0.259
+    laugh: 0.002
+    style: null
+  kikyou:
+    turns: 386
+    avg_len: 23.6
+    short: 0.523
+    exclaim: 0.114
+    question: 0.231
+    laugh: 0.003
+    style: 정색
+  kirara:
+    turns: 217
+    avg_len: 24.5
+    short: 0.415
+    exclaim: 0.599
+    question: 0.429
+    laugh: 0.097
+    style: 능청
+  kirino:
+    turns: 324
+    avg_len: 25.3
+    short: 0.451
+    exclaim: 0.556
+    question: 0.256
+    laugh: 0.009
+    style: 소리
+  kisaki:
+    turns: 321
+    avg_len: 31.3
+    short: 0.343
+    exclaim: 0.065
+    question: 0.277
+    laugh: 0.069
+    style: 능청
+  koharu:
+    turns: 436
+    avg_len: 21.0
+    short: 0.557
+    exclaim: 0.521
+    question: 0.383
+    laugh: 0.005
+    style: 소리
+  kokona:
+    turns: 78
+    avg_len: 30.1
+    short: 0.321
+    exclaim: 0.436
+    question: 0.397
+    laugh: 0.0
+    style: 소리
+  kokuriko:
+    turns: 43
+    avg_len: 29.7
+    short: 0.395
+    exclaim: 0.0
+    question: 0.14
+    laugh: 0.023
+    style: 정색
+  konoka:
+    turns: 216
+    avg_len: 22.7
+    short: 0.519
+    exclaim: 0.199
+    question: 0.38
+    laugh: 0.0
+    style: 추궁
+  kotama:
+    turns: 231
+    avg_len: 32.1
+    short: 0.225
+    exclaim: 0.1
+    question: 0.082
+    laugh: 0.004
+    style: 정색
+  kotori:
+    turns: 213
+    avg_len: 34.3
+    short: 0.31
+    exclaim: 0.709
+    question: 0.221
+    laugh: 0.038
+    style: 소리
+  koyuki:
+    turns: 132
+    avg_len: 27.5
+    short: 0.409
+    exclaim: 0.545
+    question: 0.379
+    laugh: 0.023
+    style: 소리
+  kurumi:
+    turns: 240
+    avg_len: 29.8
+    short: 0.317
+    exclaim: 0.221
+    question: 0.417
+    laugh: 0.004
+    style: 추궁
+  love:
+    turns: 142
+    avg_len: 23.9
+    short: 0.507
+    exclaim: 0.5
+    question: 0.451
+    laugh: 0.014
+    style: 소리
+  mai:
+    turns: 42
+    avg_len: 46.3
+    short: 0.143
+    exclaim: 0.452
+    question: 0.19
+    laugh: 0.0
+    style: 소리
+  maia:
+    turns: 128
+    avg_len: 19.4
+    short: 0.578
+    exclaim: 0.297
+    question: 0.336
+    laugh: 0.008
+    style: null
+  maki:
+    turns: 309
+    avg_len: 30.4
+    short: 0.343
+    exclaim: 0.356
+    question: 0.337
+    laugh: 0.049
+    style: null
+  makoto:
+    turns: 211
+    avg_len: 29.5
+    short: 0.412
+    exclaim: 0.512
+    question: 0.242
+    laugh: 0.014
+    style: 소리
+  mari:
+    turns: 142
+    avg_len: 22.9
+    short: 0.535
+    exclaim: 0.296
+    question: 0.282
+    laugh: 0.021
+    style: null
+  marina:
+    turns: 165
+    avg_len: 27.9
+    short: 0.406
+    exclaim: 0.424
+    question: 0.218
+    laugh: 0.012
+    style: 소리
+  mashiro:
+    turns: 198
+    avg_len: 25.9
+    short: 0.409
+    exclaim: 0.217
+    question: 0.247
+    laugh: 0.0
+    style: null
+  megu:
+    turns: 126
+    avg_len: 28.7
+    short: 0.373
+    exclaim: 0.579
+    question: 0.341
+    laugh: 0.056
+    style: 능청
+  meru:
+    turns: 330
+    avg_len: 26.9
+    short: 0.464
+    exclaim: 0.421
+    question: 0.37
+    laugh: 0.006
+    style: 소리
+  michiru:
+    turns: 517
+    avg_len: 21.6
+    short: 0.532
+    exclaim: 0.445
+    question: 0.331
+    laugh: 0.014
+    style: 소리
+  midori:
+    turns: 858
+    avg_len: 21.5
+    short: 0.552
+    exclaim: 0.348
+    question: 0.355
+    laugh: 0.001
+    style: null
+  mika:
+    turns: 513
+    avg_len: 23.7
+    short: 0.489
+    exclaim: 0.263
+    question: 0.442
+    laugh: 0.025
+    style: 추궁
+  mimori:
+    turns: 188
+    avg_len: 25.2
+    short: 0.457
+    exclaim: 0.234
+    question: 0.277
+    laugh: 0.069
+    style: 능청
+  mina:
+    turns: 194
+    avg_len: 26.4
+    short: 0.474
+    exclaim: 0.392
+    question: 0.371
+    laugh: 0.005
+    style: 추궁
+  mine:
+    turns: 295
+    avg_len: 27.0
+    short: 0.427
+    exclaim: 0.231
+    question: 0.21
+    laugh: 0.003
+    style: null
+  minori:
+    turns: 83
+    avg_len: 28.6
+    short: 0.337
+    exclaim: 0.313
+    question: 0.253
+    laugh: 0.0
+    style: null
+  mirai:
+    turns: 65
+    avg_len: 22.6
+    short: 0.538
+    exclaim: 0.508
+    question: 0.415
+    laugh: 0.0
+    style: 소리
+  misaki:
+    turns: 455
+    avg_len: 23.5
+    short: 0.499
+    exclaim: 0.084
+    question: 0.202
+    laugh: 0.0
+    style: 정색
+  miyako:
+    turns: 432
+    avg_len: 28.8
+    short: 0.391
+    exclaim: 0.051
+    question: 0.134
+    laugh: 0.009
+    style: 정색
+  miyo:
+    turns: 215
+    avg_len: 18.7
+    short: 0.614
+    exclaim: 0.158
+    question: 0.242
+    laugh: 0.005
+    style: null
+  miyu:
+    turns: 302
+    avg_len: 27.5
+    short: 0.368
+    exclaim: 0.116
+    question: 0.205
+    laugh: 0.003
+    style: 정색
+  moe:
+    turns: 363
+    avg_len: 32.2
+    short: 0.231
+    exclaim: 0.193
+    question: 0.386
+    laugh: 0.019
+    style: 추궁
+  momiji:
+    turns: 182
+    avg_len: 28.7
+    short: 0.379
+    exclaim: 0.363
+    question: 0.401
+    laugh: 0.005
+    style: 추궁
+  momoi:
+    turns: 943
+    avg_len: 23.2
+    short: 0.494
+    exclaim: 0.572
+    question: 0.351
+    laugh: 0.014
+    style: 소리
+  momoka:
+    turns: 174
+    avg_len: 27.7
+    short: 0.437
+    exclaim: 0.224
+    question: 0.362
+    laugh: 0.017
+    style: 추궁
+  mutsuki:
+    turns: 356
+    avg_len: 23.9
+    short: 0.449
+    exclaim: 0.278
+    question: 0.483
+    laugh: 0.087
+    style: 능청
+  nagisa:
+    turns: 417
+    avg_len: 25.5
+    short: 0.468
+    exclaim: 0.103
+    question: 0.23
+    laugh: 0.022
+    style: 정색
+  nagusa:
+    turns: 327
+    avg_len: 19.2
+    short: 0.639
+    exclaim: 0.083
+    question: 0.135
+    laugh: 0.003
+    style: 단문
+  natsu:
+    turns: 249
+    avg_len: 26.9
+    short: 0.406
+    exclaim: 0.185
+    question: 0.197
+    laugh: 0.032
+    style: null
+  neru:
+    turns: 379
+    avg_len: 19.9
+    short: 0.57
+    exclaim: 0.301
+    question: 0.367
+    laugh: 0.005
+    style: 추궁
+  niko:
+    turns: 295
+    avg_len: 27.6
+    short: 0.403
+    exclaim: 0.092
+    question: 0.251
+    laugh: 0.044
+    style: 정색
+  niya:
+    turns: 318
+    avg_len: 31.3
+    short: 0.311
+    exclaim: 0.041
+    question: 0.289
+    laugh: 0.057
+    style: 능청
+  noa:
+    turns: 277
+    avg_len: 29.9
+    short: 0.343
+    exclaim: 0.018
+    question: 0.242
+    laugh: 0.123
+    style: 능청
+  nodoka:
+    turns: 183
+    avg_len: 29.2
+    short: 0.339
+    exclaim: 0.366
+    question: 0.393
+    laugh: 0.011
+    style: 추궁
+  nonomi:
+    turns: 733
+    avg_len: 22.4
+    short: 0.543
+    exclaim: 0.31
+    question: 0.239
+    laugh: 0.018
+    style: null
+  nozomi:
+    turns: 175
+    avg_len: 23.8
+    short: 0.451
+    exclaim: 0.44
+    question: 0.457
+    laugh: 0.126
+    style: 능청
+  otogi:
+    turns: 220
+    avg_len: 30.0
+    short: 0.309
+    exclaim: 0.091
+    question: 0.259
+    laugh: 0.0
+    style: 정색
+  pina:
+    turns: 177
+    avg_len: 27.5
+    short: 0.39
+    exclaim: 0.847
+    question: 0.186
+    laugh: 0.0
+    style: 소리
+  plana:
+    turns: 128
+    avg_len: 29.3
+    short: 0.391
+    exclaim: 0.023
+    question: 0.094
+    laugh: 0.0
+    style: 정색
+  rei:
+    turns: 108
+    avg_len: 25.1
+    short: 0.444
+    exclaim: 0.343
+    question: 0.324
+    laugh: 0.009
+    style: null
+  reijo:
+    turns: 176
+    avg_len: 30.5
+    short: 0.341
+    exclaim: 0.216
+    question: 0.273
+    laugh: 0.0
+    style: null
+  reisa:
+    turns: 145
+    avg_len: 22.3
+    short: 0.517
+    exclaim: 0.731
+    question: 0.234
+    laugh: 0.014
+    style: 소리
+  rena:
+    turns: 294
+    avg_len: 20.5
+    short: 0.558
+    exclaim: 0.395
+    question: 0.422
+    laugh: 0.0
+    style: 추궁
+  renge:
+    turns: 378
+    avg_len: 23.8
+    short: 0.492
+    exclaim: 0.357
+    question: 0.376
+    laugh: 0.0
+    style: 추궁
+  rin:
+    turns: 320
+    avg_len: 23.1
+    short: 0.531
+    exclaim: 0.087
+    question: 0.125
+    laugh: 0.0
+    style: 정색
+  rio:
+    turns: 830
+    avg_len: 24.1
+    short: 0.494
+    exclaim: 0.139
+    question: 0.252
+    laugh: 0.0
+    style: null
+  ritsu:
+    turns: 45
+    avg_len: 18.4
+    short: 0.6
+    exclaim: 0.422
+    question: 0.422
+    laugh: 0.0
+    style: 소리
+  rumi:
+    turns: 168
+    avg_len: 29.7
+    short: 0.28
+    exclaim: 0.149
+    question: 0.262
+    laugh: 0.048
+    style: null
+  saki:
+    turns: 504
+    avg_len: 29.5
+    short: 0.317
+    exclaim: 0.196
+    question: 0.317
+    laugh: 0.008
+    style: null
+  sakurako:
+    turns: 186
+    avg_len: 28.0
+    short: 0.398
+    exclaim: 0.231
+    question: 0.312
+    laugh: 0.011
+    style: null
+  saori:
+    turns: 628
+    avg_len: 19.7
+    short: 0.597
+    exclaim: 0.137
+    question: 0.199
+    laugh: 0.0
+    style: 단문
+  saya:
+    turns: 91
+    avg_len: 33.0
+    short: 0.308
+    exclaim: 0.44
+    question: 0.297
+    laugh: 0.011
+    style: 소리
+  seia:
+    turns: 288
+    avg_len: 26.9
+    short: 0.451
+    exclaim: 0.028
+    question: 0.208
+    laugh: 0.017
+    style: 정색
+  sena:
+    turns: 132
+    avg_len: 29.3
+    short: 0.341
+    exclaim: 0.008
+    question: 0.106
+    laugh: 0.0
+    style: 정색
+  serika:
+    turns: 901
+    avg_len: 24.4
+    short: 0.461
+    exclaim: 0.484
+    question: 0.483
+    laugh: 0.002
+    style: 소리
+  serina:
+    turns: 197
+    avg_len: 25.4
+    short: 0.431
+    exclaim: 0.33
+    question: 0.345
+    laugh: 0.046
+    style: null
+  shigure:
+    turns: 85
+    avg_len: 30.2
+    short: 0.306
+    exclaim: 0.071
+    question: 0.259
+    laugh: 0.082
+    style: 능청
+  shimiko:
+    turns: 163
+    avg_len: 26.2
+    short: 0.399
+    exclaim: 0.16
+    question: 0.331
+    laugh: 0.012
+    style: null
+  shinon:
+    turns: 63
+    avg_len: 38.4
+    short: 0.206
+    exclaim: 0.619
+    question: 0.19
+    laugh: 0.0
+    style: 소리
+  shiroko:
+    turns: 760
+    avg_len: 17.1
+    short: 0.693
+    exclaim: 0.072
+    question: 0.159
+    laugh: 0.0
+    style: 단문
+  shiroko_terror:
+    turns: 88
+    avg_len: 18.8
+    short: 0.591
+    exclaim: 0.034
+    question: 0.091
+    laugh: 0.0
+    style: 단문
+  shizuko:
+    turns: 394
+    avg_len: 25.1
+    short: 0.462
+    exclaim: 0.508
+    question: 0.343
+    laugh: 0.005
+    style: 소리
+  shun:
+    turns: 72
+    avg_len: 26.6
+    short: 0.403
+    exclaim: 0.222
+    question: 0.347
+    laugh: 0.028
+    style: null
+  shuro:
+    turns: 169
+    avg_len: 21.6
+    short: 0.568
+    exclaim: 0.266
+    question: 0.331
+    laugh: 0.041
+    style: null
+  sora:
+    turns: 60
+    avg_len: 29.0
+    short: 0.35
+    exclaim: 0.25
+    question: 0.333
+    laugh: 0.017
+    style: null
+  subaru:
+    turns: 148
+    avg_len: 20.4
+    short: 0.574
+    exclaim: 0.176
+    question: 0.284
+    laugh: 0.034
+    style: null
+  sumire:
+    turns: 157
+    avg_len: 29.0
+    short: 0.299
+    exclaim: 0.166
+    question: 0.223
+    laugh: 0.025
+    style: null
+  suou:
+    turns: 73
+    avg_len: 29.6
+    short: 0.411
+    exclaim: 0.055
+    question: 0.219
+    laugh: 0.0
+    style: 정색
+  suzumi:
+    turns: 191
+    avg_len: 19.5
+    short: 0.576
+    exclaim: 0.188
+    question: 0.183
+    laugh: 0.005
+    style: null
+  takane:
+    turns: 246
+    avg_len: 32.2
+    short: 0.346
+    exclaim: 0.248
+    question: 0.407
+    laugh: 0.008
+    style: 추궁
+  toki:
+    turns: 556
+    avg_len: 28.4
+    short: 0.383
+    exclaim: 0.07
+    question: 0.182
+    laugh: 0.0
+    style: 정색
+  tomoe:
+    turns: 206
+    avg_len: 36.3
+    short: 0.243
+    exclaim: 0.126
+    question: 0.214
+    laugh: 0.029
+    style: null
+  tsubaki:
+    turns: 130
+    avg_len: 20.6
+    short: 0.538
+    exclaim: 0.054
+    question: 0.192
+    laugh: 0.0
+    style: 정색
+  tsubasa:
+    turns: 150
+    avg_len: 29.3
+    short: 0.353
+    exclaim: 0.173
+    question: 0.22
+    laugh: 0.007
+    style: null
+  tsukuyo:
+    turns: 329
+    avg_len: 22.7
+    short: 0.538
+    exclaim: 0.502
+    question: 0.271
+    laugh: 0.0
+    style: 소리
+  tsumugi:
+    turns: 73
+    avg_len: 27.7
+    short: 0.342
+    exclaim: 0.055
+    question: 0.219
+    laugh: 0.178
+    style: 능청
+  tsurugi:
+    turns: 126
+    avg_len: 10.1
+    short: 0.913
+    exclaim: 0.262
+    question: 0.206
+    laugh: 0.0
+    style: null
+  ui:
+    turns: 234
+    avg_len: 27.1
+    short: 0.457
+    exclaim: 0.226
+    question: 0.295
+    laugh: 0.0
+    style: null
+  umika:
+    turns: 220
+    avg_len: 28.6
+    short: 0.409
+    exclaim: 0.545
+    question: 0.364
+    laugh: 0.014
+    style: 소리
+  utaha:
+    turns: 275
+    avg_len: 28.1
+    short: 0.404
+    exclaim: 0.131
+    question: 0.167
+    laugh: 0.025
+    style: null
+  wakamo:
+    turns: 73
+    avg_len: 21.5
+    short: 0.534
+    exclaim: 0.219
+    question: 0.233
+    laugh: 0.137
+    style: 능청
+  yakumo:
+    turns: 211
+    avg_len: 39.4
+    short: 0.185
+    exclaim: 0.142
+    question: 0.322
+    laugh: 0.005
+    style: null
+  yoshimi:
+    turns: 287
+    avg_len: 24.7
+    short: 0.456
+    exclaim: 0.324
+    question: 0.432
+    laugh: 0.007
+    style: 추궁
+  yukari:
+    turns: 350
+    avg_len: 23.6
+    short: 0.486
+    exclaim: 0.514
+    question: 0.18
+    laugh: 0.031
+    style: 소리
+  yukino:
+    turns: 215
+    avg_len: 26.9
+    short: 0.409
+    exclaim: 0.009
+    question: 0.14
+    laugh: 0.0
+    style: 정색
+  yume:
+    turns: 143
+    avg_len: 25.4
+    short: 0.427
+    exclaim: 0.245
+    question: 0.322
+    laugh: 0.042
+    style: null
+  yuuka:
+    turns: 521
+    avg_len: 27.0
+    short: 0.407
+    exclaim: 0.307
+    question: 0.363
+    laugh: 0.0
+    style: 추궁
+  yuzu:
+    turns: 459
+    avg_len: 21.4
+    short: 0.556
+    exclaim: 0.224
+    question: 0.261
+    laugh: 0.007
+    style: null

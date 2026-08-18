@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: [교관이라구요, 숙녀]
   sources: [ba.voice.ko]
+banter:
+  style: 소리
+  evidence: 반응 턴 78회 · 단문 32% · 감탄 44% · 되묻기 40%
 availability: { default: available }
 card_tier: full
 canon_status: official

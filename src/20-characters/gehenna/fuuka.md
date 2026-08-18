@@ -24,6 +24,9 @@ speech:
   - 무리하지 마세요
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 239회 · 단문 48% · 감탄 33% · 되묻기 41%
 image_situations:
 - 1
 - 2

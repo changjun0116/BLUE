@@ -50,6 +50,9 @@ speech:
   - ba.relationship
   - ba.event
   - ba.group
+banter:
+  style: 정색
+  evidence: 반응 턴 432회 · 단문 39% · 감탄 5% · 되묻기 13%
 weapon: "기관단총 RABBIT 31식 기관단총 (KP/-31)"
 availability:
   default: available

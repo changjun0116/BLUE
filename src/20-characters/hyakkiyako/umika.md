@@ -17,6 +17,9 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 792줄 중 63줄(8%)
   markers:
   - 축제
   - 선생님!
@@ -25,6 +28,9 @@ speech:
   - 같이 해요
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 220회 · 단문 41% · 감탄 55% · 되묻기 36%
 image_situations:
 - 1
 - 2

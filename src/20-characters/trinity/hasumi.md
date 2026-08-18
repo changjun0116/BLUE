@@ -40,6 +40,8 @@ speech:
   - ba.event
   - ba.group
   - ba.main.v3
+banter:
+  evidence: 반응 턴 404회 · 단문 46% · 감탄 15% · 되묻기 23%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 저격소총
 availability:

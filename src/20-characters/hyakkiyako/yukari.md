@@ -17,6 +17,9 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 소녀
+  habit:
+  - 네
+  habit_note: 공식 대사 1257줄 중 99줄(8%)
   markers:
   - 소녀
   - 엘리~트
@@ -25,6 +28,9 @@ speech:
   - 쾌진격
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 350회 · 단문 49% · 감탄 51% · 되묻기 18%
 image_situations:
 - 1
 - 2

@@ -16,6 +16,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
+  habit:
+  - 응
+  habit_note: 공식 대사 505줄 중 41줄(8%)
   markers:
   - 뜨거워!
   - 부숴도 돼?
@@ -23,6 +26,9 @@ speech:
   - 맡겨!
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 126회 · 단문 37% · 감탄 58% · 되묻기 34%
 image_situations:
 - 1
 - 2

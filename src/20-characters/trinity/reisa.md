@@ -23,6 +23,9 @@ speech:
   self_ref: 저
   markers: [등장!, 우자와 레이사, 슈퍼스타, 선생님!, 맡겨 주세요!, 으음, 하하!]
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.final]
+banter:
+  style: 소리
+  evidence: 반응 턴 145회 · 단문 52% · 감탄 73% · 되묻기 23%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 쌍열 펌프액션 산탄총
 availability:

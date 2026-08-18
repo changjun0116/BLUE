@@ -15,7 +15,13 @@ speech:
   register: haeyo
   self_ref: 저
   markers: ["혹시", "봤어요?"]
+  habit:
+  - 뉴후후
+  habit_note: 공식 대사 543줄 중 31줄(6%)
   sources: [ba.voice.ko]
+banter:
+  style: 능청
+  evidence: 반응 턴 109회 · 단문 38% · 감탄 45% · 되묻기 26%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

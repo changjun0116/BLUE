@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: [기록해 둘게요, 조용히]
   sources: [ba.voice.ko]
+banter:
+  style: 추궁
+  evidence: 반응 턴 294회 · 단문 56% · 감탄 40% · 되묻기 42%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

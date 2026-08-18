@@ -36,6 +36,9 @@ speech:
   - ba.relationship
   - ba.ingame.profile
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 220회 · 단문 31% · 감탄 9% · 되묻기 26%
 weapon: "대물저격소총 M107 LRSR과 보조무기 Glock 19X"
 availability:
   default: available

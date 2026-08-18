@@ -38,6 +38,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 추궁
+  evidence: 반응 턴 183회 · 단문 34% · 감탄 37% · 되묻기 39%
 weapon: "기관단총 사수자리의 밤 (PP-2000 계열). 야간 관측과 밤길 안내를 위한 플래시 라이트가 장착된 기관단총으로, 구교사의 경계나 유사시 신변 보호용으로 휴대한다."
 availability: { default: available }
 card_tier: full

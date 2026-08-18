@@ -24,6 +24,9 @@ speech:
   - ~일지도요
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 318회 · 단문 31% · 감탄 4% · 되묻기 29%
 image_situations:
 - 1
 - 2

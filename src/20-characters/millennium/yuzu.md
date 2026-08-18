@@ -25,7 +25,12 @@ speech:
   student_term: 이름
   self_ref: 저
   markers: [저, 저기, 그게…, 무리예요…, 히익!, 우으…, 헤헤…]
+  habit:
+  - 그
+  habit_note: 공식 대사 1158줄 중 77줄(7%)
   sources: [ba.voice.ko, ba.relationship, ba.main.v2, ba.main.ex_decagrammaton, ba.event]
+banter:
+  evidence: 반응 턴 459회 · 단문 56% · 감탄 22% · 되묻기 26%
 image_situations: [1]
 weapon: "유탄발사기 냥즈 대쉬 (H&K M320 계열)"
 availability:

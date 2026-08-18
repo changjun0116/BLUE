@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: [출발, 시간표]
   sources: [ba.voice.ko]
+banter:
+  style: 단문
+  evidence: 반응 턴 169회 · 단문 79% · 감탄 1% · 되묻기 23%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

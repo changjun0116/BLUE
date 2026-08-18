@@ -18,6 +18,9 @@ speech:
   register: mixed
   register_note: 공식 보고·결의·임무 설명에서는 합니다체가 강해지고, 일상과 감정 대화에서는 해요체가 강해진다.
   self_ref: 저
+  habit:
+  - 후훗
+  habit_note: 공식 대사 1123줄 중 46줄(4%)
   markers:
   - 어머
   - 봉사
@@ -25,6 +28,9 @@ speech:
   - ~랍니다
   sources:
   - ba.voice.ko
+banter:
+  style: 능청
+  evidence: 반응 턴 237회 · 단문 46% · 감탄 10% · 되묻기 27%
 image_situations:
 - 1
 - 2

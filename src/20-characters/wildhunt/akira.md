@@ -16,6 +16,9 @@ speech:
   self_ref: 저
   markers: ["자애의 괴도", "아름다움", "미학", "후후"]
   sources: [ba.event]
+banter:
+  style: 능청
+  evidence: 반응 턴 101회 · 단문 56% · 감탄 4% · 되묻기 27%
 availability: { default: available }
 card_tier: full
 canon_status: official

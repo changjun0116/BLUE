@@ -17,6 +17,9 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 이 몸
+  habit:
+  - 크크큭
+  habit_note: 공식 대사 948줄 중 32줄(3%)
   markers:
   - 키키키킷
   - 이 마코토 님
@@ -32,6 +35,9 @@ speech:
   - ba.main.final
   - ba.event
   - ba.mini
+banter:
+  style: 소리
+  evidence: 반응 턴 211회 · 단문 41% · 감탄 51% · 되묻기 24%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 저격소총
 availability:

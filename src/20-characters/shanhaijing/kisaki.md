@@ -54,6 +54,9 @@ speech:
   - ba.ingame.profile
   - ba.relationship
   - ba.event
+banter:
+  style: 능청
+  evidence: 반응 턴 321회 · 단문 34% · 감탄 6% · 되묻기 28%
 weapon: "기관단총 지피지기 (CS/LS06 '장풍')"
 availability:
   default: available

@@ -38,6 +38,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 소리
+  evidence: 반응 턴 91회 · 단문 31% · 감탄 44% · 되묻기 30%
 weapon: "권총 나님의 권총 (Beretta M9A1). 사야가 직접 개조한 사제 권총으로, 사복 복장 시 슬라이드와 총열이 분홍색으로 강조된다. 네즈스케에게 주사를 맞힐 때나 연구실 밖에서 휴대한다."
 variants:
   casual:

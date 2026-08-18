@@ -24,6 +24,8 @@ speech:
   - 괜찮다면…
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 234회 · 단문 46% · 감탄 23% · 되묻기 30%
 image_situations:
 - 1
 - 2

@@ -14,7 +14,12 @@ speech:
   student_term: 이름
   self_ref: 나
   markers: [하하, 배고픈 사람]
+  habit:
+  - 하하하
+  habit_note: 공식 대사 610줄 중 19줄(3%)
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 168회 · 단문 28% · 감탄 15% · 되묻기 26%
 availability: { default: available }
 card_tier: full
 canon_status: official

@@ -15,7 +15,13 @@ speech:
   register: haeyo
   self_ref: 저
   markers: ["기척", "이상해요"]
+  habit:
+  - 후후
+  habit_note: 공식 대사 318줄 중 28줄(9%)
   sources: [ba.event]
+banter:
+  style: 능청
+  evidence: 반응 턴 73회 · 단문 34% · 감탄 6% · 되묻기 22%
 availability: { default: available }
 card_tier: full
 canon_status: official

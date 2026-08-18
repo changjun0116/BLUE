@@ -27,6 +27,9 @@ speech:
   - ~일까
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 278회 · 단문 38% · 감탄 8% · 되묻기 21%
 image_situations:
 - 1
 - 2

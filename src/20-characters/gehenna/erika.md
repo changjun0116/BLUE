@@ -23,6 +23,9 @@ speech:
   - 그렇구나
   sources:
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 226회 · 단문 44% · 감탄 3% · 되묻기 40%
 image_situations:
 - 1
 - 2

@@ -25,6 +25,9 @@ speech:
   to_student: mixed
   student_term: 이름
   self_ref: 저
+  habit:
+  - 네
+  habit_note: 공식 대사 1177줄 중 80줄(7%)
   markers:
   - 후훗
   - 아무튼
@@ -38,6 +41,8 @@ speech:
   - ba.relationship
   - ba.main.v3
   - ba.event
+banter:
+  evidence: 반응 턴 437회 · 단문 40% · 감탄 34% · 되묻기 32%
 weapon: "권총 핫 샷 (루거 P08)"
 availability:
   default: available

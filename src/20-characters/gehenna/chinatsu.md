@@ -39,6 +39,9 @@ speech:
   - ba.voice.ko
   - ba.relationship
   - ba.event
+banter:
+  style: 정색
+  evidence: 반응 턴 236회 · 단문 48% · 감탄 10% · 되묻기 20%
 weapon: 권총
 availability:
   default: available

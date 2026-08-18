@@ -21,6 +21,9 @@ speech:
   markers: [그, 뭐, 으으, 사형]
   register_note: 까칠한 반말이 기본이며 당황하면 말을 더듬고 단정과 부정을 연달아 쏟는다. 드물게 선생을 '선생'이라 줄여 부른다.
   sources: [ba.voice.ko, ba.relationship, ba.event, ba.main.v3, ba.main.v6, ba.main.final]
+banter:
+  style: 소리
+  evidence: 반응 턴 436회 · 단문 56% · 감탄 52% · 되묻기 38%
 image_situations: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 weapon: 저격소총
 availability: { default: available }

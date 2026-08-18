@@ -15,6 +15,8 @@ speech:
   self_ref: 나
   markers: ["괴담", "내 작품"]
   sources: [ba.main.v5]
+banter:
+  evidence: 반응 턴 169회 · 단문 57% · 감탄 27% · 되묻기 33%
 availability: { default: available }
 card_tier: full
 canon_status: official

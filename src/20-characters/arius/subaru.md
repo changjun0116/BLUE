@@ -16,6 +16,8 @@ speech:
   self_ref: 저
   markers: []
   sources: [ba.main.v6, ba.voice.ko]
+banter:
+  evidence: 반응 턴 148회 · 단문 57% · 감탄 18% · 되묻기 28%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

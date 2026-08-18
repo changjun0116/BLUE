@@ -25,6 +25,8 @@ speech:
   - 선생님!
   sources:
   - ba.voice.ko
+banter:
+  evidence: 반응 턴 108회 · 단문 44% · 감탄 34% · 되묻기 32%
 image_situations:
 - 1
 - 2

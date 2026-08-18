@@ -161,7 +161,8 @@ class BundleRegressionTests(unittest.TestCase):
             "토키라는 학생이 존재하며 리오의 숨겨진 비서다",
             core,
         )
-        self.assertLess(sum(map(len, characters.values())), 600_000)
+        # 카드마다 측정된 받아치기 수치가 한 줄씩 붙어 상한을 함께 올렸다.
+        self.assertLess(sum(map(len, characters.values())), 610_000)
         self.assertFalse([
             cid for cid, card in characters.items()
             if "src/25-relations/" in card or "\n- 출처:" in card
@@ -651,6 +652,92 @@ class BundleRegressionTests(unittest.TestCase):
         ]
         self.assertEqual(1, len(chinatsu_address_lines))
         self.assertIn('세나는 "세나 선배님"', chinatsu_address_lines[0])
+
+
+class SpeechHabitAndBanterTests(unittest.TestCase):
+    """말문 여는 습관과 받아치는 방식이 런타임까지 살아 있는지 본다."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.project = load_project()
+
+    def render(self, character_id: str) -> str:
+        return render_character(
+            self.project.characters[character_id],
+            self.project,
+            set(),
+            "base",
+            runtime=True,
+        )
+
+    def habit_line(self, character_id: str) -> str:
+        lines = [
+            line for line in self.render(character_id).splitlines()
+            if line.startswith("- 말문 여는 습관")
+        ]
+        self.assertEqual(1, len(lines), f"{character_id}: 말문 여는 습관 줄이 하나여야 한다")
+        return lines[0]
+
+    def banter_line(self, character_id: str) -> str:
+        lines = [
+            line for line in self.render(character_id).splitlines()
+            if line.startswith("- 받아치는 방식")
+        ]
+        self.assertEqual(1, len(lines), f"{character_id}: 받아치는 방식 줄이 하나여야 한다")
+        return lines[0]
+
+    def test_shiroko_opening_habit_is_rendered_as_frequent_not_occasional(self):
+        line = self.habit_line("shiroko")
+        self.assertIn('"응"으로 문장을 연다', line)
+        self.assertIn("자주", line)
+        self.assertIn("아껴 쓰는 표지가 아니다", line)
+
+    def test_a_promoted_habit_is_not_also_listed_as_an_occasional_marker(self):
+        """같은 말이 '자주'와 '가끔만' 양쪽에 걸리면 지시가 서로를 지운다."""
+        for character_id in ("shiroko", "hoshino", "atsuko"):
+            speech = self.project.characters[character_id].meta.get("speech") or {}
+            habits = {str(x).strip(".…!?~ ") for x in (speech.get("habit") or [])}
+            markers = {str(x).strip(".…!?~ ") for x in (speech.get("markers") or [])}
+            self.assertFalse(habits & markers, f"{character_id}: {habits & markers}")
+
+    def test_banter_styles_differ_between_characters_in_one_scene(self):
+        """사용자가 지적한 '일률적인 투닥거림'의 반대 증거."""
+        styles = {}
+        for character_id in ("shiroko", "hoshino", "seia", "serika"):
+            styles[character_id] = (
+                self.project.characters[character_id].meta.get("banter") or {}
+            ).get("style")
+        self.assertEqual("단문", styles["shiroko"])
+        self.assertEqual("능청", styles["hoshino"])
+        self.assertEqual("정색", styles["seia"])
+        self.assertEqual("소리", styles["serika"])
+        self.assertEqual(4, len(set(styles.values())))
+
+    def test_banter_line_carries_the_label_and_the_measured_numbers(self):
+        line = self.banter_line("shiroko")
+        self.assertIn("단문", line)
+        self.assertIn("반응 턴", line)
+
+    def test_style_labels_are_explained_once_in_the_core_not_on_every_card(self):
+        engine = (ROOT / "src" / "00-core" / "rp-engine.md").read_text(encoding="utf-8")
+        self.assertIn("짧은 사실 한 줄로 되받는다", engine)
+        spec = load_yaml(ROOT / "build" / "config.yaml")["bundles"][
+            "all-cast-after-stories-free"
+        ]
+        cards = build_runtime(
+            "all-cast-after-stories-free", spec, self.project
+        )[1]
+        repeated = [
+            cid for cid, card in cards.items()
+            if "짧은 사실 한 줄로 되받는다" in card
+        ]
+        self.assertEqual([], repeated)
+
+    def test_engine_allows_students_to_talk_among_themselves(self):
+        engine = (ROOT / "src" / "00-core" / "rp-engine.md").read_text(encoding="utf-8")
+        self.assertIn("자기들끼리 한참 떠드는 구간이 있어도 된다", engine)
+        self.assertNotIn("독립된 콩트로 끝나지 않게 한다", engine)
+        self.assertIn("한 장면에서 두 인물이 같은 방식으로 받아치지 않는다", engine)
 
 
 if __name__ == "__main__":

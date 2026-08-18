@@ -24,6 +24,9 @@ speech:
   - 원리는
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 213회 · 단문 31% · 감탄 71% · 되묻기 22%
 image_situations:
 - 1
 - 2

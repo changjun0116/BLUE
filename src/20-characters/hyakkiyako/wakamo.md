@@ -32,6 +32,9 @@ speech:
   to_student: mixed
   student_term: 이름 또는 당신
   self_ref: 저 와카모
+  habit:
+  - 아아
+  habit_note: 공식 대사 891줄 중 44줄(5%)
   markers:
   - 선생님
   - 이 와카모
@@ -40,7 +43,6 @@ speech:
   - 네에
   - 자아
   - 우후훗
-  - 아아
   - ~랍니다
   - ~지요
   - ~이로군요
@@ -51,6 +53,9 @@ speech:
   - ba.relationship
   - ba.event
   - ba.main.final
+banter:
+  style: 능청
+  evidence: 반응 턴 73회 · 단문 53% · 감탄 22% · 되묻기 23%
 weapon: "저격소총 진홍빛 재액"
 availability:
   default: available

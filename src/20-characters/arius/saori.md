@@ -30,6 +30,9 @@ speech:
     - 내 인생의 은인이야
     - Vanitas vanitatum
   sources: [ba.voice.ko, ba.official.video, ba.main.v3, ba.main.final, ba.main.v6, ba.event]
+banter:
+  style: 단문
+  evidence: 반응 턴 628회 · 단문 60% · 감탄 14% · 되묻기 20%
 weapon: "돌격소총 (아리우스제 돌격소총 / SIG M400 EPR + P226 Mk.25)"
 availability:
   default: available

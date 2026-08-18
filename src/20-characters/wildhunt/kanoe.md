@@ -14,7 +14,13 @@ speech:
   student_term: 이름
   self_ref: 나
   markers: [가설대로라면, 흥미롭네]
+  habit:
+  - 히히
+  habit_note: 공식 대사 360줄 중 41줄(11%)
   sources: [ba.voice.ko]
+banter:
+  style: 능청
+  evidence: 반응 턴 99회 · 단문 50% · 감탄 1% · 되묻기 14%
 availability: { default: available }
 card_tier: baseline
 canon_status: official

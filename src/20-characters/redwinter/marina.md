@@ -41,6 +41,9 @@ speech:
   - ba.voice.ko
   - ba.ingame.profile
   - ba.relationship
+banter:
+  style: 소리
+  evidence: 반응 턴 165회 · 단문 41% · 감탄 42% · 되묻기 22%
 weapon: "기관단총 발랄라이카 (PPSh-41 계열). 드럼 탄창이 장착된 기관단총으로, 무시무시한 발사 속도와 전진 돌격 사격으로 사무국의 권위를 위협하는 불순분자들을 분쇄한다."
 availability: { default: available }
 card_tier: full

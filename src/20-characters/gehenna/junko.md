@@ -24,6 +24,9 @@ speech:
   - ~잖아!
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 192회 · 단문 40% · 감탄 46% · 되묻기 35%
 weapon: 쌍 소총
 availability:
   default: available

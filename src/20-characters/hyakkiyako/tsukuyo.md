@@ -17,6 +17,10 @@ speech:
   student_term: 이름
   register: haeyo
   self_ref: 저
+  habit:
+  - 저
+  - 그
+  habit_note: 공식 대사 1127줄 중 66줄(6%), 80줄(7%)
   markers:
   - 저, 저기…
   - 죄송합니다아……
@@ -24,6 +28,9 @@ speech:
   - 이런 저라도
   sources:
   - ba.voice.ko
+banter:
+  style: 소리
+  evidence: 반응 턴 329회 · 단문 54% · 감탄 50% · 되묻기 27%
 image_situations:
 - 1
 - 2

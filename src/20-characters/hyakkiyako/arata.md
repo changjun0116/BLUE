@@ -15,6 +15,9 @@ speech:
   self_ref: 나
   markers: ["치미일좌", "재미있겠네"]
   sources: [ba.main.v5]
+banter:
+  style: 소리
+  evidence: 반응 턴 50회 · 단문 60% · 감탄 62% · 되묻기 32%
 availability: { default: available }
 card_tier: full
 canon_status: official

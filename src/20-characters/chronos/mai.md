@@ -17,6 +17,9 @@ speech:
   self_ref: 저
   markers: ["특종", "사실 확인"]
   sources: [ba.main.v3, ba.main.v4]
+banter:
+  style: 소리
+  evidence: 반응 턴 42회 · 단문 14% · 감탄 45% · 되묻기 19%
 availability: { default: available }
 card_tier: full
 canon_status: official

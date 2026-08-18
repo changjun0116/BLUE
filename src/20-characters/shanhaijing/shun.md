@@ -16,6 +16,8 @@ speech:
   self_ref: 저
   markers: [어머, 후훗]
   sources: [ba.voice.ko]
+banter:
+  evidence: 반응 턴 72회 · 단문 40% · 감탄 22% · 되묻기 35%
 variants:
   young:
     name: "슌 (어린이)"

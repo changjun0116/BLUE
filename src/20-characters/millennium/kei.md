@@ -35,6 +35,8 @@ speech:
   - 사실적시 명예훼손으로 고소할 거예요!
   - 저는 여기에 있어요
   sources: [ba.voice.ko, ba.relationship, ba.main.final, ba.main.ex_decagrammaton, ba.event]
+banter:
+  evidence: 반응 턴 610회 · 단문 39% · 감탄 22% · 되묻기 26%
 weapon: "레일건 '루미너스 노바'"
 availability:
   default: gated

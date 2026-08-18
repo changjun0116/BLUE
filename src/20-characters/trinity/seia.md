@@ -39,6 +39,9 @@ speech:
   - ba.event
   - ba.group
   - ba.main.v3
+banter:
+  style: 정색
+  evidence: 반응 턴 288회 · 단문 45% · 감탄 3% · 되묻기 21%
 card_tier: full
 canon_status: official
 provenance:

@@ -36,6 +36,9 @@ speech:
   - ba.relationship
   - ba.ingame.profile
   - ba.voice.ko
+banter:
+  style: 추궁
+  evidence: 반응 턴 240회 · 단문 32% · 감탄 22% · 되묻기 42%
 weapon: "기관단총 FOX 45식 기관단총 (H&K UMP45)과 섬광 방패"
 availability:
   default: available

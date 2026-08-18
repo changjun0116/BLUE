@@ -49,6 +49,8 @@ speech:
   - ba.relationship
   - ba.event
   - ba.group
+banter:
+  evidence: 반응 턴 504회 · 단문 32% · 감탄 20% · 되묻기 32%
 weapon: "기관총 RABBIT 26식 기관총 (라티-살로란타 M/26)"
 availability:
   default: available

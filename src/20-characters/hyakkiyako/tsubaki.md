@@ -16,13 +16,19 @@ speech:
   to_student: informal
   student_term: 이름
   self_ref: 나
-  markers:
+  habit:
   - 후아암
+  - 응
+  habit_note: 공식 대사 450줄 중 15줄(3%), 31줄(7%)
+  markers:
   - 잠깐 잘까
   - 꿈
   - 괜찮아
   sources:
   - ba.voice.ko
+banter:
+  style: 정색
+  evidence: 반응 턴 130회 · 단문 54% · 감탄 5% · 되묻기 19%
 image_situations:
 - 1
 - 2
