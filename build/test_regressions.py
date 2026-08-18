@@ -733,6 +733,18 @@ class SpeechHabitAndBanterTests(unittest.TestCase):
         ]
         self.assertEqual([], repeated)
 
+    def test_one_on_one_turns_are_bounded_and_stop_on_the_users_beat(self):
+        """1대1인데 인물 혼자 감정 곡선을 완주하던 문제를 막는다."""
+        spec = load_yaml(ROOT / "build" / "config.yaml")["bundles"][
+            "all-cast-after-stories-free"
+        ]
+        core = build_runtime("all-cast-after-stories-free", spec, self.project)[0]
+        self.assertIn("단둘이 있는 대화: 대사 2~4개", core)
+        self.assertIn("한 턴에서 감정 곡선을 완결하지 않는다", core)
+        self.assertIn("사용자에게 넘기는 자리", core)
+        self.assertIn("마무리 대사로 응답을 끝내지 않는다", core)
+        self.assertNotIn("감정 변화·소동·전투·장면 전환: 충분한 축적", core)
+
     def test_engine_allows_students_to_talk_among_themselves(self):
         engine = (ROOT / "src" / "00-core" / "rp-engine.md").read_text(encoding="utf-8")
         self.assertIn("자기들끼리 한참 떠드는 구간이 있어도 된다", engine)
