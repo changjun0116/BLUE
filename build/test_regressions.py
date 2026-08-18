@@ -2304,6 +2304,56 @@ class CanonicalNameTests(unittest.TestCase):
         """
         self.assertIn("이름을 안다는 이유로 학원 문서 열람을 건너뛰지 않는다",
                       self.text)
+class StatusBarShapeTests(unittest.TestCase):
+    """상태창 형식이 두 곳에 적혀 있으므로 둘이 어긋나지 않게 잡는다.
+
+    `출력 계약`은 값을 채운 예시를, `모듈: 상태창`은 자리표시자를 담은
+    틀을 갖는다. 턴 번호를 넣을 때 한쪽만 고치면 모델은 예시를 따라가고
+    틀은 무시되거나 그 반대가 된다. 나무위키 추출기 둘이 같은 매칭 규칙을
+    두 벌 갖고 있다가 한쪽만 고쳐져 케이가 통째로 빠졌던 것과 같은 모양의
+    사고다.
+
+    칸 자체를 비교하지 않고 각 칸을 여는 표지만 순서대로 본다. 예시에는
+    `☀️ 화창함`이 들어가고 틀에는 `{날씨}`가 들어가므로 내용은 다르다.
+    """
+
+    MARKERS = ["🔢", "📅", "🕒", "🌐", "👥"]
+
+    @classmethod
+    def setUpClass(cls):
+        cls.contract = (ROOT / "src" / "00-core" / "output-contract.md").read_text(
+            encoding="utf-8")
+        cls.module = (ROOT / "src" / "30-modules" / "statusbar.md").read_text(
+            encoding="utf-8")
+
+    def bar(self, text):
+        m = re.search(r"^\*\*\[.+\]\*\*$", text, re.M)
+        self.assertIsNotNone(m, "상태창 줄을 찾지 못했다")
+        return m.group(0)
+
+    def test_both_definitions_carry_the_same_fields_in_the_same_order(self):
+        for name, text in (("출력 계약", self.contract), ("상태창 모듈", self.module)):
+            bar = self.bar(text)
+            found = [mk for mk in self.MARKERS if mk in bar]
+            self.assertEqual(
+                self.MARKERS, found,
+                f"{name}의 상태창에 빠지거나 순서가 다른 칸이 있다: {bar}")
+            self.assertLess(
+                bar.index("🔢"), bar.index("📅"),
+                f"{name}: 턴 번호가 날짜보다 앞에 와야 한다")
+
+    def test_the_turn_number_is_defined_where_it_is_counted(self):
+        """`T{번호}`가 무엇인지 어디에도 적혀 있지 않았다.
+
+        장기 기억은 Event Log 를 `- T{번호} …` 로 쓰라고만 했고, 그 번호를
+        어떻게 얻는지는 말하지 않았다. 그래서 기록할 때마다 다시 세게 되고
+        회차마다 번호가 어긋났다.
+        """
+        self.assertIn("## 턴 번호", self.module)
+        self.assertIn("상태창이 붙는 응답을 세어", self.module)
+        memory = (ROOT / "src" / "30-modules" / "memory.md").read_text(
+            encoding="utf-8")
+        self.assertIn("상태창에 표시된 턴 번호", memory)
 
 if __name__ == "__main__":
     unittest.main()
