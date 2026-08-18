@@ -14,6 +14,8 @@ Thumbs.db
 
 # RP 세션별 장기 기억
 state/session-memory/Long_term_memory_*.md
+# 회차 색인도 RP 내용 요약이라 같은 성격이다
+state/session-memory/_index.md
 
 # 스냅샷 아카이브
 _blue_snapshot.tgz

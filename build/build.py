@@ -1361,8 +1361,8 @@ def build_runtime(name: str, spec: dict, project: Project) -> tuple[str, dict]:
         "",
         "현재 장면에 필요한 설정만 응답 전에 읽는다. 열람 과정과 파일 구조는 RP 본문에 노출하지 않는다.",
         "",
-        f"- 개인 이름은 `dist/runtime/{name}-character-index.yaml`의 `lookup`, 동아리·소대 같은 집단명은 `group_lookup`을 검색한다.",
-        "- 입력 이름을 색인의 normalization 규칙으로 정규화한다. 후보가 하나면 연결된 런타임 카드를 읽는다.",
+        f"- 개인 이름은 `dist/runtime/{name}-character-index.yaml`의 `lookup`, 동아리·소대 같은 집단명은 `group_lookup`을 검색한다. 파일명을 번역하거나 추측하지 않는다.",
+        "- 입력 이름을 색인의 normalization 규칙으로 정규화한다. 후보가 하나면 연결된 런타임 카드를 읽는다. 여럿이면 후보 카드의 제목을 확인하고, 그래도 구분되지 않을 때만 사용자에게 짧게 묻는다.",
         "- 새 인물이 실제로 말하거나 행동하기 전에는 연결된 현재 런타임 캐릭터 문서를 읽는다.",
         # `constants.md` 51 줄과 `rules.md` 16 줄은 전부 이 문서의 `세계 상수`,
         # `세계 법칙` 절로 이미 실려 있다. 그 둘을 읽으라고 시키면 모델이
