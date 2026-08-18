@@ -117,7 +117,7 @@ stances:
     text: "백귀야행의 치안을 담당하는 이들을 꺼리며 피하려 하면서도, 그들의 무력 앞에서는 빠르게 꼬리를 내리기도 한다."
   - subject: ayame
     toward_character: nagusa
-    text: "가장 아끼던 후배이자 부위원장이다. 자신의 소총을 남기고 사라졌다."
+    text: "가장 아끼던 후배이자 부부장이다. 자신의 소총을 남기고 사라졌다."
   - subject: azami
     toward_character: kokuriko
     text: "절대적으로 따르는 대상. 코쿠리코의 명령(관측과 통제)을 실행하는 충직한 수하이다."
