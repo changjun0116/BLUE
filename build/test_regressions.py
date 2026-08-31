@@ -748,6 +748,38 @@ class SpeechHabitAndBanterTests(unittest.TestCase):
         self.assertIn("마무리 대사로 응답을 끝내지 않는다", core)
         self.assertNotIn("감정 변화·소동·전투·장면 전환: 충분한 축적", core)
 
+    def test_yaml_sources_have_no_duplicate_keys(self):
+        """YAML 은 같은 매핑 안의 중복 키를 조용히 덮어쓴다.
+
+        knowledge-state.yaml 이 통째로 복제되어 앞쪽 사본 20개가 죽은 코드로 남아
+        있었다. 한쪽만 고치면 어긋나는 형태이고, 파싱은 멀쩡히 통과하므로
+        검증에서 드러나지 않는다. 로더가 직접 중복을 세게 한다.
+        """
+        failures = []
+
+        class DuplicateCatcher(yaml.SafeLoader):
+            pass
+
+        def catch(loader, node, deep=False):
+            seen = set()
+            for key_node, _value in node.value:
+                key = loader.construct_object(key_node, deep=deep)
+                if key in seen:
+                    line = key_node.start_mark.line + 1
+                    failures.append(f"{{path}}: '{{key}}' 중복 — 줄 {{line}}")
+                seen.add(key)
+            return yaml.SafeLoader.construct_mapping(loader, node, deep=deep)
+
+        DuplicateCatcher.add_constructor(
+            yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG,
+            lambda loader, node: catch(loader, node),
+        )
+
+        for source in sorted((ROOT / "src").rglob("*.yaml")):
+            path = source.relative_to(ROOT)
+            yaml.load(source.read_text(encoding="utf-8"), Loader=DuplicateCatcher)
+        self.assertFalse(failures, "\n" + "\n".join(failures))
+
     def test_speech_prose_does_not_restate_the_frontmatter_contract(self):
         """스키마 2.1절: 본문 ## 말투 는 frontmatter 의 내용을 반복하지 않는다.
 

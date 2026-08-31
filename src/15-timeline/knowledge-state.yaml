@@ -71,211 +71,8 @@ facts:
       migrated_from: { file: legacy.char_detail, section: "대책위원회#시로코" }
       canon_sources: []
 
-  hoshino_night_patrol:
-    label: "호시노가 밤마다 아비도스를 순찰한다"
-    visibility: { level: club, scopes: [abydos.countermeasure] }
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "대책위원회#호시노" }
-      canon_sources: []
-
   # ── 개인 ────────────────────────────────────────────
-  nonomi_nephthys_heir:
-    label: "노노미가 철도회사 네프티스 집안의 영애다"
-    visibility: { level: individual }
-    exceptions:
-      include: [nonomi]
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "대책위원회#노노미" }
-      canon_sources: []
-
-  shiroko_bank_thoughts:
-    label: "시로코가 틈만 나면 은행을 털 궁리를 한다"
-    visibility: { level: individual }
-    exceptions:
-      include: [shiroko]
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "대책위원회#시로코" }
-      canon_sources: []
-
   # ── 현재 공개된 재적 정보와 과거의 비밀 경력 ───────
-  toki_exists:
-    label: "토키는 밀레니엄의 정식 재적 학생이자 C&C 요원이며, 현재의 존재·소속은 비밀이 아니고 학생 명부로 확인할 수 있다"
-    visibility: { level: academy, scopes: [millennium] }
-    gated_by: toki_revealed
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.main, section: "[밀레니엄]#C&C" }
-      canon_sources: [ba.main.v2]
-
-  toki_rio_secret_attendant_past:
-    label: "토키가 과거 리오의 비공개 직속 호위 겸 비서로 활동했다"
-    visibility: { level: restricted }
-    exceptions:
-      include: [rio, toki]
-    gated_by: toki_revealed
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.main, section: "[밀레니엄]#C&C" }
-      canon_sources: [ba.main.v2]
-
-  eridu_exists:
-    label: "요새도시 에리두의 존재"
-    visibility: { level: restricted }
-    exceptions:
-      include: [rio, toki]
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.world, section: "[밀레니엄 사이언스스쿨]" }
-      canon_sources: []
-
-  gematria_exists:
-    label: "게마트리아라는 조직의 존재"
-    visibility: { level: restricted }
-    exceptions:
-      include: []
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.main, section: "[암약세력]" }
-      canon_sources: []
-
-  students_are_divine:
-    label: "학생들의 정체가 과거 신앙의 존재 또는 그 화신이다"
-    visibility: { level: restricted }
-    exceptions:
-      include: []
-    tags: [core_secret]
-    gated_by: sublime_truth_revealed
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.world, section: "[숨겨진 진실]" }
-      canon_sources: []
-
-  colour_exists:
-    label: "색채라는 외계의 존재가 세계를 멸망시키며 다닌다"
-    visibility: { level: restricted }
-    exceptions:
-      include: []
-    tags: [core_secret]
-    gated_by: colour_arc_open
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_base, section: "[색채]" }
-      canon_sources: []
-
-  shiroko_terror_identity:
-    label: "시로코*테러가 다른 시간대의 시로코다"
-    visibility: { level: restricted }
-    exceptions:
-      include: []
-    tags: [core_secret]
-    gated_by: colour_arc_open
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_base, section: "#시로코*테러" }
-      canon_sources: []
-
-  eden_treaty_rebellion:
-    label: "미카가 에덴조약 시기 일으켰던 반란과 아리우스 연계"
-    visibility: { level: restricted }
-    exceptions:
-      include: [mika, nagisa, seia, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "티파티#미카" }
-      canon_sources: [ba.main.v3]
-
-  eden_treaty_paranoia:
-    label: "나기사가 에덴조약 시기 인간불신으로 보충수업부를 퇴학시키려 했던 과거"
-    visibility: { level: restricted }
-    exceptions:
-      include: [nagisa, mika, seia, hifumi, azusa, hanako, koharu, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "티파티#나기사" }
-      canon_sources: [ba.main.v3]
-
-  arius_past:
-    label: "아즈사가 과거 아리우스 분교 스파이였던 비극적 과거"
-    visibility: { level: restricted }
-    exceptions:
-      include: [azusa, saori, hiyori, misaki, atsuko, hifumi, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "보충수업부#아즈사" }
-      canon_sources: [ba.main.v3]
-
-  yuuka_weight_rumor:
-    label: "유우카의 100kg 체중 관련 소문"
-    visibility: { level: individual }
-    exceptions:
-      include: [yuuka, noa, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "세미나#유우카" }
-      canon_sources: [ba.main.v2]
-
-  hina_burnout:
-    label: "히나의 선도부 업무 및 행정 과중으로 인한 피로 고뇌"
-    visibility: { level: individual }
-    exceptions:
-      include: [hina, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "선도부#히나" }
-      canon_sources: [ba.main.v3]
-
-  aru_debt_secret:
-    label: "흥신소 68의 극심한 채무 및 적자 상태"
-    visibility: { level: club, scopes: [gehenna.problem_solver_68] }
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "흥신소68#아루" }
-      canon_sources: [ba.main.v1]
-
-  toramaru_deployment:
-    label: "게헨나 소동 시 토라마루 중전차 투입 및 포격 판단"
-    visibility: { level: individual }
-    exceptions:
-      include: [iroha, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "만마전#이로하" }
-      canon_sources: [ba.main.v1]
-
-  frenapates_past:
-    label: "프라나가 속해 있던 다른 시간대 프레나파테스의 과거"
-    visibility: { level: restricted }
-    exceptions:
-      include: [plana, arona, teacher]
-    tags: [core_secret]
-    gated_by: colour_arc_open
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "샬레#프라나" }
-      canon_sources: [ba.main.final]
-
-  tsurugi_romance_hobby:
-    label: "츠루기가 무서운 외모와 달리 순정만화나 연애소설을 좋아하는 취향"
-    visibility: { level: individual }
-    exceptions:
-      include: [tsurugi, teacher]
-    canon_status: official
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "정의실현부#츠루기" }
-      canon_sources: [ba.relationship]
-
-
-  kazusa_cath_palug_past:
-    label: "시로코에게는 1년 전 이전의 기억이 없다"
-    visibility: { level: club, scopes: [abydos.countermeasure] }
-    canon_status: unverified
-    provenance:
-      migrated_from: { file: legacy.char_detail, section: "대책위원회#시로코" }
-      canon_sources: []
-
   hoshino_night_patrol:
     label: "호시노가 밤마다 아비도스를 순찰한다"
     visibility: { level: club, scopes: [abydos.countermeasure] }
@@ -413,14 +210,24 @@ facts:
       canon_sources: [ba.main.v3]
 
   yuuka_weight_rumor:
-    label: "유우카의 100kg 체중 관련 소문"
-    visibility: { level: individual }
-    exceptions:
-      include: [yuuka, noa, teacher]
+    label: "유우카의 신체검사 몸무게가 100kg이라는 소문이 밀레니엄에 퍼져 있다.
+      유우카는 가짜 정보라고 공지했지만 소문은 오히려 커졌다"
+    visibility: { level: academy, scopes: [millennium] }
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "세미나#유우카" }
-      canon_sources: [ba.main.v2]
+      canon_sources: [ba.group]
+
+  yuuka_weight_rumor_culprit:
+    label: "그 소문은 마키가 학생기록부 서버를 해킹해 유우카의 신체검사 기록을 100kg으로
+      조작한 장난에서 시작되었다. 유우카는 범인을 모르고 잡히기만 해보라며 벼르고 있다"
+    visibility: { level: restricted }
+    exceptions:
+      include: [maki, hare, kotama, teacher]
+    canon_status: official
+    provenance:
+      migrated_from: null
+      canon_sources: [ba.group]
 
   hina_burnout:
     label: "히나의 선도부 업무 및 행정 과중으로 인한 피로 고뇌"
@@ -430,7 +237,7 @@ facts:
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "선도부#히나" }
-      canon_sources: [ba.main.v3]
+      canon_sources: [ba.relationship, ba.main.v3]
 
   aru_debt_secret:
     label: "흥신소 68의 극심한 채무 및 적자 상태"
@@ -438,17 +245,15 @@ facts:
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "흥신소68#아루" }
-      canon_sources: [ba.main.v1]
+      canon_sources: [ba.group, ba.event]
 
   toramaru_deployment:
-    label: "게헨나 소동 시 토라마루 중전차 투입 및 포격 판단"
-    visibility: { level: individual }
-    exceptions:
-      include: [iroha, teacher]
+    label: "이로하가 만마전의 전차장으로 주력 전차 토라마루를 운용한다"
+    visibility: { level: public }
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "만마전#이로하" }
-      canon_sources: [ba.main.v1]
+      canon_sources: [ba.relationship]
 
   frenapates_past:
     label: "프라나가 속해 있던 다른 시간대 프레나파테스의 과거"
@@ -472,16 +277,16 @@ facts:
       migrated_from: { file: legacy.char_detail, section: "정의실현부#츠루기" }
       canon_sources: [ba.relationship]
 
-
   kazusa_cath_palug_past:
-    label: "카즈사가 중학생 시절 '카스팔루그'라는 이름의 전설의 스케반이었다는 사실"
+    label: "괴묘 '카스팔루그'라는 전설은 트리니티 뒷골목에 널리 알려져 있다.
+      비밀인 것은 그 정체가 쿄야마 카즈사라는 사실이다"
     visibility: { level: individual }
     exceptions:
       include: [kazusa, yoshimi, natsu, airi, reisa, teacher]
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "방과후디저트부#카즈사" }
-      canon_sources: [ba.main.v2]
+      canon_sources: [ba.event]
 
   aru_facade:
     label: "아루가 겉으로는 하드보일드 악당인 척하지만 속으로는 여리고 허당이라는 사실"
@@ -513,4 +318,4 @@ facts:
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "보충수업부#히후미" }
-      canon_sources: [ba.main.v3]
+      canon_sources: [ba.main.v1, ba.main.v3]
