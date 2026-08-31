@@ -741,6 +741,9 @@ class SpeechHabitAndBanterTests(unittest.TestCase):
         core = build_runtime("all-cast-after-stories-free", spec, self.project)[0]
         self.assertIn("단둘이 있는 대화: 대사 2~4개", core)
         self.assertIn("한 턴에서 감정 곡선을 완결하지 않는다", core)
+        # 체크리스트는 코어 맨 끝의 최근성 앵커라 본문보다 강하게 읽힌다.
+        # 옛 분량 규칙이 여기 남아 본문과 반대로 지시하던 사고를 다시 막는다.
+        self.assertNotIn("충분히 길게", core)
         self.assertIn("사용자에게 넘기는 자리", core)
         self.assertIn("마무리 대사로 응답을 끝내지 않는다", core)
         self.assertNotIn("감정 변화·소동·전투·장면 전환: 충분한 축적", core)
