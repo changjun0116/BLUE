@@ -748,6 +748,38 @@ class SpeechHabitAndBanterTests(unittest.TestCase):
         self.assertIn("마무리 대사로 응답을 끝내지 않는다", core)
         self.assertNotIn("감정 변화·소동·전투·장면 전환: 충분한 축적", core)
 
+    def test_speech_prose_does_not_restate_the_frontmatter_contract(self):
+        """스키마 2.1절: 본문 ## 말투 는 frontmatter 의 내용을 반복하지 않는다.
+
+        빌드가 frontmatter 로부터 같은 문장을 이미 생성하므로, 본문의 재서술은
+        토큰만 늘리고 한쪽만 고쳤을 때 어긋나는 자리를 만든다.
+        """
+        import re as _re
+
+        declarations = (
+            ("informal", _re.compile(r"반말을\s*(?:쓴다|사용한다|쓰고|사용하고|씁니다)")),
+            ("formal", _re.compile(r"존댓말을\s*(?:쓴다|사용한다|쓰고|사용하고|씁니다)")),
+        )
+        # 하스미의 '외부 인물에게도 존댓말' 은 frontmatter 가 담지 못하는 제3의
+        # 상대 범주라 재서술이 아니다.
+        allowed = {"hasumi"}
+        failures = []
+        for cid, ch in self.project.characters.items():
+            speech = ch.meta.get("speech") or {}
+            for line in ch.sections.get("말투") or []:
+                if not line.strip().startswith("-"):
+                    continue
+                for form, pattern in declarations:
+                    if speech.get("form") == form and pattern.search(line):
+                        if cid not in allowed:
+                            failures.append(f"{cid}: {line.strip()[:60]}")
+                term = speech.get("teacher_term")
+                if term and _re.search(
+                    rf"[\"'`]?{_re.escape(term)}[\"'`]?\s*(?:이?라고|으로)\s*부른다", line
+                ):
+                    failures.append(f"{cid}(호칭): {line.strip()[:60]}")
+        self.assertFalse(failures, "\n" + "\n".join(failures))
+
     def test_engine_allows_students_to_talk_among_themselves(self):
         engine = (ROOT / "src" / "00-core" / "rp-engine.md").read_text(encoding="utf-8")
         self.assertIn("자기들끼리 한참 떠드는 구간이 있어도 된다", engine)
