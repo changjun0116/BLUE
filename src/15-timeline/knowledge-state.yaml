@@ -494,10 +494,12 @@ facts:
       canon_sources: [ba.main.v1]
 
   koharu_ecchi:
-    label: "코하루가 겉으로는 금서를 규제하지만 몰래 야한 잡지를 수집하고 좋아한다는 사실"
+    label: "코하루가 R18 서적을 참고서 사이에 숨겨 다녔다는 사실. 히후미가 '정의실현부 압류품'이라는
+      설명을 만들어 그 자리는 정리되었고, 하나코는 그 장면을 본 뒤로 놀리지만 설명을 뒤집지는 않는다.
+      변명임을 아는 것은 선생뿐이다"
     visibility: { level: individual }
     exceptions:
-      include: [koharu, hanako, teacher]
+      include: [koharu, teacher]
     canon_status: official
     provenance:
       migrated_from: { file: legacy.char_detail, section: "보충수업부#코하루" }
