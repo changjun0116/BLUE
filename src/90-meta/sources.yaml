@@ -118,3 +118,11 @@ sources:
   ref.fanwiki:
     kind: reference
     label: "팬 위키 (bluearchive.wiki, fandom)"
+  ref.namuwiki:
+    kind: reference
+    label: "나무위키 블루 아카이브 문서 사본"
+    note: >
+      사본은 corpus/reference/namuwiki/ 에 둔다. 위키의 서술 자체는 공식 근거가
+      아니다. 다만 위키가 옮겨 놓은 공식 영상 캡처·게임 내 스크린샷·공식 프로필은
+      원본이 공식이므로 해당 공식 출처로 기록하고(ba.official.video 등)
+      위키는 찾은 경로로만 남긴다.
