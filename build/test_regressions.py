@@ -179,6 +179,23 @@ class BundleRegressionTests(unittest.TestCase):
         self.assertNotIn("유지보수 메모", rendered)
         self.assertIn("> 실제 UI 예시", rendered)
 
+    def test_always_open_contact_setting_survives_into_the_core(self):
+        """빌드가 바깥쪽 blockquote를 메모로 지우므로 인용부호로 쓰면 문구가 사라진다."""
+        spec = self.config["bundles"]["all-cast-after-stories-free"]
+        core, _characters = build_runtime(
+            "all-cast-after-stories-free", spec, self.project,
+        )
+        self.assertIn(
+            "24시간 365일 언제든지 편하게 연락 주십시오."
+            " 어떤 내용이든, 작은 상담이라도 대환영입니다.",
+            core,
+        )
+        # 허가와 의무를 구분하지 않으면 전원이 똑같이 감격하는 반응만 나온다.
+        self.assertIn("허가이지 의무가 아니다", core)
+        self.assertIn("전원이 똑같이 고마워하지 않는다", core)
+        # 채택한 2차창작 설정을 추측처럼 흐리지 않는다는 방침이 함께 실려야 한다.
+        self.assertIn("채택된 2차창작 설정", core)
+
     def test_character_index_maps_korean_names_and_aliases_to_ascii_files(self):
         spec = self.config["bundles"]["all-cast-after-stories-free"]
         _core, characters = build_runtime(

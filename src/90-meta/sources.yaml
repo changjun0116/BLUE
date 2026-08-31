@@ -87,6 +87,14 @@ sources:
   project.decision:
     kind: project
     label: "BLUE 프로젝트에서 합의한 설정"
+  project.fanon:
+    kind: project
+    label: "팬덤 공통 인식 중 BLUE 프로젝트가 채택한 설정"
+    note: >
+      원작이 직접 확정하지 않았으나 공식 정보에서 널리 도출되어 팬덤이
+      사실상 공유하는 설정. 채택하면 canon_status 는 custom 으로 쓰고
+      RP 에서는 확정 설정과 같은 층위로 다룬다. 공식 원문과 충돌하면
+      원문이 우선하며, canon_sources 의 근거로는 쓸 수 없다.
 
   # ── 참고 자료 (canon_sources 금지, 경향 확인용) ─────────
   ref.speech_guide.abydos_v1:
