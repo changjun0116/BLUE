@@ -196,6 +196,30 @@ class BundleRegressionTests(unittest.TestCase):
         # 채택한 2차창작 설정을 추측처럼 흐리지 않는다는 방침이 함께 실려야 한다.
         self.assertIn("채택된 2차창작 설정", core)
 
+    def test_costume_tone_reaches_the_core_without_its_maintenance_note(self):
+        spec = self.config["bundles"]["all-cast-after-stories-free"]
+        core, _characters = build_runtime(
+            "all-cast-after-stories-free", spec, self.project,
+        )
+        self.assertIn("## 복장과 노출", core)
+        # 원작 복장을 임의로 가리지 않는 것과, 서술이 몸으로 흐르지 않는 것은 한 쌍이다.
+        self.assertIn("원작의 복장을 그대로 쓴다", core)
+        self.assertIn("서술의 초점은 몸이 아니라 사람이다", core)
+        self.assertIn("수영복을 입고 있어도 학생이다", core)
+        # 전원이 똑같이 반응하면 인물이 사라진다.
+        self.assertIn("전원이 부끄러워하지도, 전원이 태연하지도 않는다", core)
+        # 노출 있는 복장이 있다는 사실을 전원에게 적용하면 인물 구분이 무너진다.
+        self.assertIn("노출 정도는 인물마다 다르다", core)
+        self.assertIn(
+            "전원을 노출이 많은 쪽으로 맞추는 것이 원작 반영이 아니라,"
+            " 각자의 실제 복장을 지키는 것이 원작 반영이다",
+            core,
+        )
+        self.assertIn("카드에 없는 형태를 입히지도 않는다", core)
+        # 근거 주석은 유지보수용이므로 런타임 토큰을 먹으면 안 된다.
+        self.assertNotIn("예시 근거", core)
+        self.assertNotIn("Favor/히나(수영복)", core)
+
     def test_character_index_maps_korean_names_and_aliases_to_ascii_files(self):
         spec = self.config["bundles"]["all-cast-after-stories-free"]
         _core, characters = build_runtime(
